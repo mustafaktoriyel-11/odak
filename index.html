@@ -651,6 +651,30 @@ var KOC_URL='https://script.google.com/macros/s/AKfycbzbFUmUiOH8SKpDHL0BRuQdUU1W
     <button type="button" class="kt-mn-b kt-sil" data-i="sil" role="menuitem"><svg class="ic" aria-hidden="true"><use href="#i-cop"/></svg>Sil</button>
   </div>
 </div>
+<div id="kt-ds" class="kt-ort" hidden>
+  <div class="kt-perde" data-kapat="1"></div>
+  <div class="kt-panel" role="dialog" aria-modal="true" aria-labelledby="kt-ds-b">
+    <div class="kt-tut"></div>
+    <h3 id="kt-ds-b" class="kt-sh-baslik"><svg class="ic" aria-hidden="true"><use href="#i-paylas"/></svg>Çizimlerimle kaydet</h3>
+    <p class="pm-kucuk" id="kt-ds-ad" style="margin:0 0 10px"></p>
+    <div id="kt-ds-sec">
+      <button type="button" class="kt-mn-b" data-s="notlu" id="kt-ds-notlu">Notlu sayfalar · PDF</button>
+      <button type="button" class="kt-mn-b" data-s="tum" id="kt-ds-tum">Bütün PDF · notlarla</button>
+      <button type="button" class="kt-mn-b" data-s="resim" id="kt-ds-resim">Bu sayfa · resim (JPG)</button>
+      <button type="button" class="kt-mn-b" data-s="png" id="kt-ds-png">Çizimli fotoğraf · PNG</button>
+      <button type="button" class="kt-mn-b" data-s="jpg" id="kt-ds-jpg">Çizimli fotoğraf · JPG</button>
+    </div>
+    <p class="pm-kucuk kt-ds-uyari">Dosya telefonunda hazırlanır, hiçbir yere yüklenmez. Kitap sayfaları gibi telifli içerikleri paylaşmak yayıncının iznine bağlıdır; yalnız kendi notlarını paylaş.</p>
+    <div id="kt-ds-is" hidden>
+      <div class="kt-ds-cubuk"><i id="kt-ds-dolu"></i></div>
+      <p class="pm-kucuk" id="kt-ds-durum" style="margin:8px 0 0"></p>
+      <div class="kt-sh-alt" id="kt-ds-hazir" hidden>
+        <button type="button" class="mt-btn2" id="kt-ds-indir">İndir</button>
+        <button type="button" class="mt-btn" id="kt-ds-paylas">Paylaş</button>
+      </div>
+    </div>
+  </div>
+</div>
 <div id="kt-gor" class="kt-gor" hidden role="dialog" aria-modal="true" aria-label="Dosya görüntüleyici">
   <div class="kt-gor-ust">
     <button type="button" class="kt-gb" id="kt-gor-geri" aria-label="Geri">‹</button>
@@ -658,6 +682,7 @@ var KOC_URL='https://script.google.com/macros/s/AKfycbzbFUmUiOH8SKpDHL0BRuQdUU1W
     <span class="kt-gor-sayfa" id="kt-gor-sayfa"></span>
     <button type="button" class="kt-gb kt-zoom" id="kt-gor-eksi" aria-label="Uzaklaştır">−</button>
     <button type="button" class="kt-gb kt-zoom" id="kt-gor-arti" aria-label="Yakınlaştır">+</button>
+    <button type="button" class="kt-gb kt-ds-ac" id="kt-ds-ac" aria-label="Notlarımla paylaş" hidden><svg class="ic" aria-hidden="true" style="margin:0"><use href="#i-paylas"/></svg></button>
     <button type="button" class="kt-gb kt-kalem-ac" id="kt-ciz-ac" aria-label="Not al" aria-pressed="false" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zm17.71-10.21a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg></button>
   </div>
   <div class="kt-gor-kaydir" id="kt-gor-kaydir">
@@ -665,17 +690,28 @@ var KOC_URL='https://script.google.com/macros/s/AKfycbzbFUmUiOH8SKpDHL0BRuQdUU1W
     <div class="kt-gor-msg" id="kt-gor-msg" hidden></div>
   </div>
   <div class="kt-ciz-bar" id="kt-ciz-bar" hidden role="toolbar" aria-label="Not araçları">
-    <div class="kt-ciz-ara">
-      <button type="button" data-a="k" class="sec" aria-label="Kalem"><svg class="ic" aria-hidden="true"><use href="#i-kalem"/></svg><small>Kalem</small></button>
-      <button type="button" data-a="f" aria-label="Fosforlu kalem"><svg class="ic" aria-hidden="true"><use href="#i-fosfor"/></svg><small>Fosforlu</small></button>
-      <button type="button" data-a="c" aria-label="Altını çiz">〰️<small>Altını çiz</small></button>
-      <button type="button" data-a="s" aria-label="Silgi"><svg class="ic" aria-hidden="true"><use href="#i-silgi"/></svg><small>Silgi</small></button>
-      <button type="button" id="kt-ciz-geri" aria-label="Geri al">↶<small>Geri al</small></button>
-      <button type="button" id="kt-ciz-bitti" class="bitti" aria-label="Bitti">✓<small>Bitti</small></button>
+    <div class="kt-ciz-ar" id="kt-ciz-ar">
+      <button type="button" data-a="k" class="sec" aria-label="Kalem"><svg class="lx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4.5 19.5 8.5 8.5 19.5H4.5v-4z"/><path d="m13 7 4 4"/></svg><small>Kalem</small></button>
+      <button type="button" data-a="f" aria-label="Fosforlu kalem"><svg class="lx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 3.8 5.7 5.7-8.4 8.4-5.7-5.7z"/><path d="m6.1 12.2-1.6 4.4 2.9 2.9 4.4-1.6M3.5 21h7"/></svg><small>Fosforlu</small></button>
+      <button type="button" data-a="c" aria-label="Altını çiz"><svg class="lx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6l3.5 8 2.5-5.5L13.5 14 17 6"/><path d="M3.5 19c2-1.6 3.5-1.6 5.5 0s3.5 1.6 5.5 0 3.5-1.6 5.5 0"/></svg><small>Altını çiz</small></button>
+      <button type="button" data-a="b" aria-label="Boya"><svg class="lx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5L11 6l7 7-6.5 6.5a2 2 0 0 1-2.8 0l-4.2-4.2a2 2 0 0 1 0-2.8z"/><path d="M11 6L9 4"/><path d="M20 16.5c1.2 1.6 1.7 2.7 1.7 3.5a1.7 1.7 0 0 1-3.4 0c0-.8.5-1.9 1.7-3.5z"/></svg><small>Boya</small></button>
+      <button type="button" data-a="g" aria-label="Şekil"><svg class="lx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h11v11H4z"/><path d="M4 9l5-5h11v11l-5 5"/><path d="M15 9l5-5"/></svg><small>Şekil</small></button>
+      <button type="button" data-a="d" aria-label="Damga"><svg class="lx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 4h5v4.5l2 3h-9l2-3z"/><path d="M5 15h14v3.5H5z"/><path d="M8 18.5v1.5h8v-1.5"/></svg><small>Damga</small></button>
+      <button type="button" data-a="s" aria-label="Silgi"><svg class="lx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m15.2 4.3 4.5 4.5a1.5 1.5 0 0 1 0 2.1l-8.4 8.4H7.5l-3.2-3.2a1.5 1.5 0 0 1 0-2.1l8.8-8.8a1.5 1.5 0 0 1 2.1 0z"/><path d="M8.8 9.6l5.6 5.6M11.3 19.3h9"/></svg><small>Silgi</small></button>
     </div>
-    <div class="kt-ciz-renk" id="kt-ciz-renk"></div>
-    <div class="kt-ciz-ipucu" id="kt-ciz-ipucu"></div>
+    <div class="kt-ciz-son">
+      <button type="button" id="kt-ciz-geri" aria-label="Geri al"><svg class="lx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg><small>Geri al</small></button>
+      <button type="button" id="kt-ciz-bitti" class="bitti" aria-label="Bitti"><svg class="lx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><small>Bitti</small></button>
+    </div>
   </div>
+  <div class="kt-ciz-fly" id="kt-ciz-fly" hidden>
+    <div class="kt-ciz-damga" id="kt-ciz-damga" hidden></div>
+    <div class="kt-ciz-renk" id="kt-ciz-renk"></div>
+    <div class="kt-ciz-sk" id="kt-ciz-sk" hidden></div>
+    <div class="kt-ciz-kal" id="kt-ciz-kal" hidden></div>
+    <div class="kt-ciz-uc" id="kt-ciz-uc" hidden></div>
+  </div>
+  <div class="kt-ciz-ipucu" id="kt-ciz-ipucu" aria-live="polite"></div>
 </div>
 <div id="kt-soru-sheet" class="kt-ort" hidden>
   <div class="kt-perde" data-kapat="1"></div>
