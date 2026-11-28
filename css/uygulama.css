@@ -1974,3 +1974,8 @@ html.mf-gece .sim-puan{background:#1A2142;border-color:#2F3970}html.mf-gece .sim
 .kd .bc-oz-cos{fill:var(--kd-mavi);stroke:var(--kd-mavi)}.kd text.bc-oz-cos{stroke:none}
 .kd .bc-oz-sin{fill:var(--kd-v);stroke:var(--kd-v)}.kd text.bc-oz-sin{stroke:none}
 .kd .bc-oz-r{font-size:12px;font-family:Georgia,serif;font-style:italic;fill:var(--kd-ince)}
+
+/* Odak geçişi: iki ucu yumuşak eğri (başta ani sıçrama olmasın); tablette daha uzun. JS: 14-sayac-katla sure(), 19-kadranlar oaAdim ile aynı */
+:root{--oeE:cubic-bezier(.65,0,.35,1)}
+@media (min-width:760px){:root{--oeT:.82s}}
+html.mf-hafif{--oeT:.3s}

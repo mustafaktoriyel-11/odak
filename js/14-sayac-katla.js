@@ -5,7 +5,7 @@
   var az=matchMedia('(prefers-reduced-motion: reduce)');
   // hafif animasyon yalnız telefon genişliğinde (tablette düzen geçişi ölçek animasyonuyla birlikte akmalı); eski 'mf-hafif' kaydı sıfırlandı
   var HAFIF=false;try{localStorage.removeItem('mf-hafif');localStorage.removeItem('mf-hafif-n');HAFIF=innerWidth<760&&localStorage.getItem('mf-hafif2')==='1';}catch(e){}
-  function sure(){return az.matches?0:(HAFIF?300:620);}
+  function sure(){return az.matches?0:(HAFIF?300:(innerWidth>=760?820:620));} // tablette ölçek değişimi büyük: daha uzun ve iki ucu yumuşak (CSS --oeT/--oeE ile aynı)
   // Hafif animasyon: ilk odak geçişinde kare hızı ölçülür; telefon zorlanıyorsa (eski cihaz) bundan sonra
   // tüm geçişler (katlanma, büyüme) aynı yumuşaklıkla ama yarı sürede olur. Yeni cihazlarda ve tablette hiçbir şey değişmez.
   function hafifYap(){if(innerWidth>=760)return;HAFIF=true;document.documentElement.classList.add('mf-hafif');try{localStorage.setItem('mf-hafif2','1');}catch(e){}}
