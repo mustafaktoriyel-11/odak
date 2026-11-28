@@ -336,6 +336,7 @@
       el.innerHTML='<div class="iz-hero"><h2><svg class="ic" aria-hidden="true"><use href="#i-pusula"/></svg>Matematiğin İzinde</h2><p>Veriler yüklenemedi. İnternet bağlantını kontrol edip tekrar dene.</p><button type="button" class="mt-btn" id="iz-yeniden">Tekrar dene</button></div>';
       var b=$('iz-yeniden');if(b)b.onclick=giris;});
   }
+  var sonGiris='',sonGirisW=0;
   function cizGiris(s){
     var st=durum(),D=V.rota.duraklar,cur=D[st.konum],dr=V.dur[cur.id]||{},bg=bugun(),r=st.v.g[bg],o='';
     o+='<div class="iz-hero"><div class="iz-ust-satir"><span class="iz-ust">Her gün 5 soru · dünya turu</span><button type="button" class="iz-sinif" id="iz-sinif">'+esc(sinifAd(s))+' ›</button></div>'+
@@ -364,8 +365,11 @@
       if(!tamamMi(x)&&++bosSay>3)continue;                    // çözülmemiş günlerden en yakın 3'ü
       gec+='<div><span>'+ad+'</span>'+(tamamMi(x)?'<b>'+x.d+'/'+x.cev.length+(x.gec?' ·sonradan':'')+'</b>':'<button type="button" class="iz-gec-btn" data-gun="'+k+'">Sonradan çöz</button>')+'</div>';}
     o+='<div class="mt-kart"><p class="mt-bas">Önceki günler</p><div class="iz-gecmis">'+gec+'</div></div>';
-    $('mt-giris').innerHTML=o;goster('mt-giris');
-    haritaKur(st);
+    // aynı içerik zaten çiziliyse (aynı gün, aynı ilerleme) haritayı yeniden kurma: sekmeye her girişte sıfırdan yükleme olmasın
+    var hz=$('iz-harita'),ic=$('iz-ic');
+    if(o===sonGiris&&hz&&ic&&hz.isConnected&&hz.clientWidth===sonGirisW){goster('mt-giris');haritaMuzik();rozet();try{window.dispatchEvent(new Event('mf-iz-hazir'));}catch(e){}return;}
+    sonGiris=o;$('mt-giris').innerHTML=o;goster('mt-giris');
+    haritaKur(st);sonGirisW=($('iz-harita')||{}).clientWidth||0;
     hmDugme();$('iz-muz').onclick=function(){HM.acik=!HM.acik;try{localStorage.setItem('mf-iz-hm',HM.acik?'1':'0');}catch(x){}hmDugme();haritaMuzik();};
     haritaMuzik();
     $('iz-yak').onclick=function(){yakin=!yakin;this.innerHTML=yakin?'<svg class="ic" aria-hidden="true"><use href="#i-harita"/></svg>Tüm harita':'<svg class="ic" aria-hidden="true"><use href="#i-buyutec"/></svg>Yakınlaş';var b=kamSinir(),mp=maskotYer(st);
@@ -377,6 +381,7 @@
     molaBagla();
     [].forEach.call(document.querySelectorAll('.iz-gec-btn'),function(b){b.onclick=function(){basla(b.getAttribute('data-gun'),s);};});
     rozet();
+    try{window.dispatchEvent(new Event('mf-iz-hazir'));}catch(e){}
   }
   function sinifSec(){var b=$('sn-deg');if(b)b.click();else tost('Sınıfını Ayarlar’dan seçebilirsin.');}
 
@@ -620,13 +625,34 @@
   window.addEventListener('mf-sinif-degisti',function(){if(document.body.classList.contains('s-mantik')&&!aktif)giris();rozet();});
   window.addEventListener('resize',function(){if(!aktif&&V.rota&&$('iz-harita')&&!$('mt-giris').hidden)haritaKur(durum());});
   try{new MutationObserver(function(){if(!aktif&&V.rota&&$('iz-svg')&&!$('mt-giris').hidden)$('iz-svg').innerHTML=haritaSvg(durum());}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});}catch(e){}
-  window.MF_MT=function(){if(aktif)soruCiz();else giris();};
+  // Uygulama açıldıktan sonra sekmeye ilk girişte "perde": harita arkada kurulurken önünde iki kanatlı bir kapak durur,
+  // harita hazır olunca kanatlar ortadan ayrılarak açılır. Uygulama kapanana kadar bir daha gösterilmez (harita da kurulu kalır).
+  var perdeGoruldu=false;try{perdeGoruldu=sessionStorage.getItem('mf-iz-perde')==='1';}catch(e){}
+  function perdeAc(kur){
+    var az=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var p=document.createElement('div');p.className='iz-perde';p.setAttribute('aria-hidden','true');
+    var amb='<div class="iz-pd-amb"><svg class="iz-pd-pus" viewBox="0 0 24 24"><use href="#i-pusula"/></svg><b>MATEMATİĞİN İZİNDE</b><small>Ishango\'dan Ankara\'ya</small></div>';
+    p.innerHTML='<div class="iz-pd-k sol"><div class="iz-pd-ic">'+amb+'</div></div><div class="iz-pd-k sag"><div class="iz-pd-ic">'+amb+'</div></div>';
+    document.body.appendChild(p);void p.offsetWidth;p.classList.add('gor');
+    var t0=Date.now(),bitti=false;
+    function ac(){if(bitti)return;bitti=true;window.removeEventListener('mf-iz-hazir',hazir);
+      var kalan=Math.max(0,(az?150:650)-(Date.now()-t0));
+      setTimeout(function(){requestAnimationFrame(function(){requestAnimationFrame(function(){p.classList.add('acil');setTimeout(function(){p.remove();},az?200:1150);});});},kalan);}
+    function hazir(){ac();}
+    window.addEventListener('mf-iz-hazir',hazir);setTimeout(ac,3500);
+    // perde ekrana çizildikten sonra ağır işi başlat
+    requestAnimationFrame(function(){setTimeout(kur,40);});
+    // kullanıcı bu arada başka sekmeye geçerse perde hemen kalksın
+    var mo=new MutationObserver(function(){if(!document.body.classList.contains('s-mantik')){mo.disconnect();p.remove();bitti=true;}});mo.observe(document.body,{attributes:true,attributeFilter:['class']});
+    setTimeout(function(){mo.disconnect();},5000);
+  }
+  window.MF_MT=function(){if(aktif){soruCiz();return;}
+    if(!perdeGoruldu&&sinif()&&!(sonGiris&&$('iz-harita'))){perdeGoruldu=true;try{sessionStorage.setItem('mf-iz-perde','1');}catch(e){}perdeAc(giris);return;}
+    giris();};
   rozet();
   if(location.hash==='#mantik'&&window.MF_SAYFA)window.MF_SAYFA('mantik');
   // uygulama açılınca boşta: Yolculuk verisini önceden yükle (sekme anında açılsın)
   (function onYukle(){var f=function(){temelVeri().then(function(){return bilgiYukle();}).then(function(){var x=sinif();mantikHavuz();
-      // sekme ilk açıldığında boş görünüp sonra dolmasın: giriş ekranını arka planda bir kez hazırla
-      if(x&&!aktif&&!document.body.classList.contains('s-mantik')&&!$('mt-giris').innerHTML)giris();
       if(x)return sorular(x);})['catch'](function(){});};
     if(window.requestIdleCallback)requestIdleCallback(f,{timeout:4000});else setTimeout(f,2500);})();
 })();

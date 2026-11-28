@@ -1979,3 +1979,22 @@ html.mf-gece .sim-puan{background:#1A2142;border-color:#2F3970}html.mf-gece .sim
 :root{--oeE:cubic-bezier(.65,0,.35,1)}
 @media (min-width:760px){:root{--oeT:.82s}}
 html.mf-hafif{--oeT:.3s}
+
+/* ===== Yolculuk ilk giriş perdesi: iki kanat ortadan ayrılır ===== */
+.iz-perde{position:fixed;inset:0;z-index:59;pointer-events:none;overflow:hidden}
+.iz-pd-k{position:absolute;top:0;bottom:0;width:50.5%;overflow:hidden;
+  background:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/34px 34px,linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/34px 34px,radial-gradient(120% 90% at 50% 45%,#2346F5 0%,#16207A 55%,#0B1236 100%);
+  transition:transform 1.05s cubic-bezier(.7,0,.2,1);will-change:transform}
+.iz-pd-k.sol{left:0;box-shadow:inset -1px 0 0 rgba(255,176,102,.55)}
+.iz-pd-k.sag{right:0;box-shadow:inset 1px 0 0 rgba(255,176,102,.55)}
+.iz-pd-ic{position:absolute;top:0;bottom:0;width:100vw;display:flex;align-items:center;justify-content:center}
+.iz-pd-k.sol .iz-pd-ic{left:0}.iz-pd-k.sag .iz-pd-ic{right:0}
+.iz-pd-amb{display:flex;flex-direction:column;align-items:center;gap:10px;color:#fff;text-align:center;transition:opacity .35s ease,transform .6s ease}
+.iz-pd-pus{width:96px;height:96px;color:#FFB066;filter:drop-shadow(0 0 18px rgba(255,138,31,.45));animation:pdDon 6s linear infinite}
+@keyframes pdDon{to{transform:rotate(360deg)}}
+.iz-pd-amb b{font-size:20px;letter-spacing:4px;font-weight:800}
+.iz-pd-amb small{font-size:13px;letter-spacing:1px;color:#C9D2F5;font-style:italic;font-family:Georgia,serif}
+.iz-perde.acil .iz-pd-k.sol{transform:translateX(-102%)}
+.iz-perde.acil .iz-pd-k.sag{transform:translateX(102%)}
+.iz-perde.acil .iz-pd-amb{opacity:.0;transform:scale(1.06)}
+@media (prefers-reduced-motion:reduce){.iz-pd-k{transition:opacity .2s}.iz-perde.acil .iz-pd-k{transform:none;opacity:0}.iz-pd-pus{animation:none}}
