@@ -796,7 +796,7 @@ html.mf-gece #yd-kart .yd-son{color:#E9CDD1}
 .kt-sec{width:100%;box-sizing:border-box;min-height:44px}
 .kt-etiketler{display:flex;gap:8px}
 .kt-eb{flex:1;min-height:44px;border-radius:10px;border:1px solid #D9D4CC;background:#fff;color:#1C2E8A;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
-.kt-eb.on{background:#762B37;border-color:#762B37;color:#fff}
+.kt-eb.on{background:#1E3BD6;border-color:#1E3BD6;color:#fff}
 .kt-sh-alt{display:flex;gap:10px;margin-top:16px}
 .kt-sh-alt button{flex:1;min-height:46px;margin:0}
 .kt-mn-ad{margin:0 0 6px;font-size:13px;color:#7A8099;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
