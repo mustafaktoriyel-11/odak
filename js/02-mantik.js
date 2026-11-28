@@ -31,7 +31,8 @@
     hedef=SIRA[j];hEl=sayfaEl(hedef);
     if(window.MF_HAZIRLA)window.MF_HAZIRLA(hedef);
     var pad=parseFloat(getComputedStyle(m).paddingLeft)||0;
-    hEl.classList.add('onizle');hEl.style.top=window.scrollY+'px';hEl.style.left=(pad+yon*window.innerWidth)+'px';hEl.style.width=(m.clientWidth-2*pad)+'px';hEl.style.opacity='0';
+    hEl.classList.add('onizle');var ic=m.clientWidth-2*pad,mw=parseFloat(getComputedStyle(hEl).maxWidth),w=isNaN(mw)?ic:Math.min(ic,mw); // geniş ekranda sekmeler ortada 980 px: önizleme de aynı yerde dursun (bitince yana sıçramasın)
+    hEl.style.top=window.scrollY+'px';hEl.style.left=(pad+(ic-w)/2+yon*window.innerWidth)+'px';hEl.style.width=w+'px';hEl.style.opacity='0';
   }
   document.addEventListener('touchstart',function(e){
     if(mesgul||e.touches.length!==1){iz=false;return;}var t=e.touches[0];
