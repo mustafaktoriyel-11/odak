@@ -1964,3 +1964,13 @@ html.mf-gece .sim-ad,html.mf-gece .sim-obp>label:first-child,html.mf-gece .sim-p
 html.mf-gece .sim-satir{border-color:#2F3970}html.mf-gece .sim-satir input,html.mf-gece .sim-obp input[type=number]{background:#151C3B;border-color:#3A4BA0;color:#fff}
 html.mf-gece .sim-puan{background:#1A2142;border-color:#2F3970}html.mf-gece .sim-robot{color:#B7C5FF!important}html.mf-gece .sim-not b{color:#AEB6D3}
 #sim-p [hidden]{display:none!important}
+
+/* Birim çember: özel açı koordinatları */
+.kd .bc-oz{pointer-events:none;transition:opacity .12s linear}
+.kd .bc-oz-z{fill:var(--kd-kart);stroke:var(--kd-ince);stroke-opacity:.35;stroke-width:1;opacity:.94}
+.kd .bc-oz-i{font-size:16px;font-family:Georgia,serif;fill:var(--kd-yazi)}
+.kd .bc-oz-p{font-size:13px;font-family:Georgia,serif;font-weight:700}
+.kd .bc-oz-c{stroke-width:1.3}
+.kd .bc-oz-cos{fill:var(--kd-mavi);stroke:var(--kd-mavi)}.kd text.bc-oz-cos{stroke:none}
+.kd .bc-oz-sin{fill:var(--kd-v);stroke:var(--kd-v)}.kd text.bc-oz-sin{stroke:none}
+.kd .bc-oz-r{font-size:12px;font-family:Georgia,serif;font-style:italic;fill:var(--kd-ince)}

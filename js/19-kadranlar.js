@@ -65,13 +65,38 @@
       if(i%3===0)o+='<text class="bc-yazi" x="'+f(C+(R+22)*c)+'" y="'+f(C-(R+22)*s+4)+'">'+et[i/3]+'</text>';}
     o+='<path class="bc-ilerleme" id="bc-il"/><line class="bc-kesik" id="bc-k1"/><line class="bc-kesik" id="bc-k2"/><line class="bc-cos" id="bc-cos"/><line class="bc-sin" id="bc-sin"/>'+
       '<line class="bc-yaricap" id="bc-r"/><path class="bc-teta" id="bc-teta"/><text class="bc-etk" id="bc-tt">θ</text><text class="bc-etk bc-ec" id="bc-ec">cos θ</text><text class="bc-etk bc-es" id="bc-es">sin θ</text>'+
-      '<circle class="bc-hale" id="bc-hale" r="13"/><circle class="bc-n" id="bc-n" r="7"/><circle cx="150" cy="150" r="3.5" class="kd-y"/><g id="kd-z"></g>';
+      '<g id="bc-oz" class="bc-oz" opacity="0"></g><circle class="bc-hale" id="bc-hale" r="13"/><circle class="bc-n" id="bc-n" r="7"/><circle cx="150" cy="150" r="3.5" class="kd-y"/><g id="kd-z"></g>';
     svg.innerHTML=o;}
+  // Özel açılar: ibre 30°, 45°, 60° ve öteki bölgelerdeki karşılıklarından (12 nokta) geçerken o bölgenin köşesinde
+  // koordinat (cos θ mavi, sin θ turuncu) ve radyan değeri belirir; yaklaşık 1,5 sn kalır, yumuşakça söner.
+  var OZ=[[30,'√3','1','π','6'],[45,'√2','√2','π','4'],[60,'1','√3','π','3'],[120,'-1','√3','2π','3'],[135,'-√2','√2','3π','4'],[150,'-√3','1','5π','6'],
+          [210,'-√3','-1','7π','6'],[225,'-√2','-√2','5π','4'],[240,'-1','-√3','4π','3'],[300,'1','-√3','5π','3'],[315,'√2','-√2','7π','4'],[330,'√3','-1','11π','6']];
+  var ozSon=-1;
+  function genis(t){var w=0;for(var i=0;i<t.length;i++)w+=(t[i]==='√'?8:t[i]==='π'?7.5:7.2);return w;}
+  function kesir(x,pay,payda,cls){ // x: sol kenar; dönen: [svg, genişlik]
+    var eks=pay.charAt(0)==='-',p=eks?pay.slice(1):pay,o='',w=0;
+    if(eks){o+='<text x="'+f(x+1)+'" y="4" class="bc-oz-i '+cls+'">−</text>';x+=9;w+=9;}
+    var gw=Math.max(genis(p),genis(payda))+4;
+    o+='<text x="'+f(x+gw/2)+'" y="-3" class="bc-oz-p '+cls+'" text-anchor="middle">'+p+'</text><line x1="'+f(x)+'" y1="1" x2="'+f(x+gw)+'" y2="1" class="bc-oz-c '+cls+'"/><text x="'+f(x+gw/2)+'" y="13" class="bc-oz-p '+cls+'" text-anchor="middle">'+payda+'</text>';
+    return [o,w+gw];}
+  function ozKur(i){var z=OZ[i],o='',x=0,a;
+    o+='<text x="0" y="5" class="bc-oz-i">(</text>';x=6;
+    a=kesir(x,z[1],'2','bc-oz-cos');o+=a[0];x+=a[1]+2;
+    o+='<text x="'+f(x)+'" y="5" class="bc-oz-i">,</text>';x+=8;
+    a=kesir(x,z[2],'2','bc-oz-sin');o+=a[0];x+=a[1]+2;
+    o+='<text x="'+f(x)+'" y="5" class="bc-oz-i">)</text>';x+=6;
+    o+='<text x="'+f(x/2)+'" y="32" class="bc-oz-r" text-anchor="middle">θ = '+z[3]+'/'+z[4]+'</text>';
+    var d=z[0],sag=d<90||d>270,ust=d<180,tx=sag?294-x:6,ty=ust?20:256;
+    var g=$('bc-oz');g.innerHTML='<rect x="-6" y="-20" width="'+f(x+12)+'" height="58" rx="10" class="bc-oz-z"/>'+o;g.setAttribute('transform','translate('+f(tx)+' '+f(ty)+')');ozSon=i;}
+  function ozCiz(th){var d=th*180/Math.PI,en=-1,fark=99;for(var i=0;i<OZ.length;i++){var u=Math.abs(d-OZ[i][0]);if(u<fark){fark=u;en=i;}}
+    var op=Math.max(0,Math.min(1,(6-fark)/1.6));var g=$('bc-oz');if(!g)return;
+    if(op>0&&en!==ozSon)ozKur(en);g.setAttribute('opacity',op.toFixed(2));}
   function cizBc(k){var p=((S.toplam-k)%60000)/60000,th=p*2*Math.PI,c=Math.cos(th),s=Math.sin(th),x=C+R*c,y=C-R*s;
     if(p<=0.0005){$('bc-il').setAttribute('d','');$('bc-dilim').setAttribute('d','');}
     else{var d='M'+(C+R)+' '+C+'A'+R+' '+R+' 0 '+(th>Math.PI?1:0)+' 0 '+f(x)+' '+f(y);$('bc-il').setAttribute('d',d);$('bc-dilim').setAttribute('d','M150 150L'+d.slice(1)+'Z');}
     L('bc-r',C,C,x,y);L('bc-k1',x,y,x,C);L('bc-k2',x,y,C,y);L('bc-cos',C,C,x,C);L('bc-sin',x,C,x,y);
     ['bc-n','bc-hale'].forEach(function(i){$(i).setAttribute('cx',f(x));$(i).setAttribute('cy',f(y));});
+    ozCiz(th);
     var r=24;$('bc-teta').setAttribute('d',th<0.02?'':'M'+(C+r)+' '+C+'A'+r+' '+r+' 0 '+(th>Math.PI?1:0)+' 0 '+f(C+r*Math.cos(th))+' '+f(C-r*Math.sin(th)));
     var tm=th/2;$('bc-tt').setAttribute('x',f(C+38*Math.cos(tm)-4));$('bc-tt').setAttribute('y',f(C-38*Math.sin(tm)+4));
     $('bc-ec').setAttribute('x',f((C+x)/2-16));$('bc-ec').setAttribute('y',f(C+(s>=0?17:-9)));
