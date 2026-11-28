@@ -2008,3 +2008,7 @@ html.mf-hafif{--oeT:.3s}
   html.tb-yatay .tb-alt>.imza{font-size:11px;margin:0!important}
   html.tb-yatay .tb-yan>#tb-bugun{max-height:170px}
 }
+@media (min-width:760px){
+  /* boş üst satırın (uyarı şeritleri) aralığı içeriği aşağı itmesin: diğer sekmelerle aynı yükseklikte başlasın */
+  body:not(.s-program):not(.s-istat):not(.s-mantik):not(.s-mevzuat):not(.s-kutuphane) #pg-sayac{margin-top:-16px}
+}
