@@ -3,19 +3,20 @@
   var $=function(i){return document.getElementById(i);};
   var saat=$('pm-saat'),bb=$('pm-basla'),sy=$('pg-sayac');if(!saat||!bb||!sy)return;
   var az=matchMedia('(prefers-reduced-motion: reduce)');
-  function sure(){return az.matches?0:620;}
+  // hafif animasyon yalnız telefon genişliğinde (tablette düzen geçişi ölçek animasyonuyla birlikte akmalı); eski 'mf-hafif' kaydı sıfırlandı
+  var HAFIF=false;try{localStorage.removeItem('mf-hafif');localStorage.removeItem('mf-hafif-n');HAFIF=innerWidth<760&&localStorage.getItem('mf-hafif2')==='1';}catch(e){}
+  function sure(){return az.matches?0:(HAFIF?300:620);}
   // Hafif animasyon: ilk odak geçişinde kare hızı ölçülür; telefon zorlanıyorsa (eski cihaz) bundan sonra
-  // kartlar katlanmak yerine kısa bir solmayla kaybolur, sayaç kısa sürede büyür. Yeni cihazlarda hiçbir şey değişmez.
-  var HAFIF=false;try{HAFIF=localStorage.getItem('mf-hafif')==='1';}catch(e){}
-  function hafifYap(){HAFIF=true;document.documentElement.classList.add('mf-hafif');try{localStorage.setItem('mf-hafif','1');}catch(e){}}
+  // tüm geçişler (katlanma, büyüme) aynı yumuşaklıkla ama yarı sürede olur. Yeni cihazlarda ve tablette hiçbir şey değişmez.
+  function hafifYap(){if(innerWidth>=760)return;HAFIF=true;document.documentElement.classList.add('mf-hafif');try{localStorage.setItem('mf-hafif2','1');}catch(e){}}
   if(HAFIF)document.documentElement.classList.add('mf-hafif');
   window.MF_HAFIF=function(){return HAFIF;};
   function olcum(){if(HAFIF||!sure()||!window.requestAnimationFrame)return;var t0=0,son=0,n=0,uzun=0;
     function f(t){if(!t0){t0=son=t;requestAnimationFrame(f);return;}var d=t-son;son=t;n++;if(d>45)uzun++;
       if(t-t0<sure()){requestAnimationFrame(f);return;}
       // tek bir takılma yetmez: art arda iki yavaş geçişte hafif moda geçilir
-      var yavas=n>=4&&(uzun/n>.25||(t-t0)/n>32),k=0;try{k=+(localStorage.getItem('mf-hafif-n')||0);}catch(e){}
-      k=yavas?k+1:0;try{localStorage.setItem('mf-hafif-n',String(k));}catch(e){}if(k>=2)hafifYap();}
+      var yavas=n>=4&&(uzun/n>.25||(t-t0)/n>32),k=0;try{k=+(localStorage.getItem('mf-hafif2-n')||0);}catch(e){}
+      k=yavas?k+1:0;try{localStorage.setItem('mf-hafif2-n',String(k));}catch(e){}if(k>=2)hafifYap();}
     requestAnimationFrame(f);}
   // yüksekliği ölçerek yumuşak katla / aç
   function katla(e,k,aninda){
@@ -24,8 +25,6 @@
     if(k){
       if(e._oeK)return;e._oeK=1;e.inert=true;e.setAttribute('aria-hidden','true');
       e.classList.remove('seans-gizli');
-      if(HAFIF&&!aninda&&sure()){e.style.transition='opacity .18s ease';e.style.opacity='0';
-        setTimeout(function(){if(e._oeTok!==tok)return;e.style.transition='';e.style.opacity='';e.style.boxSizing='border-box';e.style.overflow='hidden';e.classList.add('oe-kt','oe-kapan');e.style.height='0px';},190);return;}
       var h=e.getBoundingClientRect().height;
       e.style.boxSizing='border-box';e.style.overflow='hidden';
       if(aninda||!sure()||!h){e.classList.add('oe-kt','oe-kapan');e.style.height='0px';return;}
@@ -33,7 +32,7 @@
       e.classList.add('oe-kt','oe-kapan');e.style.height='0px';
       setTimeout(bitir,sure()+60);
     }else{
-      if(!e._oeK)return;e._oeK=0;var hf=HAFIF&&!aninda&&sure();if(hf)aninda=true;e.inert=false;e.removeAttribute('aria-hidden');e.classList.remove('seans-gizli');
+      if(!e._oeK)return;e._oeK=0;var hf=false;e.inert=false;e.removeAttribute('aria-hidden');e.classList.remove('seans-gizli');
       var ec=e.classList.contains('oe-kt');e.classList.remove('oe-kt','oe-kapan');e.style.height='auto';
       var h2=e.getBoundingClientRect().height;
       if(aninda||!sure()||!h2){e.style.height='';e.style.overflow='';e.style.boxSizing='';
