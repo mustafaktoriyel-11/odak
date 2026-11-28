@@ -71,6 +71,7 @@
       var pw=(saat.parentNode&&saat.parentNode.clientWidth)||avW;
       // geniş ekranda sütunlar akarak birleşir (animasyon sürerken kart henüz dar): son genişliği kartın kenar payından hesapla
       if(gen){var kt=sy.querySelector('section.kart');if(kt&&saat.parentNode){var pay=kt.offsetWidth-saat.parentNode.clientWidth;pw=Math.max(pw,sy.clientWidth-pay);}}
+      if(!gen)pw=innerWidth-12; // telefonda kadran kart kenarına takılmasın: ekran genişliğine yakın büyüsün
       var Wm=Math.min(pw,gen?760:560),Bw=saat.offsetWidth||300,Bh=Bw*kd.ra+kd.e;
       maskotsuz=true;M=0;document.body.style.setProperty('--omS','64px');
       var Sk=Math.max(1,Math.min(Wm/Bw,(H-EK-12)/Bh));
