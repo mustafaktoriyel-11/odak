@@ -1998,3 +1998,7 @@ html.mf-hafif{--oeT:.3s}
 .iz-perde.acil .iz-pd-k.sag{transform:translateX(102%)}
 .iz-perde.acil .iz-pd-amb{opacity:.0;transform:scale(1.06)}
 @media (prefers-reduced-motion:reduce){.iz-pd-k{transition:opacity .2s}.iz-perde.acil .iz-pd-k{transform:none;opacity:0}.iz-pd-pus{animation:none}}
+@media (min-width:760px){
+  /* pano: sayaç kartının içeriği üstten başlar (odaktan çıkarken kart uzayınca içerik ortaya sıçramasın) */
+  body:not(.s-program):not(.s-istat):not(.s-mantik):not(.s-mevzuat):not(.s-kutuphane) #pg-sayac>section.kart:first-of-type{justify-content:flex-start}
+}
