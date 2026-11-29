@@ -31,7 +31,8 @@
     var hr='';if(o&&o.sinif&&o.x!=null)hr='<div class="tb-yol-harita" aria-hidden="true"><img alt="" loading="lazy" src="veri/izinde/harita.svg"><svg class="tb-yol-iz"></svg></div>';
     yol.innerHTML=ust+hr+alt;if(hr)haritaYerlestir(o);var g=yol.querySelector('.tb-yol-git');if(g)g.onclick=function(){if(window.MF_SAYFA)window.MF_SAYFA('mantik');};}
   // mini harita: bulunulan durak ortada, sıradaki durağa kesik çizgi
-  function haritaYerlestir(o){var k=yol.querySelector('.tb-yol-harita');if(!k)return;var W=k.clientWidth,H=k.clientHeight;if(!W||!H){setTimeout(function(){haritaYerlestir(o);},300);return;}
+  var yolSon=null,yolZ=0;
+  function haritaYerlestir(o){yolSon=o;var k=yol.querySelector('.tb-yol-harita');if(!k)return;var W=k.clientWidth,H=k.clientHeight;if(!W||!H||/(^|\s)lv-odak(\s|$)/.test(document.body.className)){clearTimeout(yolZ);yolZ=setTimeout(function(){haritaYerlestir(yolSon);},300);return;}
     var MW=2576,MH=1438,sc=Math.max(W/900,H/MH),cx=o.x,cy=o.y;if(o.nx!=null){cx=(o.x+o.nx)/2;cy=(o.y+o.ny)/2;var gx=Math.abs(o.nx-o.x)+160,gy=Math.abs(o.ny-o.y)+120;sc=Math.max(H/MH,Math.min(W/600,Math.min(W/gx,H/gy)));}
     var L=Math.min(0,Math.max(W-MW*sc,W/2-cx*sc)),T=Math.min(0,Math.max(H-MH*sc,H/2-cy*sc)),im=k.querySelector('img');
     im.style.width=(MW*sc)+'px';im.style.height=(MH*sc)+'px';im.style.left=L+'px';im.style.top=T+'px';
@@ -39,6 +40,8 @@
     sv.setAttribute('viewBox','0 0 '+W+' '+H);
     if(o.nx!=null){var b=p(o.nx,o.ny);h+='<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" class="tb-iz-cizgi"/><circle cx="'+b[0]+'" cy="'+b[1]+'" r="5" class="tb-iz-sonraki"/>';}
     h+='<circle cx="'+a[0]+'" cy="'+a[1]+'" r="11" class="tb-iz-hale"/><circle cx="'+a[0]+'" cy="'+a[1]+'" r="6" class="tb-iz-burada"/>';sv.innerHTML=h;}
+  // odak moduna girip çıkarken kutucuk boyutu akar (0 ↔ tam genişlik): ara boyutla yapılan yerleşim kalıcı kalmasın, boyut oturunca yeniden yerleştir
+  if(window.ResizeObserver){var yolG=0;new ResizeObserver(function(){clearTimeout(yolG);yolG=setTimeout(function(){if(yolSon)haritaYerlestir(yolSon);},150);}).observe(yol);}
   var yolW=innerWidth;addEventListener('resize',function(){if(innerWidth!==yolW){yolW=innerWidth;yolYaz();}});
   yolYaz();setTimeout(yolYaz,1500);setTimeout(yolYaz,4000);
   document.addEventListener('visibilitychange',function(){if(!document.hidden)yolYaz();});
