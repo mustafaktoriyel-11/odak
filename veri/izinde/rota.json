@@ -268,7 +268,8 @@
     390
    ],
    "gorsel": true,
-   "muzik": "avrupa"
+   "muzik": "avrupa",
+   "video": true
   },
   {
    "id": "d18",
@@ -343,7 +344,8 @@
     482
    ],
    "gorsel": true,
-   "muzik": "ankara"
+   "muzik": "ankara",
+   "video": true
   }
  ],
  "kademe": [
