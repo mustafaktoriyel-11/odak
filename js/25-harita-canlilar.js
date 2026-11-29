@@ -107,7 +107,7 @@
       '<g class="kulak-b"><path d="M61 15 Q62 3 67 3 Q70 5 67 16Z" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.3" stroke-linejoin="round"/><path d="M63 13 Q64 7 66 7 Q67.4 8.4 65.6 14Z" fill="#D9A06A"/></g>'+
       '<ellipse cx="58" cy="22" rx="10" ry="9" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.6"/>'+
       '<ellipse cx="70" cy="27" rx="11" ry="5.6" transform="rotate(14 70 27)" fill="url(#cn-kg-b)" stroke="#C99A62" stroke-width="1.3"/>'+
-      '<g class="gozler">'+goz(55,20,.78)+goz(62.4,19.4,.78)+'</g>'+
+      '<g class="gozler">'+goz(54.6,20,.78)+goz(62,20,.78)+'</g>'+
       '<ellipse cx="80.4" cy="29.6" rx="3.2" ry="2.5" fill="#3A2412"/><ellipse cx="79.5" cy="28.7" rx="1" ry=".6" fill="#fff" opacity=".8"/>'+
       '<path d="M70 31 Q74 34 79 31" stroke="#3A2412" stroke-width="1.5" fill="none" stroke-linecap="round"/>'+
     '</g></g>';
@@ -243,7 +243,7 @@
       '<path d="M65 47 C73 52 77 48 76.6 40" fill="none" stroke="#F3DDAE" stroke-width="2.6" stroke-linecap="round" opacity=".8"/>'+
       '<g class="kulak"><circle cx="82" cy="17.6" r="3" fill="url(#cn-dv-g)" stroke="'+k+'" stroke-width="2"/></g>'+
       '<g transform="rotate(-6 88 24)"><ellipse cx="88" cy="24" rx="12" ry="8" fill="url(#cn-dv-g)" stroke="'+k+'" stroke-width="2.5"/>'+
-      '<g class="cene"><ellipse cx="96" cy="25.4" rx="6.6" ry="5.2" fill="url(#cn-dv-b)" stroke="#C9A268" stroke-width="1.2"/><ellipse cx="95.2" cy="31" rx="5.2" ry="2.8" fill="#EBB69A" stroke="#B9835F" stroke-width="1.4"/><ellipse cx="100.4" cy="23.2" rx="1.3" ry="1" fill="#3A2412"/><path d="M89.4 29 q4.6 2.4 9.6 .2" stroke="#3A2412" stroke-width="1.5" fill="none" stroke-linecap="round"/></g>'+
+      '<g class="cene"><ellipse cx="96" cy="25.4" rx="6.6" ry="5.2" fill="url(#cn-dv-b)" stroke="#C9A268" stroke-width="1.2"/><ellipse cx="95.4" cy="30" rx="4.8" ry="2.2" fill="#F3E0B2" stroke="#C9A268" stroke-width="1.2"/><ellipse cx="100.4" cy="23.2" rx="1.2" ry=".9" fill="#3A2412"/><path d="M91.6 27.8 Q95.6 30 99.2 27.6" stroke="#6B4420" stroke-width="1.3" fill="none" stroke-linecap="round"/></g>'+
       '<g class="gozler">'+goz(86,22,.92)+'<path d="M81.8 20.4 q-2.2 -1.2 -3.6 -.6 M83 18.4 q-1.8 -2 -3.2 -2 M86 17 q-.8 -2.6 -2.2 -3.2" stroke="#3A2412" stroke-width="1.3" fill="none" stroke-linecap="round"/></g></g>'+
     '</g>'+
     // uzak bacaklar (koyu, farklı açıda)
