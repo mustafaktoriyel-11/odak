@@ -519,7 +519,8 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
       fetch(KOC_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({tip:'sayac',cihaz:cid,platform:plt,mod:mod,kod:kayitliKod(),sinif:(function(){try{var x=JSON.parse(localStorage.getItem('mf-sinif')||'null');return x&&x.sinif?String(x.sinif)+(x.alan?' '+x.alan:''):'';}catch(e){return '';}})()})})
         .then(function(){try{localStorage.setItem('mf-sayac',anahtar);}catch(e){}}).catch(function(){});
     }
-    var acMod=kurulu?'Kurulu':(uyg?'Instagram/TikTok':'Tarayıcı');
+    var yerel=!!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform());   // Android uygulaması (Play / test APK)
+    var acMod=yerel?'Uygulama':(kurulu?'Kurulu':(uyg?'Instagram/TikTok':'Tarayıcı'));
     sayac(acMod);
     window.addEventListener('appinstalled',function(){sayac('Kurulu');});
     window.addEventListener('online',function(){sayac(acMod);});
