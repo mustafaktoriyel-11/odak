@@ -2121,7 +2121,7 @@ html.mf-hafif .cn *,html.mf-hafif .cn{animation:none!important}
 @keyframes ktBurun{0%,100%,40%,60%{transform:scale(1)}30%,50%,70%{transform:scale(1.28)}}
 @keyframes ktSalla{0%,100%{transform:rotate(0)}15%{transform:rotate(-10deg)}35%{transform:rotate(10deg)}55%{transform:rotate(-8deg)}75%{transform:rotate(6deg)}}
 /* kanguru */
-.cn-kanguru .tum,.cn-kanguru .golge{transform-origin:50px 95px}.cn-kanguru .kulak-a{transform-origin:40px 22px}.cn-kanguru .kulak-b{transform-origin:59px 22px}.cn-kanguru .kuyruk{transform-origin:38px 86px}.cn-kanguru .bas{transform-origin:50px 40px}
+.cn-kanguru .tum,.cn-kanguru .golge{transform-origin:50px 95px}.cn-kanguru .kulak-a{transform-origin:53px 20px}.cn-kanguru .kulak-b{transform-origin:63px 20px}.cn-kanguru .kuyruk{transform-origin:40px 80px}.cn-kanguru .bas{transform-origin:56px 38px}
 .cn-kanguru.a-zipla .tum{animation:kgZipla 1s ease-in-out}
 .cn-kanguru.a-zipla .golge{animation:kgGolge 1s ease-in-out}
 .cn-kanguru.a-zipla .kuyruk{animation:kgKuyruk 1s ease-in-out}
@@ -2185,7 +2185,7 @@ html.mf-hafif .cn *,html.mf-hafif .cn{animation:none!important}
 @keyframes ykSisme2{0%,100%{transform:scaleX(1)}45%,60%{transform:scaleX(1.09)}}
 @keyframes ykBayrak{0%,100%{transform:scaleX(1) skewY(0)}12%{transform:scaleX(1.3) skewY(10deg)}24%{transform:scaleX(.8) skewY(-10deg)}36%{transform:scaleX(1.3) skewY(10deg)}48%{transform:scaleX(.8) skewY(-10deg)}60%{transform:scaleX(1.2) skewY(6deg)}74%{transform:scaleX(.9) skewY(-4deg)}}
 /* deve */
-.cn-deve .bas{transform-origin:66px 58px}.cn-deve .cene{transform-origin:92px 30px}.cn-deve .kulak{transform-origin:76px 22px}
+.cn-deve .bas{transform-origin:62px 44px}.cn-deve .cene{transform-origin:94px 26px}.cn-deve .kulak{transform-origin:85px 22px}
 .cn-deve.a-gevis .cene{animation:dvCene .55s ease-in-out 6}
 .cn-deve.a-gevis .bas{animation:dvBob 3.3s ease-in-out}
 .cn-deve.a-cevir .bas{animation:dvCevir 2.8s ease-in-out}
