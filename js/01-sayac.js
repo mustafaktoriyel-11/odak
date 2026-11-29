@@ -545,10 +545,19 @@
     // kilit otomatik anlasilamiyor (iPhone, izin yok): ogrenciye sor
     var uzak=simdi-c;if(uzak<=10000||$('sik-sor').classList.contains('acik'))return;
     var dk=Math.floor(uzak/60000);
-    $('sik-sor-p').textContent='Sıkı moddayken '+(dk>=1?dk+' dakika':Math.round(uzak/1000)+' saniye')+' uygulamanın dışındaydın. Telefonu kilitleyip bıraktıysan turun devam eder.';
+    $('sik-sor-p').textContent='Sıkı moddayken '+(dk>=1?dk+' dakika':Math.round(uzak/1000)+' saniye')+' uygulamanın dışındaydın. Telefonu kilitleyip bıraktıysan turun '+(kalanMs()<=0?'sayılır.':'devam eder.');
     sikSorC=c;$('sik-sor').classList.add('acik');
   }
   var sikSorC=0;
+  // Sıkı mod kuralı: odak turu, öğrenci uygulamanın dışındayken (telefon kilitli değilken) biterse sayılmaz.
+  // Bu yüzden tur dışarıdayken biterse karar dönüşe kadar bekler: cikisKontrol ya çürütür ya da (kilitliydiyse) tur normal biter.
+  function sikBekliyor(){
+    if($('sik-sor').classList.contains('acik'))return true;   // "kilitledim mi, baktım mı?" cevabı bekleniyor
+    if(!(document.hidden&&d.mod==='odak'&&d.cikis&&sikiMi()))return false;
+    if(!idl)return true;   // kilit anlaşılamıyor: dönünce sorulacak
+    var s=Date.now(),kl=kilitTop+(kilitBas?s-Math.max(kilitBas,d.cikis):0);
+    return s-d.cikis-kl>10000;   // kilitliyken bitti ve dışarıda 10 sn'den az kaldıysa tur sayılır
+  }
   $('sik-sor-kilit').addEventListener('click',function(){$('sik-sor').classList.remove('acik');sikSorC=0;});
   $('sik-sor-baktim').addEventListener('click',function(){$('sik-sor').classList.remove('acik');var c=sikSorC;sikSorC=0;if(c&&sikiAktif())curut(c);});
   document.addEventListener('visibilitychange',function(){
@@ -601,7 +610,7 @@
   var acc=$('pm-acc');if(acc){try{acc.open=localStorage.getItem('mf-kayit-acik')==='1';}catch(e){}
     acc.addEventListener('toggle',function(){try{localStorage.setItem('mf-kayit-acik',acc.open?'1':'0');}catch(e){}});}
   function tik(){if(!d.calisiyor&&document.hidden)return;   // arka planda durmuş sayaç: çizecek bir şey yok (pil)
-    if(d.calisiyor&&kalanMs()<=0)bitti();else ciz();}
+    if(d.calisiyor&&kalanMs()<=0){if(!sikBekliyor())bitti();}else ciz();}
   setInterval(tik,1000);
   document.addEventListener('visibilitychange',tik);
   // --- deneme sonucu ---
@@ -832,7 +841,7 @@
     window.MF_PR_ONER=function(ders,dk){sayfa('program');window.scrollTo(0,0);secGun=bugunI();ciz2();pAc();pDers=ders;pSure=dk;if(SURELER.indexOf(dk)<0){$('pr-p-ozel').value=dk;pCizOzel=true;}pCiz();};
     $('st-halka').addEventListener('click',function(){sayfa('program');window.scrollTo(0,0);});
   })();
-  if(d.calisiyor&&kalanMs()<=0){bitti();}
+  if(d.calisiyor&&kalanMs()<=0&&!sikBekliyor()){bitti();}
   ciz();istatistik();
 })();
 
