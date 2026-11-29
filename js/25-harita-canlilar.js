@@ -86,33 +86,30 @@
     return '<defs>'+gr('kg-g','#E8AB78','#C77A42','#A25A2B')+gr('kg-b','#FFF0D8','#F6DDB8','#E9C597')+'</defs>'+
     // kızıl toprak zemin + taşlar
     '<ellipse cx="16" cy="97" rx="24" ry="6" fill="#E3A47A" stroke="#B26B44" stroke-width="1.6"/><ellipse cx="86" cy="98" rx="18" ry="5" fill="#E3A47A" stroke="#B26B44" stroke-width="1.6"/>'+
-    '<path d="M84 95 q2 -8 8 -7 q5 1 4 7Z" fill="#C98A66" stroke="#8A4E2C" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 92 q1 -5 6 -4 q3 1 3 4Z" fill="#C98A66" stroke="#8A4E2C" stroke-width="1.4" stroke-linejoin="round"/>'+
     golge(46,32,'#6A3A1A')+
     '<g class="tum">'+
-    // kalın uzun kuyruk (yere dayalı, üçüncü ayak)
-    '<g class="kuyruk"><path d="M38 70 Q22 80 8 91 Q4 95 10 96 Q26 96 44 90Z" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.6" stroke-linejoin="round"/><path d="M14 93 Q26 90 38 82" fill="none" stroke="#F2C08E" stroke-width="2" stroke-linecap="round" opacity=".7"/></g>'+
-    // koca arka bacak (uyluk) + uzun ayak
-    '<ellipse cx="44" cy="76" rx="17" ry="17" transform="rotate(-12 44 76)" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.6"/>'+
-    '<path d="M36 88 Q38 94 52 94 L76 94 Q82 93 80 89 Q76 86 66 87 L54 86 Q46 80 40 82Z" fill="#B96B38" stroke="'+k+'" stroke-width="2.5" stroke-linejoin="round"/><path d="M72 90.5 h5 M68 91.5 h3" stroke="#5E3017" stroke-width="1.4" stroke-linecap="round"/>'+
-    // gövde (öne eğik)
-    '<ellipse cx="48" cy="55" rx="17" ry="25" transform="rotate(14 48 55)" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.6"/>'+
-    '<ellipse cx="52" cy="60" rx="9" ry="14" transform="rotate(14 52 60)" fill="url(#cn-kg-b)"/>'+
-    // karın kesesi + minik yavru
-    '<g class="yavru"><circle cx="54" cy="62" r="5.4" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="1.8"/><ellipse cx="51.6" cy="56.6" rx="1.9" ry="3.2" transform="rotate(-14 51.6 56.6)" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="1.4"/><ellipse cx="57.4" cy="56.8" rx="1.9" ry="3.2" transform="rotate(14 57.4 56.8)" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="1.4"/><circle cx="52.4" cy="61.4" r="1.1" fill="#2B1A0C"/><circle cx="56.4" cy="61.4" r="1.1" fill="#2B1A0C"/></g>'+
-    '<path d="M44 65 Q53 73 61 66" fill="#F6DDB8" stroke="#A8703C" stroke-width="2" stroke-linecap="round"/>'+
+    // kalın uzun kuyruk: arkadan yere çapraz dayanır (tripod)
+    '<g class="kuyruk"><path d="M44 58 C28 68 16 82 4 92 C2 97 10 99 17 97 C32 92 46 88 56 82Z" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.6" stroke-linejoin="round"/><path d="M12 94 Q28 86 42 72" fill="none" stroke="#F2C08E" stroke-width="2.2" stroke-linecap="round" opacity=".65"/></g>'+
+    // dik armut gövde
+    '<path d="M44 30 C37 42 31 58 31 72 C31 86 41 91 53 91 C65 91 70 81 66 67 C63 53 59 40 56 30Z" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.7" stroke-linejoin="round"/>'+
+    '<ellipse cx="55" cy="62" rx="9" ry="17" transform="rotate(-6 55 62)" fill="url(#cn-kg-b)"/>'+
+    // koca uyluk + uzun ayak (öne uzanır)
+    '<ellipse cx="55" cy="78" rx="13" ry="14" transform="rotate(-10 55 78)" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.6"/>'+
+    '<path d="M48 88 Q52 96 66 95 L90 95 Q96 94 93 89 Q89 86 80 87 L64 86 Q56 80 50 83Z" fill="#B96B38" stroke="'+k+'" stroke-width="2.5" stroke-linejoin="round"/><path d="M85 91 h5 M81 92 h3" stroke="#5E3017" stroke-width="1.4" stroke-linecap="round"/>'+
+    // karın kesesi + keseden bakan yavru
+    '<g class="yavru"><circle cx="56" cy="60" r="5.6" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="1.8"/><ellipse cx="53.6" cy="54.4" rx="2" ry="3.4" transform="rotate(-14 53.6 54.4)" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="1.4"/><ellipse cx="59.6" cy="54.6" rx="2" ry="3.4" transform="rotate(14 59.6 54.6)" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="1.4"/><circle cx="54.2" cy="59.4" r="1.2" fill="#2B1A0C"/><circle cx="58.6" cy="59.4" r="1.2" fill="#2B1A0C"/></g>'+
+    '<path d="M46 63 Q56 72 66 63" fill="#F6DDB8" stroke="#A8703C" stroke-width="2.1" stroke-linecap="round"/>'+
     // küçük ön kol (göğüste)
-    '<ellipse cx="60" cy="47" rx="3.8" ry="7" transform="rotate(-38 60 47)" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.2"/><circle cx="55.4" cy="51" r="2.4" fill="#A25A2B" stroke="'+k+'" stroke-width="1.6"/>'+
-    // baş
+    '<ellipse cx="60" cy="45" rx="3.6" ry="6.6" transform="rotate(-32 60 45)" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.2"/><circle cx="56.4" cy="49" r="2.3" fill="#A25A2B" stroke="'+k+'" stroke-width="1.5"/>'+
+    // küçük baş, uzun burun, dik kulaklar (iç kulak açık kahve)
     '<g class="bas">'+
-      '<g class="kulak-a"><path d="M49 22 Q46 8 52 8 Q58 9 58 22Z" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.3" stroke-linejoin="round"/><path d="M51 20 Q50 12 53 12 Q56 13 56 20Z" fill="#F2B3A8"/></g>'+
-      '<g class="kulak-b"><path d="M60 21 Q61 8 67 8 Q71 10 67 22Z" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.3" stroke-linejoin="round"/><path d="M62 19 Q63 12 66 12 Q68 14 65 20Z" fill="#F2B3A8"/></g>'+
-      '<ellipse cx="58" cy="29" rx="13" ry="11" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.6"/>'+
-      '<ellipse cx="71" cy="34" rx="12" ry="6.6" transform="rotate(12 71 34)" fill="url(#cn-kg-b)" stroke="#C99A62" stroke-width="1.3"/>'+
-      isik(52,22,5,2.2)+
-      allik(52,34,3.4)+
-      '<g class="gozler">'+goz(54,27,.9)+goz(63,26,.9)+'</g>'+
-      '<ellipse cx="80" cy="33" rx="3.4" ry="2.7" fill="#3A2412"/><ellipse cx="79" cy="32" rx="1.1" ry=".7" fill="#fff" opacity=".8"/>'+
-      '<path d="M72 38 Q76 41 80 38" stroke="#3A2412" stroke-width="1.6" fill="none" stroke-linecap="round"/>'+
+      '<g class="kulak-a"><path d="M52 16 Q48 2 53 2 Q58 3 58 16Z" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.3" stroke-linejoin="round"/><path d="M53 14 Q51 6 53.4 6 Q56 7 56 14Z" fill="#D9A06A"/></g>'+
+      '<g class="kulak-b"><path d="M61 15 Q62 3 67 3 Q70 5 67 16Z" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.3" stroke-linejoin="round"/><path d="M63 13 Q64 7 66 7 Q67.4 8.4 65.6 14Z" fill="#D9A06A"/></g>'+
+      '<ellipse cx="58" cy="22" rx="10" ry="9" fill="url(#cn-kg-g)" stroke="'+k+'" stroke-width="2.6"/>'+
+      '<ellipse cx="70" cy="27" rx="11" ry="5.6" transform="rotate(14 70 27)" fill="url(#cn-kg-b)" stroke="#C99A62" stroke-width="1.3"/>'+
+      '<g class="gozler">'+goz(55,20,.78)+goz(62.4,19.4,.78)+'</g>'+
+      '<ellipse cx="80.4" cy="29.6" rx="3.2" ry="2.5" fill="#3A2412"/><ellipse cx="79.5" cy="28.7" rx="1" ry=".6" fill="#fff" opacity=".8"/>'+
+      '<path d="M70 31 Q74 34 79 31" stroke="#3A2412" stroke-width="1.5" fill="none" stroke-linecap="round"/>'+
     '</g></g>';
   }
 
@@ -231,34 +228,34 @@
   // ---- deve ----
   function deveCizim(){
     var k='#6B4420';
-    function bac(x,on){   // dizden kırık, ince bacak + yassı ayak (x: bacağın sol kenarı)
-      var f=on?'url(#cn-dv-g)':'#B5823A';
-      return '<path d="M'+x+' 50 L'+(x+6.4)+' 50 L'+(x+6.4)+' 68 Q'+(x+8.2)+' 72 '+(x+5.6)+' 76 L'+(x+5.2)+' 92 L'+(x+0.6)+' 92 L'+(x+0.8)+' 76 Q'+(x-1.6)+' 72 '+x+' 68Z" fill="'+f+'" stroke="'+k+'" stroke-width="2.3" stroke-linejoin="round"/>'+
-        '<ellipse cx="'+(x+3)+'" cy="93.4" rx="7.6" ry="2.9" fill="'+(on?'#A9763A':'#8A6030')+'" stroke="'+k+'" stroke-width="1.7"/>';
+    function bac(tx,bx,on){   // üstten alta açılı, dizden kırık bacak + yassı ayak
+      var mx=(tx+bx)/2,f=on?'url(#cn-dv-g)':'#B07E38';
+      return '<path d="M'+tx+' 50 L'+(tx+7.4)+' 50 Q'+(mx+9.4)+' 64 '+(mx+7)+' 71 L'+(bx+6)+' 92 L'+(bx+0.2)+' 92 L'+(mx+0.8)+' 72 Q'+(mx-2.6)+' 64 '+tx+' 50Z" fill="'+f+'" stroke="'+k+'" stroke-width="2.3" stroke-linejoin="round"/>'+
+        '<ellipse cx="'+(bx+3.2)+'" cy="93.4" rx="7.6" ry="2.9" fill="'+(on?'#A9763A':'#7E5628')+'" stroke="'+k+'" stroke-width="1.7"/>';
     }
     return '<defs>'+gr('dv-g','#EBC27E','#D9A65A','#C08A3E')+gr('dv-b','#FFF1D2','#F3DDAE','#E4C687')+'</defs>'+
     '<ellipse cx="18" cy="97" rx="26" ry="6.5" fill="#F6E3B0" stroke="#CFAE6A" stroke-width="1.6"/><ellipse cx="86" cy="98" rx="20" ry="5.5" fill="#F6E3B0" stroke="#CFAE6A" stroke-width="1.6"/>'+
-    '<g transform="translate(6 92) scale(.8)"><rect x="-3" y="-24" width="6" height="25" rx="3" fill="#6DB36A" stroke="#2F6B3A" stroke-width="1.8"/><path d="M3 -9 H9 V-17" fill="none" stroke="#2F6B3A" stroke-width="6.6" stroke-linecap="round"/><path d="M3 -9 H9 V-17" fill="none" stroke="#6DB36A" stroke-width="3.6" stroke-linecap="round"/></g>'+
     golge(46,36,'#6A4A1A')+
-    '<g class="tum"><g transform="translate(-6 0)">'+
-    // U/S kıvrımlı boyun + uzun baş (gövdenin arkasından başlar)
+    '<g class="tum"><g transform="translate(-4 0)">'+
+    // boyun: göğüsten öne-aşağı, sonra yukarı kıvrılır; büyük baş burnu önde
     '<g class="bas">'+
-      '<path d="M62 44 C71 48 79 46 79 38 C79 31 81 27 85 26" fill="none" stroke="'+k+'" stroke-width="11.6" stroke-linecap="round"/><path d="M62 44 C71 48 79 46 79 38 C79 31 81 27 85 26" fill="none" stroke="#D9A65A" stroke-width="8.2" stroke-linecap="round"/>'+
-      '<path d="M65 43 C72 46 76 44 76.4 38" fill="none" stroke="#F3DDAE" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>'+
-      '<g class="kulak"><circle cx="85" cy="19.6" r="2.7" fill="url(#cn-dv-g)" stroke="'+k+'" stroke-width="2"/></g>'+
-      '<g transform="rotate(-9 90 25)"><ellipse cx="90" cy="25" rx="10.5" ry="5.8" fill="url(#cn-dv-g)" stroke="'+k+'" stroke-width="2.5"/>'+
-      '<g class="cene"><ellipse cx="97.4" cy="25.4" rx="6.2" ry="4.6" fill="url(#cn-dv-b)" stroke="#C9A268" stroke-width="1.2"/><ellipse cx="96.4" cy="30.6" rx="5" ry="2.7" fill="#EBB69A" stroke="#B9835F" stroke-width="1.4"/><ellipse cx="101.6" cy="23.4" rx="1.2" ry="1" fill="#3A2412"/><path d="M91.6 28.6 q4.4 2.2 9.2 .2" stroke="#3A2412" stroke-width="1.5" fill="none" stroke-linecap="round"/></g>'+
-      '<g class="gozler">'+goz(88.4,23.4,.7)+'</g>'+
-      '<path d="M84.2 23.4 A4.2 4.2 0 0 1 92.6 23.4Z" fill="#D9A65A" stroke="'+k+'" stroke-width="1.4" stroke-linejoin="round"/><path d="M84 22 q-2 -1.4 -3.4 -1.2 M85.4 20.6 q-1.6 -2.2 -3 -2.4 M88 19.8 q-.6 -2.6 -2 -3.4" stroke="#3A2412" stroke-width="1.2" fill="none" stroke-linecap="round"/></g>'+
+      '<path d="M62 46 C73 54 80 48 79 38 C78 31 80 27 84 26" fill="none" stroke="'+k+'" stroke-width="13.4" stroke-linecap="round"/><path d="M62 46 C73 54 80 48 79 38 C78 31 80 27 84 26" fill="none" stroke="#D9A65A" stroke-width="10" stroke-linecap="round"/>'+
+      '<path d="M65 47 C73 52 77 48 76.6 40" fill="none" stroke="#F3DDAE" stroke-width="2.6" stroke-linecap="round" opacity=".8"/>'+
+      '<g class="kulak"><circle cx="82" cy="17.6" r="3" fill="url(#cn-dv-g)" stroke="'+k+'" stroke-width="2"/></g>'+
+      '<g transform="rotate(-6 88 24)"><ellipse cx="88" cy="24" rx="12" ry="8" fill="url(#cn-dv-g)" stroke="'+k+'" stroke-width="2.5"/>'+
+      '<g class="cene"><ellipse cx="96" cy="25.4" rx="6.6" ry="5.2" fill="url(#cn-dv-b)" stroke="#C9A268" stroke-width="1.2"/><ellipse cx="95.2" cy="31" rx="5.2" ry="2.8" fill="#EBB69A" stroke="#B9835F" stroke-width="1.4"/><ellipse cx="100.4" cy="23.2" rx="1.3" ry="1" fill="#3A2412"/><path d="M89.4 29 q4.6 2.4 9.6 .2" stroke="#3A2412" stroke-width="1.5" fill="none" stroke-linecap="round"/></g>'+
+      '<g class="gozler">'+goz(86,22,.92)+'<path d="M81.8 20.4 q-2.2 -1.2 -3.6 -.6 M83 18.4 q-1.8 -2 -3.2 -2 M86 17 q-.8 -2.6 -2.2 -3.2" stroke="#3A2412" stroke-width="1.3" fill="none" stroke-linecap="round"/></g></g>'+
     '</g>'+
-    // uzak bacaklar
-    bac(40,false)+bac(66,false)+bac(26,true)+bac(54,true)+
+    // uzak bacaklar (koyu, farklı açıda)
+    bac(38,44,false)+bac(60,52,false)+
     // ince kuyruk + püskül
     '<path d="M16 44 Q8 48 9.6 60" fill="none" stroke="'+k+'" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="9.8" cy="62.4" rx="2.6" ry="4" fill="#7A4E26" stroke="'+k+'" stroke-width="1.5"/>'+
-    // yatay ince gövde + üstünde yumuşak hörgüç
-    '<path d="M15 47 C15 41 21 39 28 38 C30 30 35 25 41 25 C47 25 52 31 55 37 C61 38 68 39 70 43 C73 49 70 55 62 56 C52 58 34 58 26 56 C18 54 15 51 15 47Z" fill="url(#cn-dv-g)" stroke="'+k+'" stroke-width="2.7" stroke-linejoin="round"/>'+
-    '<ellipse cx="44" cy="52" rx="19" ry="3.4" fill="url(#cn-dv-b)" opacity=".8"/>'+
-    isik(40,31,5,2.4,-30)+isik(32,44,7,2,-8)+
+    // yakın bacaklar: ön bacak öne adım, arka bacak geride
+    bac(28,18,true)+bac(54,67,true)+
+    // gövde + belirgin hörgüç
+    '<path d="M14 48 C14 41 20 38 27 37 C29 26 34 18 41 18 C48 18 52 28 55 36 C62 36 69 38 71 44 C73 52 69 59 61 60 C50 62 30 62 22 60 C16 58 14 53 14 48Z" fill="url(#cn-dv-g)" stroke="'+k+'" stroke-width="2.7" stroke-linejoin="round"/>'+
+    '<ellipse cx="44" cy="54" rx="18" ry="3.6" fill="url(#cn-dv-b)" opacity=".8"/>'+
+    isik(40,28,5,2.4,-30)+isik(30,46,7,2,-8)+
     '</g></g>';
   }
 
