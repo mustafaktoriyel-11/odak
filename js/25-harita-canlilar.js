@@ -1,6 +1,6 @@
 /* Matematiğin İzinde – harita canlıları (prototip: Kanada'da boz ayı).
    Yeni hayvan eklemek için: CANLILAR dizisine {id,x,y,olcek,cizim,animler,kart} ekle, çizimi yaz, css/uygulama.css'te ".cn-<id>" kurallarını ekle.
-   x,y harita koordinatı (rota.json ile aynı); olcek 1 ≈ 100 harita birimi; cizim() 100x100 kutuda, alt orta (50,95) zemine basar.
+   x,y harita koordinatı (rota.json ile aynı); olcek 1 ≈ 100 harita birimi (saf harita ölçeği: haritayla orantılı büyür/küçülür; ekranda en çok c.azami px (vars. 65) olur); cizim() 100x100 kutuda, alt orta (50,95) zemine basar.
    animler: [{ad, sinif, sure(ms), ara:[min,max](sn) -> rastgele aralık, cift:(0-1) çift tekrar olasılığı, dokun:true -> dokununca oynar}]
    kart: {id: bilgi kartı, gecikme: ms}. Zamanlayıcı yalnızca ekranda görünür, Yolculuk sekmesi açık, sayfa görünür, hafif mod/azaltılmış hareket kapalıyken çalışır. */
 (function(){
@@ -46,13 +46,13 @@
   }
 
   var CANLILAR=[
-    {id:'ayi',x:496,y:384,olcek:1.25,cizim:ayiCizim,
+    {id:'ayi',x:441,y:392,olcek:.85,cizim:ayiCizim,
      animler:[
        {ad:'kirp',sinif:'a-kirp',sure:230,ara:[4,9],cift:.3},
        {ad:'cevir',sinif:'a-cevir',sure:2600,ara:[10,18]},
        {ad:'esne',sinif:'a-esne',sure:2900,ara:[25,40]},
        {ad:'sal',sinif:'a-sal',sure:1050,dokun:true}],
-     kart:{id:'hudson',gecikme:600}}
+     kart:null}   // kart opsiyonel: {id:'hudson',gecikme:600} verilirse dokununca bilgi kartı da açılır
   ];
 
   var rnd=function(a,b){return a+Math.random()*(b-a);},$=function(i){return document.getElementById(i);};
@@ -75,7 +75,7 @@
     kat=document.createElementNS(NS,'svg');kat.setAttribute('id','iz-canli');kat.setAttribute('viewBox','0 0 '+W+' '+H);kat.setAttribute('preserveAspectRatio','none');kat.setAttribute('aria-hidden','true');
     var h='';
     CANLILAR.forEach(function(c){
-      h+='<g class="cn cn-'+c.id+'" data-cn="'+c.id+'" style="transform:translate('+c.x+'px,'+c.y+'px) scale(calc(var(--kd,1)*'+c.olcek+')) translate(-50px,-95px)">'+c.cizim()+'</g>';
+      h+='<g class="cn cn-'+c.id+'" data-cn="'+c.id+'" style="transform:translate('+c.x+'px,'+c.y+'px) scale(calc('+c.olcek+'*min(1,calc('+(c.azami||65)/100+'/('+c.olcek+'*var(--ks,.3)))))) translate(-50px,-95px)">'+c.cizim()+'</g>';
     });
     kat.innerHTML=h;ic.appendChild(kat);
     if(io){try{io.disconnect();}catch(e){}}
@@ -96,7 +96,7 @@
       if(!d._calisiyor)return;
       var ic=$('iz-ic');
       // harita sürüklenirken/yakınlaşırken (iz-ic.hareket) ya da başka animasyon oynarken tetikleme: kısa süre sonra yeniden dene
-      if((d.mesgul&&a.ad!=='kirp')||(ic&&ic.classList.contains('hareket')))return planla(d,a,1200);
+      if((d.mesgul&&a.ad!=='kirp')||d.el.getBoundingClientRect().width<8||(ic&&ic.classList.contains('hareket')))return planla(d,a,1200);
       oynat(d,a);
       planla(d,a,a.sure+(a.cift?400:0)+rnd(a.ara[0],a.ara[1])*1000);
     },bekle!=null?bekle:rnd(a.ara[0],a.ara[1])*1000));
