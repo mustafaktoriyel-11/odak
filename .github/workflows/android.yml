@@ -172,6 +172,7 @@ jobs:
           ./gradlew bundleRelease --no-daemon
           cp app/build/outputs/bundle/release/app-release.aab ../mf-odak.aab
           ls -la ../mf-odak.aab
+          keytool -printcert -jarfile ../mf-odak.aab | grep -E 'Owner|SHA256' || true
 
       - uses: actions/upload-artifact@v4
         with:
@@ -189,3 +190,17 @@ jobs:
             Telefona kurmak için mf-odak-test.apk dosyasını indir.
             Derleme: ${{ github.sha }}
           files: mf-odak-test.apk
+
+      # Play paketi: yalnız gerçek yükleme anahtarıyla imzalıysa ayrı, indirilebilir sürüme konur (telefondan indirip Play Console'a yüklemek için)
+      - name: AAB'yi sürüme koy (android-play)
+        if: env.IMZA == 'play'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: android-play
+          name: Play paketi (AAB)
+          prerelease: true
+          body: |
+            Play Console'a yüklenecek paket: mf-odak.aab (yükleme anahtarıyla imzalı).
+            Sürüm: ${{ env.MF_SURUM_ADI }} · versionCode ${{ env.MF_SURUM_KODU }}
+            Derleme: ${{ github.sha }}
+          files: mf-odak.aab
