@@ -29,6 +29,9 @@ import com.getcapacitor.annotation.CapacitorPlugin;
 import com.getcapacitor.annotation.Permission;
 import com.getcapacitor.annotation.PermissionCallback;
 import java.io.InputStream;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
 
 /**
  * Kilit ekranı ve bildirim alanında canlı sayaç (web'deki mediaSession kartının Android karşılığı).
@@ -223,5 +226,25 @@ public class MfKilitPlugin extends Plugin {
     public void titretDur(PluginCall call) {
         try { Vibrator v = titresimMotoru(getContext()); if (v != null) v.cancel(); } catch (Exception e) { }
         call.resolve();
+    }
+
+    /** Kalem modu: gezinme ve durum çubuklarını gizler (kalemle yazarken ele değip uygulamadan çıkılmasın).
+     *  Kenardan kaydırınca çubuklar geçici görünür, sonra yine gizlenir. acik=false ile normale döner. */
+    @PluginMethod
+    public void tamEkran(PluginCall call) {
+        final boolean acik = Boolean.TRUE.equals(call.getBoolean("acik", false));
+        getActivity().runOnUiThread(() -> {
+            try {
+                android.view.Window w = getActivity().getWindow();
+                WindowInsetsControllerCompat c = WindowCompat.getInsetsController(w, w.getDecorView());
+                if (acik) {
+                    c.setSystemBarsBehavior(WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
+                    c.hide(WindowInsetsCompat.Type.systemBars());
+                } else {
+                    c.show(WindowInsetsCompat.Type.systemBars());
+                }
+            } catch (Exception e) { }
+            call.resolve();
+        });
     }
 }

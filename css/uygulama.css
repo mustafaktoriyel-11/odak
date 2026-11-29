@@ -2205,3 +2205,8 @@ html.mf-gece .iz-hb{color:#8F9AC6}html.mf-gece .iz-hb.gitti{color:#4CC98A}
 .pk-pen .mt-btn:disabled{opacity:.55}
 html.mf-gece .sb-pen h3,html.mf-gece .pk-pen h3,html.mf-gece .pk-ig{color:#D3D9EE}html.mf-gece .sb-acik{color:#AEB6D3}
 html.mf-gece .sb-sec{background:#232B52;border-color:#2F3970;color:#D3D9EE}
+/* v262: kalem düğmesi sol kenarda, aşağıya yakın (Lex Odak gibi); kalem modunda gizli (çubukta "Bitti" var) */
+.kt-gor-govde>.kt-gb.kt-kalem-ac{position:absolute;z-index:5;display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:28px;left:calc(14px + env(safe-area-inset-left,0px));top:62%;margin-top:-28px;background:linear-gradient(135deg,#FFA040,#FF7A00);color:#3A1E00;box-shadow:0 4px 14px rgba(0,0,0,.4),0 0 0 2px rgba(255,255,255,.55)}
+.kt-gor-govde>.kt-gb.kt-kalem-ac svg{width:26px;height:26px}
+.kt-gor-govde>.kt-gb.kt-kalem-ac:active{filter:brightness(.92)}
+.kt-gor-govde>.kt-gb.kt-kalem-ac[hidden],.kt-gor.ciz .kt-gor-govde>.kt-gb.kt-kalem-ac{display:none}
