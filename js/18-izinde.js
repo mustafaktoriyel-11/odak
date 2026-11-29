@@ -251,6 +251,7 @@
   function kamUygula(){
     var b=kamSinir();kam.s=Math.min(b.max,Math.max(b.min,kam.s));
     kam.x=Math.min(0,Math.max(b.w-W*kam.s,kam.x));kam.y=Math.min(0,Math.max(b.h-H*kam.s,kam.y));
+    var kk=$('iz-harita');if(kk)kk.classList.toggle('iz-kam-z',kam.s>b.min*1.05);   // yakınken tüm hareketler haritanın; uzakken dikey kaydırma sayfanın
     var ic=$('iz-ic');if(!ic)return;
     // Hareket sırasında katman GPU'da ölçeklenir (yeniden çizim yok); parmak kalkıp durunca will-change kalkar,
     // harita o ölçekte bir kez keskin çizilir ve yakınlık kademesi (deniz/dağ/nehir adları) o an güncellenir
@@ -258,7 +259,13 @@
     ic.style.transform='translate3d('+kam.x.toFixed(1)+'px,'+kam.y.toFixed(1)+'px,0) scale('+kam.s.toFixed(4)+')';
     clearTimeout(kamUygula.t);kamUygula.t=setTimeout(kamDur,260);
   }
-  var kamParmak=0;
+  var kamParmak=0,kamDondur=false;
+  // Sekme kaydırması (js/02-mantik.js) ile el değiştirme: yakınlaşmamış harita yatayda sekmeye aittir; yakınlaşmışta harita kenara dayanınca devreder
+  window.MF_IZ_KAM={
+    zoom:function(){var k=$('iz-harita');return !!k&&kam.s>kamSinir().min*1.05;},
+    kenar:function(yon){var b=kamSinir();return yon>0?kam.x>=-0.5:kam.x<=b.w-W*kam.s+0.5;},   // yon>0: parmak sağa gidiyor
+    dondur:function(v){kamDondur=!!v;}
+  };
   function kamDur(){
     var ic=$('iz-ic');if(!ic)return;if(kamParmak>0){kamUygula.t=setTimeout(kamDur,260);return;}
     var b=kamSinir(),z=kam.s/b.min,zk=z<1.9?'1':(z<3.4?'2':'3');if(ic.getAttribute('data-z')!==zk)ic.setAttribute('data-z',zk);
@@ -302,7 +309,7 @@
       if(n.length>=2&&bas.d){var a=n[0],c=n[1],d=Math.hypot(a.x-c.x,a.y-c.y),mx=(a.x+c.x)/2,my=(a.y+c.y)/2,s2=bas.s*d/bas.d;
         var b=kamSinir();s2=Math.min(b.max,Math.max(b.min,s2));
         var harX=(bas.mx-bas.x)/bas.s,harY=(bas.my-bas.y)/bas.s;kam.s=s2;kam.x=mx-harX*s2;kam.y=my-harY*s2;kamIste();}
-      else if(n.length===1&&bas.px!=null){kam.x=bas.x+(n[0].x-bas.px);kam.y=bas.y+(n[0].y-bas.py);kamIste();}});
+      else if(n.length===1&&bas.px!=null&&!kamDondur){kam.x=bas.x+(n[0].x-bas.px);kam.y=bas.y+(n[0].y-bas.py);kamIste();}});
     function bitir(e){var t=tap;delete P[e.pointerId];kamParmak=noktalar().length;durum0();
       if(t&&e.type==='pointerup'&&Date.now()-t.t<400){var r=kap.getBoundingClientRect();durakDokun((e.clientX-r.left-kam.x)/kam.s,(e.clientY-r.top-kam.y)/kam.s);}tap=null;}
     kap.addEventListener('pointerup',bitir);kap.addEventListener('pointercancel',bitir);

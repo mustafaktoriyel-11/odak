@@ -11,7 +11,7 @@
     var kg=document.getElementById('kt-gor');if(kg&&!kg.hidden)return true;
     if(document.querySelector('.iz-pencere,.iz-sahne'))return true;   // Yolculuk: açık durak sahnesi/pencere
     if(document.querySelector('.pm-sheet.acik,#alarm.acik,#sik-sor.acik,#pm-curu.acik,#koc-onay.acik,#pm-not.acik,#pm-dnm.acik,#sil-p.acik'))return true;
-    return !!(el&&el.closest&&el.closest('input,select,textarea,.kaydir,.pm-chips,.mt-sec,.mt-noktalar,.pr-gunler,.alt-nav,.st-cizim,.dg-cip,.dg-d,.kt-gor,.kt-ort,.kt-yan,.iz-harita,.iz-test-ust'));
+    return !!(el&&el.closest&&el.closest('input,select,textarea,.kaydir,.pm-chips,.mt-sec,.mt-noktalar,.pr-gunler,.alt-nav,.st-cizim,.dg-cip,.dg-d,.kt-gor,.kt-ort,.kt-yan,.iz-test-ust'));
   }
   function ciz(x,gecis){
     var W=window.innerWidth,p=Math.min(1,Math.abs(x)/W);
@@ -34,24 +34,47 @@
     hEl.classList.add('onizle');var ic=m.clientWidth-2*pad,mw=parseFloat(getComputedStyle(hEl).maxWidth),w=isNaN(mw)?ic:Math.min(ic,mw); // geniş ekranda sekmeler ortada 980 px: önizleme de aynı yerde dursun (bitince yana sıçramasın)
     hEl.style.top=window.scrollY+'px';hEl.style.left=(pad+(ic-w)/2+yon*window.innerWidth)+'px';hEl.style.width=w+'px';hEl.style.opacity='0';
   }
+  var hk=false,devir=false,sonX=0,asim=0;   // hk: parmak Yolculuk haritasında; devir: sekme kaydırması haritadan devraldı
+  function kamD(v){if(window.MF_IZ_KAM)MF_IZ_KAM.dondur(v);}
+  function xBasla(ddx){yon=ddx<0?1:-1;if(!az)onizleKur();else{var i=SIRA.indexOf(simdiki());hedef=SIRA[i+yon]||null;}}
   document.addEventListener('touchstart',function(e){
-    if(mesgul||e.touches.length!==1){iz=false;return;}var t=e.touches[0];
-    // ekran kenarindan baslayan hareketler telefonun geri hareketi olabilir
-    iz=t.clientX>24&&t.clientX<window.innerWidth-24&&!engel(e.target);x0=t.clientX;y0=t.clientY;dx=0;kilit='';son=[[Date.now(),x0]];
+    kamD(false);
+    if(e.touches.length>1){                         // iki parmak (yakınlaştırma): sekme değişmesin, varsa önizleme geri dönsün
+      if(iz&&kilit==='x'&&!mesgul){ciz(0);temizle();}
+      iz=false;hk=false;return;}
+    if(mesgul){iz=false;return;}var t=e.touches[0],W=window.innerWidth;
+    hk=!!(window.MF_IZ_KAM&&e.target.closest&&e.target.closest('.iz-harita'));devir=false;asim=0;sonX=t.clientX;
+    var kenar=t.clientX<=24||t.clientX>=W-24;
+    // ekran kenarindan baslayan hareketler telefonun geri hareketi olabilir; yalnızca Yolculuk haritasında kenar şeridi hep sekme kaydırmasıdır
+    iz=(hk?t.clientX>=2&&t.clientX<=W-2:(!kenar))&&!engel(e.target);
+    if(iz&&hk&&kenar){devir=true;kamD(true);}
+    x0=t.clientX;y0=t.clientY;dx=0;kilit='';son=[[Date.now(),x0]];
   },{passive:true});
   document.addEventListener('touchmove',function(e){
-    if(!iz)return;var t=e.touches[0],ddx=t.clientX-x0,ddy=t.clientY-y0;
+    if(!iz||e.touches.length>1)return;var t=e.touches[0],ddx=t.clientX-x0,ddy=t.clientY-y0;
     if(!kilit){if(Math.abs(ddx)<10&&Math.abs(ddy)<10)return;kilit=Math.abs(ddx)>Math.abs(ddy)*1.2?'x':'y';
-      if(kilit==='x'){yon=ddx<0?1:-1;if(!az)onizleKur();else{var i=SIRA.indexOf(simdiki());hedef=SIRA[i+yon]||null;}}}
-    if(kilit!=='x')return;
+      if(kilit==='x'){
+        if(hk&&!devir){                              // harita: yakınlaşmamışsa ya da o yönde kenara dayalıysa sekme alır, yoksa harita kayar
+          var M=window.MF_IZ_KAM,yn=ddx>0?1:-1;
+          if(!M.zoom()||M.kenar(yn)){devir=true;kamD(true);}
+        }
+        if(!hk||devir)xBasla(ddx);}}
+    if(kilit!=='x'){sonX=t.clientX;return;}
+    if(hk&&!devir){                                  // harita kayıyor: kenara dayanıp aynı yönde devam edilirse sekmeye devret
+      var d=t.clientX-sonX;sonX=t.clientX;
+      if(d&&window.MF_IZ_KAM.kenar(d>0?1:-1)){asim+=Math.abs(d);if(asim>14){devir=true;kamD(true);x0=t.clientX;ddx=0;xBasla(d);son=[[Date.now(),x0]];}}
+      else if(d)asim=0;
+      if(!devir)return;
+    }
     e.preventDefault();
     if((ddx<0?1:-1)!==yon)ddx=0;                     // ters yone gecmesin
     dx=hedef?ddx:ddx*.25;                             // gidilecek sekme yoksa lastik etkisi
     son.push([Date.now(),t.clientX]);if(son.length>5)son.shift();
     if(!az)ciz(dx);
   },{passive:false});
-  document.addEventListener('touchend',function(){
-    if(!iz||kilit!=='x'){iz=false;return;}iz=false;
+  document.addEventListener('touchend',function(e){
+    if(e.touches&&e.touches.length)return;kamD(false);
+    if(!iz||kilit!=='x'||(hk&&!devir)){iz=false;return;}iz=false;
     var W=window.innerWidth,a=son[0],b=son[son.length-1],hiz=(b[1]-a[1])/Math.max(1,b[0]-a[0]);
     var gec=hedef&&(Math.abs(dx)>W*.25||(Math.abs(hiz)>.45&&Math.abs(dx)>30&&(hiz<0)===(dx<0)));
     if(az){if(gec&&window.MF_SAYFA)(window.LEX_GERI&&LEX_GERI.sekme(hedef)),window.MF_SAYFA(hedef);temizle();return;}
@@ -64,7 +87,7 @@
       mesgul=false;
     },sure+20);
   },{passive:true});
-  document.addEventListener('touchcancel',function(){if(iz&&kilit==='x'){ciz(0,'transform .25s ease-out,opacity .25s');setTimeout(temizle,270);}iz=false;},{passive:true});
+  document.addEventListener('touchcancel',function(){kamD(false);if(iz&&kilit==='x'&&(!hk||devir)){ciz(0,'transform .25s ease-out,opacity .25s');setTimeout(temizle,270);}iz=false;},{passive:true});
 })();
 
 // ================= ISTATISTIK GRAFIKLERI =================
