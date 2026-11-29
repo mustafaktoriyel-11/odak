@@ -2167,3 +2167,18 @@ html.mf-gece .iz-salon-ln{color:#FFB35C}
 .sl-iris{position:fixed;inset:0;z-index:9600;pointer-events:auto;touch-action:none}
 .iz-salon.nabiz .sl-hale{animation:slHaleN .36s ease-out}
 @keyframes slHaleN{0%{opacity:0;transform:scale(.8)}40%{opacity:.85}100%{opacity:0;transform:scale(1.9)}}
+/* Gizlilik politikası penceresi (27-gizlilik.js) */
+#gzl{position:fixed;inset:0;z-index:10000;display:none;align-items:flex-end;justify-content:center;background:rgba(10,16,48,.6)}
+#gzl.acik{display:flex}
+#gzl .gzl-k{background:#FAFBFF;width:100%;max-width:560px;max-height:88vh;max-height:88dvh;border-radius:22px 22px 0 0;display:flex;flex-direction:column;animation:iznGir .3s ease-out;padding-bottom:env(safe-area-inset-bottom)}
+#gzl .gzl-u{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 10px;border-bottom:1px solid #DCE2FF}
+#gzl .gzl-u b{font-size:19px;color:#1C2E8A}
+#gzl .gzl-x{border:0;background:#EEF1FF;color:#1C2E8A;width:36px;height:36px;border-radius:50%;font-size:16px;cursor:pointer}
+#gzl .gzl-i{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:12px 18px 18px;text-align:left}
+#gzl small{display:block;margin-bottom:8px;color:#8A90A8;font-size:12.5px}
+#gzl h3{font-size:15.5px;color:#1C2E8A;margin:16px 0 4px}
+#gzl p{margin:0 0 8px;color:#444;font-size:14.5px;line-height:1.55}
+#gzl a{color:#1E3BD6}
+#gzl .gzl-w{text-align:center;margin-top:16px;font-size:13px}
+html.mf-gece #gzl .gzl-k{background:#1A2142}html.mf-gece #gzl .gzl-u{border-color:#2F3970}html.mf-gece #gzl .gzl-u b,html.mf-gece #gzl h3{color:#fff}
+html.mf-gece #gzl p{color:#D3D9EE}html.mf-gece #gzl a{color:#9FB2FF}html.mf-gece #gzl .gzl-x{background:#232B52;color:#D3D9EE}
