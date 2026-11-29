@@ -1,6 +1,12 @@
 package com.mustafaktoriyel.odak;
 
 import android.Manifest;
+import android.app.AlarmManager;
+import android.media.AudioAttributes;
+import android.os.VibrationAttributes;
+import android.os.VibrationEffect;
+import android.os.Vibrator;
+import android.os.VibratorManager;
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
 import android.app.PendingIntent;
@@ -141,6 +147,81 @@ public class MfKilitPlugin extends Plugin {
     @PluginMethod
     public void gizle(PluginCall call) {
         NotificationManagerCompat.from(getContext()).cancel(NO);
+        call.resolve();
+    }
+
+    // ---------- Alarm titreşimi (sessiz modda da çalışır) ----------
+    /** Kilitli / arka planda bitişte: ~7 sn (0,7 sn titre, 0,5 sn dur) */
+    static final long[] ALARM_DESEN = { 0, 700, 500, 700, 500, 700, 500, 700, 500, 700, 500, 700 };
+    /** Uygulama açıkken alarm ekranı her 3 sn'de bir çağırır (web'deki desenle aynı) */
+    static final long[] UYGULAMA_DESEN = { 0, 300, 150, 300, 150, 300, 150, 300, 150, 300, 150, 300, 150, 300 };
+    static volatile long sonUygulamaTitresim = 0;
+    private static final int TITRESIM_ISTEK = 7101;
+
+    static Vibrator titresimMotoru(Context c) {
+        if (Build.VERSION.SDK_INT >= 31) {
+            VibratorManager m = c.getSystemService(VibratorManager.class);
+            return m == null ? null : m.getDefaultVibrator();
+        }
+        return (Vibrator) c.getSystemService(Context.VIBRATOR_SERVICE);
+    }
+
+    static void titret(Context c, long[] desen) {
+        try {
+            Vibrator v = titresimMotoru(c);
+            if (v == null || !v.hasVibrator()) return;
+            if (Build.VERSION.SDK_INT >= 33) {
+                v.vibrate(VibrationEffect.createWaveform(desen, -1), VibrationAttributes.createForUsage(VibrationAttributes.USAGE_ALARM));
+            } else if (Build.VERSION.SDK_INT >= 26) {
+                AudioAttributes a = new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_ALARM)
+                    .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION).build();
+                v.vibrate(VibrationEffect.createWaveform(desen, -1), a);
+            } else {
+                v.vibrate(desen, -1);
+            }
+        } catch (Exception e) { }
+    }
+
+    private PendingIntent titresimPi() {
+        Intent i = new Intent(getContext(), MfTitresimAlici.class).setPackage(getContext().getPackageName());
+        return PendingIntent.getBroadcast(getContext(), TITRESIM_ISTEK, i, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+    }
+
+    /** titresimKur({zaman}): bitiş anında (ms) alarm titreşimi kur; öncekinin yerine geçer */
+    @PluginMethod
+    public void titresimKur(PluginCall call) {
+        Double z = call.getDouble("zaman");
+        AlarmManager am = getContext().getSystemService(AlarmManager.class);
+        if (z == null || am == null) { call.resolve(); return; }
+        long zaman = z.longValue();
+        PendingIntent pi = titresimPi();
+        try {
+            if (Build.VERSION.SDK_INT >= 31 && !am.canScheduleExactAlarms()) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, zaman, pi);
+            else am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, zaman, pi);
+        } catch (SecurityException e) {
+            try { am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, zaman, pi); } catch (Exception x) { }
+        }
+        call.resolve();
+    }
+
+    @PluginMethod
+    public void titresimIptal(PluginCall call) {
+        AlarmManager am = getContext().getSystemService(AlarmManager.class);
+        if (am != null) am.cancel(titresimPi());
+        call.resolve();
+    }
+
+    /** Uygulama açıkken alarm ekranının titreşimi (sessiz modda da) */
+    @PluginMethod
+    public void titret(PluginCall call) {
+        sonUygulamaTitresim = System.currentTimeMillis();
+        titret(getContext(), UYGULAMA_DESEN);
+        call.resolve();
+    }
+
+    @PluginMethod
+    public void titretDur(PluginCall call) {
+        try { Vibrator v = titresimMotoru(getContext()); if (v != null) v.cancel(); } catch (Exception e) { }
         call.resolve();
     }
 }

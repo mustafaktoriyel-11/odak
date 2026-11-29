@@ -109,6 +109,9 @@ jobs:
           grep -q 'SCHEDULE_EXACT_ALARM' $M || sed -i 's#</manifest>#    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />\n</manifest>#' $M
           # sayfa içi titreşim (navigator.vibrate) WebView'de bu izin olmadan sessizce çalışmaz
           grep -q 'permission.VIBRATE' $M || sed -i 's#</manifest>#    <uses-permission android:name="android.permission.VIBRATE" />\n</manifest>#' $M
+          # alarm titreşimi alıcısı (MfTitresimAlici.java): bitişte sessiz modda da titrer
+          grep -q 'MfTitresimAlici' $M || sed -i 's#</application>#    <receiver android:name=".MfTitresimAlici" android:exported="false" />\n    </application>#' $M
+          grep -n "MfTitresimAlici" $M
           grep -n "clearTaskOnLaunch" $M
           tail -4 $M
 

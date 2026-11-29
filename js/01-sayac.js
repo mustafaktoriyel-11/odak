@@ -294,7 +294,8 @@
     function tur(){
       if(Date.now()>alarmBit){alarmDurdur();return;}
       zil();
-      if(navigator.vibrate)navigator.vibrate([300,150,300,150,300,150,300,150,300,150,300,150,300]);
+      if(window.MF_TITRET)window.MF_TITRET();   // Android: alarm titreşimi, sessiz modda da
+      else if(navigator.vibrate)navigator.vibrate([300,150,300,150,300,150,300,150,300,150,300,150,300]);
     }
     if(!document.hidden&&window.MF_SURE_GORULDU)window.MF_SURE_GORULDU();
     tur();alarmT=setInterval(tur,3000);tutGuncelle();
@@ -310,7 +311,7 @@
   }
   function alarmDurdur(yeniden){
     clearInterval(alarmT);clearInterval(alarmN);alarmT=alarmN=null;
-    if(navigator.vibrate)navigator.vibrate(0);
+    if(navigator.vibrate)navigator.vibrate(0);if(window.MF_TITRET_DUR)window.MF_TITRET_DUR();
     if(zilA&&!zilA.muted){try{zilA.pause();}catch(e){}}
     var a=$('alarm');if(a)a.classList.remove('acik','sakin');
     try{if(navigator.serviceWorker&&!window.Capacitor)navigator.serviceWorker.ready.then(function(r){r.getNotifications({tag:'mf-odak'}).then(function(ns){ns.forEach(function(n){n.close();});});});}catch(e){}
