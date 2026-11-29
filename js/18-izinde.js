@@ -316,7 +316,9 @@
     kap.addEventListener('wheel',function(e){e.preventDefault();var r=kap.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top,hx=(mx-kam.x)/kam.s,hy=(my-kam.y)/kam.s;
       kam.s*=Math.exp(-e.deltaY*.0015);var b=kamSinir();kam.s=Math.min(b.max,Math.max(b.min,kam.s));kam.x=mx-hx*kam.s;kam.y=my-hy*kam.s;kamIste();},{passive:false});
   }
+  window.MF_IZ_BILGI=function(id){var k=(V.bilgi||[]).filter(function(x){return x.id===id;})[0];if(k)bilgiAc(k);};   // js/25-harita-canlilar.js kullanır
   function durakDokun(hx,hy){
+    if(window.MF_CANLI&&MF_CANLI.yut(hx,hy))return;   // harita canlısına dokunuldu (el sallar, kart açar)
     var bk=bilgiBul(hx,hy);if(bk)return bilgiAc(bk);
     var D=V.rota.duraklar,en=-1,ed=1e9;
     var ro=kamVar('--ro'),kd=kamVar('--kd');

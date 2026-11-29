@@ -2071,3 +2071,32 @@ html.mf-gece .kt-ciz-ipucu{background:rgba(14,19,48,.95)}
 html.mf-gece .kt-ds-uyari{background:#2B2134;color:#FFC78A}
 .kt-mn-b[hidden]{display:none}
 .kt-ciz-bar[hidden]{display:none}
+/* ---- Harita canlıları (js/25-harita-canlilar.js): boz ayı prototipi ---- */
+#iz-canli{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.cn{transform-origin:0 0;-webkit-tap-highlight-color:transparent}
+.cn *{transform-box:view-box}
+.cn-ayi .goz{transform-box:fill-box;transform-origin:50% 50%}
+.cn-ayi .bas{transform-origin:50px 60px}
+.cn-ayi .pati{transform-origin:74px 62px}
+.cn-ayi .agiz-a{opacity:0;transform-origin:55px 47px;transform:scaleY(.05)}
+html.mf-gece .cn{filter:brightness(.82) saturate(.9)}
+.cn-ayi.a-kirp .goz{animation:cnKirp .23s ease-in-out}
+.cn-ayi.a-cevir .bas{animation:cnCevir 2.6s ease-in-out}
+.cn-ayi.a-cevir .gozler{animation:cnBak 2.6s ease-in-out}
+.cn-ayi.a-esne .bas{animation:cnEsne 2.9s ease-in-out}
+.cn-ayi.a-esne .goz{animation:cnEsGoz 2.9s ease-in-out}
+.cn-ayi.a-esne .agiz-k{animation:cnEsK 2.9s step-end}
+.cn-ayi.a-esne .agiz-a{animation:cnEsA 2.9s ease-in-out}
+.cn-ayi.a-sal .pati{animation:cnSal 1.05s ease-in-out}
+.cn-ayi.a-sal .bas{animation:cnNeset 1.05s ease-in-out}
+@keyframes cnKirp{0%,100%{transform:scaleY(1)}45%,55%{transform:scaleY(.08)}}
+@keyframes cnCevir{0%,100%{transform:rotate(0) translateX(0)}22%,72%{transform:rotate(6deg) translateX(2.2px)}}
+@keyframes cnBak{0%,100%{transform:translateX(0)}22%,72%{transform:translateX(2px)}}
+@keyframes cnEsne{0%,100%{transform:rotate(0) translateY(0)}25%,70%{transform:rotate(-7deg) translateY(-1.8px)}}
+@keyframes cnEsGoz{0%,100%{transform:scaleY(1)}22%,75%{transform:scaleY(.12)}}
+@keyframes cnEsK{0%{opacity:1}20%,78%{opacity:0}79%,100%{opacity:1}}
+@keyframes cnEsA{0%,100%{opacity:0;transform:scaleY(.05)}25%,70%{opacity:1;transform:scaleY(1)}}
+@keyframes cnSal{0%{transform:rotate(0)}16%{transform:rotate(-132deg)}32%{transform:rotate(-112deg)}48%{transform:rotate(-140deg)}64%{transform:rotate(-112deg)}80%{transform:rotate(-132deg)}100%{transform:rotate(0)}}
+@keyframes cnNeset{0%,100%{transform:rotate(0)}20%,80%{transform:rotate(-4deg)}}
+html.mf-hafif .cn *,html.mf-hafif .cn{animation:none!important}
+@media (prefers-reduced-motion:reduce){.cn *,.cn{animation:none!important}}
