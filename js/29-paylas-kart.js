@@ -19,22 +19,21 @@
       im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
     });
   }
+  function resim(u){return new Promise(function(ok){var im=new Image();im.onload=function(){ok(im);};im.onerror=function(){ok(null);};im.src=u;});}
   function ciz(d,ig){
     var cv=document.createElement('canvas');cv.width=W;cv.height=H;var c=cv.getContext('2d');
-    return Promise.all([ikon('i-pusula','#FFFFFF',2),ikon('i-alev',TUR,2.2),ikon('i-konum',MAVI,2.2),ikon('i-tamam','#FFFFFF',3),ikon('i-yanlis','#FFFFFF',3),
+    return Promise.all([ikon('i-pusula','#FFFFFF',2),ikon('i-alev',TUR,2.2),ikon('i-konum',MAVI,2.2),ikon('i-tamam','#FFFFFF',3),ikon('i-yanlis','#FFFFFF',3),resim('icon-512.png'),
       document.fonts&&document.fonts.ready?document.fonts.ready['catch'](function(){}):null]).then(function(I){
-      var iPus=I[0],iAlev=I[1],iKonum=I[2],iOk=I[3],iX=I[4];
+      var iPus=I[0],iAlev=I[1],iKonum=I[2],iOk=I[3],iX=I[4],iLogo=I[5];
       // zemin: lacivert-mavi radyal degrade + ince ızgara
-      var g=c.createRadialGradient(W*.5,H*.32,60,W*.5,H*.45,H*.85);g.addColorStop(0,'#2C4BEA');g.addColorStop(.45,MAVI);g.addColorStop(1,LAC2);
+      var g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,'#2346F5');g.addColorStop(1,'#0F1E8C');   // uygulamanın başlık degradesi (135°)
       c.fillStyle=g;c.fillRect(0,0,W,H);
-      c.strokeStyle='rgba(255,255,255,.07)';c.lineWidth=2;
+      c.strokeStyle='rgba(255,255,255,.06)';c.lineWidth=2;
       for(var x=0;x<=W;x+=60){c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke();}
       for(var y=0;y<=H;y+=60){c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke();}
       // üst: logo (mavi kare, beyaz M, turuncu !) + MF Odak
-      var lx=90,ly=130;c.fillStyle='#FFFFFF';yuvarlak(c,lx,ly,120,120,30);c.fill();
-      c.fillStyle=MAVI;yuvarlak(c,lx+8,ly+8,104,104,24);c.fill();
-      c.textBaseline='alphabetic';c.textAlign='left';c.fillStyle='#FFFFFF';c.font=font('900',72);c.fillText('M',lx+18,ly+86);
-      c.fillStyle=TUR;c.fillText('!',lx+80,ly+86);
+      var lx=90,ly=130;c.textBaseline='alphabetic';c.textAlign='left';
+      if(iLogo){c.fillStyle='rgba(255,255,255,.55)';yuvarlak(c,lx-4,ly-4,128,128,32);c.fill();c.drawImage(iLogo,lx,ly,120,120);}
       c.fillStyle='#FFFFFF';c.font=font('800',58);c.fillText('MF Odak',lx+150,ly+70);
       c.fillStyle='rgba(255,255,255,.75)';c.font=font('600',32);c.fillText('günlük 5 soru · dünya turu',lx+150,ly+112);
       // başlık
@@ -69,7 +68,7 @@
       c.fillStyle='#FFFFFF';c.fillText(alt,W/2,1561);
       c.fillStyle='rgba(255,255,255,.9)';c.font=font('700',44);c.fillText('Sen de her gün 5 soruyla yola çık.',W/2,1680);
       // en alt: adres ve isteğe bağlı Instagram adı
-      c.fillStyle=TUR;yuvarlak(c,W/2-330,1730,660,4,2);c.fill();
+      var og=c.createLinearGradient(W/2-330,0,W/2+330,0);og.addColorStop(0,'#FFA040');og.addColorStop(1,'#FF7A00');c.fillStyle=og;yuvarlak(c,W/2-330,1730,660,4,2);c.fill();
       c.fillStyle='#FFFFFF';c.font=font('800',40);c.fillText('MF Odak · odak.mustafaktoriyel.com',W/2,1800);
       if(ig){c.fillStyle='rgba(255,255,255,.75)';c.font=font('600',34);c.fillText('@mustafaktoriyel',W/2,1856);}
       return cv;
