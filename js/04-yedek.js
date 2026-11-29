@@ -2,7 +2,7 @@
 // ================= YEDEKLE / GERİ YÜKLE =================
 (function(){
   var ONEKLER=['lex-','mf-','pm-'];
-  var HARIC={'mf-cihaz':1,'mf-kuyruk':1,'mf-not-bekleyen':1,'mf-dnm-bekleyen':1,'pm-durum':1};
+  var HARIC={'mf-cihaz':1,'mf-kuyruk':1,'mf-not-bekleyen':1,'mf-dnm-bekleyen':1,'pm-durum':1,'mf-sb-kuyruk':1};
   var JSON_AD='mfodak-yedek.json';
   var AYLAR=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
   var TE=new TextEncoder(), TD=new TextDecoder('utf-8');

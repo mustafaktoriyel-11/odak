@@ -2182,3 +2182,26 @@ html.mf-gece .iz-salon-ln{color:#FFB35C}
 #gzl .gzl-w{text-align:center;margin-top:16px;font-size:13px}
 html.mf-gece #gzl .gzl-k{background:#1A2142}html.mf-gece #gzl .gzl-u{border-color:#2F3970}html.mf-gece #gzl .gzl-u b,html.mf-gece #gzl h3{color:#fff}
 html.mf-gece #gzl p{color:#D3D9EE}html.mf-gece #gzl a{color:#9FB2FF}html.mf-gece #gzl .gzl-x{background:#232B52;color:#D3D9EE}
+/* v260: soru hatası bildirme + paylaşım kartı */
+.iz-hb{display:inline-flex;align-items:center;gap:6px;margin:12px 0 0 auto;padding:6px 10px;border:0;border-radius:999px;background:transparent;color:#8A93B8;font:inherit;font-size:12.5px;font-weight:600;cursor:pointer}
+.mt-kart.iz-soru>.iz-hb{display:flex}
+.iz-hb .ic{width:14px;height:14px}.iz-hb.gitti{color:#1FA463}
+.iz-coz .iz-hb{margin-top:4px}
+html.mf-gece .iz-hb{color:#8F9AC6}html.mf-gece .iz-hb.gitti{color:#4CC98A}
+.sb-pen h3,.pk-pen h3{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:19px;color:#141B3F}
+.sb-pen h3 .ic,.pk-pen h3 .ic{width:20px;height:20px;color:#FF8A1F}
+.sb-acik{margin:0 0 12px;font-size:14px;color:#5A6699;line-height:1.45}
+.sb-liste{display:grid;gap:8px}
+.sb-sec{display:block;width:100%;min-height:48px;padding:12px 14px;border:1.5px solid #DCE2FF;border-radius:14px;background:#fff;color:#141B3F;font:inherit;font-size:15.5px;font-weight:700;text-align:left;cursor:pointer}
+.sb-sec:active{background:#F4F6FF;border-color:#1E3BD6}
+.sb-pen .mt-btn{margin-top:4px}
+.iz-paylas{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:50px;margin:0 0 10px;border:0;border-radius:14px;background:#1E3BD6;color:#fff;font:inherit;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 4px 14px rgba(30,59,214,.3)}
+.iz-paylas .ic{width:19px;height:19px}
+.pk-on{display:flex;align-items:center;justify-content:center;aspect-ratio:9/16;max-height:52vh;margin:6px auto 10px;border-radius:16px;overflow:hidden;background:#141B3F;color:#D3D9EE;font-size:14px}
+.pk-on img{display:block;width:100%;height:100%;object-fit:contain}
+.pk-on span{padding:12px;text-align:center}
+.pk-ig{display:flex;align-items:center;gap:8px;margin:0 0 12px;font-size:14px;color:#141B3F}
+.pk-ig input{width:20px;height:20px;accent-color:#1E3BD6}
+.pk-pen .mt-btn:disabled{opacity:.55}
+html.mf-gece .sb-pen h3,html.mf-gece .pk-pen h3,html.mf-gece .pk-ig{color:#D3D9EE}html.mf-gece .sb-acik{color:#AEB6D3}
+html.mf-gece .sb-sec{background:#232B52;border-color:#2F3970;color:#D3D9EE}

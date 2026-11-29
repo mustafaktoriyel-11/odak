@@ -426,6 +426,11 @@
       soruCiz();window.scrollTo(0,0);
     });
   }
+  // soru hatası bildirme (js/28-soru-bildir.js)
+  function hbBtn(q,gun,j){if(!window.MF_SORU_BILDIR||!q||!q.id)return '';var v=window.MF_SB_VAR(q.id);
+    return '<button type="button" class="iz-hb'+(v?' gitti':'')+'" data-id="'+esc(q.id)+'" data-gun="'+esc(gun)+'" data-j="'+j+'"><svg class="ic" aria-hidden="true"><use href="#i-bayrak"/></svg><span>'+(v?'Bildirildi':'Hata bildir')+'</span></button>';}
+  function hbBagla(){[].forEach.call(document.querySelectorAll('.iz-hb'),function(b){b.onclick=function(e){e.preventDefault();e.stopPropagation();
+    window.MF_SORU_BILDIR({id:b.getAttribute('data-id'),gun:b.getAttribute('data-gun'),sira:+b.getAttribute('data-j')},function(){b.classList.add('gitti');b.querySelector('span').textContent='Bildirildi';tost('Teşekkürler, bildirimin alındı.');});};});}
   function kayitAl(a,v){return a.tekrar?{cev:a.cev}:a.mola?v.mm.g[a.gun]:v.g[a.gun];}
   function soruCiz(){
     // Sınav düzeni: seçim işaretlenir, doğru/yanlış ve çözümler yalnız set bitince sonuç ekranında toplu görünür
@@ -442,11 +447,12 @@
     o+='</div><p class="iz-ipucu">'+(son?(bosSay?bosSay+' soru boş. Bitirmeden önce dönüp cevaplayabilirsin.':'Hepsi cevaplandı. Bitirince doğru ve yanlışların, çözümleriyle birlikte görünecek.'):'Cevabını istediğin zaman değiştirebilirsin; sonuçlar set bitince görünür.')+'</p>';
     o+='<div class="iz-gezin">'+(a.i>0?'<button type="button" class="mt-btn2" id="iz-onceki">Önceki</button>':'')+
       '<button type="button" class="mt-btn" id="iz-sonraki"'+(son&&bosSay?' disabled':'')+'>'+(son?(a.mola?'Molayı bitir':'Seti bitir'):'Sonraki soru')+'</button></div>';
-    o+='</div>';
+    o+=hbBtn(q,a.gun,a.i)+'</div>';
     $('mt-test').innerHTML=o;goster('mt-test');
     $('iz-kapat').onclick=function(){aktif=null;giris();};
     [].forEach.call(document.querySelectorAll('.iz-sec'),function(b){b.onclick=function(){cevapla(+b.getAttribute('data-k'));};});
     [].forEach.call(document.querySelectorAll('.iz-noktalar i'),function(n){n.onclick=function(){a.i=+n.getAttribute('data-j');soruCiz();};});
+    hbBagla();
     var on=$('iz-onceki');if(on)on.onclick=function(){a.i--;soruCiz();window.scrollTo(0,0);};
     $('iz-sonraki').onclick=function(){
       if(!son){a.i++;soruCiz();window.scrollTo(0,0);return;}
@@ -477,11 +483,16 @@
       o+='</div><div class="mt-kart"><p class="mt-bas">Çözümler</p>';
       liste.forEach(function(q,j){var c=r.cev[j],ok=c===q.c;
         o+='<details class="iz-coz '+(ok?'d':'y')+'"><summary><b>'+(j+1)+'.</b> '+(ok?'<svg class="ic" aria-hidden="true"><use href="#i-tamam"/></svg>':'<svg class="ic" aria-hidden="true"><use href="#i-yanlis"/></svg>')+' <span>'+ozet(q)+'</span></summary>'+
-          '<div><p>'+soruM(q)+'</p>'+sekilM(q)+'<p>Senin cevabın: <b>'+harf[c]+'</b> · Doğru: <b>'+harf[q.c]+') </b>'+sikM(q,q.c)+'</p><p>'+acikM(q)+'</p></div></details>';});
+          '<div><p>'+soruM(q)+'</p>'+sekilM(q)+'<p>Senin cevabın: <b>'+harf[c]+'</b> · Doğru: <b>'+harf[q.c]+') </b>'+sikM(q,q.c)+'</p><p>'+acikM(q)+'</p>'+hbBtn(q,gun,j)+'</div></details>';});
+      var payl=gun===bugun()&&!tcev&&tamamMi(oku().g[gun])&&window.MF_PAYLAS_KART;
+      if(payl)o+='<button type="button" class="iz-paylas" id="iz-paylas"><svg class="ic" aria-hidden="true"><use href="#i-paylas"/></svg>Sonucunu paylaş</button>';
       o+='</div>'+(gun===bugun()&&!tcev&&tamamMi(oku().g[gun])?molaKart(gun):'')+(tamamMi(oku().g[gun])?'<button type="button" class="mt-btn2 iz-tek-alt" id="iz-tekrar2">Baştan çöz</button>':'')+'<button type="button" class="mt-btn" id="iz-haritaya">Haritaya dön</button>';
       $('mt-sonuc').innerHTML=o;goster('mt-sonuc');window.scrollTo(0,0);
       $('iz-haritaya').onclick=giris;
       var t2=$('iz-tekrar2');if(t2)t2.onclick=function(){basla(gun,s,true);};
+      hbBagla();
+      var pb=$('iz-paylas');if(pb)pb.onclick=function(){var st=durum(),D=V.rota&&V.rota.duraklar[st.konum];
+        window.MF_PAYLAS_KART({gun:gun,d:d,n:n,sonuc:liste.map(function(q,j){return r.cev[j]===q.c;}),seri:st.seri,durak:D?D.yer:'',kademe:KADEME[(st.kademe||1)-1]||'',toplam:st.toplam});};
       molaBagla();
       if(fark)setTimeout(function(){yeniOlaylar(fark.sonra);},700);
     });
@@ -517,9 +528,9 @@
       var harf='ABCDE',n=liste.length,o='<div class="iz-hero iz-sonuc-hero"><span class="iz-ust">Mantık molası</span><h2>'+m.d+'/'+n+'</h2><p>'+(m.d===n?'Zihnin keskin!':'Güzel bir mola oldu.')+'</p></div><div class="mt-kart"><p class="mt-bas">Çözümler</p>';
       liste.forEach(function(q,j){var c=m.cev[j],ok=c===q.c;
         o+='<details class="iz-coz '+(ok?'d':'y')+'"><summary><b>'+(j+1)+'.</b> '+(ok?'<svg class="ic" aria-hidden="true"><use href="#i-tamam"/></svg>':'<svg class="ic" aria-hidden="true"><use href="#i-yanlis"/></svg>')+' <span>'+ozet(q)+'</span></summary>'+
-          '<div><p>'+soruM(q)+'</p>'+sekilM(q)+'<p>Senin cevabın: <b>'+harf[c]+'</b> · Doğru: <b>'+harf[q.c]+') </b>'+sikM(q,q.c)+'</p><p>'+acikM(q)+'</p></div></details>';});
+          '<div><p>'+soruM(q)+'</p>'+sekilM(q)+'<p>Senin cevabın: <b>'+harf[c]+'</b> · Doğru: <b>'+harf[q.c]+') </b>'+sikM(q,q.c)+'</p><p>'+acikM(q)+'</p>'+hbBtn(q,gun,j)+'</div></details>';});
       o+='</div><button type="button" class="mt-btn" id="iz-haritaya">Haritaya dön</button>';
-      $('mt-sonuc').innerHTML=o;goster('mt-sonuc');window.scrollTo(0,0);$('iz-haritaya').onclick=giris;
+      $('mt-sonuc').innerHTML=o;goster('mt-sonuc');window.scrollTo(0,0);$('iz-haritaya').onclick=giris;hbBagla();
     });
   }
 
