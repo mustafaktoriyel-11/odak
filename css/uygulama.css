@@ -197,7 +197,7 @@ body:not(.s-program):not(.s-istat):not(.s-mantik):not(.s-kutuphane) .pg-sayac,bo
 .pg.onizle{display:flow-root;position:absolute;pointer-events:none}
 html,body{overflow-x:clip}
 .pg-istat #pm-acc{margin-top:8px}
-.alt-nav{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;justify-content:center;gap:0;background:rgba(250,251,255,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid #DCE2FF;padding:6px 12px calc(6px + env(safe-area-inset-bottom))}
+.alt-nav{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;justify-content:center;gap:0;background:rgba(250,251,255,.98);border-top:1px solid #DCE2FF;padding:6px 12px calc(6px + env(safe-area-inset-bottom))}
 .alt-nav button{position:relative;flex:1;max-width:200px;display:flex;flex-direction:column;align-items:center;gap:2px;border:0;background:none;color:#8A90A8;font:inherit;font-size:12px;font-weight:700;padding:6px 0;cursor:pointer;border-radius:14px}
 .alt-nav button.on{color:#1E3BD6}
 .alt-nav button.on svg{background:#E3E8FF;border-radius:999px;padding:3px 16px;width:56px;height:30px;box-sizing:border-box}
@@ -213,7 +213,7 @@ html,body{overflow-x:clip}
 .alt-nav button.on .nav-roz{background:#E3E8FF}html.mf-gece .alt-nav button.on .nav-roz{background:#28337A}
 .alt-nav button.on .nav-roz{box-shadow:0 0 14px 2px rgba(255,160,30,.45),inset 0 0 10px rgba(255,170,40,.35)}.alt-nav button.on .nav-roz::before{width:44px;height:44px;margin:-22px 0 0 -22px;background:radial-gradient(circle,rgba(255,165,25,.85) 0,rgba(255,165,25,.35) 40%,transparent 70%)}
 @media (prefers-reduced-motion:reduce){.nav-roz::before,.nav-roz.yeni{animation:none}}
-html.mf-gece .alt-nav{background:rgba(26,33,66,.94);border-color:#2F3970}
+html.mf-gece .alt-nav{background:rgba(26,33,66,.98);border-color:#2F3970}
 html.mf-gece .alt-nav button.on{color:#B7C5FF}html.mf-gece .alt-nav button.on svg{background:#28337A}
 .prg-s{padding:10px 0;border-bottom:1px solid #E3E7FA}.prg-s:last-child{border-bottom:0}
 .prg-u{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:14px}
@@ -1367,6 +1367,7 @@ html.mf-gece .pm-saat.mola{--il-a:#2BC27A}
 .iz-hale{animation:izNabiz 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
 @keyframes izZipla{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 .iz-zipla{animation:izZipla 1.8s ease-in-out infinite}
+.iz-ic.hareket .iz-hale,.iz-ic.hareket .iz-zipla,.iz-ic.sakin .iz-hale,.iz-ic.sakin .iz-zipla{animation-play-state:paused}
 .iz-harita-alt{display:flex;align-items:center;gap:10px;padding:10px 12px;font-size:13px;color:#3A4370}
 .iz-harita-alt span{flex:1;text-align:right}
 .iz-yak{border:1.5px solid #C9D2F5;background:#fff;color:#1E3BD6;border-radius:99px;font:inherit;font-size:12px;font-weight:700;padding:6px 10px;cursor:pointer;white-space:nowrap}
@@ -1767,6 +1768,8 @@ html.mf-gece .bk-kara{fill:#4A4030}html.mf-gece .bk-kara2{fill:#55492F}html.mf-g
 @keyframes izm-b{0%,20%,60%,100%{transform:rotate(0)}32%{transform:rotate(4deg)}46%{transform:rotate(-3deg)}}
 @keyframes izm-g{0%,90%,96%,100%{transform:scaleY(1)}93%{transform:scaleY(.08)}}
 @media (prefers-reduced-motion:reduce){.izm-kuyruk,.izm-bas,.izm-goz{animation:none}}
+/* <defs> içindeki asıl semboller görünmez; animasyonları yalnız <use> kopyalarında çalışsın (boşta CPU) */
+.iz-defs *{animation:none!important}
 /* geniş ekran: kadran yazıları ekran genişliğiyle büyümesin (cqw kapsayıcısız → görüntü alanına göre hesaplanıyordu) */
 .pm-saat.kd-bc .pm-etiket,.pm-saat.kd-ks .pm-etiket,.pm-saat.kd-dj .pm-etiket{font-size:min(4.6cqw,16px);margin-top:min(2.4cqw,10px)}
 .pm-saat.kd-bc .tb-ders-ad,.pm-saat.kd-ks .tb-ders-ad,.pm-saat.kd-dj .tb-ders-ad{font-size:min(4.8cqw,20px);margin-top:min(1cqw,4px)}
@@ -1879,7 +1882,7 @@ html.mf-hafif{--oeT:.3s}
   .tb-iz-cizgi{stroke:#FF8A1F;stroke-width:2.5;stroke-dasharray:5 5;stroke-linecap:round;fill:none}
   .tb-iz-sonraki{fill:#fff;stroke:#FF8A1F;stroke-width:2.5}
   .tb-iz-burada{fill:#FF8A1F;stroke:#fff;stroke-width:2.5}
-  .tb-iz-hale{fill:rgba(255,138,31,.25);animation:tbHale 2.2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+  .tb-iz-hale{fill:rgba(255,138,31,.25);animation:tbHale 2.2s ease-out 5;transform-box:fill-box;transform-origin:center}
   @keyframes tbHale{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.8);opacity:0}}
   @media (prefers-reduced-motion:reduce){.tb-iz-hale{animation:none}}
   html.mf-gece .tb-yol-harita{background:#0C1533}html.mf-gece .tb-yol-harita img{filter:brightness(.55) saturate(.8)}

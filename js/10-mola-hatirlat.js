@@ -14,7 +14,7 @@
     if(v===id)return;try{sessionStorage.setItem(key,id);}catch(e){}
     var sa=Math.floor(gec/3600000),dk=Math.round(gec%3600000/60000),t=(sa?sa+' sa ':'')+(dk?dk+' dk':'');
     hat.querySelector('.th-m').textContent=t+' oldu. 10 dakika ara verip su içmek odağını tazeler; istersen devam et.';hat.hidden=false;
-    try{if(document.hidden&&'Notification' in window&&Notification.permission==='granted'&&navigator.serviceWorker)navigator.serviceWorker.ready.then(function(r){r.showNotification('☕ Kısa bir mola?',{body:t+' kesintisiz çalıştın. 10 dk ara iyi gelir.',icon:'icon-192.png',tag:'mf-serbest'});});}catch(e){}
+    try{if(document.hidden&&!window.Capacitor&&'Notification' in window&&Notification.permission==='granted'&&navigator.serviceWorker)navigator.serviceWorker.ready.then(function(r){r.showNotification('☕ Kısa bir mola?',{body:t+' kesintisiz çalıştın. 10 dk ara iyi gelir.',icon:'icon-192.png',tag:'mf-serbest'});});}catch(e){}
   },15000);
   var sbc=document.querySelector('#pm-odak-c [data-v=serbest]');if(sbc){sbc.setAttribute('aria-label','Serbest çalışma (kronometre)');sbc.title='Serbest çalışma (kronometre)';}
 })();

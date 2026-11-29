@@ -1,5 +1,9 @@
 // Günlük mantık testi kaldırıldı (v117); yerine "Matematiğin İzinde" geldi: js/18-izinde.js
 
+// localStorage JSON okuyucu: bozuk ya da beklenmeyen türde değer varsayılana döner (v ile aynı tür: dizi / nesne)
+function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON.parse(x);
+  if(Array.isArray(v))return Array.isArray(j)?j:v;return (j&&typeof j==='object'&&!Array.isArray(j))?j:v;}catch(e){return v;}}
+
 // ================= YANA KAYDIRARAK SEKME GECISI (yandaki sekme belirerek gelir) =================
 (function(){
   var SIRA=['sayac','kutuphane','program','mantik'],m=document.getElementById('pm');
@@ -101,7 +105,7 @@
   function eks(dk){return dk<120?Math.round(dk)+' dk':dk<6000?String(Math.round(dk/6)/10).replace('.',',')+' sa':Math.round(dk/60)+' sa';}
   function kpiS(dk){return dk>=600?eks(dk):sk(dk);}
   function css(v){return getComputedStyle($('st-kpi')).getPropertyValue(v).trim();}
-  function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function esc(x){return String(x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   // ---- ipucu ----
   var ip=$('st-ipucu');
   function ipGoster(el,html){var r=el.getBoundingClientRect();ip.innerHTML=html;ip.hidden=false;
@@ -149,7 +153,7 @@
   // ---- ana cizim ----
   // ---- notlar, ders detayi, analiz ----
   var SON=null;
-  function notlar(){try{return JSON.parse(localStorage.getItem('mf-notlar')||'[]').map(function(x){x.ders=dAd(x.ders);return x;});}catch(e){return [];}}
+  function notlar(){try{return mfJson('mf-notlar',[]).map(function(x){x.ders=dAd(x.ders);return x;});}catch(e){return [];}}
   function shAc(id){var p=$(id);p.classList.add('acik');requestAnimationFrame(function(){requestAnimationFrame(function(){p.classList.add('gor');});});}
   function shKapat(id){var p=$(id);p.classList.remove('gor');setTimeout(function(){p.classList.remove('acik');},280);}
   ['ders-p','an-p'].forEach(function(id){$(id).addEventListener('click',function(e){if(e.target===$(id))shKapat(id);});});
@@ -177,14 +181,14 @@
     if(n===0)son='ı';else if(u)son=['','i','si','ü','ü','i','sı','si','i','u'][u];else if(t)son=['','u','si','u','ı','si','ı','i','i','ı'][t];else son='ü';
     var v=son.slice(-1),sesli=son.length>1;return '\''+(sesli?'s':'')+v+(acc?'n'+v:'');}
   function yuzde(a,b){return b?Math.round((a-b)*100/b):null;}
-  function programUyum(k){var G;try{G=JSON.parse(localStorage.getItem('mf-program-gecmis')||'{}');}catch(e){return null;}
+  function programUyum(k){var G;try{G=mfJson('mf-program-gecmis',{});}catch(e){return null;}
     var ks=Object.keys(G).map(function(x){var p=x.split('-');return [x,new Date(+p[0],+p[1]-1,+p[2],12)];}).sort(function(a,b){return b[1]-a[1];});
     var bugun=new Date();bugun.setHours(23,59,0,0);var sonuc=[];
     ks.slice(0,3).forEach(function(e){var plan=G[e[0]],hed=0,yap=0,hedBug=0,acik={},dset={};
       for(var j=0;j<7;j++){var t=new Date(e[1]);t.setDate(t.getDate()+j);var gecti=t<=bugun;(plan[j]||[]).forEach(function(o){var a=dAd(o.ders);dset[a]=1;var y=Math.min(o.dk,dersDk(k,a,t.getTime()));hed+=o.dk;if(gecti){hedBug+=o.dk;yap+=y;acik[a]=(acik[a]||0)+(o.dk-y);}else{}});}
       if(hed)sonuc.push({bas:e[1],hed:hed,hedBug:hedBug,yap:yap,acik:acik,dset:dset});});
     return sonuc;}
-  function analiz(){var k;try{k=JSON.parse(localStorage.getItem('pm-kayit')||'{}');}catch(e){k={};}
+  function analiz(){var k;try{k=mfJson('pm-kayit',{});}catch(e){k={};}
     var B=haftaDers(k,0,7),O=haftaDers(k,7,7),D4=haftaDers(k,7,28),N=notlar(),H=[],ON=[];AN_ONER=null;
     var bugunDk=haftaDers(k,0,1).t,aktif=0;for(var i=0;i<7;i++){var x=k[gunK(Date.now()-i*864e5)];if(x&&x.dk>0)aktif++;}
     if(B.t+O.t<30){$('an-ic').innerHTML='<div class="an-one"><p class="an-krit">Henüz yeterli kayıt yok</p><p class="an-iyi">Birkaç gün sayaçla çalış, analizin burada hazır olacak.</p></div>';anButon();return;}
@@ -232,7 +236,7 @@
     else H.push(['Soru','Bu hafta soru kaydı yok. Seans sonunda soru sayını girersen doğruluğunu da görürsün.']);
     if(!PRG)H.push(['Program','Haftalık programın yok. <b>Program</b> sekmesinden kurarsan analizini planına göre yaparım.']);
     if(tYz!==null)H.push(['Program','Haftanın <b>%'+tYz+ekN(tYz)+'</b> tamam'+(onc!==null?' (geçen hafta %'+onc+')':'')+'.'+(geri?' En çok geride: '+esc(geri[0])+'.':'')]);
-    try{var DL=JSON.parse(localStorage.getItem('mf-denemeler')||'[]');if(DL.length>=2){var s1=DL[DL.length-1],s0=null;for(var j=DL.length-2;j>=0;j--)if(DL[j].sinav===s1.sinav&&JSON.stringify(DL[j].ozel||'')===JSON.stringify(s1.ozel||'')){s0=DL[j];break;}
+    try{var DL=mfJson('mf-denemeler',[]);if(DL.length>=2){var s1=DL[DL.length-1],s0=null;for(var j=DL.length-2;j>=0;j--)if(DL[j].sinav===s1.sinav&&JSON.stringify(DL[j].ozel||'')===JSON.stringify(s1.ozel||'')){s0=DL[j];break;}
       if(s0){var fn=Math.round((s1.net-s0.net)*100)/100;H.push(['Deneme','Son net <b>'+String(s1.net).replace('.',',')+'</b> '+(fn>0?'<span class="art">(▲ '+String(fn).replace('.',',')+')</span>':fn<0?'<span class="azal">(▼ '+String(-fn).replace('.',',')+')</span>':'(aynı)')+'.']);}}}catch(e){}
     // --- oneriler (en fazla 2) + uygulanacak ders ---
     if(geri){ON.push('<b>'+esc(geri[0])+'</b> için bugün '+sk(Math.min(geri[1],60))+' ayırırsan programı yakalarsın.');AN_ONER=[geri[0],Math.min(60,Math.max(25,Math.round(geri[1]/5)*5)),window.MF_PR_BUGUN&&window.MF_PR_BUGUN(geri[0])];}
@@ -394,7 +398,7 @@
   if(KOC_URL){
     var kk=document.getElementById('pm-koc'),ki=document.getElementById('pm-kod');kk.hidden=false;
     
-    function kuyruk(){try{return JSON.parse(localStorage.getItem('mf-kuyruk')||'[]');}catch(e){return [];}}
+    function kuyruk(){return mfJson('mf-kuyruk',[]);}
     function kaydet(q){try{localStorage.setItem('mf-kuyruk',JSON.stringify(q));}catch(e){}}
     function durum(t,c){var e=document.getElementById('pm-koc-son');e.textContent=t;e.className=c||'';try{localStorage.setItem('mf-koc-son',JSON.stringify([t,c||'']));}catch(x){}}
     try{var sd=JSON.parse(localStorage.getItem('mf-koc-son')||'null');if(sd)durum(sd[0],sd[1]);}catch(x){}
@@ -455,7 +459,7 @@
     document.getElementById('pm-koc-kaldir').addEventListener('click',function(){kodKaldir(false);});
     arayuz();
     function kuyrugaEkle(k){var q=kuyruk();q.push(k);kaydet(q.slice(-200));gonder();}
-    function notSakla(k){if(!k.yapti)return;try{var l=JSON.parse(localStorage.getItem('mf-notlar')||'[]'),sinir=Date.now()-366*864e5;
+    function notSakla(k){if(!k.yapti)return;try{var l=mfJson('mf-notlar',[]),sinir=Date.now()-366*864e5;
       l.push({t:k.tarih,ders:k.ders,dk:k.dk,yapti:k.yapti,konu:k.konu||'',soru:k.soru==null?null:k.soru,d:k.d==null?null:k.d,y:k.y==null?null:k.y});
       l=l.filter(function(x){return new Date(x.t).getTime()>sinir;}).slice(-3000);localStorage.setItem('mf-notlar',JSON.stringify(l));}catch(e){}
       if(window.MF_IST_YENILE)window.MF_IST_YENILE();}

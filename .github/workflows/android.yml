@@ -56,7 +56,7 @@ jobs:
 
       - name: Capacitor kur
         run: |
-          npm install --no-audit --no-fund
+          npm ci --no-audit --no-fund
           npx cap --version
           npx cap add android
           npx cap sync android
@@ -74,7 +74,7 @@ jobs:
               # ikon yok: düz lacivert zemin, ardından web'deki kedili açılış gelir
               sp.convert('RGB').save('assets/' + ad)
           PY
-          npx --yes @capacitor/assets generate --android \
+          npx --yes @capacitor/assets@4.0.0 generate --android \
             --iconBackgroundColor '#1E3BD6' --iconBackgroundColorDark '#1E3BD6' \
             --splashBackgroundColor '#141B3F' --splashBackgroundColorDark '#141B3F'
           # Android 8+ uyarlanabilir ikon: zemin (mavi geçiş) + ön katman (M!, 66dp güvenli dairede).
@@ -107,6 +107,8 @@ jobs:
           grep -q 'POST_NOTIFICATIONS' $M || sed -i 's#</manifest>#    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />\n</manifest>#' $M
           # süre bitti bildirimi zamanında gelsin (Android 12-13'te varsayılan izinli; 14+'ta izin yoksa birkaç dakika sapabilir)
           grep -q 'SCHEDULE_EXACT_ALARM' $M || sed -i 's#</manifest>#    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />\n</manifest>#' $M
+          # sayfa içi titreşim (navigator.vibrate) WebView'de bu izin olmadan sessizce çalışmaz
+          grep -q 'permission.VIBRATE' $M || sed -i 's#</manifest>#    <uses-permission android:name="android.permission.VIBRATE" />\n</manifest>#' $M
           grep -n "clearTaskOnLaunch" $M
           tail -4 $M
 
@@ -120,7 +122,8 @@ jobs:
       - name: Sürüm numarası ve imza ayarı (build.gradle)
         run: |
           SURUM=$(grep -o "mf-odak-v[0-9]*" sw.js | head -1 | grep -o "[0-9]*$")
-          echo "MF_SURUM_KODU=$((SURUM * 100 + GITHUB_RUN_ATTEMPT))" >> $GITHUB_ENV
+          # her derleme benzersiz ve artan: aynı sürümden ikinci paket de Play'e yüklenebilsin
+          echo "MF_SURUM_KODU=$((SURUM * 1000 + GITHUB_RUN_NUMBER % 1000))" >> $GITHUB_ENV
           echo "MF_SURUM_ADI=1.0.$SURUM" >> $GITHUB_ENV
           cat >> android/app/build.gradle <<'GRADLE'
 

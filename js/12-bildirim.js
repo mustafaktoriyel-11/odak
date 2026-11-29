@@ -267,12 +267,13 @@ function planla(){
 if(YEREL){
  try{LN.addListener('localNotificationActionPerformed',function(e){var g=e&&e.notification&&e.notification.extra&&e.notification.extra.git;if(g&&window.MF_SAYFA)setTimeout(function(){window.MF_SAYFA(g);},300);});}catch(e){}
  LN.checkPermissions().then(function(x){lnDurum(x);satirGuncelle();planla();},function(){});
- document.addEventListener('visibilitychange',function(){planla();});
+ // izin başka yoldan (kilit ekranı sayacı, sistem ayarı) verilmiş olabilir: dönüşte durumu tazele, sonra planla
+ document.addEventListener('visibilitychange',function(){if(document.hidden){planla();return;}LN.checkPermissions().then(function(x){lnDurum(x);satirGuncelle();planla();},function(){planla();});});
 }
 // ---------- başlat ----------
 satirGuncelle();
 ozetYaz();
-setInterval(function(){ozetYaz();sorKontrol();},60000);
+setInterval(function(){ozetYaz();if(!document.hidden)sorKontrol();},60000);
 document.addEventListener('visibilitychange',function(){
  if(document.visibilityState==='hidden')ozetYaz();
  else{ozetYaz();setTimeout(sorKontrol,1500);}

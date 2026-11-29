@@ -178,5 +178,5 @@ function otoAc(){
 }
 uygula();otoAc();
 document.addEventListener('visibilitychange',function(){if(!document.hidden)kartGuncelle();});
-setInterval(kartGuncelle,60000);
+setInterval(function(){if(!document.hidden)kartGuncelle();},60000);
 })();

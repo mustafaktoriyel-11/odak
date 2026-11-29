@@ -16,7 +16,7 @@
   function gunEkle(k,n){var d=gunT(k);d.setDate(d.getDate()+n);return gunK(d);}
   function haftaK(k){var d=gunT(k);d.setDate(d.getDate()-((d.getDay()+6)%7));return gunK(d);}
   function bugun(){return gunK(Date.now());}
-  function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function sinif(){try{var s=window.MF_SINIF&&window.MF_SINIF();return s&&s.sinif?String(s.sinif):null;}catch(e){return null;}}
   function sinifAd(s){return s==='Mezun'?'Mezun (YKS)':s+'. sınıf'+(s==='8'?' (LGS)':'');}
 
@@ -277,8 +277,11 @@
     ic.style.setProperty('--kd',Math.min(1,1.4/Math.pow(z,.85)).toFixed(3));ic.style.setProperty('--ro',Math.max(0,Math.min(1,(3.2-z)/2.2)).toFixed(3));
     ic.style.setProperty('--k2',Math.min(1,2.2/z).toFixed(3));ic.style.setProperty('--kh',Math.min(1,1.5/z).toFixed(3));ic.style.setProperty('--k3',Math.min(1,3.6/z).toFixed(3));
     ic.style.setProperty('--ks',kam.s.toFixed(4));   // ekran ölçeği (js/25-harita-canlilar.js canlı boyutunu sınırlar)
-    ic.classList.remove('hareket');
+    ic.classList.remove('hareket');nefes();
   }
+  // Haritadaki nabız/zıplama animasyonları büyük SVG'yi her karede yeniden boyar (boşta yüksek CPU, pil):
+  // harita açılınca ve her hareketten sonra 9 sn oynar, sonra durur (css: .iz-ic.sakin)
+  function nefes(){var ic=$('iz-ic');if(!ic)return;ic.classList.remove('sakin');clearTimeout(nefes.t);nefes.t=setTimeout(function(){var x=$('iz-ic');if(x)x.classList.add('sakin');},9000);}
   function kamMerkez(px,py,s){var b=kamSinir();return {s:s,x:b.w/2-px*s,y:b.h*.55-py*s};}
   function kamGit(h,sure,ease,bitti){
     cancelAnimationFrame(kamAnim);var a={s:kam.s,x:kam.x,y:kam.y},t0=performance.now();
@@ -389,9 +392,9 @@
     o+='<div class="mt-kart"><p class="mt-bas">Önceki günler</p><div class="iz-gecmis">'+gec+'</div></div>';
     // aynı içerik zaten çiziliyse (aynı gün, aynı ilerleme) haritayı yeniden kurma: sekmeye her girişte sıfırdan yükleme olmasın
     var hz=$('iz-harita'),ic=$('iz-ic');
-    if(o===sonGiris&&hz&&ic&&hz.isConnected&&hz.clientWidth===sonGirisW){goster('mt-giris');haritaMuzik();rozet();try{window.dispatchEvent(new Event('mf-iz-hazir'));}catch(e){}return;}
+    if(o===sonGiris&&hz&&ic&&hz.isConnected&&hz.clientWidth===sonGirisW){goster('mt-giris');nefes();haritaMuzik();rozet();try{window.dispatchEvent(new Event('mf-iz-hazir'));}catch(e){}return;}
     sonGiris=o;$('mt-giris').innerHTML=o;goster('mt-giris');
-    haritaKur(st);sonGirisW=($('iz-harita')||{}).clientWidth||0;
+    haritaKur(st);sonGirisW=($('iz-harita')||{}).clientWidth||0;nefes();
     
     haritaMuzik();
     $('iz-yak').onclick=function(){yakin=!yakin;this.innerHTML=yakin?'<svg class="ic" aria-hidden="true"><use href="#i-harita"/></svg>Tüm harita':'<svg class="ic" aria-hidden="true"><use href="#i-buyutec"/></svg>Yakınlaş';var b=kamSinir(),mp=maskotYer(st);
@@ -552,12 +555,14 @@
   // Tüm çalan kaynaklar SES.hepsi'de tutulur; sesDur hepsini durdurur ve bekleyen yüklemeleri geçersiz kılar (nesil sayacı)
   SES.hepsi=[];SES.nesil=0;SES.bekleyen=null;
   function sesDur(){SES.nesil++;SES.bekleyen=null;SES.kaynak=null;var l=SES.hepsi;SES.hepsi=[];if(!SES.ctx)return;var t=SES.ctx.currentTime;
-    l.forEach(function(x){try{x.g.gain.cancelScheduledValues(t);x.g.gain.setValueAtTime(x.g.gain.value,t);x.g.gain.linearRampToValueAtTime(0,t+.8);x.k.stop(t+.85);}catch(e){try{x.k.stop();}catch(e2){}}});}
+    l.forEach(function(x){try{x.g.gain.cancelScheduledValues(t);x.g.gain.setValueAtTime(x.g.gain.value,t);x.g.gain.linearRampToValueAtTime(0,t+.8);x.k.stop(t+.85);}catch(e){try{x.k.stop();}catch(e2){}}});
+    var ns=SES.nesil,c=SES.ctx;setTimeout(function(){if(ns===SES.nesil&&!SES.kaynak&&!SES.bekleyen&&c.state==='running')try{c.suspend();}catch(e){}},1000);}   // ses yokken bağlam açık kalıp pil yemesin
   function sesCal(ad,duzey,zorla){
     sesDur();if(!ad||(!SES.acik&&!zorla))return;
     var AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
     if(!SES.ctx){try{SES.ctx=new AC();}catch(e){return;}}
     var ctx=SES.ctx;if(ctx.state==='suspended')ctx.resume();
+    Object.keys(SES.tampon).forEach(function(x){if(x!==ad)delete SES.tampon[x];});   // çözülmüş ses büyük (MB'larca): yalnız çalan kalsın
     var bekle=SES.tampon[ad]||(SES.tampon[ad]=fetch('ses/tema/'+ad+'.m4a').then(function(r){if(!r.ok)throw 0;return r.arrayBuffer();}).then(function(b){return new Promise(function(ok,no){ctx.decodeAudioData(b,ok,no);});}));
     var ns=SES.nesil;SES.bekleyen=ad;
     bekle.then(function(buf){
@@ -567,7 +572,6 @@
     }).catch(function(){delete SES.tampon[ad];});
   }
   // Uygulama arka plana geçince ses durur, dönünce devam eder
-  document.addEventListener('visibilitychange',function(){if(!SES.ctx)return;try{if(document.hidden)SES.ctx.suspend();else SES.ctx.resume();}catch(e){}});
   // Harita müziği "Seyyah" (ses/tema/seyyah.m4a): isteğe bağlı, varsayılan kapalı; yalnız harita ekranındayken, kısık çalar
   var HM={acik:false};try{HM.acik=localStorage.getItem('mf-iz-hm')==='1';}catch(e){}
   function haritaEkrani(){var g=$('mt-giris');return !SES.sahne&&document.body.classList.contains('s-mantik')&&g&&!g.hidden&&!document.querySelector('.iz-sahne');}
@@ -579,7 +583,8 @@
   function hmDugme(){var b=$('iz-muz');if(!b)return;b.classList.toggle('acik',HM.acik);b.setAttribute('aria-pressed',HM.acik?'true':'false');
     b.innerHTML='<svg class="ic" aria-hidden="true"><use href="#'+(HM.acik?'i-ses-ac':'i-ses-kapali')+'"/></svg>Müzik';}
   new MutationObserver(function(){haritaMuzik();}).observe(document.body,{attributes:true,attributeFilter:['class']});
-  document.addEventListener('visibilitychange',function(){if(!SES.ctx)return;if(document.hidden)SES.ctx.suspend();else if(SES.kaynak)SES.ctx.resume();});
+  document.addEventListener('visibilitychange',function(){if(!SES.ctx)return;try{if(document.hidden)SES.ctx.suspend();else if(SES.kaynak)SES.ctx.resume();}catch(e){}
+    var v=document.querySelector('.iz-sahne video');if(v)try{if(document.hidden)v.pause();else{var p=v.play();if(p&&p.catch)p.catch(function(){});}}catch(e){}});   // durak videosu da arka planda dursun
   function durakSahne(i,zoom,sonra){
     var D=V.rota.duraklar,r=D[i],d=V.dur[r.id]||{},st=kamSt||durum(),ul=st.toplam>=r.adim;
     SES.sahne=true;if(SES.istenen==='seyyah'){SES.istenen=null;sesDur();} // durak sahnesi: harita müziği susar
@@ -616,7 +621,7 @@
       document.body.appendChild(sh);
       requestAnimationFrame(function(){sh.classList.add('acik');kar.classList.add('git');});
       var kapandi=false;function kapat(){if(kapandi)return;kapandi=true;geriDus('iz-sahne');SES.istenen=null;sesDur();SES.sahne=false;setTimeout(haritaMuzik,320);sh.classList.remove('acik');kar.classList.remove('git');kar.classList.add('tam');
-        setTimeout(function(){sh.remove();if(zoom&&$('iz-harita')){kamGit(geri,650,yumusak);}kar.classList.remove('tam');setTimeout(function(){kar.remove();},350);if(sonra)sonra();},300);}
+        setTimeout(function(){var v=sh.querySelector('video');if(v)try{v.pause();v.removeAttribute('src');v.load();}catch(e){}sh.remove();if(zoom&&$('iz-harita')){kamGit(geri,650,yumusak);}kar.classList.remove('tam');setTimeout(function(){kar.remove();},350);if(sonra)sonra();},300);}
       geriKayit('iz-sahne',kapat);sh.querySelector('.iz-sh-kapat').onclick=kapat;
     }
     if(zoom&&$('iz-harita')){

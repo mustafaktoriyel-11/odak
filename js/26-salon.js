@@ -9,7 +9,7 @@
   var AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
   function mtBilgi(no){var a=D&&D.matematikci&&D.matematikci[no-1];return a||{ad:'',alt:''};}
   var D=null,yuk=null,ekran=null,kutu=null,AC=null;
-  function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function depo(k){try{return localStorage.getItem(k);}catch(e){return null;}}
   function yaz(k,v){try{localStorage.setItem(k,v);}catch(e){}}
   function gorulen(){var v=parseInt(depo(KK),10);return isNaN(v)?0:v;}
@@ -48,13 +48,13 @@
   function sesCal(){
     sesDur(true);
     if(depo('mf-iz-ses')!=='1')return;
-    try{var a=new Audio('ses/tema/toren.m4a');a.preload='auto';a.volume=.8;AUD=a;a.onerror=function(){if(AUD===a)AUD=null;};
+    try{var a=new Audio('ses/tema/toren.m4a');a.preload='auto';a.volume=.8;AUD=a;a.onerror=a.onended=function(){if(AUD===a)AUD=null;};
       var p=a.play();if(p&&p.catch)p.catch(function(){});}catch(e){AUD=null;}
   }
   function sesDur(hemen){var a=AUD;AUD=null;if(!a)return;
     if(hemen){try{a.pause();}catch(e){}return;}
     var n=0,t=setInterval(function(){n++;try{a.volume=Math.max(0,a.volume-.1);}catch(e){}if(n>=8){clearInterval(t);try{a.pause();}catch(e){}}},100);}
-  document.addEventListener('visibilitychange',function(){if(AUD){try{if(document.hidden)AUD.pause();else AUD.play();}catch(e){}}});
+  document.addEventListener('visibilitychange',function(){if(AUD){try{if(document.hidden)AUD.pause();else{var p=AUD.play();if(p&&p.catch)p.catch(function(){});}}catch(e){}}});
 
   // ---------- yerleşim: görsel kutusu (madalyon/platform katmanları görselle aynı kutuda) ----------
   function yerles(){

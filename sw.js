@@ -1,24 +1,32 @@
 // MustaFaktoriyel Odak - service worker
-var SURUM = 'mf-odak-v250';
-var DOSYALAR = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './css/uygulama.css', './js/00-android.js', './js/01-sayac.js', './js/02-mantik.js', './js/03-geri-tusu.js', './js/04-yedek.js', './js/05-kutuphane.js', './js/06-program-sablon.js', './js/07-sinif-sinav.js', './js/08-tablet.js', './js/09-kisayol.js', './js/10-mola-hatirlat.js', './js/11-elle-ekle.js', './js/12-bildirim.js', './js/13-koc-mesaj.js', './js/14-sayac-katla.js', './js/15-asagi-kapat.js', './js/izinde-secim.js', './js/17-izinde-gorsel.js', './js/18-izinde.js', './js/25-harita-canlilar.js', './js/26-salon.js', './veri/salon.json', './img/salon/salon-dikey.jpg', './img/salon/salon-dikey.webp', './img/salon/salon-yatay.jpg', './img/salon/salon-yatay.webp', './img/salon/mt-1.webp', './img/salon/mt-1-k.webp', './img/salon/mt-2.webp', './img/salon/mt-2-k.webp', './img/salon/mt-3.webp', './img/salon/mt-3-k.webp', './img/salon/mt-4.webp', './img/salon/mt-4-k.webp', './img/salon/mt-5.webp', './img/salon/mt-5-k.webp', './img/salon/mt-6.webp', './img/salon/mt-6-k.webp', './ses/tema/toren.m4a', './js/19-kadranlar.js', './js/20-ayarlar.js', './js/21-secim.js', './js/22-mantik-ciz.js', './veri/mantik/sorular.json', './veri/izinde/harita.svg', './img/eser/d01.svg', './img/eser/d01.webp', './lib/pdf-lib.min.js', './lib/katex/katex.min.js', './lib/katex/katex.min.css', './veri/izinde/duraklar.json', './veri/izinde/mufredat.json', './veri/izinde/rota.json', './veri/izinde/bilgi.json', './ses/alarm/pi-cani.m4a', './js/24-simulator.js', './veri/puan/katsayi.json', './veri/izinde/sorular-10.json', './veri/izinde/sorular-11.json', './veri/izinde/sorular-12.json', './veri/izinde/sorular-5.json', './veri/izinde/sorular-6.json', './veri/izinde/sorular-7.json', './veri/izinde/sorular-8.json', './veri/izinde/sorular-9.json', './veri/izinde/sorular-Mezun.json', './lib/katex/fonts/KaTeX_AMS-Regular.woff2', './lib/katex/fonts/KaTeX_Caligraphic-Bold.woff2', './lib/katex/fonts/KaTeX_Caligraphic-Regular.woff2', './lib/katex/fonts/KaTeX_Fraktur-Bold.woff2', './lib/katex/fonts/KaTeX_Fraktur-Regular.woff2', './lib/katex/fonts/KaTeX_Main-Bold.woff2', './lib/katex/fonts/KaTeX_Main-BoldItalic.woff2', './lib/katex/fonts/KaTeX_Main-Italic.woff2', './lib/katex/fonts/KaTeX_Main-Regular.woff2', './lib/katex/fonts/KaTeX_Math-BoldItalic.woff2', './lib/katex/fonts/KaTeX_Math-Italic.woff2', './lib/katex/fonts/KaTeX_SansSerif-Bold.woff2', './lib/katex/fonts/KaTeX_SansSerif-Italic.woff2', './lib/katex/fonts/KaTeX_SansSerif-Regular.woff2', './lib/katex/fonts/KaTeX_Script-Regular.woff2', './lib/katex/fonts/KaTeX_Size1-Regular.woff2', './lib/katex/fonts/KaTeX_Size2-Regular.woff2', './lib/katex/fonts/KaTeX_Size3-Regular.woff2', './lib/katex/fonts/KaTeX_Size4-Regular.woff2', './lib/katex/fonts/KaTeX_Typewriter-Regular.woff2'];
+var SURUM = 'mf-odak-v251';
+var DOSYALAR = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './css/uygulama.css', './js/00-android.js', './js/01-sayac.js', './js/02-mantik.js', './js/03-geri-tusu.js', './js/04-yedek.js', './js/05-kutuphane.js', './js/06-program-sablon.js', './js/07-sinif-sinav.js', './js/08-tablet.js', './js/09-kisayol.js', './js/10-mola-hatirlat.js', './js/11-elle-ekle.js', './js/12-bildirim.js', './js/13-koc-mesaj.js', './js/14-sayac-katla.js', './js/15-asagi-kapat.js', './js/izinde-secim.js', './js/17-izinde-gorsel.js', './js/18-izinde.js', './js/25-harita-canlilar.js', './js/26-salon.js', './veri/salon.json', './img/salon/salon-dikey.webp', './img/salon/salon-yatay.webp', './img/salon/mt-1.webp', './img/salon/mt-1-k.webp', './img/salon/mt-2.webp', './img/salon/mt-2-k.webp', './img/salon/mt-3.webp', './img/salon/mt-3-k.webp', './img/salon/mt-4.webp', './img/salon/mt-4-k.webp', './img/salon/mt-5.webp', './img/salon/mt-5-k.webp', './img/salon/mt-6.webp', './img/salon/mt-6-k.webp', './ses/tema/toren.m4a', './js/19-kadranlar.js', './js/20-ayarlar.js', './js/21-secim.js', './js/22-mantik-ciz.js', './veri/mantik/sorular.json', './veri/izinde/harita.svg', './img/eser/d01.svg', './img/eser/d01.webp', './lib/katex/katex.min.js', './lib/katex/katex.min.css', './veri/izinde/duraklar.json', './veri/izinde/mufredat.json', './veri/izinde/rota.json', './veri/izinde/bilgi.json', './ses/alarm/pi-cani.m4a', './js/24-simulator.js', './veri/puan/katsayi.json', './lib/katex/fonts/KaTeX_AMS-Regular.woff2', './lib/katex/fonts/KaTeX_Main-Bold.woff2', './lib/katex/fonts/KaTeX_Main-Italic.woff2', './lib/katex/fonts/KaTeX_Main-Regular.woff2', './lib/katex/fonts/KaTeX_Math-Italic.woff2', './lib/katex/fonts/KaTeX_Size1-Regular.woff2', './lib/katex/fonts/KaTeX_Size2-Regular.woff2'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(SURUM).then(function (c) { return c.addAll(DOSYALAR.map(function (u) { return new Request(u, { cache: 'reload' }); })); }));
   self.skipWaiting();
 });
 
+// Ek önbellek: ilk kullanımda inen büyük ve seyrek dosyalar (sınıf soruları, PDF aracı, KaTeX fontları, durak görsel/sesleri).
+// Sürüm değişince silinmez (her sürümde yeniden inmesin); kullanıldıkça arkada tazelenir.
+var EK = 'mf-ek-1';
+var EK_YOL = /\/(veri\/izinde\/sorular-|lib\/|img\/(durak|bilgi|salon)\/|ses\/tema\/|pdfjs|jbig2\.wasm|openjpeg\.wasm)/;
+var ON = {};
+DOSYALAR.forEach(function (u) { ON[new URL(u, self.location).pathname] = 1; });
+
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (ks) {
-    return Promise.all(ks.filter(function (k) { return k !== SURUM && k !== 'mf-ozet' && k !== 'mf-muzik-1'; }).map(function (k) { return caches.delete(k); }));
+    return Promise.all(ks.filter(function (k) { return k !== SURUM && k !== EK && k !== 'mf-ozet' && k !== 'mf-muzik-1'; }).map(function (k) { return caches.delete(k); }));
   }));
   self.clients.claim();
 });
 
+function hedefOnbellek(u) { return (!ON[u.pathname] && EK_YOL.test(u.pathname)) ? EK : SURUM; }
 // Uygulama dosyalari: once onbellekten ver (aninda acilsin), arkada agdan tazele.
 // Sayfanin kendisi (navigate): agdan dene, 2,5 sn'de gelmezse onbellek.
-function tazele(istek) {
+function tazele(istek, ad) {
   return fetch(new Request(istek, { cache: 'no-cache' })).then(function (r) {
-    if (r && r.ok) { var kopya = r.clone(); caches.open(SURUM).then(function (c) { c.put(istek, kopya); }); }
+    if (r && r.ok) { var kopya = r.clone(); caches.open(ad).then(function (c) { return c.put(istek, kopya); }).catch(function () {}); }
     return r;
   });
 }
@@ -27,6 +35,7 @@ self.addEventListener('fetch', function (e) {
   if (e.request.method !== 'GET' || u.origin !== location.origin) return;
   if (e.request.headers.has('range')) return; // video/ses parcali istekleri tarayiciya birak
   if (/\/sw\.js$/.test(u.pathname)) return; // surum etiketi hep agdan
+  if (/\/debussy-[^/]*\.m4a$/.test(u.pathname)) return; // sayfa kendi 'mf-muzik-1' onbellegine yaziyor; ikinci kopya olmasin
   if (e.request.mode === 'navigate') {
     e.respondWith(new Promise(function (ok) {
       var bitti = false;
@@ -42,10 +51,13 @@ self.addEventListener('fetch', function (e) {
     }));
     return;
   }
+  // Sayfa dışı istekler: önbellekte yoksa ve ağ da yoksa gerçek hata dön (index.html dönerse JSON/resim/ses bozulur)
   e.respondWith(caches.match(e.request).then(function (r) {
-    var ag = tazele(e.request);
+    // önceden yüklenen dosyalar her sürümde baştan iner (install, cache:'reload'): her açılışta ağa sormaya gerek yok
+    if (r && ON[u.pathname]) return r;
+    var ag = tazele(e.request, hedefOnbellek(u));
     if (r) { e.waitUntil(ag.catch(function () {})); return r; }
-    return ag.catch(function () { return caches.match('./index.html'); });
+    return ag.catch(function () { return Response.error(); });
   }));
 });
 

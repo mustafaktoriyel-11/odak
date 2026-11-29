@@ -5,7 +5,7 @@
   var MAVI='#1E3BD6',TUR='#FF8A1F',LACI='#1C2E8A',YESIL='#1FA463',GRI='#9AA3C7',ZEMIN='#EEF1FD',BEYAZ='#fff';
   var RENK={mavi:MAVI,turuncu:TUR,yesil:YESIL};
   var sayac=0;
-  function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function esc(x){return String(x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function poli(pts){return pts.map(function(p){return p[0].toFixed(1)+','+p[1].toFixed(1);}).join(' ');}
   function svg(vb,w,ic,id){
     return '<svg viewBox="'+vb+'" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" style="display:block;margin:0 auto;width:100%;max-width:'+w+'px;height:auto">'+

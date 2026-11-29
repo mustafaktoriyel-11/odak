@@ -122,7 +122,7 @@
   k.addEventListener('click',function(e){if(e.target.closest('.tb-elle')&&window.MF_ELLE_AC)window.MF_ELLE_AC();});
   window.MF_BUGUN_CIZ=ciz;
   ciz();
-  setInterval(ciz,30000);
+  setInterval(function(){if(!document.hidden)ciz();},30000);
   document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')ciz();});
   window.addEventListener('resize',ciz);
   var eski=window.MF_PR;window.MF_PR=function(){try{if(eski)eski.apply(this,arguments);}finally{ciz();}};

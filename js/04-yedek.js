@@ -105,9 +105,9 @@
     for(i=0;i<ks.length;i++)ls[ks[i]]=localStorage.getItem(ks[i]);
     var meta={uygulama:'MF Odak',surum:1,tarih:new Date().toISOString(),ls:ls};
     var girdiler=[{yol:JSON_AD,veri:TE.encode(JSON.stringify(meta))}];
-    var kut=window.LEX_KUT_YEDEK;
+    var kut=window.LEX_KUT_YEDEK;olustur.sayi={ks:ks.length,md:0};
     if(kut&&typeof kut.topla==='function'){
-      var dl=(await kut.topla())||[];
+      var dl=(await kut.topla())||[];olustur.sayi.md=dl.length;
       for(i=0;i<dl.length;i++){
         var yol=String(dl[i].yol||'');
         if(yol.indexOf('dosyalar/')!==0)yol='dosyalar/'+yol.replace(/^\/+/,'');
@@ -158,8 +158,9 @@
       try{
         var blob, ks=anahtarlar().length, md=0;
         try{blob=await olustur();}catch(e){mesaj('Yedek hazırlanamadı: '+(e&&e.message?e.message:'bilinmeyen hata'));return;}
-        try{var c=await coz(blob);md=c.dosyalar.length;ks=Object.keys(c.veri.ls).length;}catch(e){}
-        var d=new Date(), ad='mfodak-yedek-'+d.getFullYear()+'-'+iki(d.getMonth()+1)+'-'+iki(d.getDate())+'.zip';
+        if(olustur.sayi){md=olustur.sayi.md;ks=olustur.sayi.ks;}   // sayım için yedeği yeniden açmaya gerek yok (büyük kütüphanede bellek 3 katına çıkıyordu)
+        // ada saat de eklenir: aynı gün ikinci yedek (ya da yeniden kurulumdan sonra) eski dosyanın üstüne yazmaya çalışmasın
+        var d=new Date(), ad='mfodak-yedek-'+d.getFullYear()+'-'+iki(d.getMonth()+1)+'-'+iki(d.getDate())+'-'+iki(d.getHours())+iki(d.getMinutes())+'.zip';
         var dosya;
         try{dosya=new File([blob],ad,{type:'application/zip'});}catch(e){dosya=null;}
         var tamam=false,kayitYol='';
@@ -208,12 +209,19 @@
         var tr=r.veri.tarih?tarihYaz(r.veri.tarih):'';
         if(!confirm('Bu cihazdaki veriler yedektekilerle değiştirilecek (yedek tarihi: '+(tr||'bilinmiyor')+'). Devam edilsin mi?')){mesaj('Geri yükleme iptal edildi.');return;}
         try{
-          var eski=anahtarlar(), i, ks=Object.keys(r.veri.ls);
-          for(i=0;i<eski.length;i++)localStorage.removeItem(eski[i]);
-          for(i=0;i<ks.length;i++){
-            if(yedeklenir(ks[i])&&typeof r.veri.ls[ks[i]]==='string')localStorage.setItem(ks[i],r.veri.ls[ks[i]]);
+          var eski=anahtarlar(), i, ks=Object.keys(r.veri.ls), once={};
+          for(i=0;i<eski.length;i++)once[eski[i]]=localStorage.getItem(eski[i]);   // yazma yarıda kalırsa geri koymak için
+          try{
+            for(i=0;i<eski.length;i++)localStorage.removeItem(eski[i]);
+            for(i=0;i<ks.length;i++){
+              if(yedeklenir(ks[i])&&typeof r.veri.ls[ks[i]]==='string')localStorage.setItem(ks[i],r.veri.ls[ks[i]]);
+            }
+          }catch(e){
+            for(i=0;i<ks.length;i++)try{localStorage.removeItem(ks[i]);}catch(_){}
+            for(var k in once)try{localStorage.setItem(k,once[k]);}catch(_){}
+            throw e;
           }
-        }catch(e){mesaj('Veriler yazılamadı (depolama dolu olabilir).');return;}
+        }catch(e){mesaj('Veriler yazılamadı (depolama dolu olabilir). Eski verilerin korundu.');return;}
         try{
           var kut=window.LEX_KUT_YEDEK;
           if(r.dosyalar.length&&kut&&typeof kut.yukle==='function')await kut.yukle(r.dosyalar);

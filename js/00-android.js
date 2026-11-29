@@ -36,7 +36,7 @@
     navigator.canShare=function(d){return !!d;};
     navigator.share=async function(d){
       d=d||{};var dosyalar=[],fl=d.files||[];
-      for(var i=0;i<fl.length;i++)dosyalar.push(await yaz(fl[i],temiz(fl[i].name||('dosya-'+i)),'CACHE'));
+      for(var i=0;i<fl.length;i++)dosyalar.push(await yaz(fl[i],'mf-paylas/'+temiz(fl[i].name||('dosya-'+i)),'CACHE'));
       var baslik=d.title||'MF Odak',o={title:baslik,dialogTitle:baslik};
       var metin=[d.text,d.url].filter(Boolean).join(' ');if(metin)o.text=metin;
       if(dosyalar.length)o.files=dosyalar;
@@ -46,6 +46,8 @@
         throw e;
       }
     };
+    // önceki oturumlarda paylaşılan geçici dosyalar (büyük PDF/yedek) önbellekte birikmesin
+    setTimeout(function(){try{Fs.rmdir({path:'mf-paylas',directory:'CACHE',recursive:true}).catch(function(){});}catch(e){}},15000);
   }
 
   // Kilit ekranı / bildirim alanı sayacı (yerel eklenti MfKilit). Sayaç durumu değişince 01-sayac.js çağırır.

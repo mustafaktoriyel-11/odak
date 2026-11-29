@@ -108,6 +108,7 @@ public class MfKilitPlugin extends Plugin {
         Double zamanD = call.getDouble("zaman");
         long zaman = zamanD == null ? 0 : zamanD.longValue();
         Intent ac = c.getPackageManager().getLaunchIntentForPackage(c.getPackageName());
+        if (ac == null) { call.resolve(); return; }
         PendingIntent acPi = PendingIntent.getActivity(c, 0, ac, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         int ikon = c.getResources().getIdentifier("mf_bildirim", "drawable", c.getPackageName());
         NotificationCompat.Builder b = new NotificationCompat.Builder(c, KANAL)

@@ -7,8 +7,14 @@
   // eski kayitlardaki TYT/AYT Matematik tek 'Matematik' olarak gosterilir
   function dersAd(x){return /^(TYT|AYT) Matematik$/.test(x)?'Matematik':x;}
   var DURUM_K='pm-durum',KAYIT_K='pm-kayit',AYAR_K='pm-ayar';
-  function oku(k,v){try{var x=localStorage.getItem(k);return x?JSON.parse(x):v;}catch(e){return v;}}
-  function yaz(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+  // okunan değer beklenen türde değilse (ör. "null", dizi yerine nesne) varsayılana dön: bozuk kayıt uygulamayı kilitlemesin
+  function oku(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON.parse(x);
+    if(Array.isArray(v))return Array.isArray(j)?j:v;
+    if(v===null||typeof v==='object')return (j&&typeof j==='object'&&!Array.isArray(j))?j:v;
+    return typeof j===typeof v?j:v;}catch(e){return v;}}
+  // depolama doluysa kayıt sessizce kaybolmasın: bir kez uyar (toast aşağıda tanımlı)
+  var depoUyari=false;
+  function yaz(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){if(!depoUyari){depoUyari=true;setTimeout(function(){try{toast('Telefon depolaması dolu: son kayıt yazılamadı. Ayarlar › Yedek al, sonra yer aç.');}catch(x){}},0);}}}
   var ayar=oku(AYAR_K,{odak:'40',ses:'',seviye:40,ders:''});
   if(ayar.odak==='50'){ayar.ozel=50;ayar.odak='ozel';} // 50 seçeneği kalktı: eski seçim özel süre olur
   if(ayar.sinav)$('pm-sinav').value=ayar.sinav;$('pm-odak').value=ayar.odak;if(ayar.ozel)$('pm-ozel').value=ayar.ozel;$('pm-ses').value=ayar.ses;$('pm-seviye').value=ayar.seviye;if(ayar.ders)$('pm-ders').value=dersAd(ayar.ders);if(!$('pm-ders').value)$('pm-ders').selectedIndex=0;
@@ -16,6 +22,8 @@
   function ayarKaydet(){ayar={odak:$('pm-odak').value,ses:$('pm-ses').value,seviye:+$('pm-seviye').value,ders:$('pm-ders').value,siki:$('pm-siki').checked,sinav:$('pm-sinav').value,ozel:odakDk()};yaz(AYAR_K,ayar);}
   // durum: mod, toplam(ms), bitis(ms|null), kalan(ms), calisiyor, tur, ders, basla
   var d=oku(DURUM_K,null);
+  if(d&&!(d.toplam>0&&isFinite(d.kalan)&&typeof d.mod==='string'))d=null;   // eksik/bozuk durum: sıfırdan başla (NaN:NaN olmasın)
+  if(d&&!isFinite(d.tur))d.tur=0;
   var SINAV={TYT:{ad:'TYT',dk:165,d:[['tur','Türkçe',40],['sos','Sosyal Bilimler',20],['tmat','Temel Matematik',40],['fen','Fen Bilimleri',20]]},
     SAY:{ad:'AYT Sayısal',dk:180,d:[['mat','Matematik',40],['fiz','Fizik',14],['kim','Kimya',13],['bio','Biyoloji',13]]},
     EA:{ad:'AYT Eşit Ağırlık',dk:180,d:[['mat','Matematik',40],['edb','Türk Dili ve Edebiyatı',24],['tar1','Tarih-1',10],['cog1','Coğrafya-1',6]]},
@@ -236,7 +244,7 @@
   // Yedek uyanik tutucu: Web Audio. Android'e "muzik caliyor" demez, YouTube gibi uygulamalari durdurmaz.
   function waHazir(){try{if(!wac){var C=window.AudioContext||window.webkitAudioContext;if(C)wac=new C();}}catch(e){}}
   function waBaslat(){
-    try{waHazir();if(!wac)return;if(wac.state==='suspended')wac.resume();
+    try{waHazir();if(!wac)return;if(wac.state==='suspended'){var rp=wac.resume();if(rp&&rp.catch)rp.catch(function(){});}
       if(!wosc){wosc=wac.createOscillator();var g=wac.createGain();wosc.frequency.value=10;g.gain.value=0.0015;wosc.connect(g);g.connect(wac.destination);wosc.start();}}catch(e){}
   }
   function waDur(){try{if(wosc){wosc.stop();wosc.disconnect();wosc=null;}if(wac&&wac.state==='running')wac.suspend();}catch(e){}}
@@ -268,7 +276,7 @@
     else zilA.muted=false;
   }
   function bildir(B,M){
-    try{if(document.hidden&&'Notification' in window&&Notification.permission==='granted'&&navigator.serviceWorker){
+    try{if(document.hidden&&!window.Capacitor&&'Notification' in window&&Notification.permission==='granted'&&navigator.serviceWorker){
       navigator.serviceWorker.ready.then(function(r){r.showNotification(B,{body:M,icon:'icon-192.png',badge:'icon-192.png',tag:'mf-odak',renotify:true,requireInteraction:true,vibrate:[400,100,400,100,400,100,400]});});
     }}catch(e){}
   }
@@ -301,7 +309,7 @@
     if(navigator.vibrate)navigator.vibrate(0);
     if(zilA&&!zilA.muted){try{zilA.pause();}catch(e){}}
     var a=$('alarm');if(a)a.classList.remove('acik','sakin');
-    try{if(navigator.serviceWorker)navigator.serviceWorker.ready.then(function(r){r.getNotifications({tag:'mf-odak'}).then(function(ns){ns.forEach(function(n){n.close();});});});}catch(e){}
+    try{if(navigator.serviceWorker&&!window.Capacitor)navigator.serviceWorker.ready.then(function(r){r.getNotifications({tag:'mf-odak'}).then(function(ns){ns.forEach(function(n){n.close();});});});}catch(e){}
     if(yeniden!==true)tutGuncelle();
   }
   $('alarm-tamam').addEventListener('click',alarmDurdur);
@@ -486,11 +494,11 @@
     return m;
   }
 
-  var wl=null,wlBekle=false;
+  var wl=null,wlBekle=false,wlSon=0;
   function sikiMi(){var c=$('pm-siki');return !!(c&&c.checked);}
   function ekranAcik(){
     var gerek=sikiMi()&&sikiAktif()&&!document.hidden;
-    if(gerek&&!wl&&!wlBekle&&navigator.wakeLock){wlBekle=true;navigator.wakeLock.request('screen').then(function(w){wl=w;wlBekle=false;w.addEventListener('release',function(){wl=null;});}).catch(function(){wlBekle=false;});}
+    if(gerek&&!wl&&!wlBekle&&navigator.wakeLock&&Date.now()-wlSon>30000){wlBekle=true;navigator.wakeLock.request('screen').then(function(w){wl=w;wlBekle=false;wlSon=0;w.addEventListener('release',function(){wl=null;});}).catch(function(){wlBekle=false;wlSon=Date.now();});}   // reddedilince 30 sn bekle
     else if(!gerek&&wl){try{wl.release();}catch(e){}wl=null;}
   }
   function curut(cikis){
@@ -588,11 +596,12 @@
   if($('pm-siki').checked)idleIzin(false);
   $('pm-sik-bas').addEventListener('click',function(){var ac=this.getAttribute('aria-expanded')!=='true';this.setAttribute('aria-expanded',ac);$('pm-sik-ic').hidden=!ac;});
   sikDurum();(function(){var on=$('pm-siki').checked;$('sik-sahne').dataset.g=on?'a':'k';$('sik-hayvan').classList.toggle('as',on);})();
-  setInterval(ekranAcik,2000);
+  setInterval(function(){if(!document.hidden||wl)ekranAcik();},2000);
   cikisKontrol();
   var acc=$('pm-acc');if(acc){try{acc.open=localStorage.getItem('mf-kayit-acik')==='1';}catch(e){}
     acc.addEventListener('toggle',function(){try{localStorage.setItem('mf-kayit-acik',acc.open?'1':'0');}catch(e){}});}
-  function tik(){if(d.calisiyor&&kalanMs()<=0)bitti();else ciz();}
+  function tik(){if(!d.calisiyor&&document.hidden)return;   // arka planda durmuş sayaç: çizecek bir şey yok (pil)
+    if(d.calisiyor&&kalanMs()<=0)bitti();else ciz();}
   setInterval(tik,1000);
   document.addEventListener('visibilitychange',tik);
   // --- deneme sonucu ---
