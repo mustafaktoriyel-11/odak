@@ -274,12 +274,6 @@
        {ad:'yuru',sinif:'a-yuru',sure:5600,ara:[14,24]},
        {ad:'kokla',sinif:'a-kokla',sure:2600,ara:[9,16]},
        {ad:'salla',sinif:'a-salla',sure:1200,dokun:true}],kart:null},
-    {id:'kanguru',x:2192,y:1098,px:44,cizim:kanguruCizim,
-     animler:[
-       {ad:'kirp',sinif:'a-kirp',sure:230,ara:[4,9],cift:.3},
-       {ad:'zipla',sinif:'a-zipla',sure:1000,ara:[8,15],cift:.5},
-       {ad:'kulak',sinif:'a-kulak',sure:800,ara:[5,10]},
-       {ad:'buyuk',sinif:'a-buyuk',sure:1500,dokun:true}],kart:null},
     {id:'panda',x:1955,y:678,px:44,cizim:pandaCizim,
      animler:[
        {ad:'kirp',sinif:'a-kirp',sure:230,ara:[4,9],cift:.3},
@@ -299,13 +293,7 @@
      animler:[
        {ad:'dalga',sinif:'a-dalga',dongu:true},
        {ad:'sisme',sinif:'a-sisme',sure:2800,ara:[6,11]},
-       {ad:'bayrak',sinif:'a-bayrak',sure:1600,dokun:true}],kart:null},
-    {id:'deve',x:1350,y:735,px:46,cizim:deveCizim,
-     animler:[
-       {ad:'kirp',sinif:'a-kirp',sure:230,ara:[4,9],cift:.3},
-       {ad:'gevis',sinif:'a-gevis',sure:3300,ara:[7,13]},
-       {ad:'cevir',sinif:'a-cevir',sure:2800,ara:[12,20]},
-       {ad:'sal',sinif:'a-sal',sure:1500,dokun:true}],kart:null}
+       {ad:'bayrak',sinif:'a-bayrak',sure:1600,dokun:true}],kart:null}
   ];
 
   var rnd=function(a,b){return a+Math.random()*(b-a);},$=function(i){return document.getElementById(i);};
