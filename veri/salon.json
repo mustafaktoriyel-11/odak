@@ -1,5 +1,13 @@
 {
  "_not": "Yüzde koordinatlar görselin kendi genişlik/yüksekliğine göredir. Madalyonlar elips (rx,ry yüzde); sütun 1..6 soldan sağa.",
+ "matematikci": [
+  {"ad": "Babilli Kâtip", "alt": "Babil · Sayının doğuşu"},
+  {"ad": "Ahmes", "alt": "Mısır · Rhind papirüsü"},
+  {"ad": "Öklid", "alt": "İskenderiye · Elemanlar"},
+  {"ad": "Harezmi", "alt": "Bağdat · Cebir"},
+  {"ad": "Euler", "alt": "Basel · Analiz"},
+  {"ad": "Cahit Arf", "alt": "Ankara · Arf invaryantı"}
+ ],
  "dikey": {
   "gorsel": "img/salon/salon-dikey.jpg",
   "en": 1438,

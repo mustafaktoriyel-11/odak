@@ -220,15 +220,17 @@
     if(t<=0)return m0;
     var q=bez(a,kontrol(a,b,b.kavis),b,t);return {x:q.x,y:q.y,ax:q.x,ay:q.y,dx:0,dy:0,ox:0,oy:0};
   }
+  // rota kesikleri yakınlaşınca kalınlıkla (--kd) aynı oranda küçülür: desen kalınlığa orantılı kalır. Varsayılan açılış (kd≥.573) ve tüm harita görünümü eskisiyle aynı
+  function kesik(a,b){var f='min(1,calc(var(--kd,1)/.573))';return 'calc('+a+'px*'+f+') calc('+b+'px*'+f+')';}
   function haritaSvg(st){
     var D=V.rota.duraklar,gece=document.documentElement.classList.contains('mf-gece'),h='';
     var m=gece?'#CFE0FF':'#141B3F',vr='#FF8A1F',soluk=gece?'rgba(159,178,255,.55)':'rgba(20,27,63,.45)';
     for(var i=1;i<D.length;i++){
       var a=D[i-1],b=D[i],c=kontrol(a,b,b.kavis),p='M'+a.x+' '+a.y+' Q'+c.x+' '+c.y+' '+b.x+' '+b.y;
-      h+='<path d="'+p+'" fill="none" class="iz-r1" stroke="'+soluk+'" stroke-width="5" stroke-linecap="round" stroke-dasharray="'+(b.deniz?'14 12':'1 12')+'"/>';
+      h+='<path d="'+p+'" fill="none" class="iz-r1" stroke="'+soluk+'" stroke-width="5" stroke-linecap="round" stroke-dasharray="'+(b.deniz?'14 12':'1 12')+'" style="stroke-dasharray:'+kesik(b.deniz?14:1,12)+'"/>';
       var t=st.toplam>=b.adim?1:(st.toplam<=a.adim?0:Math.min(.85,(st.toplam-a.adim)/(b.adim-a.adim)));
       if(t>0){var q='M'+a.x+' '+a.y;for(var j=1;j<=24;j++){var o=bez(a,c,b,t*j/24);q+=' L'+o.x.toFixed(1)+' '+o.y.toFixed(1);}
-        h+='<path d="'+q+'" fill="none" class="iz-r2" stroke="'+vr+'" stroke-width="7" stroke-linecap="round"'+(b.deniz?' stroke-dasharray="16 10"':'')+'/>';}
+        h+='<path d="'+q+'" fill="none" class="iz-r2" stroke="'+vr+'" stroke-width="7" stroke-linecap="round"'+(b.deniz?' stroke-dasharray="16 10" style="stroke-dasharray:'+kesik(16,10)+'"':'')+'/>';}
     }
     D.forEach(function(d,i){
       var ul=st.toplam>=d.adim,simdi=i===st.konum,bx=d.rozet?d.rozet[0]:d.x,by=d.rozet?d.rozet[1]:d.y,mm=ul?m:'#8C93B0',vv=ul?vr:'#B9BDD0';
