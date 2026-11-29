@@ -65,11 +65,37 @@
       }).catch(function(){});}
     // uygulama açıkken süre biterse uygulamanın kendi zili çalar; telefon bildirimi tekrar etmesin
     window.MF_SURE_GORULDU=function(){if(!LNp)return;LNp.cancel({notifications:[{id:7100}]}).catch(function(){});if(LNp.removeDeliveredNotifications)LNp.removeDeliveredNotifications({notifications:[{id:7100}]}).catch(function(){});};
+    // Android 12+: "Alarmlar ve hatırlatıcılar" izni kapalıysa süre doldu bildirimi telefon uykudayken dakikalarca gecikebilir.
+    // İlk tur başlayınca (bildirim izninden sonra) kısa bir açıklamayla sistem ayarı açılır; en çok 3 kez, aralarında 3 gün.
+    var sonS=null,ALM_K='mf-alarm-izin';
+    function almSor(){
+      if(!LNp||!LNp.checkExactNotificationSetting||!LNp.changeExactNotificationSetting)return;
+      var k={n:0,t:0};try{k=JSON.parse(localStorage.getItem(ALM_K)||'null')||k;}catch(e){}
+      if(k.n>=3||Date.now()-k.t<3*864e5||document.hidden)return;
+      LNp.checkExactNotificationSetting().then(function(r){
+        if(!r||r.exact_alarm==='granted')return;
+        var p=document.getElementById('alm-izn');if(!p)return;
+        k.n++;k.t=Date.now();try{localStorage.setItem(ALM_K,JSON.stringify(k));}catch(e){}
+        p.classList.add('acik');if(window.LEX_GERI)LEX_GERI.ekle('alm',function(){p.classList.remove('acik');});
+      }).catch(function(){});
+    }
+    function almKapat(){var p=document.getElementById('alm-izn');p.classList.remove('acik');if(window.LEX_GERI)LEX_GERI.dus('alm');}
+    document.addEventListener('DOMContentLoaded',function(){   // bu dosya <head>'de yüklenir: pencere henüz yok
+      var p=document.getElementById('alm-izn');if(!p)return;
+      document.getElementById('alm-izn-sonra').addEventListener('click',almKapat);
+      document.getElementById('alm-izn-ac').addEventListener('click',function(){
+        almKapat();window.MF_AYARDA=true;   // ayardayken sıkı mod "dışarı çıktın" saymasın (01-sayac.js)
+        LNp.changeExactNotificationSetting().catch(function(){}).then(function(){
+          setTimeout(function(){window.MF_AYARDA=false;},1500);
+          if(sonS){sonDurum='';window.MF_KILIT(sonS);}   // izin verildiyse bildirimi tam zamanlı yeniden kur
+        });
+      });
+    });
     window.MF_KILIT=function(s){
-      var a=JSON.stringify(s);if(a===sonDurum)return;sonDurum=a;sureBildirim(s);
+      sonS=s;var a=JSON.stringify(s);if(a===sonDurum)return;sonDurum=a;sureBildirim(s);
       if(s.gizle){KL.gizle().catch(function(){});return;}
       var yaz=function(){KL.goster(s).catch(function(){});};
-      if(!izinSoruldu&&s.calisiyor){izinSoruldu=true;KL.izinIste().then(yaz,yaz);}else yaz();
+      if(!izinSoruldu&&s.calisiyor){izinSoruldu=true;var y2=function(){yaz();if(!s.serbest)setTimeout(almSor,600);};KL.izinIste().then(y2,y2);}else yaz();
     };
     KL.addListener('eylem',function(e){try{if(window.MF_KILIT_EYLEM)window.MF_KILIT_EYLEM(e&&e.eylem);}catch(x){}});
   }

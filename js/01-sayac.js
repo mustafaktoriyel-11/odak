@@ -552,7 +552,7 @@
   $('sik-sor-kilit').addEventListener('click',function(){$('sik-sor').classList.remove('acik');sikSorC=0;});
   $('sik-sor-baktim').addEventListener('click',function(){$('sik-sor').classList.remove('acik');var c=sikSorC;sikSorC=0;if(c&&sikiAktif())curut(c);});
   document.addEventListener('visibilitychange',function(){
-    if(document.hidden){if(sikiMi()&&sikiAktif()){d.cikis=Date.now();kilitTop=0;kaydet();}}
+    if(document.hidden){if(sikiMi()&&sikiAktif()&&!window.MF_AYARDA){d.cikis=Date.now();kilitTop=0;kaydet();}}
     else{cikisKontrol();ekranAcik();}
   });
   $('pm-curu-tamam').addEventListener('click',function(){$('pm-curu').classList.remove('acik');});

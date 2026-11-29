@@ -566,6 +566,12 @@ a.addEventListener('animationend',function(e){if(e.target===a&&(e.animationName=
 </div></div>
 <div class="mf-toast" id="mf-toast" role="status" aria-live="polite"><span id="mf-toast-m"></span><button type="button" id="mf-toast-b">Geri al</button></div>
 <div id="alarm" role="alertdialog"><div><b id="alarm-b">Süre bitti!</b><p id="alarm-p">Harika iş.</p><div class="alarm-pr" id="alarm-pr" hidden><div class="alarm-pr-u"><span><svg class="ic" aria-hidden="true"><use href="#i-takvim"/></svg>Bugünkü program</span><b id="alarm-pr-y"></b></div><div class="alarm-pr-bar"><i id="alarm-pr-bar"></i></div><small id="alarm-pr-t"></small></div><button type="button" id="alarm-tamam">Tamam</button></div></div>
+<div id="alm-izn" role="dialog" aria-modal="true" aria-labelledby="alm-izn-b"><div>
+<svg class="sik-sor-ik" viewBox="0 0 120 120" aria-hidden="true"><use href="#mf-aslan"/></svg>
+<b id="alm-izn-b">Süre bitince haber vereyim</b>
+<p>Telefon kilitliyken "süre doldu" bildiriminin gecikmeden gelmesi için bir izin gerekiyor.</p>
+<p style="font-size:13px;margin-bottom:14px">Açılacak ekranda <b style="display:inline;font-size:inherit;color:inherit">izin ver</b> anahtarını aç, sonra geri dön. Turun bu sırada bozulmaz.</p>
+<div class="sik-sor-b"><button type="button" id="alm-izn-ac">Ayarı aç</button><button type="button" id="alm-izn-sonra">Şimdi değil</button></div></div></div>
 <div id="sik-izn" role="dialog" aria-modal="true" aria-labelledby="sik-izn-b"><div>
 <svg class="sik-sor-ik" viewBox="0 0 120 120" aria-hidden="true"><use href="#mf-aslan"/></svg>
 <b id="sik-izn-b">Aslan nöbette!</b>
