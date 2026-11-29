@@ -189,6 +189,10 @@
   function durum(){
     var v=oku(),gunler=Object.keys(v.g).filter(function(k){return tamamMi(v.g[k]);}).sort();
     var toplam=gunler.length,bg=bugun(),cur=0,best=0,maz={},bas=gunler[0];
+    // seri onarma: mazeret de kullanıldıysa, kaçırılan günün seti sonradan çözülmüş ve 7 gün içinde bir eski set daha sonradan çözülmüşse
+    // (2 eski set = 1 gün) seri bozulmaz. Onarılan gün seriyi artırmaz, yalnız korur. Kullanılan setler bir daha sayılmaz.
+    var gecG=gunler.filter(function(k){return v.g[k].gec;}),harc={};
+    function es(k){for(var i=0;i<gecG.length;i++){var j=gecG[i];if(j!==k&&!harc[j]&&Math.abs(Math.round((gunT(j)-gunT(k))/864e5))<=7)return j;}return null;}
     if(bas){
       for(var k=bas;k<=bg;k=gunEkle(k,1)){
         var r=v.g[k],z=tamamMi(r)&&!r.gec;
@@ -196,6 +200,7 @@
         if(k===bg)break;                                       // bugün henüz çözülmedi: seri bozulmaz
         var h=haftaK(k);
         if(cur>0&&!maz[h]){maz[h]=k;continue;}                  // haftada 1 mazeret: seri korunur
+        if(cur>0&&tamamMi(r)&&r.gec&&!harc[k]){var j=es(k);if(j){harc[k]=harc[j]=1;continue;}}   // seri onarma
         cur=0;
       }
     }
@@ -384,7 +389,7 @@
     if(st.bekleyen){var b=st.bekleyen,eks=[];if(st.toplam<b.adim)eks.push((b.adim-st.toplam)+' set');if(st.enUzun<b.seri)eks.push(b.seri+' günlük seri (en uzun serin '+st.enUzun+')');
       o+='<span>'+(b.no===4?'Aslana dönüşmek':'Sonraki kademe')+' için: '+eks.join(' + ')+'</span>';}
     o+=(window.MF_SALON?'<a role="button" tabindex="0" class="iz-salon-ln">Salonu gör ›</a>':'')+'</div></div><div class="iz-sayilar"><div><b><svg class="ic" aria-hidden="true"><use href="#i-alev"/></svg>'+st.seri+'</b><small>günlük seri</small></div><div><b>'+st.enUzun+'</b><small>en uzun seri</small></div><div><b>'+st.toplam+'</b><small>çözülen set</small></div></div>'+
-      '<p class="iz-not">Haftada 1 gün kaçırırsan serin bozulmaz. Önceki günlerin setlerini sonradan çözebilirsin ama seriye sayılmaz.</p></div>';
+      '<p class="iz-not">Haftada 1 gün kaçırırsan serin bozulmaz. 2. günü de kaçırdıysan kaçırdığın iki günün setini sonradan çöz, serin onarılsın.</p></div>';
     // önceki günler
     var gec='',bosSay=0;for(var i=1;i<=7;i++){var k=gunEkle(bg,-i),x=st.v.g[k],t=gunT(k),ad=t.getDate()+' '+AY[t.getMonth()];
       if(!tamamMi(x)&&++bosSay>3)continue;                    // çözülmemiş günlerden en yakın 3'ü
@@ -468,7 +473,7 @@
       var ilk=r.d||0;if(tcev)r={cev:tcev,d:tcev.filter(function(x,j){return x===liste[j].c;}).length};
       var d=r.d||0,n=r.cev.length,harf='ABCDE',msg=d===n?'Kusursuz!':d>=n*.75?'Harika iş!':d>=n/2?'İyi gidiyorsun.':'Her set bir adım. Çözümlere göz at.',o='';
       o+='<div class="iz-hero iz-sonuc-hero"><span class="iz-ust">'+(gun===bugun()?'Bugünün seti':gunT(gun).getDate()+' '+AY[gunT(gun).getMonth()]+' seti')+'</span><h2>'+d+'/'+n+'</h2><p>'+msg+'</p>'+(tcev?'<p class="iz-adim">Tekrar çözüm · ilk denemen '+ilk+'/'+n+'</p>':'');
-      if(fark)o+='<p class="iz-adim"><svg class="ic" aria-hidden="true"><use href="#i-konum"/></svg>Haritada bir adım ilerledin'+(fark.sonra.seri>fark.once.seri?' · seri '+fark.sonra.seri:'')+'</p>';
+      if(fark)o+='<p class="iz-adim"><svg class="ic" aria-hidden="true"><use href="#i-konum"/></svg>Haritada bir adım ilerledin'+(fark.sonra.seri>fark.once.seri?(gun!==bugun()?' · serin onarıldı: ':' · seri ')+fark.sonra.seri:'')+'</p>';
       o+='</div><div class="mt-kart"><p class="mt-bas">Çözümler</p>';
       liste.forEach(function(q,j){var c=r.cev[j],ok=c===q.c;
         o+='<details class="iz-coz '+(ok?'d':'y')+'"><summary><b>'+(j+1)+'.</b> '+(ok?'<svg class="ic" aria-hidden="true"><use href="#i-tamam"/></svg>':'<svg class="ic" aria-hidden="true"><use href="#i-yanlis"/></svg>')+' <span>'+ozet(q)+'</span></summary>'+
