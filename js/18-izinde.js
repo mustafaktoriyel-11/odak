@@ -351,7 +351,7 @@
     if(onizle())o+='<p class="iz-gec-not">Önizleme modu: tüm duraklar açık (yalnız bu cihazda). Kapatmak için Ayarlar’da sürüm yazısına 5 kez dokun.</p>';
     o+='<div class="iz-harita-kart"><div class="iz-harita" id="iz-harita"><div class="iz-ic" id="iz-ic">'+(V.taban||'')+
       '<svg id="iz-svg" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none"></svg></div></div>'+
-      '<div class="iz-harita-alt"><button type="button" class="iz-yak iz-muz" id="iz-muz" aria-label="Harita müziği"></button><button type="button" class="iz-yak" id="iz-yak">'+(yakin?'<svg class="ic" aria-hidden="true"><use href="#i-harita"/></svg>Tüm harita':'<svg class="ic" aria-hidden="true"><use href="#i-buyutec"/></svg>Yakınlaş')+'</button><span>'+(st.sonraki?'Sıradaki durak: <b style="white-space:nowrap">'+esc(st.sonraki.yer)+'</b><span style="white-space:nowrap"> · '+(st.sonraki.adim-st.toplam)+'\u00a0set</span>':'')+'</span></div></div>';
+      '<div class="iz-harita-alt"><button type="button" class="iz-yak" id="iz-yak">'+(yakin?'<svg class="ic" aria-hidden="true"><use href="#i-harita"/></svg>Tüm harita':'<svg class="ic" aria-hidden="true"><use href="#i-buyutec"/></svg>Yakınlaş')+'</button><span>'+(st.sonraki?'Sıradaki durak: <b style="white-space:nowrap">'+esc(st.sonraki.yer)+'</b><span style="white-space:nowrap"> · '+(st.sonraki.adim-st.toplam)+'\u00a0set</span>':'')+'</span></div></div>';
     // günün seti
     o+='<div class="mt-kart iz-gun">';
     if(tamamMi(r)){o+='<div class="iz-gun-ust"><b><svg class="ic" aria-hidden="true"><use href="#i-tamam"/></svg>Bugünün seti tamam</b><span>'+r.d+'/'+r.cev.length+' doğru</span></div><div class="iz-gun-btn"><button type="button" class="mt-btn2" id="iz-gor">Çözümleri gör</button><button type="button" class="mt-btn2" id="iz-tekrar">Baştan çöz</button></div>';}
@@ -377,7 +377,7 @@
     if(o===sonGiris&&hz&&ic&&hz.isConnected&&hz.clientWidth===sonGirisW){goster('mt-giris');haritaMuzik();rozet();try{window.dispatchEvent(new Event('mf-iz-hazir'));}catch(e){}return;}
     sonGiris=o;$('mt-giris').innerHTML=o;goster('mt-giris');
     haritaKur(st);sonGirisW=($('iz-harita')||{}).clientWidth||0;
-    hmDugme();$('iz-muz').onclick=function(){HM.acik=!HM.acik;try{localStorage.setItem('mf-iz-hm',HM.acik?'1':'0');}catch(x){}hmDugme();haritaMuzik();};
+    
     haritaMuzik();
     $('iz-yak').onclick=function(){yakin=!yakin;this.innerHTML=yakin?'<svg class="ic" aria-hidden="true"><use href="#i-harita"/></svg>Tüm harita':'<svg class="ic" aria-hidden="true"><use href="#i-buyutec"/></svg>Yakınlaş';var b=kamSinir(),mp=maskotYer(st);
       kamGit(yakin?kamMerkez(mp.x,mp.y,Math.max(b.min,b.w/900)):{s:b.min,x:0,y:0},700,yumusak);};
@@ -557,6 +557,7 @@
   var HM={acik:false};try{HM.acik=localStorage.getItem('mf-iz-hm')==='1';}catch(e){}
   function haritaEkrani(){var g=$('mt-giris');return !SES.sahne&&document.body.classList.contains('s-mantik')&&g&&!g.hidden&&!document.querySelector('.iz-sahne');}
   function haritaMuzik(){
+    HM.acik=false; // harita müziği kaldırıldı (29 Kasım); yalnız durak müzikleri çalar
     if(HM.acik&&haritaEkrani()){if(SES.istenen!=='seyyah'||(!SES.kaynak&&SES.bekleyen!=='seyyah')){SES.istenen='seyyah';sesCal('seyyah',.3,true);}}
     else if(SES.istenen==='seyyah'){SES.istenen=null;sesDur();}
   }
