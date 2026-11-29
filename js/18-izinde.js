@@ -240,6 +240,7 @@
       h+='<circle r="30" fill="'+(gece?'#1A2142':'#FFF8EA')+'" stroke="'+(ul?(gece?'#9FB2FF':'#141B3F'):'#A8AEC8')+'" stroke-width="'+(simdi?5:3)+'"/>';
       h+='<use href="#iz-s-'+d.simge+'" transform="translate(-22 -22) scale(.69)"/><circle r="40" fill="transparent"/></g>';
     });
+    if(window.MF_SALON)h+=MF_SALON.isaret();
     h+=bilgiIsaret();
     var mp=maskotYer(st);
     h+='<g class="iz-maskot" style="transform:translate(calc('+mp.ax.toFixed(1)+'px + '+mp.dx+'px*var(--ro,1) + '+mp.ox+'px*var(--kd,1)),calc('+mp.ay.toFixed(1)+'px + '+mp.dy+'px*var(--ro,1) + '+mp.oy+'px*var(--kd,1))) scale(var(--kd,1))"><ellipse cx="0" cy="2" rx="30" ry="7" fill="rgba(0,0,0,.18)"/><g class="iz-zipla"><use href="#iz-m'+st.kademe+'" x="-45" y="-90" width="90" height="93"/></g></g>';
@@ -317,9 +318,18 @@
     kap.addEventListener('wheel',function(e){e.preventDefault();var r=kap.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top,hx=(mx-kam.x)/kam.s,hy=(my-kam.y)/kam.s;
       kam.s*=Math.exp(-e.deltaY*.0015);var b=kamSinir();kam.s=Math.min(b.max,Math.max(b.min,kam.s));kam.x=mx-hx*kam.s;kam.y=my-hy*kam.s;kamIste();},{passive:false});
   }
+  window.MF_IZ_KADEME=function(){if(!V.rota)return null;var st=durum();return {kademe:st.kademe,adlar:KADEME,toplam:st.toplam,enUzun:st.enUzun,bekleyen:st.bekleyen};};   // js/26-salon.js kullanır
+  // js/26-salon.js: tören girişindeki kamera uçuşu için harita kamerası
+  window.MF_IZ_KAMERA=function(){return {kam:kam,sinir:kamSinir,merkez:kamMerkez,git:kamGit,yumusak:yumusak,uygula:kamUygula,iptal:function(){cancelAnimationFrame(kamAnim);},
+    hazir:function(cb){var ok2=function(){return !!($('iz-svg')&&$('iz-svg').firstChild&&$('mt-giris')&&!$('mt-giris').hidden&&document.body.classList.contains('s-mantik'));};
+      if(ok2())return cb(true);
+      var bitti=false,h=function(){setTimeout(function(){f();},80);},f=function(){if(bitti)return;bitti=true;window.removeEventListener('mf-iz-hazir',h);cb(ok2());};
+      window.addEventListener('mf-iz-hazir',h);setTimeout(f,3500);
+      aktif=null;if(!document.body.classList.contains('s-mantik')&&window.MF_SAYFA)window.MF_SAYFA('mantik');else giris();}};};
   window.MF_IZ_BILGI=function(id){var k=(V.bilgi||[]).filter(function(x){return x.id===id;})[0];if(k)bilgiAc(k);};   // js/25-harita-canlilar.js kullanır
   function durakDokun(hx,hy){
     if(window.MF_CANLI&&MF_CANLI.yut(hx,hy))return;   // harita canlısına dokunuldu (el sallar, kart açar)
+    if(window.MF_SALON&&MF_SALON.dokun(hx,hy,kamVar('--kd'),kam.s))return;   // Oslo: Matematik Salonu
     var bk=bilgiBul(hx,hy);if(bk)return bilgiAc(bk);
     var D=V.rota.duraklar,en=-1,ed=1e9;
     var ro=kamVar('--ro'),kd=kamVar('--kd');
@@ -368,7 +378,7 @@
     o+='<div class="mt-kart iz-durum"><div class="iz-kademe"><svg viewBox="0 0 120 124" aria-hidden="true"><use href="#iz-m'+kad+'"/></svg><div><small>'+kad+'. kademe</small><b>'+esc(KADEME[kad-1])+'</b>';
     if(st.bekleyen){var b=st.bekleyen,eks=[];if(st.toplam<b.adim)eks.push((b.adim-st.toplam)+' set');if(st.enUzun<b.seri)eks.push(b.seri+' günlük seri (en uzun serin '+st.enUzun+')');
       o+='<span>'+(b.no===4?'Aslana dönüşmek':'Sonraki kademe')+' için: '+eks.join(' + ')+'</span>';}
-    o+='</div></div><div class="iz-sayilar"><div><b><svg class="ic" aria-hidden="true"><use href="#i-alev"/></svg>'+st.seri+'</b><small>günlük seri</small></div><div><b>'+st.enUzun+'</b><small>en uzun seri</small></div><div><b>'+st.toplam+'</b><small>çözülen set</small></div></div>'+
+    o+=(window.MF_SALON?'<a role="button" tabindex="0" class="iz-salon-ln">Salonu gör ›</a>':'')+'</div></div><div class="iz-sayilar"><div><b><svg class="ic" aria-hidden="true"><use href="#i-alev"/></svg>'+st.seri+'</b><small>günlük seri</small></div><div><b>'+st.enUzun+'</b><small>en uzun seri</small></div><div><b>'+st.toplam+'</b><small>çözülen set</small></div></div>'+
       '<p class="iz-not">Haftada 1 gün kaçırırsan serin bozulmaz. Önceki günlerin setlerini sonradan çözebilirsin ama seriye sayılmaz.</p></div>';
     // önceki günler
     var gec='',bosSay=0;for(var i=1;i<=7;i++){var k=gunEkle(bg,-i),x=st.v.g[k],t=gunT(k),ad=t.getDate()+' '+AY[t.getMonth()];
@@ -508,7 +518,7 @@
     if(onizle())return;
     var v=oku(),kuyruk=[];
     V.rota.duraklar.forEach(function(d){if(st.toplam>=d.adim&&v.gor.dr.indexOf(d.id)<0){kuyruk.push(function(sonra){durakSahne(V.rota.duraklar.indexOf(d),false,sonra);});v.gor.dr.push(d.id);}});
-    if(st.kademe>(v.gor.k||1)){var k=st.kademe,eski=v.gor.k||1;kuyruk.push(function(sonra){tore(eski,k,sonra);});v.gor.k=k;}
+    if(st.kademe>(v.gor.k||1)){var k=st.kademe,eski=v.gor.k||1;kuyruk.push(function(sonra){if(window.MF_SALON&&MF_SALON.tore)MF_SALON.tore(eski,k,sonra);else tore(eski,k,sonra);});v.gor.k=k;}
     if(!v.gor.k)v.gor.k=st.kademe;
     yaz(v);
     (function sira(){var f=kuyruk.shift();if(f)f(sira);})();
