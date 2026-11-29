@@ -54,7 +54,7 @@
   function temelVeri(){
     if(V.muf&&V.rota&&V.dur)return Promise.resolve();
     if(!yukleniyor)yukleniyor=Promise.all([json('veri/izinde/mufredat.json'),json('veri/izinde/rota.json'),json('veri/izinde/duraklar.json'),fetch('veri/izinde/harita.svg').then(function(r){return r.ok?r.text():'';})['catch'](function(){return '';})]).then(function(a){
-      V.taban=a[3]||'';BK=null;V.muf=a[0];V.rota=a[1];V.dur={};(Array.isArray(a[2])?a[2]:a[2].duraklar).forEach(function(d){V.dur[d.id]=d;});
+      V.taban=(a[3]||'').replace(/style="--f:([\d.]+)"([^>]*?) letter-spacing="([\d.]+)"/g,'style="--f:$1;--ls:$3"$2 letter-spacing="$3"');BK=null;V.muf=a[0];V.rota=a[1];V.dur={};(Array.isArray(a[2])?a[2]:a[2].duraklar).forEach(function(d){V.dur[d.id]=d;});
     })['catch'](function(e){yukleniyor=null;throw e;});
     return yukleniyor;
   }
@@ -247,7 +247,7 @@
   }
   // ---------- harita kamerası: tek parmak kaydır, iki parmak yakınlaştır, dokun = durak ----------
   var kam={s:1,x:0,y:0},kamSt=null,kamAnim=0;
-  function kamSinir(){var k=$('iz-harita');var w=k.clientWidth,h=k.clientHeight;return {w:w,h:h,min:Math.max(w/W,h/H),max:Math.max(w/W,h/H)*40};}
+  function kamSinir(){var k=$('iz-harita');var w=k.clientWidth,h=k.clientHeight;return {w:w,h:h,min:Math.max(w/W,h/H),max:Math.max(w/W,h/H)*24};}
   function kamUygula(){
     var b=kamSinir();kam.s=Math.min(b.max,Math.max(b.min,kam.s));
     kam.x=Math.min(0,Math.max(b.w-W*kam.s,kam.x));kam.y=Math.min(0,Math.max(b.h-H*kam.s,kam.y));
