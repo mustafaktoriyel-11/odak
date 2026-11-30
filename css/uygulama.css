@@ -1278,7 +1278,7 @@ html.mf-gece .bl-uyari{color:#FFA040}#pm-saat{cursor:pointer;-webkit-tap-highlig
 body.oe-olc,body.oe-olc *{transition:none!important}
 body.lv-odak .ana{margin-top:calc(var(--oeUst,14px) + env(safe-area-inset-top));padding-bottom:0}
 #pg-sayac>section.kart:first-of-type{transition:background-color .5s ease,box-shadow .5s ease,border-color .5s ease}
-body.lv-odak #pg-sayac>section.kart:first-of-type{background-color:transparent;box-shadow:none;border-color:transparent}
+body.lv-odak #pg-sayac>section.kart:first-of-type,body.oe-gecis #pg-sayac>section.kart:first-of-type{background-color:transparent;box-shadow:none;border-color:transparent}
 .pm-saat{scale:1;transition:scale var(--oeT) var(--oeE),margin var(--oeT) var(--oeE),translate var(--oeT) var(--oeE)}
 body.lv-odak .pm-saat{scale:var(--lvS,1);margin-top:calc(6px + var(--lvM,0px));margin-bottom:calc(16px + var(--lvM,0px))}
 .pm-saat .pm-muzik{transform-origin:top right;scale:1;transition:scale var(--oeT) var(--oeE),top var(--oeT) var(--oeE),right var(--oeT) var(--oeE),transform .16s}
@@ -1299,6 +1299,7 @@ body.lv-odak .oe-maskot .om-i{transform:none;opacity:1}
 /* odak ekranında müzik düğmesi gizli */
 .pm-saat .pm-muzik{transition:scale var(--oeT) var(--oeE),top var(--oeT) var(--oeE),right var(--oeT) var(--oeE),transform .16s,opacity .4s ease,visibility 0s}
 body.lv-odak .pm-saat .pm-muzik{opacity:0;visibility:hidden;pointer-events:none;transition:scale var(--oeT) var(--oeE),top var(--oeT) var(--oeE),right var(--oeT) var(--oeE),transform .16s,opacity .4s ease,visibility 0s linear .4s}
+body.oe-gecis .pm-saat .pm-muzik{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .4s ease,visibility 0s linear .4s}
 
 /* ---- Arka plan sesi: kompakt pencere ---- */
 #pm-ses-p .sheet-k{padding-top:8px}
@@ -1594,7 +1595,7 @@ html.mf-gece .bl-satir.bl-uyar .bl-deg{background:#3A2A1A;border-color:#8A5420;c
 .pm-saat .ay-btn svg{width:22px;height:22px}
 html.mf-gece .pm-saat .ay-btn{background:#232B52;color:#B7C5FF}
 .pm-saat .ay-btn{transform-origin:top left;transition:opacity .4s ease,visibility 0s linear 0s}
-body.lv-odak .pm-saat .ay-btn{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .4s ease,visibility 0s linear .4s}
+body.lv-odak .pm-saat .ay-btn,body.oe-gecis .pm-saat .ay-btn{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .4s ease,visibility 0s linear .4s}
 .kd .dj-link{fill:var(--kd-mavi);cursor:pointer;text-decoration:underline}
 .pm-domates{display:flex;align-items:center;justify-content:center;gap:2px}
 .pm-domates small{font-size:11px;letter-spacing:.4px;color:#7A8099;margin-right:6px;font-weight:600}
