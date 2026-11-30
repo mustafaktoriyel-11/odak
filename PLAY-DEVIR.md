@@ -20,7 +20,8 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
    - İzinler: INTERNET, POST_NOTIFICATIONS, SCHEDULE_EXACT_ALARM (beyan gerekirse: "zamanlayıcı/alarm bitişi"; `USE_EXACT_ALARM` **kullanılmıyor**), RECEIVE_BOOT_COMPLETED, WAKE_LOCK, VIBRATE.
 4. **Kapalı test** kanalı → AAB'yi yükle → **Play App Signing: Google'ın ürettiği anahtar** (varsayılan).
 5. Test kullanıcıları: **Google Grubu** (öneri `mf-odak-test@googlegroups.com`) listeye eklenir; e-posta toplanmaz. Kişisel hesaplarda kural: **en az 12 test kullanıcısı, 14 gün kesintisiz** (hedef 15-20). Güncel kuralı Play Console yardımından teyit et.
-6. Test linki gelince: Blogger'da "MF Odak Beta" sayfası (iki düğme: gruba katıl / test kullanıcısı ol ve indir) + Instagram hikâyesi.
+6. **Beta sayfası hazır:** https://odak.mustafaktoriyel.com/beta/ (`beta/index.html`). Mustafa bu linki Instagram (mustafaktoriyel) ve tanıdıklarıyla şimdiden paylaşıyor; şu an "Kontenjan çok yakında açılıyor" gösteriyor. Instagram içi tarayıcıdan Chrome'a geçirir, iPhone'a web sürümünü önerir.
+   - ⚠️ **HATIRLAT:** AAB kapalı teste yüklenip Google Grubu (`mf-odak-test`) teste eklenince Mustafa'ya hatırlat ve `beta/index.html` içinde `var ACIK = false;` → `true` yap (commit, `[apk]` olmadan). Grup adı farklıysa `GRUP` sabitini de güncelle.
 
 ## Çalışma kuralları
 - Yeni sürüm: `sw.js` içindeki `SURUM 'mf-odak-vNNN'` +1; commit mesajında `[apk]` → derleme. `versionCode = SURUM*1000 + run_number%1000`.
