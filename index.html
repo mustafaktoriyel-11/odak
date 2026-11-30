@@ -459,7 +459,7 @@ a.addEventListener('animationend',function(e){if(e.target===a&&(e.animationName=
     <button type="button" class="kt-bol" data-bol="dosya" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-belge"/></svg>Dosyalarım</button>
   </div>
   <div id="kt-dosya-bol">
-  <div class="kt-ust">
+  <div class="kt-ust" id="kt-ust">
     <h3 class="mt-bas kt-bas"><svg class="ic" aria-hidden="true"><use href="#i-kitap"/></svg>Ders dosyaların</h3>
     <button type="button" class="mt-btn kt-ekle" id="kt-ekle">+ Dosya ekle</button>
   </div>
@@ -468,8 +468,15 @@ a.addEventListener('animationend',function(e){if(e.target===a&&(e.animationName=
     <button type="button" class="kt-serit" id="kt-serit" hidden>Son yedeğinden bu yana dosya ekledin. Telefon değişirse kaybolmasın: <b>Yedek al ›</b></button>
     <div class="kt-arac" id="kt-arac" hidden>
       <input type="search" class="lex-in kt-ara" id="kt-ara" placeholder="Dosya adında ara…" autocomplete="off" enterkeyhint="search">
-      <div class="kt-cipler" id="kt-cipler"></div>
     </div>
+    <div class="kt-dust" id="kt-dust" hidden>
+      <button type="button" class="kt-geri" id="kt-dgeri" aria-label="Rafa dön"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg></button>
+      <span class="kt-dkitap" aria-hidden="true"></span>
+      <div class="kt-dmetin"><b id="kt-dbas">Ders</b><small id="kt-dsay"></small></div>
+      <button type="button" class="mt-btn kt-ekle" id="kt-ekle2">+ Dosya ekle</button>
+    </div>
+    <div class="kt-raf" id="kt-raf" hidden><div id="kt-kitaplar"></div></div>
+    <p class="pm-kucuk kt-bosnot" id="kt-bosnot" hidden>Ders notlarını, PDF’lerini ve tahta fotoğraflarını bir kitabı açıp ekleyebilirsin; hepsi yalnız bu cihazda saklanır.</p>
     <div id="kt-liste"></div>
     <p class="pm-kucuk kt-depo" id="kt-depo"></p>
   </div>
