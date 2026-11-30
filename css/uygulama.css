@@ -1275,10 +1275,11 @@ html.mf-gece .bl-uyari{color:#FFA040}#pm-saat{cursor:pointer;-webkit-tap-highlig
 .oe-kt{transition:height var(--oeT) var(--oeE),min-height var(--oeT) var(--oeE),opacity .45s ease,margin var(--oeT) var(--oeE),padding var(--oeT) var(--oeE),border-width var(--oeT) var(--oeE)!important}
 .oe-kapan{opacity:0!important;min-height:0!important;margin-top:0!important;margin-bottom:0!important;padding-top:0!important;padding-bottom:0!important;border-top-width:0!important;border-bottom-width:0!important;pointer-events:none}
 .ana{transition:margin-top var(--oeT) var(--oeE),padding-bottom var(--oeT) var(--oeE)}
+body.oe-olc,body.oe-olc *{transition:none!important}
 body.lv-odak .ana{margin-top:calc(var(--oeUst,14px) + env(safe-area-inset-top));padding-bottom:0}
 #pg-sayac>section.kart:first-of-type{transition:background-color .5s ease,box-shadow .5s ease,border-color .5s ease}
 body.lv-odak #pg-sayac>section.kart:first-of-type{background-color:transparent;box-shadow:none;border-color:transparent}
-.pm-saat{scale:1;transition:scale var(--oeT) var(--oeE),margin var(--oeT) var(--oeE)}
+.pm-saat{scale:1;transition:scale var(--oeT) var(--oeE),margin var(--oeT) var(--oeE),translate var(--oeT) var(--oeE)}
 body.lv-odak .pm-saat{scale:var(--lvS,1);margin-top:calc(6px + var(--lvM,0px));margin-bottom:calc(16px + var(--lvM,0px))}
 .pm-saat .pm-muzik{transform-origin:top right;scale:1;transition:scale var(--oeT) var(--oeE),top var(--oeT) var(--oeE),right var(--oeT) var(--oeE),transform .16s}
 body.lv-odak .pm-saat .pm-muzik{scale:var(--lvI,1);top:0;right:0}
@@ -1550,7 +1551,18 @@ html.mf-gece .kd .ks-kapak{fill:#2A3470}html.mf-gece .kd .ks-direk{stroke:#2A347
 .kd .ks-don{transform-origin:150px 150px;transform-box:view-box}.kd .ks-don.don{transition:transform .9s cubic-bezier(.6,0,.3,1)}
 .kd .dj-ust-r{fill:var(--kd-zem);stroke:var(--kd-cizgi)}.kd .dj-ust-g{cursor:pointer}
 .kd .dj-ust{fill:var(--kd-ince);font-size:10.5px;font-weight:700;letter-spacing:1.8px;text-anchor:middle;font-family:Roboto,system-ui,sans-serif}.kd .dj-ust.dur{fill:var(--kd-v)}
-.kd #kd-z{transition:opacity .3s}.kd #kd-z path{transition:stroke .8s}
+.kd #kd-z{transition:opacity .3s,transform var(--oeT) var(--oeE);transform:translate(0,calc(var(--kzy,0)*1px)) scale(var(--kzk,1))}
+body.lv-odak .kd #kd-z{transform:none}
+/* Dinlenmede kompakt kutu: svg kutusu odak ölçüsünde sabit (viewBox değişmez), fazlalık negatif kenar boşluğuyla gizlenir; odakta boşluk 0'a CSS ile akar (% = kadran genişliği; 300 birim) */
+.pm-saat.kd-bc,.pm-saat.kd-ks,.pm-saat.kd-dj{display:flow-root}
+.pm-saat.kd-bc>svg.kd,.pm-saat.kd-ks>svg.kd{margin-bottom:-8.667%;transition:margin var(--oeT) var(--oeE)}
+body.lv-odak .pm-saat.kd-bc>svg.kd,body.lv-odak .pm-saat.kd-ks>svg.kd{margin-bottom:0}
+.pm-saat.kd-dj>svg.kd{margin-top:-10%;margin-bottom:-6.667%;transition:margin var(--oeT) var(--oeE)}
+.pm-saat.kd-dj.kd-bas>svg.kd{margin-top:0;margin-bottom:0}
+.pm-saat.kd-dj.kd-dn>svg.kd{margin-bottom:-28.667%}
+.pm-saat.kd-dj.kd-dn.kd-bas>svg.kd{margin-bottom:-22%}
+.kd #dj-pnl{transition:transform var(--oeT) var(--oeE)}
+.pm-saat.kd-dj:not(.kd-bas) #dj-pnl{transform:translateY(-20px)}.kd #kd-z path{transition:stroke .8s}
 .kd .dj-bitis{fill:var(--kd-ince);font-size:12.5px;text-anchor:middle;font-family:Roboto,system-ui,sans-serif}.kd .dj-bs{fill:var(--kd-yazi);font-weight:800}
 .kd .dj-pn{fill:var(--kd-zem);stroke:var(--kd-cizgi);stroke-width:1.3}.kd .dj-ara{stroke:var(--kd-cizgi)}
 .kd .dj-e{fill:var(--kd-ince);font-size:10px;font-weight:700;letter-spacing:1.2px;font-family:Roboto,system-ui,sans-serif}
@@ -1851,9 +1863,6 @@ html.mf-gece #pm-koc.kapali .koc-ac{color:#9FB2FF}
 .koc-ust{display:flex;align-items:center}
 .koc-kapat{margin-left:auto;width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-size:15px;line-height:1;cursor:pointer}
 
-/* Hafif animasyon (eski/yavaş cihaz, 14-sayac-katla.js ölçer): kısa süre, yerleşim animasyonu yok */
-html.mf-hafif{--oeT:.3s}
-
 /* ===== Tablet Çalışma panosu: ekrana tam oturur (sayaç | bugün · yolculuk · hafta · koç), altta kutucuk satırı ===== */
 @media (min-width:760px){
   body:not(.s-program):not(.s-istat):not(.s-mantik):not(.s-mevzuat):not(.s-kutuphane) #pg-sayac{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;min-height:var(--tbH,auto);align-items:stretch;align-content:stretch}
@@ -1977,11 +1986,6 @@ html.mf-gece .sim-puan{background:#1A2142;border-color:#2F3970}html.mf-gece .sim
 .kd .bc-oz-cos{fill:var(--kd-mavi);stroke:var(--kd-mavi)}.kd text.bc-oz-cos{stroke:none}
 .kd .bc-oz-sin{fill:var(--kd-v);stroke:var(--kd-v)}.kd text.bc-oz-sin{stroke:none}
 .kd .bc-oz-r{font-size:12px;font-family:Georgia,serif;font-style:italic;fill:var(--kd-ince)}
-
-/* Odak geçişi: iki ucu yumuşak eğri (başta ani sıçrama olmasın); tablette daha uzun. JS: 14-sayac-katla sure(), 19-kadranlar oaAdim ile aynı */
-:root{--oeE:cubic-bezier(.65,0,.35,1)}
-@media (min-width:760px){:root{--oeT:.82s}}
-html.mf-hafif{--oeT:.3s}
 
 /* ===== Yolculuk ilk giriş perdesi: iki kanat ortadan ayrılır ===== */
 .iz-perde{position:fixed;inset:0;z-index:59;pointer-events:none;overflow:hidden}
