@@ -183,6 +183,28 @@
       });
     }catch(e){}
   }
+  // v274: raftan kitap tutma sesi — parmakların cilde değdiği yumuşak tok ses + karton sürtünmesi + yandaki kitaba hafif tık
+  function tutSes(){
+    try{
+      var C=window.AudioContext||window.webkitAudioContext;if(!C)return;
+      if(!KAC)KAC=new C();
+      var ac=KAC;if(ac.state==='suspended'&&ac.resume)ac.resume();
+      var t=ac.currentTime+.015,m=ac.createGain();m.gain.value=.28;m.connect(ac.destination);
+      if(!KNOISE){var n=Math.floor(ac.sampleRate*.6),b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0),i;for(i=0;i<n;i++)d[i]=Math.random()*2-1;KNOISE=b;}
+      function gur(g,a,tb,tz,pk){g.gain.setValueAtTime(.0001,tb);g.gain.exponentialRampToValueAtTime(pk,tb+a);g.gain.exponentialRampToValueAtTime(.0001,tz);}
+      // 1) parmak cilde değer: kısa, boğuk tok ses
+      var o=ac.createOscillator(),g1=ac.createGain();o.type='sine';o.frequency.setValueAtTime(190,t);o.frequency.exponentialRampToValueAtTime(85,t+.09);
+      gur(g1,.006,t,t+.11,.55);o.connect(g1);g1.connect(m);o.start(t);o.stop(t+.13);
+      // 2) cilt rafta/komşu kitapta sürtünür: alçak geçiren gürültü, aşağı kayan süzgeç
+      var s=ac.createBufferSource();s.buffer=KNOISE;var f=ac.createBiquadFilter(),g2=ac.createGain();
+      f.type='lowpass';f.Q.value=1.2;f.frequency.setValueAtTime(1800,t+.03);f.frequency.exponentialRampToValueAtTime(700,t+.2);
+      gur(g2,.03,t+.03,t+.22,.32);s.connect(f);f.connect(g2);g2.connect(m);s.start(t+.03,.2);s.stop(t+.24);
+      // 3) yandaki kitaba hafif tık
+      var s3=ac.createBufferSource();s3.buffer=KNOISE;var f3=ac.createBiquadFilter(),g3=ac.createGain();
+      f3.type='bandpass';f3.Q.value=3;f3.frequency.value=2600;
+      gur(g3,.003,t+.07,t+.11,.18);s3.connect(f3);f3.connect(g3);g3.connect(m);s3.start(t+.07,.4);s3.stop(t+.12);
+    }catch(e){}
+  }
   var KMESGUL=false;
   function kitapAc(btn,git){
     if(KMESGUL||!btn)return;
@@ -500,15 +522,16 @@
     kitapAc(b,function(){dersAc(d);});
   });
   $('kt-dgeri').addEventListener('click',function(){dersKapat(false);});
-  // sırttan başka kitaba geç: kitap raftan hafifçe çekilir, sayfa o kitapla yenilenir (geri tuşu yine rafa döner)
+  // sırttan başka kitaba geç: kitap tutulma sesiyle hafifçe aşağı kımıldar, sayfa o kitapla yenilenir (geri tuşu yine rafa döner)
   $('kt-sirt-raf').addEventListener('click',function(e){
     var b=e.target.closest('.kt-sr');if(!b||KMESGUL||!st.acik)return;
     var d=b.getAttribute('data-ders'),az=false;try{az=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches);}catch(x){}
     function gec(){st.acik=d;st.ara='';$('kt-ara').value='';var rn=renkOf(d),dk=$('kt-dust');dk.style.setProperty('--c1',rn[0]);dk.style.setProperty('--c2',rn[1]);
       ciz();try{window.scrollTo({top:0,behavior:az?'auto':'smooth'});}catch(x){window.scrollTo(0,0);}}
-    kitapSes(az?0:.12);if(az){gec();return;}
+    tutSes();if(az){gec();return;}
+    // sırt tutulunca hafifçe aşağı kımıldar, sonra kitabın dosyaları gelir
     KMESGUL=true;b.classList.add('cek');
-    setTimeout(function(){try{gec();}finally{KMESGUL=false;}},240);
+    setTimeout(function(){try{gec();}finally{KMESGUL=false;}},260);
   });
   $('kt-serit').addEventListener('click',function(){
     var y=$('yd-kart');
