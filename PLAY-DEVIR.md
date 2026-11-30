@@ -1,4 +1,4 @@
-# MF Odak → Google Play devir notu (30 Kasım 2026)
+# MF Odak devir notu (son güncelleme 30 Kasım 2026, gece)
 
 Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. Mustafa her şeyi **telefondan** yapıyor: adımlar kısa, Türkçe, mobil ekrana göre olmalı. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
@@ -7,12 +7,20 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 - **AAB hazır:** her `[apk]` etiketli commit'te GitHub Actions derler. Play'e yüklenecek dosya:
   https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab
   (yükleme anahtarıyla imzalı; anahtar ve şifreleri yalnız Mustafa'da ve GitHub Secrets'ta).
-- **Play geliştirici hesabı:** kişisel, 29 Kasım'da açıldı; kimlik/adres doğrulaması inceleniyordu. Satıcı değil, dağıtım yalnız Türkiye.
+- **Play geliştirici hesabı:** kişisel, 29 Kasım'da açıldı. Satıcı değil, dağıtım yalnız Türkiye.
+- ⏸️ **BEKLEMEDE — adres doğrulaması reddedildi (30 Kasım):** "Adres belgesi: gönderdiğiniz belge türü desteklenmiyor". Kimlik sorun değil.
+  - Gönderilen: Enpara kredi kartı ekstresi (dijital PDF). Sebep (Play Console yapay zekâ desteği de doğruladı): adres yalnızca sayfa altındaki dipnotta, üstte adla birlikte değil + dijital PDF. Enpara başka biçim vermiyor; aynı belgeyi tekrar gönderme (deneme hakkı sınırlı).
+  - Fatura yok; Türk kimlik kartında adres yok.
+  - **Plan:** Vodafone faturası. Vodafone adresi yanlış kayıtlıydı (var olmayan bir ilçe); Mustafa 30 Kasım'da düzeltme talep etti, düzeltilmiş fatura ~3 gün içinde kesilecek. Fatura gelince: (1) adres, ödeme profilindeki adresle birebir aynı mı kontrol et (Mustafa yalnız posta kodu eklemiş, gerisi aynı), (2) **PDF yükleme**: faturayı yazdır (siyah-beyaz olur), dört köşesi görünen, parlamasız **renkli fotoğraf** çek (belge tarama/SB filtre yok), (3) Tüm uygulamalar → banner → Kimliği doğrula ile yükle. Yüklemeden önce fotoğrafı Claude'a gösterip kontrol ettirmek istiyor.
+  - Ödeme profilini yanlış (Vodafone'daki) adrese çevirmek önerilmedi — gerçek adres kalmalı.
 - Test APK (Play dışı, farklı imza; Play sürümünden önce kaldırılmalı): https://github.com/mustafaktoriyel-11/odak/releases/download/android-test/mf-odak-test.apk
 
-## Sıradaki adımlar
+## Sıradaki adımlar (doğrulama geçince)
 1. Play Console → **Uygulama oluştur** (ad MF Odak, Türkçe, Uygulama, Ücretsiz).
-2. **Mağaza girişi:** kısa/uzun açıklama, ekran görüntüleri, özellik grafiği (1024×500), simge (`play-ikon-512.png`).
+2. **Mağaza girişi — HAZIR:**
+   - Kısa açıklama (70 kr.): `Odaklan, süreni ölç, gelişimini gör: YKS ve LGS için çalışma arkadaşın`
+   - Uzun açıklama (~2.170 kr.) 30 Kasım sohbetinde yazıldı (bölümler: Odaklan süreni ölç / Gelişimini gör / Haftalık programın hazır / YKS ve LGS puanını hesapla / Kütüphanen cebinde kalemle çöz / Matematiğin İzinde 22 durak / Koçun çalışmanı görsün / Ayrıca: reklam yok, hesap yok, çevrimdışı, gece modu). Gerekirse depodan yeniden üretilebilir; v266+ ile Kütüphane'ye "ders kitaplarından oluşan raf" eklenebilir.
+   - Görseller Mustafa'nın telefonunda hazır: 8 ekran görüntüsü 1080×1920 (sıra: Odaklan süreni ölç → Her gün 5 soru dünya turu → Koçun çalışmanı görsün → 22 durakta büyük matematikçiler → Kütüphanen cebinde kalemle çöz → YKS ve LGS puanını hesapla → Gelişimini gör → Haftalık programın hazır), özellik grafiği 1024×500. Simge: `play-ikon-512.png` (512×512, 44 KB).
 3. **Uygulama içeriği formları:**
    - Gizlilik politikası: https://www.mustafaktoriyel.com/p/gizlilik-politikasi.html
    - Reklam: **yok**. Kategori: **Eğitim**. Hedef yaş: **13-15, 16-17, 18+** (Families programına girilmez).
@@ -28,6 +36,11 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 - Push'u Mustafa onaylar ("Gönder"). Commit sonuna: `Co-Authored-By: Claude …`.
 - Uygulamada emoji ikon yok (SVG ikon seti), "pomodoro" yerine "tur / odak turu". Menüye sormadan düğme eklenmez.
 - Koç paneli ayrı depoda (`mustafaktoriyel-11/koc`), Apps Script v20 (kodu Mustafa'da; şifre yalnız Apps Script'in 2. satırında).
+
+## Uygulamada 30 Kasım'da yapılanlar (v264–v269)
+- **Sayaç büyüme/küçülme geçişi** Lex Odak ile aynı akışa getirildi (620 ms, `cubic-bezier(.22,.8,.26,1)`, hafif mod kaldırıldı). Telefon: CSS geçişi + FLIP. **Tablet (≥760px):** son yerleşim bir kez gizli ölçülür (`oe-olc`), kadran svg/etiket ve düğmeler Web Animations ile **eşit X/Y ölçekle** oynar, gerçek yerleşim sonda tek seferde; geçişte kadran 4 fps çizilir. Kadranlarda geçiş sırasında viewBox/innerHTML değişmez (rakam boyu `--kzk/--kzy` CSS transform). Dosyalar: `js/14-sayac-katla.js`, `js/19-kadranlar.js`, `css/uygulama.css`.
+  - Mustafa: telefonda iyi. Tablette v265 akıcılık iyi; v267 "durup biraz daha büyüme" düzeltildi; v269 ilk başlatmada rakam esnemesi düzeltildi. **v269 tablette henüz teyit edilmedi** (uygulamayı kapat-aç → ilk başlatma; kapanış/Duraklat da). Olası kalan: tablette geçiş sonunda düğme yazısında ~%5 sıçrama, başlatırken kısa ölçüm duraksaması.
+- **Kütüphane kitap rafı** (v266, v268): her ders bir kitap (kapak açılma animasyonu + ses, ders görünümü, geri tuşu rafa döner, arama düz liste), renk kalıcı (`mf-kitap-renk`). Raf öğrencinin sınıf/alanına göre (`MF_SINIF()`: 5-7, 8 LGS (+İnkılap Tarihi), 9-10, 11-12/Mezun SAY/EA/SÖZ/DİL); dosyalı dersler her zaman görünür. Her kapakta derse uygun SVG çizgi çizim. Mustafa "gönder, gerekirse revize ederiz" dedi; çizimlerle ilgili geri bildirim bekleniyor.
 
 ## Açık kalanlar (Play'den bağımsız, takip et)
 - Apps Script v20'nin "Yeni sürüm" olarak dağıtıldığını teyit et (panelde "En çok bildirilen sorular").
