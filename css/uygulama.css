@@ -2282,7 +2282,7 @@ html.mf-hafif .sl-od,html.mf-hafif .sl-od-k{transition:none}
 .sl-md::before{content:"";position:absolute;inset:-14%;border-radius:50%}
 .sl-ka{position:absolute;inset:0;border-radius:50%;pointer-events:none;transition:opacity .9s,background .9s,box-shadow .9s}
 .sl-hd{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;object-fit:contain;pointer-events:none;display:block;filter:none;opacity:1;transition:filter .9s ease,opacity .9s ease}
-canvas.sl-hd{border-radius:0}
+canvas.sl-hd{border-radius:0;inset:auto;left:0}
 .sl-md.kil .sl-hd,.sl-bu.kil img{filter:grayscale(1) sepia(.2) hue-rotate(190deg) saturate(.6) brightness(.55) contrast(.9);opacity:.7}
 .sl-md.kil .sl-ka{background:rgba(14,18,52,.62);box-shadow:inset 0 0 calc(var(--u)*.012) rgba(10,12,40,.8)}
 .sl-md.yan .sl-ka{background:none;box-shadow:calc(var(--u)*.005*var(--gx,0)) calc(var(--u)*.006) calc(var(--u)*.009) rgba(4,4,18,.6),0 calc(var(--u)*-.004) calc(var(--u)*.012) calc(var(--u)*-.002) rgba(255,196,110,.42)} /* v280: kubbe ışığına göre: üstte yansıyan sıcak ışık, alta ve ışığın ters yanına düşen gölge; nabız yok */
