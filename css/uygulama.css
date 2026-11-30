@@ -1626,9 +1626,10 @@ body.lv-odak .kd #kd-z,body.oe-gecis .kd #kd-z{transform:none}
 .pm-saat.kd-bc>svg.kd,.pm-saat.kd-ks>svg.kd{margin-bottom:-8.667%;transition:margin var(--oeT) var(--oeE)}
 body.lv-odak .pm-saat.kd-bc>svg.kd,body.lv-odak .pm-saat.kd-ks>svg.kd{margin-bottom:0}
 .pm-saat.kd-dj>svg.kd{margin-top:-10%;margin-bottom:-6.667%;transition:margin var(--oeT) var(--oeE)}
-.pm-saat.kd-dj.kd-bas>svg.kd{margin-top:0;margin-bottom:0}
+.pm-saat.kd-dj.kd-bm>svg.kd{margin-top:0;margin-bottom:0}
 .pm-saat.kd-dj.kd-dn>svg.kd{margin-bottom:-28.667%}
-.pm-saat.kd-dj.kd-dn.kd-bas>svg.kd{margin-bottom:-22%}
+.pm-saat.kd-dj.kd-dn.kd-bm>svg.kd{margin-bottom:-22%}
+@media (min-width:760px){.pm-saat.kd-bc>svg.kd,.pm-saat.kd-ks>svg.kd,.pm-saat.kd-dj>svg.kd{transition:none}} /* tablet: kutu boşlukları geçişte animasyonsuz (yerleşim bir kez, FLIP ile görsel akış) */
 .kd #dj-pnl{transition:transform var(--oeT) var(--oeE)}
 .pm-saat.kd-dj:not(.kd-bas) #dj-pnl{transform:translateY(-20px)}.kd #kd-z path{transition:stroke .8s}
 .kd .dj-bitis{fill:var(--kd-ince);font-size:12.5px;text-anchor:middle;font-family:Roboto,system-ui,sans-serif}.kd .dj-bs{fill:var(--kd-yazi);font-weight:800}

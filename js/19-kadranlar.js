@@ -156,6 +156,7 @@
     var u=S.serbest?'':(S.mod==='deneme'?'DENEME':(S.mola?'MOLA':'ODAK'))+' · '+(djGecen?'GEÇEN ⇄':'KALAN ⇄');if(dur)u='DURAKLATILDI';
     var basladi=S.calisiyor||k!==S.toplam;if(!basladi)u='';
     h.classList.toggle('kd-bas',!!basladi);
+    if(!h._bmK){var bo=h.classList.contains('kd-bm');if(bo!==!!basladi){h._bmO=bo;h._bmT=performance.now();h.classList.toggle('kd-bm',!!basladi);}} // kenar boşluğu sınıfı (tablet geçişi kilitleyebilir)
     var t=$('dj-ust');t.textContent=u;t.classList.toggle('dur',dur);$('dj-ust-g').style.display=u?'':'none';
     var w=Math.max(70,u.length*7.6+22);$('dj-ust-r').setAttribute('x',f(150-w/2));$('dj-ust-r').setAttribute('width',f(w));
     $('dj-bitis').innerHTML=!basladi?'':S.serbest?(k!==S.toplam?'Başlangıç <tspan class="dj-bs">'+saatYaz(Date.now()-(S.toplam-k))+'</tspan>':''):(k>0?'Bitiş <tspan class="dj-bs">'+saatYaz(Date.now()+k)+'</tspan>':'Süre doldu');
