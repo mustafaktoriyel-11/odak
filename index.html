@@ -17,7 +17,7 @@
 (function(){function giris(t){return t&&t.closest&&t.closest('input,textarea,[contenteditable]');}
 document.addEventListener('selectstart',function(e){var t=e.target.nodeType===1?e.target:e.target.parentElement;if(!giris(t))e.preventDefault();},true);
 document.addEventListener('contextmenu',function(e){if(!giris(e.target))e.preventDefault();},true);})();</script>
-<script>try{if(localStorage.getItem('mf-tema')==='gece')document.documentElement.classList.add('mf-gece');}catch(e){}</script>
+<script>try{if(localStorage.getItem('mf-tema')==='gece')document.documentElement.classList.add('mf-gece');var mfR=localStorage.getItem('mf-renk');if(mfR&&/^(mor)$/.test(mfR))document.documentElement.classList.add('mf-renk-'+mfR);}catch(e){}</script>
 <script>/* yerel hata kaydı: son 20 hata yalnız bu cihazda 'mf-hata' anahtarında tutulur, hiçbir yere gönderilmez */
 (function(){function k(m){try{var l=JSON.parse(localStorage.getItem('mf-hata')||'[]');if(!Array.isArray(l))l=[];l.push([Date.now(),String(m).slice(0,300)]);localStorage.setItem('mf-hata',JSON.stringify(l.slice(-20)));}catch(e){}}
 addEventListener('error',function(e){if(e.message)k(e.message+' @'+String(e.filename||'').split('/').pop()+':'+e.lineno);});
@@ -874,6 +874,7 @@ var KOC_URL='https://script.google.com/macros/s/AKfycbzbFUmUiOH8SKpDHL0BRuQdUU1W
 <div class="sheet-ust"><b id="ay-bas">Ayarlar</b></div>
 <div class="ay-grup"><span class="ay-et">Sınıf</span><button type="button" class="ay-sec" id="ay-sinif"><span id="ay-sinif-et">Seçilmedi</span><i aria-hidden="true">›</i></button></div>
 <div class="ay-grup"><span class="ay-et">Kadran</span><div class="pm-chips" id="pm-kadran-c" role="radiogroup" aria-label="Kadran"></div></div>
+<div class="ay-grup"><span class="ay-et">Renk</span><div class="ay-renk" id="ay-renk" role="radiogroup" aria-label="Uygulama rengi"></div></div>
 <div class="ay-grup" id="ay-bl" hidden><span class="ay-et">Bildirimler</span></div>
 <button type="button" class="mt-btn" id="ay-tamam">Tamam</button>
 <p class="ay-surum" id="ay-surum">Sürüm</p>

@@ -30,3 +30,20 @@
   try{new MutationObserver(sinifYaz).observe($('sn-p')||document.body,{attributes:true,attributeFilter:['class']});}catch(e){}
   addEventListener('storage',sinifYaz);
 })();
+
+// Vurgu rengi: html.mf-renk-<ad> sınıfı css'teki --m-* değişkenlerini ezer; localStorage 'mf-renk'. Mavi varsayılan (sınıf yok).
+(function(){
+  'use strict';
+  var k=document.getElementById('ay-renk');if(!k)return;
+  var R=[{v:'mavi',ad:'Mavi',c:'#1E3BD6'},{v:'mor',ad:'Mor',c:'#661ED6'}];
+  var h=document.documentElement;
+  function simdi(){var s='mavi';try{s=localStorage.getItem('mf-renk')||'mavi';}catch(e){}return R.some(function(r){return r.v===s;})?s:'mavi';}
+  function uygula(v){R.forEach(function(r){h.classList.remove('mf-renk-'+r.v);});if(v!=='mavi')h.classList.add('mf-renk-'+v);
+    var m=document.querySelector('meta[name=theme-color]'),r=R.filter(function(x){return x.v===v;})[0];if(m&&r)m.setAttribute('content',r.c);
+    Array.prototype.forEach.call(k.children,function(b){var on=b.getAttribute('data-v')===v;b.classList.toggle('on',on);b.setAttribute('aria-checked',on?'true':'false');});
+    if(window.MF_IST_YENILE)window.MF_IST_YENILE();if(window.MF_DNM_YENILE)window.MF_DNM_YENILE();}
+  k.innerHTML=R.map(function(r){return '<button type="button" role="radio" data-v="'+r.v+'" style="--rk:'+r.c+'"><i aria-hidden="true"></i><span>'+r.ad+'</span></button>';}).join('');
+  k.addEventListener('click',function(e){var b=e.target.closest('button[data-v]');if(!b)return;var v=b.getAttribute('data-v');
+    try{if(v==='mavi')localStorage.removeItem('mf-renk');else localStorage.setItem('mf-renk',v);}catch(x){}uygula(v);});
+  uygula(simdi());
+})();
