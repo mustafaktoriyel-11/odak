@@ -1616,7 +1616,7 @@ html.mf-gece .kd .ks-kapak{fill:#2A3470}html.mf-gece .kd .ks-direk{stroke:#2A347
 .kd .dj-ust-r{fill:var(--kd-zem);stroke:var(--kd-cizgi)}.kd .dj-ust-g{cursor:pointer}
 .kd .dj-ust{fill:var(--kd-ince);font-size:10.5px;font-weight:700;letter-spacing:1.8px;text-anchor:middle;font-family:Roboto,system-ui,sans-serif}.kd .dj-ust.dur{fill:var(--kd-v)}
 .kd #kd-z{transition:opacity .3s,transform var(--oeT) var(--oeE);transform:translate(0,calc(var(--kzy,0)*1px)) scale(var(--kzk,1))}
-body.lv-odak .kd #kd-z{transform:none}
+body.lv-odak .kd #kd-z,body.oe-gecis .kd #kd-z{transform:none}
 /* Dinlenmede kompakt kutu: svg kutusu odak ölçüsünde sabit (viewBox değişmez), fazlalık negatif kenar boşluğuyla gizlenir; odakta boşluk 0'a CSS ile akar (% = kadran genişliği; 300 birim) */
 .pm-saat.kd-bc,.pm-saat.kd-ks,.pm-saat.kd-dj{display:flow-root}
 .pm-saat.kd-bc>svg.kd,.pm-saat.kd-ks>svg.kd{margin-bottom:-8.667%;transition:margin var(--oeT) var(--oeE)}
