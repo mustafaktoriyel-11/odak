@@ -786,6 +786,10 @@ html.mf-gece #yd-kart .yd-son{color:#E9CDD1}
 .kb-sus{display:block;width:20px;height:6px;border-top:1px solid rgba(255,255,255,.75);border-bottom:1px solid rgba(255,255,255,.75)}
 .kb-ad{display:block;max-width:100%;width:100%;font-size:13.5px;font-weight:800;line-height:1.17;letter-spacing:.1px;color:#FFFFFF;text-shadow:0 1px 2px rgba(0,0,0,.4);-webkit-hyphens:manual;hyphens:manual;overflow-wrap:normal;word-break:normal}
 .kb-ad .kw{display:inline-block}
+.kb-lo{display:block;flex:none;width:54%;max-width:66px;height:auto;aspect-ratio:1;color:rgba(255,255,255,.88);filter:drop-shadow(0 1px 1px rgba(0,0,0,.3))}
+.kt-bk.bos .kb-lo{opacity:1}
+.kb-ic{gap:7px}
+@media (min-width:560px){.kb-lo{width:46%;max-width:72px}}
 .kb-ic small{display:block;font-size:10.5px;font-weight:600;letter-spacing:.2px;color:rgba(255,255,255,.92);text-shadow:0 1px 2px rgba(0,0,0,.35)}
 .kt-bk.bos{opacity:.58;filter:saturate(.75)}
 .kt-bk.bos::before{display:none}
