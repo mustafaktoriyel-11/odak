@@ -19,7 +19,7 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 1. Play Console → **Uygulama oluştur** (ad MF Odak, Türkçe, Uygulama, Ücretsiz).
 2. **Mağaza girişi — HAZIR:**
    - Kısa açıklama (70 kr.): `Odaklan, süreni ölç, gelişimini gör: YKS ve LGS için çalışma arkadaşın`
-   - Uzun açıklama (~2.170 kr.) 30 Kasım sohbetinde yazıldı (bölümler: Odaklan süreni ölç / Gelişimini gör / Haftalık programın hazır / YKS ve LGS puanını hesapla / Kütüphanen cebinde kalemle çöz / Matematiğin İzinde 22 durak / Koçun çalışmanı görsün / Ayrıca: reklam yok, hesap yok, çevrimdışı, gece modu). Gerekirse depodan yeniden üretilebilir; v266+ ile Kütüphane'ye "ders kitaplarından oluşan raf" eklenebilir.
+   - Uzun açıklama (~2.170 kr.) `play/magaza-metni.md` dosyasında (bölümler: Odaklan süreni ölç / Gelişimini gör / Haftalık programın hazır / YKS ve LGS puanını hesapla / Kütüphanen cebinde kalemle çöz / Matematiğin İzinde 22 durak / Koçun çalışmanı görsün / Ayrıca: reklam yok, hesap yok, çevrimdışı, gece modu). v266+ ile Kütüphane'ye "ders kitaplarından oluşan raf" eklenebilir.
    - Görseller Mustafa'nın telefonunda hazır: 8 ekran görüntüsü 1080×1920 (sıra: Odaklan süreni ölç → Her gün 5 soru dünya turu → Koçun çalışmanı görsün → 22 durakta büyük matematikçiler → Kütüphanen cebinde kalemle çöz → YKS ve LGS puanını hesapla → Gelişimini gör → Haftalık programın hazır), özellik grafiği 1024×500. Simge: `play-ikon-512.png` (512×512, 44 KB).
 3. **Uygulama içeriği formları:**
    - Gizlilik politikası: https://www.mustafaktoriyel.com/p/gizlilik-politikasi.html
