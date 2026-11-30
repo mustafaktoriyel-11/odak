@@ -1,4 +1,4 @@
-# MF Odak devir notu (son güncelleme 30 Kasım 2026, gece)
+# MF Odak devir notu (son güncelleme 1 Aralık 2026, gece)
 
 Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. Mustafa her şeyi **telefondan** yapıyor: adımlar kısa, Türkçe, mobil ekrana göre olmalı. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
@@ -46,3 +46,25 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 - Apps Script v20'nin "Yeni sürüm" olarak dağıtıldığını teyit et (panelde "En çok bildirilen sorular").
 - Mustafa'nın telefonunda Yolculuk önizleme modunu kapat (Ayarlar → sürüm yazısına 5 dokunuş).
 - Gerçek cihazda bakılacaklar: kilit ekranı sayacı, sıkı modda kilitli telefonla tur bitişi, 25 dk kilitli turda "süre doldu" bildirimi, çevrimdışı Yolculuk, pil.
+
+## Sıradaki iş: vurgu rengi seçeneği (Mustafa onayladı, 1 Aralık)
+- Hedef: Ayarlar'da ana vurgu rengi seçimi — **Mavi (varsayılan), Mor, Bordo, koyu Yeşil (zümrüt)**. Turuncu (Başlat vb.) ve öteki renkler aynı kalır.
+- Durum: renkler kodda sabit yazılı (css/uygulama.css'te ~1.700 hex; ana mavi `#1E3BD6` 175 yerde, lacivert `#1C2E8A` 90; js/index.html'de ~430). Gece modu ~300 `html.mf-gece` kuralıyla üstüne yazıyor.
+- Plan (iki parça, kotayı bölmek için):
+  1. Mavi aileyi CSS değişkenlerine çevir (`--v1` ana, `--v2` koyu, `--v3` açık zemin, `--v4` çok açık, gece karşılıkları), seçimi `html` sınıfıyla uygula (`mf-renk-mor` vb.), localStorage `mf-renk`. Önce tek renk (Mor) + Ayarlar seçici; gündüz/gece tüm ekranlar kontrol.
+  2. Bordo ve zümrüt yeşil tonlarını **elle** seç (otomatik ton kaydırma yeşilde soluk nane çıktı), ekle.
+- Logo "M!" mavi kalıyor; renkli başlıkta yabancı duruyor → başlıkta beyaz/tek renk logo ya da renk başına logo sürümü kararı verilecek.
+- Deneme görseli: mavi→mor/yeşil/bordo otomatik ton kaydırması (yalnız önizleme, kodda değişiklik yok). Mor en uyumlu bulundu.
+- İş bölümü (Mustafa'nın tercihi: kotayı iyi kullanmak için Sonnet ve Haiku ile ortak çalış):
+  - **Opus (ana oturum):** plan, renk tonlarının seçimi, son inceleme ve commit.
+  - **Sonnet alt ajanı:** mekanik dönüşüm — css/uygulama.css'teki mavi aile hex'lerini değişkenlere çevirme (bölüm bölüm), gece modu karşılıkları; ekran görüntülerinde görsel denetim.
+  - **Haiku alt ajanı:** listeler ve sayımlar (hangi hex nerede, kaç yerde kaldı), js/ ve index.html'deki sabit renklerin dökümü, basit kontrol listeleri.
+  - Alt ajanlara dosya bölgesi ve tam talimat ver; aynı dosyayı aynı anda iki ajana düzenletme.
+
+## 30 Kasım–1 Aralık gecesi yapılanlar (v270–v286, hepsi main'de)
+- v270 kadran geçişinde takılma · v271 yazı seçimi kapalı · v272 kitap içi Dosya ekle · v273–274 kitap içinde dikey kitap rafı + tutma sesi
+- v275–276 Soru defteri: ders başına spiralli defter · v284 defterler soru yokken de görünür
+- v277–278 Salon Ödüller köşesi (Abel/Fields, Zachow/IMU foto + Gørbitz portresi) · v279 salon müziği (Grieg, Anitra, Musopen kamu malı) · v280–281 madalyonlar sütuna sarılır + kubbe ışığı
+- v282–283 Kalem: kama kalınlık sürgüsü, bekleyince düz çizgi, düzlem şekiller (dik/eşkenar/ikizkenar/çeşitkenar üçgen, kare, dikdörtgen), ince mühürler + matematik işaretleri (KaTeX)
+- v285 kitap/defter kapak simgeleri yenilendi · v286 kum saati alt fanus parlaması
+- Lex Odak v214: aynı kalem özellikleri (mühürler Lex'in kendi 6'lısı inceltildi, 3B şekiller paletten çıktı, kare/dikdörtgen eklendi)
