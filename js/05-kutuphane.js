@@ -260,8 +260,9 @@
     var c=getComputedStyle(raf).gridTemplateColumns.split(' ').length||1,e=(c-n%c)%c,i;
     for(i=0;i<e;i++){var d=document.createElement('div');d.className='kt-hucre bosluk';d.setAttribute('aria-hidden','true');k.appendChild(d);}
   }
-  function rafCiz(){
-    var el=$('kt-kitaplar'),say={},dolu=[],bos=[],gor={},h='',sd=sinifDersler();
+  // raftaki kitap sırası: [{d:ders, n:dosya sayısı}] — rafta ve kitap içindeki sırt sırasında aynı
+  function rafSira(){
+    var say={},dolu=[],bos=[],gor={},sd=sinifDersler(),out=[];
     dosyalar().forEach(function(m){var d=dersOf(m);say[d]=(say[d]||0)+1;});
     var tum=dersler().filter(function(d){return d!==DIG;}),sira=[];
     if(sd)sd.forEach(function(d){if(sira.indexOf(d)<0)sira.push(d);});
@@ -269,10 +270,26 @@
     // sıra: sınıfın dersleri, sonra diğerleri; dosyası olan ders her zaman görünür, boşlar yalnız sınıfın listesindeyse (sınıf yoksa hepsi)
     sira.forEach(function(d){if(gor[d])return;gor[d]=1;if(say[d])dolu.push(d);else if(!sd||sd.indexOf(d)>=0)bos.push(d);});
     Object.keys(say).forEach(function(d){if(!gor[d]&&d!==DIG){gor[d]=1;dolu.push(d);}});
-    dolu.forEach(function(d){h+=kitapHtml(d,say[d]);});
-    if(say[DIG])h+=kitapHtml(DIG,say[DIG]);
-    bos.forEach(function(d){h+=kitapHtml(d,0);});
-    el.innerHTML=h;
+    dolu.forEach(function(d){out.push({d:d,n:say[d]});});
+    if(say[DIG])out.push({d:DIG,n:say[DIG]});
+    bos.forEach(function(d){out.push({d:d,n:0});});
+    return out;
+  }
+  function rafCiz(){
+    $('kt-kitaplar').innerHTML=rafSira().map(function(k){return kitapHtml(k.d,k.n);}).join('');
+  }
+  // v273: kitap içinde, dosyaların altında öteki kitaplar rafa dikine dizili sırtlar olarak durur; sırta dokununca o kitaba geçilir
+  function sirtHtml(d,n){
+    var r=renkOf(d),h=0,i;for(i=0;i<d.length;i++)h=(h*31+d.charCodeAt(i))|0;
+    var boy=88+((h>>>0)%4)*4; // sırt boyları hafif farklı (% olarak), gerçek raf gibi
+    return '<button type="button" class="kt-sr'+(n?'':' bos')+'" data-ders="'+esc(d)+'" style="--c1:'+r[0]+';--c2:'+r[1]+';--sb:'+boy+'%" aria-label="'+esc(d)+' kitabına geç, '+(n?n+' dosya':'dosya yok')+'">'+
+      '<span class="sr-ic">'+ikonHtml(d)+'<b class="sr-ad" lang="tr">'+esc(d)+'</b><small>'+(n||'')+'</small></span></button>';
+  }
+  function sirtCiz(acik){
+    var el=$('kt-sirtlar');if(!el)return;
+    var l=rafSira().filter(function(k){return k.d!==acik;});
+    el.hidden=!l.length;
+    $('kt-sirt-raf').innerHTML=l.map(function(k){return sirtHtml(k.d,k.n);}).join('');
   }
   var rafGen=0,rafT=0;
   function rafDuzen(){dolgu();kbSigdir();}
@@ -298,6 +315,7 @@
   }
   window.addEventListener('mf-sinif-degisti',function(){try{ciz();}catch(e){}});
   function ciDosya(){
+    var sr=$('kt-sirtlar');if(sr)sr.hidden=true;
     var arac=$('kt-arac'), ekle=$('kt-ekle'), ekle2=$('kt-ekle2'), serit=$('kt-serit'), raf=$('kt-raf'), dust=$('kt-dust'), ust=$('kt-ust'), bn=$('kt-bosnot');
     var acik=st.acik||'';
     if(st.hata||!window.indexedDB){
@@ -322,6 +340,7 @@
         h=dl.length?dl.map(satirHtml).join(''):'<p class="pm-kucuk kt-yok">Eşleşen dosya yok.</p>';
       }
       listeEl.innerHTML=h;
+      sirtCiz(acik);
     }else if(q){
       // arama: raf yerine, derslerin hepsinden eşleşen dosyalar düz liste (ders başlığı altında)
       raf.hidden=true;bn.hidden=true;arac.hidden=false;
@@ -481,6 +500,16 @@
     kitapAc(b,function(){dersAc(d);});
   });
   $('kt-dgeri').addEventListener('click',function(){dersKapat(false);});
+  // sırttan başka kitaba geç: kitap raftan hafifçe çekilir, sayfa o kitapla yenilenir (geri tuşu yine rafa döner)
+  $('kt-sirt-raf').addEventListener('click',function(e){
+    var b=e.target.closest('.kt-sr');if(!b||KMESGUL||!st.acik)return;
+    var d=b.getAttribute('data-ders'),az=false;try{az=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches);}catch(x){}
+    function gec(){st.acik=d;st.ara='';$('kt-ara').value='';var rn=renkOf(d),dk=$('kt-dust');dk.style.setProperty('--c1',rn[0]);dk.style.setProperty('--c2',rn[1]);
+      ciz();try{window.scrollTo({top:0,behavior:az?'auto':'smooth'});}catch(x){window.scrollTo(0,0);}}
+    kitapSes(az?0:.12);if(az){gec();return;}
+    KMESGUL=true;b.classList.add('cek');
+    setTimeout(function(){try{gec();}finally{KMESGUL=false;}},240);
+  });
   $('kt-serit').addEventListener('click',function(){
     var y=$('yd-kart');
     if(y&&y.scrollIntoView)y.scrollIntoView({behavior:'smooth',block:'start'});
