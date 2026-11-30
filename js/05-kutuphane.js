@@ -946,6 +946,7 @@
   function bolSec(b){
     if(b===sekme||(b!=='soru'&&b!=='dosya'))return;
     if(st.acik)dersKapat(false);
+    if(SQ.defter)defterKapat(false);
     sekme=b;
     try{localStorage.setItem(SEK_AD,b);}catch(e){}
     bolUygula();
@@ -957,7 +958,51 @@
   });
 
   // ---------- soru defteri: liste ----------
-  var SQ={durum:'tekrar',ders:'',ara:''};
+  var SQ={durum:'tekrar',ders:'',ara:'',defter:''};
+  // v275: soru defteri — her ders bir spiralli defter; "Tüm sorular" defteri hepsini birlikte gösterir
+  var TUM_D='\u0001tum',TUM_R=['#27397F','#141F52'];
+  var DF_IKON='<path d="M12 8h22a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H12zM12 8v36M8 14h8M8 22h8M8 30h8M8 38h8M20 18h12M20 25h12M20 32h8"/>';
+  function defterAd(d){return d===TUM_D?'Tüm sorular':d;}
+  function defterRenk(d){return d===TUM_D?TUM_R:renkOf(d);}
+  function defterHtml(d,top,tek,ogr,i){
+    var r=defterRenk(d),eg=[-2.2,1.4,-.8,2,-1.6,.9][i%6];
+    var ik='<svg class="df-lo" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'+(d===TUM_D?DF_IKON:(IKON[d]||IKON_GEN))+'</svg>';
+    return '<div class="df-hucre"><button type="button" class="sq-df" data-defter="'+esc(d)+'" style="--c1:'+r[0]+';--c2:'+r[1]+';--eg:'+eg+'deg" aria-label="'+esc(defterAd(d))+' defteri, '+top+' soru">'+
+      '<span class="df-sayfa" aria-hidden="true"></span><span class="df-kap"><span class="df-etiket">'+ik+'<b lang="tr">'+esc(defterAd(d))+'</b><small>'+(tek?tek+' tekrar':'hepsi öğrenildi')+(ogr&&tek?' · '+ogr+' ✓':'')+'</small></span></span>'+
+      '<span class="df-spiral" aria-hidden="true"></span></button></div>';
+  }
+  // defter açma sesi: spiral tel şıkırtısı + kapak/sayfa hışırtısı
+  function defterSes(){
+    try{
+      var C=window.AudioContext||window.webkitAudioContext;if(!C)return;
+      if(!KAC)KAC=new C();
+      var ac=KAC;if(ac.state==='suspended'&&ac.resume)ac.resume();
+      var t=ac.currentTime+.015,m=ac.createGain();m.gain.value=.25;m.connect(ac.destination);
+      if(!KNOISE){var n=Math.floor(ac.sampleRate*.6),b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0),i;for(i=0;i<n;i++)d[i]=Math.random()*2-1;KNOISE=b;}
+      function gur(g,a,tb,tz,pk){g.gain.setValueAtTime(.0001,tb);g.gain.exponentialRampToValueAtTime(pk,tb+a);g.gain.exponentialRampToValueAtTime(.0001,tz);}
+      [0,.035,.075].forEach(function(dt,i){var o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=[3100,3700,2800][i];
+        gur(g,.002,t+dt,t+dt+.05,.07);o.connect(g);g.connect(m);o.start(t+dt);o.stop(t+dt+.06);});
+      var s=ac.createBufferSource();s.buffer=KNOISE;var f=ac.createBiquadFilter(),g2=ac.createGain();
+      f.type='bandpass';f.Q.value=1.1;f.frequency.setValueAtTime(1800,t+.06);f.frequency.exponentialRampToValueAtTime(5200,t+.34);
+      gur(g2,.06,t+.06,t+.38,.26);s.connect(f);f.connect(g2);g2.connect(m);s.start(t+.06,.1);s.stop(t+.4);
+    }catch(e){}
+  }
+  function defterAc(btn,d){
+    if(KMESGUL||SQ.defter)return;
+    var az=false;try{az=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches);}catch(e){}
+    function git(){SQ.defter=d;SQ.ders=d===TUM_D?'':d;SQ.ara='';$('sq-ara').value='';
+      if(window.LEX_GERI)window.LEX_GERI.ekle('sq-defter',function(){defterKapat(true);});
+      ciSoru();try{window.scrollTo(0,0);}catch(e){}}
+    defterSes();if(az||!btn){git();return;}
+    KMESGUL=true;btn.classList.add('ac');
+    setTimeout(function(){try{git();}finally{KMESGUL=false;}},460);
+  }
+  function defterKapat(geriden){
+    if(!SQ.defter)return;
+    SQ.defter='';SQ.ders='';SQ.ara='';$('sq-ara').value='';
+    if(!geriden&&window.LEX_GERI)window.LEX_GERI.dus('sq-defter');
+    ciSoru();
+  }
   var sqUrls=[], sqGen=0;
   function sqUrlTemizle(){sqUrls.forEach(function(u){URL.revokeObjectURL(u);});sqUrls=[];}
   function soruBul(id){for(var i=0;i<st.meta.length;i++)if(st.meta[i].id===id&&st.meta[i].tip==='soru')return st.meta[i];return null;}
@@ -981,7 +1026,10 @@
       bos.hidden=false;bos.innerHTML='<div class="kt-bs"><svg class="ic" aria-hidden="true"><use href="#i-uyari"/></svg></div><p>Bu tarayıcı soru saklamayı desteklemiyor.</p>';
       return;
     }
+    var dfr=$('sq-defterler'),dust=$('sq-dust'),bol=$('kt-soru-bol');
+    dfr.hidden=true;dust.hidden=true;bol.classList.remove('df-acik');$('sq-ders-cip').hidden=true;
     if(!tumu.length){
+      if(SQ.defter)defterKapat(false);
       ust.hidden=oz.hidden=arac.hidden=true;izg.innerHTML='';
       bos.hidden=false;
       bos.innerHTML='<div class="kt-bs"><svg class="ic" aria-hidden="true"><use href="#i-kamera"/></svg></div><p>Çözemediğin ya da yanlış yaptığın soruların fotoğrafını çek, konusunu yaz. Sonra burada tekrar et, öğrendiklerini işaretle. Hepsi yalnız bu cihazda saklanır.</p><div class="sq-bos-dugme"><button type="button" class="mt-btn sq-ekle" data-ac="cek"><svg class="ic" aria-hidden="true"><use href="#i-kamera"/></svg>Fotoğraf çek</button><button type="button" class="mt-btn2 sq-ekle" data-ac="galeri"><svg class="ic" aria-hidden="true"><use href="#i-resim"/></svg>Galeriden</button></div>';
@@ -993,7 +1041,22 @@
     oz.innerHTML='Tekrar edilecek: <b>'+(tumu.length-ogr)+'</b> · Öğrendim: <b>'+ogr+'</b>';
     var sy={};
     tumu.forEach(function(m){sy[m.ders]=(sy[m.ders]||0)+1;});
+    if(SQ.defter&&SQ.defter!==TUM_D&&!sy[SQ.defter]){if(window.LEX_GERI)window.LEX_GERI.dus('sq-defter');SQ.defter='';SQ.ders='';}
     if(SQ.ders&&!sy[SQ.ders])SQ.ders='';
+    if(!SQ.defter){
+      // kapalı: defter yığını (masada hafif eğik duran spiralli defterler)
+      arac.hidden=true;izg.innerHTML='';dfr.hidden=false;
+      var dl=[TUM_D].concat(dersler().concat(Object.keys(sy).filter(function(d){return DERSLER.indexOf(d)<0;})).filter(function(d,i,a){return sy[d]&&a.indexOf(d)===i;}));
+      dfr.innerHTML=dl.map(function(d,i){
+        var l=d===TUM_D?tumu:tumu.filter(function(m){return m.ders===d;}),o=l.filter(function(m){return durumu(m)==='ogrendim';}).length;
+        return defterHtml(d,l.length,l.length-o,o,i);}).join('');
+      return;
+    }
+    // açık defter: üst şerit + çizgili sayfa
+    bol.classList.add('df-acik');dust.hidden=false;
+    var dr=defterRenk(SQ.defter),dn=SQ.defter===TUM_D?tumu.length:(sy[SQ.defter]||0);
+    dust.style.setProperty('--c1',dr[0]);dust.style.setProperty('--c2',dr[1]);
+    $('sq-dbas').textContent=defterAd(SQ.defter);$('sq-dsay').textContent=dn+' soru';
     var dc='<button type="button" class="sq-cip'+(SQ.ders?'':' on')+'" data-ders="">Tümü<i>'+tumu.length+'</i></button>';
     dersler().concat(Object.keys(sy).filter(function(d){return DERSLER.indexOf(d)<0;})).forEach(function(d){
       if(!sy[d])return;
@@ -1034,6 +1097,9 @@
       var inp=$(ac.getAttribute('data-ac')==='cek'?'sq-kamera':'sq-galeri');
       inp.value='';inp.click();return;
     }
+    var df=t.closest('.sq-df');
+    if(df){defterAc(df,df.getAttribute('data-defter'));return;}
+    if(t.closest('#sq-dgeri')){defterKapat(false);return;}
     var cip=t.closest('.sq-cip');
     if(cip){
       if(cip.hasAttribute('data-dur'))SQ.durum=cip.getAttribute('data-dur');
@@ -1119,7 +1185,7 @@
     $('sq-sh-konu').value=m&&m.konu&&m.konu!=='Konu yok'?m.konu:'';
     $('sq-sh-not').value=m?(m.not||''):'';
     $('sq-sh-kaynak').value=m?(m.kaynak||''):'';
-    sqDersDoldur(m?m.ders:onerilenDers());
+    sqDersDoldur(m?m.ders:(SQ.defter&&SQ.defter!==TUM_D?SQ.defter:onerilenDers()));
     konuListesi();
     cozumEtiket();
     onizleYaz(o);
