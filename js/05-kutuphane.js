@@ -245,30 +245,31 @@
     return LISE_L;
   }
   // kitap kapağı çizgi resimleri (48x48, tek renk çizgi)
-  var T='<text x="24" y="25" text-anchor="middle" font-size="16" font-weight="800" fill="currentColor" stroke="none" font-family="Roboto,Arial,sans-serif">';
+  // v285: kapak simgeleri — ince çizgili, derse özgü (kitap ve defterlerde ortak)
+  var T='<text x="24" y="31" text-anchor="middle" font-size="19" font-weight="700" fill="currentColor" stroke="none" font-family="Georgia,\'Times New Roman\',serif">';
   var IKON={
-    'Matematik':'<path d="M5 14h18M10 14c-1 8-2 14-4 19M18 14c0 8 0 14 2 19"/><path d="M42 8c-2-2-6-1-6 3v26c0 4-3 5-5 3"/>',
-    'Geometri':'<circle cx="24" cy="7" r="2.3"/><path d="M24 9.5 13 36M24 9.5 35 36M13 36l-1.5 2M35 36l1.5 2"/><path d="M5 43h38L24 31z"/>',
-    'Türkçe':'<path d="M22 5C13 8 8 16 7 28l4-2c7-2 11-9 11-21zM7 28 4 40"/>'+'<text x="24" y="42" font-size="16" font-weight="800" fill="currentColor" stroke="none" font-family="Roboto,Arial,sans-serif">Aa</text>',
-    'Edebiyat':'<path d="M22 24c-4-3-10-4-16-3v20c6-1 12 0 16 3 4-3 10-4 16-3V21c-6-1-12 0-16 3zM22 24v20"/><path d="M44 4c-7 1-11 5-13 12l3 1c5-2 9-6 10-13zM31 16 28 22"/>',
-    'Fizik':'<ellipse cx="24" cy="24" rx="20" ry="7.5"/><ellipse cx="24" cy="24" rx="20" ry="7.5" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="20" ry="7.5" transform="rotate(120 24 24)"/><circle cx="24" cy="24" r="2.6" fill="currentColor"/>',
-    'Kimya':'<path d="M18 5h12M20 5v14L7 39c-1 3 1 5 4 5h26c3 0 5-2 4-5L28 19V5M12 32h24"/><circle cx="24" cy="38" r="2.2"/><circle cx="31" cy="35" r="1.5"/><circle cx="18" cy="38" r="1.3"/>',
-    'Biyoloji':'<path d="M5 31C5 17 14 8 29 8c0 14-9 23-24 23zM5 31 20 16"/><path d="M31 24c11 5 11 15 0 20M42 24c-11 5-11 15 0 20M34 29h5M33 34h7M34 39h5"/>',
-    'Tarih':'<path d="M5 43h18M7 39h14M9 39V18M19 39V18M7 18h14M5 13h18"/><path d="M29 6h14M29 43h14M31 6c0 9 10 9 10 18 0 9-10 9-10 19M41 6c0 9-10 9-10 18 0 9 10 9 10 19"/>',
-    'Coğrafya':'<circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="7.5" ry="18"/><path d="M6 24h36M9 14h30M9 34h30"/>',
-    'Felsefe':'<path d="M12 8l5 5h14l5-5v26c0 6-5 10-12 10S12 40 12 34z"/><circle cx="19" cy="22" r="4.5"/><circle cx="29" cy="22" r="4.5"/><path d="M22.5 29h3l-1.5 3zM19 44v2M29 44v2"/>',
-    'Din Kültürü':'<path d="M10 10h28v28H10zM24 4 44 24 24 44 4 24z"/><circle cx="24" cy="24" r="5"/>',
-    'İngilizce':'<path d="M9 7h30a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H22l-9 9v-9H9a4 4 0 0 1-4-4V11a4 4 0 0 1 4-4z"/>'+T+'En</text>',
-    'Almanca':'<path d="M9 7h30a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H22l-9 9v-9H9a4 4 0 0 1-4-4V11a4 4 0 0 1 4-4z"/>'+T+'De</text>',
-    'Fen Bilimleri':'<path d="M20 5l9 3-7 19-9-3zM16 17l8 3M25 28a10 10 0 0 1-12 6M31 13c9 8 6 24-9 28M5 43h38"/>',
-    'Sosyal Bilgiler':'<path d="M5 11l12 4 14-4 12 4v26l-12-4-14 4-12-4zM17 15v26M31 11v26"/><path d="M24 20l1.6 4.2 4.2 1.6-4.2 1.6L24 31.6l-1.6-4.2-4.2-1.6 4.2-1.6z"/>',
-    'TYT Fen':'<path d="M10 6h9M11.5 6v11L4 35c-1 3 1 5 4 5h14c3 0 5-2 4-5L19 17V6M8 31h14"/><g transform="translate(34 31) scale(.5) translate(-24 -24)"><ellipse cx="24" cy="24" rx="20" ry="7.5" stroke-width="4"/><ellipse cx="24" cy="24" rx="20" ry="7.5" transform="rotate(60 24 24)" stroke-width="4"/><ellipse cx="24" cy="24" rx="20" ry="7.5" transform="rotate(120 24 24)" stroke-width="4"/></g>',
-    'TYT Sosyal':'<circle cx="14" cy="28" r="10"/><ellipse cx="14" cy="28" rx="4" ry="10"/><path d="M4 28h20"/><path d="M26 43h18M28 39h14M30 39V19M40 39V19M28 19h14M26 14h18"/>',
-    'İnkılap Tarihi':'<path d="M12 41C3 33 3 17 12 7M36 41c9-8 9-24 0-34M7 31l5-1M5 23l5 1M8 15l5 3M41 31l-5-1M43 23l-5 1M40 15l-5 3"/>'+'<text x="24" y="29" text-anchor="middle" font-size="10" font-weight="800" fill="currentColor" stroke="none" font-family="Roboto,Arial,sans-serif">1923</text>',
-    'Diğer':'<path d="M6 21V11a2 2 0 0 1 2-2h9l3 3h14a2 2 0 0 1 2 2v5M6 21h36v19a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2zM6 29h36"/>'
+    'Matematik':'<path d="M8 41h33M8 41V8M38.5 38.5 41 41l-2.5 2.5M5.5 10.5 8 8l2.5 2.5"/><path d="M12 35c5 0 7-22 15-22s9 13 14 8"/><circle cx="27" cy="13" r="1.7" fill="currentColor"/>',
+    'Geometri':'<circle cx="24" cy="8.5" r="2.6"/><path d="M24 5.9V3M22.7 10.8 13.5 40M25.3 10.8 34.5 40M33.4 36.5l1.1 3.5 1.2-3.6"/><path d="M8 30.5q16 11 32 0"/>',
+    'Türkçe':'<text x="24" y="37" text-anchor="middle" font-size="30" font-weight="400" fill="currentColor" stroke="none" font-family="Georgia,\'Times New Roman\',serif">Ğ</text>',
+    'Edebiyat':'<g transform="translate(-2 0)"><path d="M14 34h18l-2 8H16zM18.5 34v-3h9v3"/><path d="M23 31C26 19 33 10 42 5c-1 9-7 17-16 21M23 31l14-21"/></g>',
+    'Fizik':'<path d="M24 10 36 32H12z"/><path d="M2 28.5l15-5.3M31 22.5 46 15M31.6 24.2 46 23.5M32.2 25.8 46 32"/>',
+    'Kimya':'<path d="M24 10l12.1 7v14L24 38l-12.1-7V17zM24 10V4.5M36.1 31l4.6 2.7M11.9 17l-4.6-2.7"/><circle cx="24" cy="24" r="7.6"/>',
+    'Biyoloji':'<path d="M14 4c0 8 20 12 20 20s-20 12-20 20M34 4c0 8-20 12-20 20s20 12 20 20"/><path d="M16.5 8.6h15M20.5 13h7M20.5 35h7M16.5 39.4h15"/>',
+    'Tarih':'<path d="M10 8h28M13 12h22M16 17v21M32 17v21M21.3 17v21M26.7 17v21M14 38h20M11 42h26"/><circle cx="12.4" cy="14.8" r="3"/><circle cx="35.6" cy="14.8" r="3"/>',
+    'Coğrafya':'<circle cx="24" cy="20" r="13"/><ellipse cx="24" cy="20" rx="5.4" ry="13"/><path d="M11 20h26M12.6 13.5h22.8M12.6 26.5h22.8M24 33v8M17 42h14"/>',
+    'Felsefe':'<path d="M12 8l5 5h14l5-5v26c0 6-5 10-12 10S12 40 12 34z"/><circle cx="19" cy="21" r="4.3"/><circle cx="29" cy="21" r="4.3"/><path d="M22.6 27h2.8L24 29.6z"/>',
+    'Din Kültürü':'<path d="M12 12h24v24H12zM24 7 41 24 24 41 7 24z"/><circle cx="24" cy="24" r="5.5"/>',
+    'İngilizce':'<path d="M9 7h30a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H22l-9 9v-9H9a4 4 0 0 1-4-4V11a4 4 0 0 1 4-4z"/><text x="24" y="25" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1" fill="currentColor" stroke="none" font-family="Georgia,serif">EN</text>',
+    'Almanca':'<path d="M9 7h30a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H22l-9 9v-9H9a4 4 0 0 1-4-4V11a4 4 0 0 1 4-4z"/><text x="24" y="25" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1" fill="currentColor" stroke="none" font-family="Georgia,serif">DE</text>',
+    'Fen Bilimleri':'<path d="M19 5.5l5.5 2-5.2 14.4-5.5-2zM16.4 21.5l-1 3M24.3 12.6c9 3 10.2 16 1 22M11 29h15M25.3 34.6V42M8 42h32"/>',
+    'Sosyal Bilgiler':'<path d="M7 12l11-4 12 4 11-4v27l-11 4-12-4-11 4zM18 8v27M30 12v27"/><path d="M24 30s-4.6-4.7-4.6-8a4.6 4.6 0 0 1 9.2 0c0 3.3-4.6 8-4.6 8z"/><circle cx="24" cy="22" r="1.5" fill="currentColor"/>',
+    'TYT Fen':'<path d="M18 5h10M20 5v12L9 37c-1 3 1 5 4 5h20c3 0 5-2 4-5L26 17V5M12.5 31h21"/><ellipse cx="23" cy="26" rx="11" ry="3.8" transform="rotate(-20 23 26)" stroke-width="1.2"/>',
+    'TYT Sosyal':'<circle cx="14" cy="26" r="8.5"/><ellipse cx="14" cy="26" rx="3.4" ry="8.5"/><path d="M5.5 26h17M29 15h14M30 18h12M32 18v19M36 18v19M40 18v19M30 37h12M29 41h14"/>',
+    'İnkılap Tarihi':'<path d="M11 41C3 33 3 17 11 7M37 41c8-8 8-24 0-34M6.5 31l4.5-1M4.8 23l4.6 1M7.6 15l4.4 2.6M41.5 31 37 30M43.2 23l-4.6 1M40.4 15 36 17.6" stroke-width="1.4"/><text x="24" y="28.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="currentColor" stroke="none" font-family="Georgia,serif">1923</text>',
+    'Diğer':'<path d="M6 21V11a2 2 0 0 1 2-2h9l3 3h14a2 2 0 0 1 2 2v5M6 21h36v19a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/>'
   };
   var IKON_GEN='<path d="M10 6h24a4 4 0 0 1 4 4v32H14a4 4 0 0 1-4-4zM10 38a4 4 0 0 1 4-4h24M17 14h14M17 20h10"/>';
-  function ikonHtml(d){return '<svg class="kb-lo" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'+(IKON[d]||IKON_GEN)+'</svg>';}
+  function ikonHtml(d){return '<svg class="kb-lo" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+(IKON[d]||IKON_GEN)+'</svg>';}
   function kitapHtml(d,n){
     var r=renkOf(d);
     return '<div class="kt-hucre"><button type="button" class="kt-bk'+(n?'':' bos')+'" data-ders="'+esc(d)+'" style="--c1:'+r[0]+';--c2:'+r[1]+'" aria-label="'+esc(d)+', '+(n?n+' dosya':'dosya yok')+'"><span class="kb-sf" aria-hidden="true"><b>'+esc(d)+'</b></span><span class="kb-kap"><i class="kb-cilt"></i><span class="kb-ic">'+ikonHtml(d)+'<b class="kb-ad" lang="tr">'+esc(d)+'</b><small>'+(n?n+' dosya':'boş')+'</small></span></span></button></div>';
@@ -966,7 +967,7 @@
   function defterRenk(d){return d===TUM_D?TUM_R:renkOf(d);}
   function defterHtml(d,top,tek,ogr,i){
     var r=defterRenk(d),eg=[-2.2,1.4,-.8,2,-1.6,.9][i%6];
-    var ik='<svg class="df-lo" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'+(d===TUM_D?DF_IKON:(IKON[d]||IKON_GEN))+'</svg>';
+    var ik='<svg class="df-lo" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+(d===TUM_D?DF_IKON:(IKON[d]||IKON_GEN))+'</svg>';
     return '<div class="df-hucre"><button type="button" class="sq-df'+(top?'':' bos')+'" data-defter="'+esc(d)+'" style="--c1:'+r[0]+';--c2:'+r[1]+';--eg:'+eg+'deg" aria-label="'+esc(defterAd(d))+' defteri, '+top+' soru">'+
       '<span class="df-sayfa" aria-hidden="true"></span><span class="df-kap"><span class="df-etiket">'+ik+'<b lang="tr">'+esc(defterAd(d))+'</b><small>'+(!top?'boş':tek?tek+' tekrar':'hepsi öğrenildi')+(ogr&&tek?' · '+ogr+' ✓':'')+'</small></span></span>'+
       '<span class="df-spiral" aria-hidden="true"></span></button></div>';
