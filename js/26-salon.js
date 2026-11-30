@@ -54,6 +54,28 @@
   function sesDur(hemen){var a=AUD;AUD=null;if(!a)return;
     if(hemen){try{a.pause();}catch(e){}return;}
     var n=0,t=setInterval(function(){n++;try{a.volume=Math.max(0,a.volume-.1);}catch(e){}if(n>=8){clearInterval(t);try{a.pause();}catch(e){}}},100);}
+  // ---------- v279: salon müziği — Grieg, Peer Gynt, Anitra'nın Dansı (ilk bölüm, Musopen Symphony, kamu malı) ----------
+  // ses/tema/salon.m4a; yalnız ses tercihi açıksa (mf-iz-ses, duraklardaki müzik düğmesiyle aynı), alçak seste döngü; tören sesi bitince başlar
+  var MZ=null,mzT=0,MZ_SES=.32;
+  function sesAcik(){return depo('mf-iz-ses')==='1';}
+  function muzikBasla(){
+    if(MZ||!sesAcik()||document.hidden||!ekran||!ekran.classList.contains('acik'))return;
+    if(AUD&&!AUD.ended&&!AUD.paused){var b=AUD;b.addEventListener('ended',function(){muzikBasla();},{once:true});return;}
+    try{var a=new Audio('ses/tema/salon.m4a');a.loop=true;a.preload='auto';a.volume=0;MZ=a;
+      a.onerror=function(){if(MZ===a)MZ=null;};
+      var p=a.play();if(p&&p.catch)p.catch(function(){if(MZ===a)MZ=null;});
+      mzSoldur(a,MZ_SES,1600);}catch(e){MZ=null;}
+    sesDugme();
+  }
+  function mzSoldur(a,hedef,ms,sonra){clearInterval(mzT);var bas=a.volume,n=Math.max(1,Math.round(ms/80)),i=0;
+    mzT=setInterval(function(){i++;try{a.volume=Math.max(0,Math.min(1,bas+(hedef-bas)*i/n));}catch(e){}if(i>=n){clearInterval(mzT);if(sonra)sonra();}},80);}
+  function muzikDur(hemen){var a=MZ;MZ=null;sesDugme();if(!a)return;
+    if(hemen){clearInterval(mzT);try{a.pause();}catch(e){}return;}
+    mzSoldur(a,0,700,function(){try{a.pause();a.removeAttribute('src');a.load();}catch(e){}});}
+  function sesDugme(){var b=ekran&&ekran.querySelector('.sl-ses');if(!b)return;var on=sesAcik();
+    b.innerHTML='<svg class="ic" aria-hidden="true"><use href="#'+(on?'i-ses-ac':'i-ses-kapali')+'"/></svg>';
+    b.setAttribute('aria-label',on?'Müziği kapat':'Müziği aç');b.setAttribute('aria-pressed',on?'true':'false');}
+  document.addEventListener('visibilitychange',function(){if(MZ){try{if(document.hidden)MZ.pause();else{var p=MZ.play();if(p&&p.catch)p.catch(function(){});}}catch(e){}}});
   document.addEventListener('visibilitychange',function(){if(AUD){try{if(document.hidden)AUD.pause();else{var p=AUD.play();if(p&&p.catch)p.catch(function(){});}}catch(e){}}});
 
   // ---------- yerleşim: görsel kutusu (madalyon/platform katmanları görselle aynı kutuda) ----------
@@ -169,7 +191,7 @@
       '<li>Adını, madalyayı vasiyetiyle kuran Kanadalı matematikçi <b>John Charles Fields</b>\'ten alır. İlk kez 1936\'da verildi. Ön yüzünde Arşimet\'in portresi ve Latince bir söz vardır: "Kendini aş, dünyayı kavra."</li>'+
       '<li>2014\'te <b>Maryam Mirzakhani</b> madalyayı alan ilk kadın oldu. Onunla Matematiğin İzinde yolculuğunda da karşılaşacaksın.</li></ul></section>'+
       '<p class="sl-od-son">Kısaca: <b>Abel</b> bir ömre, <b>Fields</b> parlak bir gençliğe verilir.</p>'+
-      '<p class="sl-od-kay">Görseller: Fields Madalyası fotoğrafı Stefan Zachow / IMU · Abel portresi Johan Gørbitz, 1826 (kamu malı)</p></div>';
+      '<p class="sl-od-kay">Görseller: Fields Madalyası fotoğrafı Stefan Zachow / IMU · Abel portresi Johan Gørbitz, 1826 (kamu malı) · Salon müziği: Grieg, Peer Gynt, Anitra\'nın Dansı, Musopen Symphony (kamu malı)</p></div>';
     var e=document.createElement('div');e.className='sl-od';e.setAttribute('role','dialog');e.setAttribute('aria-modal','true');e.setAttribute('aria-label','Ödüller köşesi');e.innerHTML=h;
     e.addEventListener('click',function(ev){ev.stopPropagation();if(ev.target===e||ev.target.closest('.sl-od-x'))odKapat();});
     ekran.appendChild(e);OD=e;geriKayit('sl-od',odKapat);
@@ -184,11 +206,13 @@
     ekran=document.createElement('div');ekran.id='sl-ekran';ekran.className='sl-ekran';ekran.setAttribute('role','dialog');ekran.setAttribute('aria-modal','true');ekran.setAttribute('aria-label','Matematik Salonu');
     ekran.innerHTML='<div class="sl-kutu" id="sl-kutu"></div><div class="sl-karart"></div><div class="sl-ust"><b>Matematik Salonu</b><small>Oslo</small></div>'+
       '<button type="button" class="sl-kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg></button>'+
+      '<button type="button" class="sl-ses"></button>'+
       '<button type="button" class="sl-odul" aria-label="Ödüller köşesi: Abel Ödülü ve Fields Madalyası"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="#FFD27A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3l2.2 6M16 3l-2.2 6"/><circle cx="12" cy="15" r="6"/><path d="M12 12.2l.9 1.8 2 .3-1.45 1.4.35 2-1.8-.95-1.8.95.35-2L9.1 14.3l2-.3z" fill="#FFD27A" stroke="none"/></svg><span>Ödüller</span></button>'+
       '<div class="sl-kart" id="sl-kart"></div>';
     document.body.appendChild(ekran);kutu=$('sl-kutu');
     ekran.querySelector('.sl-kapat').addEventListener('click',function(e){e.stopPropagation();kapat();});
     ekran.querySelector('.sl-odul').addEventListener('click',function(e){e.stopPropagation();odAc();});
+    ekran.querySelector('.sl-ses').addEventListener('click',function(e){e.stopPropagation();var on=!sesAcik();yaz('mf-iz-ses',on?'1':'0');if(on)muzikBasla();else{sesDur(true);muzikDur();}sesDugme();});
     kutu.addEventListener('click',function(e){var md=e.target.closest&&e.target.closest('.sl-md');if(md&&!TORE)madalyonDokun(md);});
     ['touchstart','touchmove'].forEach(function(t){ekran.addEventListener(t,function(e){e.stopPropagation();},{passive:true});});
     ekran.addEventListener('click',function(){if(TORE&&TORE.atla)TORE.atla();});
@@ -209,13 +233,14 @@
       if(!g||ik.kademe>g)yaz(KK,String(ik.kademe));
       if(ik.kademe>1)tarihYaz(ik.kademe);
       KAPAN=opt.sonra||null;
-      ekran.classList.add('acik');geriKayit('sl-ekran',kapat);
+      ekran.classList.add('acik');geriKayit('sl-ekran',kapat);sesDugme();
       requestAnimationFrame(function(){ekran.classList.add('gor');});
+      muzikBasla();
     })['catch'](function(){});
   }
   function kapat(){
     if(!ekran||!ekran.classList.contains('acik'))return;
-    temizle();TORE=null;sesDur(false);buKapat(true);odKapat(true);tbKaldir();geriDus('sl-ekran');
+    temizle();TORE=null;sesDur(false);muzikDur(false);buKapat(true);odKapat(true);tbKaldir();geriDus('sl-ekran');
     ekran.classList.remove('gor');ekran.classList.remove('acik');ekran.classList.remove('torenli','t-son');
     var k=KAPAN;KAPAN=null;if(BAL)BAL.classList.remove('gor');
     setTimeout(function(){if(!ekran.classList.contains('acik'))kutu.innerHTML='';SON=null;},350);
@@ -256,7 +281,7 @@
       if(bitti)return;bitti=true;temizle();tbKaldir();g.innerHTML='';
       md.classList.remove('kil');md.classList.add('yan','t-yan');
       maskot(yeni);kutu.querySelector('.sl-mas').classList.add('belir','dur');
-      ekran.classList.add('t-son');yazi();devam();TORE=null;
+      ekran.classList.add('t-son');yazi();devam();TORE=null;sesDugme();muzikBasla();
     }
     TORE={atla:son};
     function ates(){md.classList.remove('kil');md.classList.add('yan','t-yan');

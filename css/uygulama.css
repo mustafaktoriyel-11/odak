@@ -2245,6 +2245,10 @@ html.mf-gece .kt-ds-uyari{background:#2B2134;color:#FFC78A}
 .sl-ust small{text-shadow:0 1px 8px rgba(0,0,0,.9),0 0 3px rgba(0,0,0,.8);display:block;margin-top:1px;font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#FF8A1F}
 .sl-kapat{position:absolute;right:12px;top:calc(env(safe-area-inset-top,0px) + 10px);width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(11,15,42,.55);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;z-index:3}
 .sl-kapat[hidden]{display:none}
+.sl-ses{position:absolute;right:12px;top:calc(env(safe-area-inset-top,0px) + 70px);width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(11,15,42,.55);color:#fff;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;z-index:3}
+.sl-ses .ic{width:20px;height:20px}
+.sl-ses[aria-pressed="true"]{border-color:rgba(255,210,122,.6);color:#FFD27A}
+.sl-ekran.torenli:not(.t-son) .sl-ses{opacity:0;pointer-events:none}
 /* v277: Ödüller köşesi */
 .sl-odul{position:absolute;left:12px;top:calc(env(safe-area-inset-top,0px) + 70px);z-index:3;display:flex;align-items:center;gap:6px;height:42px;padding:0 13px 0 11px;border-radius:21px;border:1px solid rgba(255,210,122,.45);background:rgba(11,15,42,.6);color:#FFE7B8;font:inherit;font-size:13.5px;font-weight:800;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 .sl-odul:active{transform:scale(.96)}
