@@ -107,7 +107,54 @@
     h+='<svg class="sl-mas" viewBox="0 0 120 124" aria-hidden="true" style="left:'+(pl.x-mw/2)+'%;top:'+mtop+'%;width:'+mw+'%;height:'+mh+'%"></svg>';
     h+='<svg class="sl-iz" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true"><g class="sl-iz-g"></g></svg>';
     kutu.innerHTML=h;
+    sarHepsi(G,W,H);
     durumUygula(ik,eksik);
+  }
+  // v280: madalyonlar sütunun silindir yüzeyine sarılır. Daire biçimli madalyon, sütunda yarım açısı φ olan bir yay kaplar:
+  // görünen en/boy = sinφ/φ (görseldeki oval çerçeveden gelir). Her ekran sütunu x için kaynak açı θ = asin(x·sinφ);
+  // ortada ölçek 1 (yüz bozulmaz), kenarlara doğru sıkışır; kenarlar silindir gibi hafifçe gölgelenir.
+  function phiBul(a){if(a>=.999)return .02;var lo=.01,hi=Math.PI/2;if(a<=2/Math.PI)return hi;
+    for(var i=0;i<30;i++){var m=(lo+hi)/2;if(Math.sin(m)/m>a)lo=m;else hi=m;}return (lo+hi)/2;}
+  function sar(img,a,al){al=al||0;
+    try{
+      var sw=img.naturalWidth,sh=img.naturalHeight;if(!sw||!sh)return;
+      var H=Math.min(256,sh*2),W=Math.max(8,Math.round(H*a)),phi=phiBul(a),sp=Math.sin(phi);
+      var c=document.createElement('canvas');c.width=W;c.height=H;var x=c.getContext('2d');if(!x)return;
+      for(var i=0;i<W;i++){
+        var x0=(i/W)*2-1,x1=((i+1)/W)*2-1;
+        var u0=(Math.asin(Math.max(-1,Math.min(1,x0*sp)))/phi+1)/2*sw,u1=(Math.asin(Math.max(-1,Math.min(1,x1*sp)))/phi+1)/2*sw;
+        // dikeyde: kaynak dairenin o dilimdeki yüksekliği, görseldeki oval çerçevenin o noktadaki yüksekliğine oturur (kenar çizgisi ovali izler)
+        var xm=(x0+x1)/2,ur=Math.asin(Math.max(-1,Math.min(1,xm*sp)))/phi,hs=Math.sqrt(Math.max(.0004,1-ur*ur)),he=Math.sqrt(Math.max(0,1-xm*xm));
+        x.drawImage(img,u0,sh/2*(1-hs),Math.max(.01,u1-u0),sh*hs,i,H/2*(1-he),1,H*he);
+      }
+      // v280 ışık: tek kaynak kubbedeki açıklık (üstte, salonun ortasında). al: ışığın silindir etrafındaki yatay açısı
+      // (soldaki sütunlarda sağdan, sağdakilerde soldan gelir). Lambert: parlaklık ∝ cos(θ − al); üst yarı aydınlık, alt yarı gölgede;
+      // parlama, ışığın yarı açısında (göz önde) dar dikey bir şerit olarak üst kısımda belirir — yaldızlı metal gibi.
+      x.globalCompositeOperation='source-atop';
+      var g=x.createLinearGradient(0,0,W,0),n=16,k;
+      for(k=0;k<=n;k++){var xx=k/n*2-1,th=Math.asin(Math.max(-1,Math.min(1,xx*sp))),b=Math.max(0,Math.cos(th-al));
+        g.addColorStop(k/n,'rgba(10,8,28,'+Math.min(.62,(1-b)*.85).toFixed(3)+')');}
+      x.fillStyle=g;x.fillRect(0,0,W,H);
+      var v=x.createLinearGradient(0,0,0,H);v.addColorStop(0,'rgba(10,8,28,0)');v.addColorStop(.5,'rgba(10,8,28,0)');v.addColorStop(1,'rgba(10,8,28,.38)');
+      x.fillStyle=v;x.fillRect(0,0,W,H);
+      x.globalCompositeOperation='lighter';
+      var ths=al/2,xs=(Math.sin(ths)/sp+1)/2*W,ys=H*.24,rg=x.createRadialGradient(xs,ys,0,xs,ys,H*.42);
+      rg.addColorStop(0,'rgba(255,214,150,.30)');rg.addColorStop(.45,'rgba(255,190,110,.10)');rg.addColorStop(1,'rgba(255,190,110,0)');
+      x.save();x.translate(xs,ys);x.scale(.32,1);x.translate(-xs,-ys);x.fillStyle=rg;x.fillRect(-W*3,0,W*7,H);x.restore();
+      var tp=x.createLinearGradient(0,0,0,H*.3);tp.addColorStop(0,'rgba(255,220,160,.16)');tp.addColorStop(1,'rgba(255,220,160,0)');
+      x.fillStyle=tp;x.fillRect(0,0,W,H*.3);
+      x.globalCompositeOperation='source-over';
+      c.className=img.className;c.setAttribute('role','img');c.setAttribute('aria-label',img.alt||'');
+      img.parentNode.replaceChild(c,img);
+    }catch(e){} // olmazsa düz görsel kalır
+  }
+  function sarHepsi(G,W,H){
+    var l=kutu.querySelectorAll('.sl-md .sl-hd'),L=G.kubbe_isik;
+    [].forEach.call(l,function(img,i){var m=G.madalyon[i];if(!m||img.tagName!=='IMG')return;var a=m.rx*W/(m.ry*H);
+      var dx=(L.x-m.x)*W/100,dy=Math.max(1,(m.y-L.y)*H/100),al=Math.max(-.75,Math.min(.75,.9*Math.atan(dx/dy)));
+      // gölge yönü: ışığın ters yanına ve aşağı (CSS --gx)
+      var md=img.parentNode;if(md)md.style.setProperty('--gx',(-Math.sin(al)).toFixed(3));
+      if(img.complete&&img.naturalWidth)sar(img,a,al);else img.addEventListener('load',function(){sar(img,a,al);},{once:true});});
   }
   // kademe durumunu madalyon ve maskota yaz; yeniNo verilirse o madalyon ve yeni maskot tören sonunda açılır
   var DURUM={ik:null,gizle:0};
