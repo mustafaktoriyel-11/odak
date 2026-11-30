@@ -145,6 +145,41 @@
     void e.offsetWidth;e.classList.add('gor');
   }
 
+  // ---------- v277: Ödüller köşesi (Abel Ödülü + Fields Madalyası) ----------
+  // Matematiğin Nobel'i yok; en büyük iki ödül. Salon Oslo'da olduğu için vurgu Abel'de (Oslo'da verilir); Fields her kongrede başka şehirde.
+  function madalya(harf,r1,r2){
+    return '<svg class="sl-od-m" viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="slOd'+harf+'" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="'+r1+'"/><stop offset="1" stop-color="'+r2+'"/></radialGradient></defs>'+
+      '<circle cx="32" cy="32" r="30" fill="url(#slOd'+harf+')" stroke="#7A4A0C" stroke-width="1.5"/><circle cx="32" cy="32" r="23.5" fill="none" stroke="#FFF1C9" stroke-opacity=".7" stroke-width="1.4" stroke-dasharray="1.6 2.6"/>'+
+      '<text x="32" y="41" text-anchor="middle" font-size="25" font-weight="800" font-family="Georgia,serif" fill="#5A3606" fill-opacity=".85">'+harf+'</text></svg>';
+  }
+  var OD=null;
+  function odKapat(sessiz){
+    if(!OD)return;var e=OD;OD=null;geriDus('sl-od');
+    e.classList.remove('gor');setTimeout(function(){if(e.parentNode)e.parentNode.removeChild(e);},sessiz?0:260);
+  }
+  function odAc(){
+    if(OD||TORE)return;if(BAL)BAL.classList.remove('gor');buKapat(true);
+    var h='<div class="sl-od-k" role="document">'+
+      '<button type="button" class="sl-od-x" aria-label="Kapat"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg></button>'+
+      '<small class="sl-od-ust">Ödüller köşesi</small><h3>Matematiğin Nobel\'i yok</h3>'+
+      '<p class="sl-od-gir">Nobel ödüllerinde matematik dalı yoktur. Matematikçilerin en büyük iki ödülü bunlardır:</p>'+
+      '<section class="sl-od-c abel">'+madalya('A','#FFE39A','#D9951F')+'<div><b>Abel Ödülü</b><span class="sl-od-et">Bu salonun şehrinde, Oslo\'da verilir</span></div>'+
+      '<ul><li>Her yıl Norveç Bilim ve Edebiyat Akademisi verir; ödülü Oslo\'da Norveç Kralı takdim eder.</li>'+
+      '<li>Adını Norveçli matematikçi <b>Niels Henrik Abel</b>\'den (1802–1829) alır. Abel, 26 yaşında ölmeden önce beşinci dereceden genel denklemin kök formülüyle çözülemeyeceğini kanıtladı.</li>'+
+      '<li>Yaş sınırı yoktur: bir ömrün çalışmasını ödüllendirir.</li>'+
+      '<li>İlk kez 2003\'te verildi. 2019\'da Karen Uhlenbeck ödülü alan ilk kadın oldu.</li></ul></section>'+
+      '<section class="sl-od-c fields">'+madalya('F','#FFF0C2','#C9A44A')+'<div><b>Fields Madalyası</b><span class="sl-od-et">Dört yılda bir, her seferinde başka bir şehirde</span></div>'+
+      '<ul><li>Uluslararası Matematik Birliği, dört yılda bir toplanan Uluslararası Matematikçiler Kongresi\'nde verir.</li>'+
+      '<li>Yalnız 40 yaşını doldurmamış matematikçiler alabilir; her seferinde 2 ile 4 kişi.</li>'+
+      '<li>Adını, madalyayı vasiyetiyle kuran Kanadalı matematikçi <b>John Charles Fields</b>\'ten alır. İlk kez 1936\'da verildi. Madalyanın üzerinde Arşimet\'in portresi vardır.</li>'+
+      '<li>2014\'te <b>Maryam Mirzakhani</b> madalyayı alan ilk kadın oldu. Onunla Matematiğin İzinde yolculuğunda da karşılaşacaksın.</li></ul></section>'+
+      '<p class="sl-od-son">Kısaca: <b>Abel</b> bir ömre, <b>Fields</b> parlak bir gençliğe verilir.</p></div>';
+    var e=document.createElement('div');e.className='sl-od';e.setAttribute('role','dialog');e.setAttribute('aria-modal','true');e.setAttribute('aria-label','Ödüller köşesi');e.innerHTML=h;
+    e.addEventListener('click',function(ev){ev.stopPropagation();if(ev.target===e||ev.target.closest('.sl-od-x'))odKapat();});
+    ekran.appendChild(e);OD=e;geriKayit('sl-od',odKapat);
+    void e.offsetWidth;e.classList.add('gor');
+  }
+
   // ---------- ekran ----------
   var KAPAN=null,ZAMAN=[],RAF=0,TORE=null;
   function temizle(){ZAMAN.forEach(clearTimeout);ZAMAN=[];if(RAF){cancelAnimationFrame(RAF);RAF=0;}}
@@ -153,9 +188,11 @@
     ekran=document.createElement('div');ekran.id='sl-ekran';ekran.className='sl-ekran';ekran.setAttribute('role','dialog');ekran.setAttribute('aria-modal','true');ekran.setAttribute('aria-label','Matematik Salonu');
     ekran.innerHTML='<div class="sl-kutu" id="sl-kutu"></div><div class="sl-karart"></div><div class="sl-ust"><b>Matematik Salonu</b><small>Oslo</small></div>'+
       '<button type="button" class="sl-kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg></button>'+
+      '<button type="button" class="sl-odul" aria-label="Ödüller köşesi: Abel Ödülü ve Fields Madalyası"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="#FFD27A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3l2.2 6M16 3l-2.2 6"/><circle cx="12" cy="15" r="6"/><path d="M12 12.2l.9 1.8 2 .3-1.45 1.4.35 2-1.8-.95-1.8.95.35-2L9.1 14.3l2-.3z" fill="#FFD27A" stroke="none"/></svg><span>Ödüller</span></button>'+
       '<div class="sl-kart" id="sl-kart"></div>';
     document.body.appendChild(ekran);kutu=$('sl-kutu');
     ekran.querySelector('.sl-kapat').addEventListener('click',function(e){e.stopPropagation();kapat();});
+    ekran.querySelector('.sl-odul').addEventListener('click',function(e){e.stopPropagation();odAc();});
     kutu.addEventListener('click',function(e){var md=e.target.closest&&e.target.closest('.sl-md');if(md&&!TORE)madalyonDokun(md);});
     ['touchstart','touchmove'].forEach(function(t){ekran.addEventListener(t,function(e){e.stopPropagation();},{passive:true});});
     ekran.addEventListener('click',function(){if(TORE&&TORE.atla)TORE.atla();});
@@ -182,7 +219,7 @@
   }
   function kapat(){
     if(!ekran||!ekran.classList.contains('acik'))return;
-    temizle();TORE=null;sesDur(false);buKapat(true);tbKaldir();geriDus('sl-ekran');
+    temizle();TORE=null;sesDur(false);buKapat(true);odKapat(true);tbKaldir();geriDus('sl-ekran');
     ekran.classList.remove('gor');ekran.classList.remove('acik');ekran.classList.remove('torenli','t-son');
     var k=KAPAN;KAPAN=null;if(BAL)BAL.classList.remove('gor');
     setTimeout(function(){if(!ekran.classList.contains('acik'))kutu.innerHTML='';SON=null;},350);
