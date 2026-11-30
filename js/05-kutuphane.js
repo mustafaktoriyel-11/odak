@@ -451,7 +451,8 @@
 
   // ---------- dosya seçimi ----------
   var inp=$('kt-dosya');
-  $('kt-ekle').addEventListener('click',function(){inp.value='';inp.click();});
+  // v272: kitap (ders görünümü) içindeki düğme de bağlanır; seçilen dosyalar o derse hazır seçili gelir (onerilenDers)
+  ['kt-ekle','kt-ekle2'].forEach(function(id){var b=$(id);if(b)b.addEventListener('click',function(){inp.value='';inp.click();});});
   inp.addEventListener('change',function(){
     var fl=Array.prototype.slice.call(inp.files||[]), gecerli=[], red=[];
     fl.forEach(function(f){
