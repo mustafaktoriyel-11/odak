@@ -1539,6 +1539,9 @@ var SEKIL = (function () {
       g.FL = [l, b]; g.FR = [r - ox, b]; g.BL = [l + ox, b - oy]; g.BR = [r, b - oy]; g.A = [B.cx, t];
     } else if (ad === 'dikucgen') {          // v282: düzlem şekiller (dik açı solda altta)
       g.pg = [[l, t], [l, b], [r, b]]; g.dik = [l, b, 1, -1];
+    } else if (ad === 'eskenar') {            // kutuya sığan en büyük eşkenar üçgen (taban altta)
+      s = Math.min(w, h / 0.8660254); var e0 = B.cx - s / 2, eb = B.cy + s * 0.8660254 / 2;
+      g.pg = [[e0, eb], [e0 + s, eb], [B.cx, eb - s * 0.8660254]]; g.cent = 3;
     } else if (ad === 'ikizkenar') {
       g.pg = [[l, b], [r, b], [B.cx, t]]; g.ikiz = 1;
     } else if (ad === 'cesitkenar') {
@@ -1599,10 +1602,10 @@ var SEKIL = (function () {
         ctx.save(); ctx.lineWidth = Math.max(1, lw * 0.7);
         path(ctx, [[dx, dy - ms], [dx + ms, dy - ms], [dx + ms, dy]]); ctx.restore();
       }
-      if (g.ikiz) { // eşit kenar çentikleri
+      if (g.ikiz || g.cent) { // eşit kenar çentikleri (ikizkenar: iki yan kenar · eşkenar: üç kenar)
         var P = g.pg, ti = Math.max(lw * 3, Math.min(B.w, B.h) * 0.05);
         ctx.save(); ctx.lineWidth = Math.max(1, lw * 0.8);
-        [[P[0], P[2]], [P[1], P[2]]].forEach(function (e) {
+        (g.cent ? [[P[0], P[1]], [P[0], P[2]], [P[1], P[2]]] : [[P[0], P[2]], [P[1], P[2]]]).forEach(function (e) {
           var mx = (e[0][0] + e[1][0]) / 2, my = (e[0][1] + e[1][1]) / 2, vx = e[1][0] - e[0][0], vy = e[1][1] - e[0][1], L = Math.sqrt(vx * vx + vy * vy) || 1;
           var nx = -vy / L * ti, ny = vx / L * ti;
           lines(ctx, [[[mx - nx, my - ny], [mx + nx, my + ny]]]);
@@ -1698,11 +1701,13 @@ var SEKIL = (function () {
   }
 
   return {
-    sira: ['dikucgen', 'ikizkenar', 'cesitkenar', 'kare', 'dikdortgen', 'cember', 'kup', 'prizma', 'silindir', 'koni', 'kure', 'piramit', 'ucgen'],
-    ad: { dikucgen: 'Dik üçgen', ikizkenar: 'İkizkenar üçgen', cesitkenar: 'Çeşitkenar üçgen', kare: 'Kare', dikdortgen: 'Dikdörtgen', cember: 'Çember', kup: 'Küp', prizma: 'Dikdörtgenler prizması', silindir: 'Silindir', koni: 'Koni', kure: 'Küre', piramit: 'Piramit', ucgen: 'Üçgen prizma' },
+    sira: ['dikucgen', 'eskenar', 'ikizkenar', 'cesitkenar', 'kare', 'dikdortgen', 'cember', 'kup', 'prizma', 'silindir', 'koni', 'kure', 'piramit', 'ucgen'],
+    ad: { dikucgen: 'Dik üçgen', eskenar: 'Eşkenar üçgen', ikizkenar: 'İkizkenar üçgen', cesitkenar: 'Çeşitkenar üçgen', kare: 'Kare', dikdortgen: 'Dikdörtgen', cember: 'Çember', kup: 'Küp', prizma: 'Dikdörtgenler prizması', silindir: 'Silindir', koni: 'Koni', kure: 'Küre', piramit: 'Piramit', ucgen: 'Üçgen prizma' },
     kareMi: { cember: 1, kure: 1, kare: 1 },
+    oran: { eskenar: 0.8660254 },
     ikon: {
       dikucgen: 'M5 4v15h15zM5 15.5h3.5V19',
+      eskenar: 'M3.5 19.5h17L12 4.8zM12 18v3M6.6 11.2l2.4 1.4M17.4 11.2l-2.4 1.4',
       ikizkenar: 'M5 20h14L12 3zM7.6 11.6l1.5.6M16.4 11.6l-1.5.6',
       cesitkenar: 'M3 19.5h18L15.5 5z',
       kare: 'M5 5h14v14H5z',
@@ -1776,18 +1781,18 @@ var SEKIL = (function () {
     unlem:{ad:'Ünlem',c:[{d:'M12 4.4v10.2',w:1.6},{o:[12,19.2,1.2]}]},
     log:{ad:'log',t:[{s:'log',f:'M',h:9.6,x:12,y:12.6}]},
     ln:{ad:'ln',t:[{s:'ln',f:'M',h:8.4,x:12,y:12}]},
-    lim:{ad:'Limit',t:[{s:'lim',f:'M',h:7.6,x:12,y:9.4},{s:'x',f:'MI',h:3.1,x:7.2,y:18.1},{s:'→∞',f:'M',h:3.2,x:13.6,y:17.8}]},
+    lim:{ad:'Limit',t:[{s:'lim',f:'M',h:7.6,x:12,y:9.4},{s:'x',f:'MI',h:3.1,x:9.6,y:18.1},{s:'→',f:'M',h:2.4,x:14.4,y:17.6}]},
     integral:{ad:'İntegral',t:[{s:'∫',f:'S2',h:19,x:12,y:12}]},
     belirli:{ad:'Belirli integral',t:[{s:'∫',f:'S2',h:18,x:10.4,y:12},{s:'b',f:'MI',h:4.2,x:16.6,y:4.6},{s:'a',f:'MI',h:3.3,x:12.8,y:20.6}]},
     toplam:{ad:'Toplam',t:[{s:'∑',f:'S2',h:13.5,x:12,y:12}]},
     seri:{ad:'Seri',t:[{s:'∑',f:'S2',h:11.6,x:12,y:12},{s:'∞',f:'M',h:3,x:12,y:3.3},{s:'n',f:'MI',h:2.8,x:8.3,y:20.8},{s:'=1',f:'M',h:3.4,x:13.7,y:20.5}]},
     turev:{ad:'Türev',t:[{s:'dy',f:'MI',h:6.6,x:12,y:7.4},{s:'dx',f:'MI',h:5.2,x:12,y:17.1}],l:[[6.2,12.1,17.8,12.1,.9]]},
-    kok:{ad:'Kök',c:[{d:'M3.6 13.6l2.1-1.1 3.3 7.4 4.1-15.1h7.3',w:1.15}],t:[{s:'x',f:'MI',h:5.4,x:16.6,y:13.4}]},
+    kok:{ad:'Kök',c:[{d:'M4.2 13.4l2.3-1.2 3.6 8 4.4-16.2h5.3',w:1}]},
     pi:{ad:'Pi',t:[{s:'π',f:'M',h:9,x:12,y:12.4}]},
     sonsuz:{ad:'Sonsuz',t:[{s:'∞',f:'M',h:6.8,x:12,y:12}]},
     delta:{ad:'Delta',t:[{s:'Δ',f:'M',h:11,x:12,y:12}]}
   };
-  var MH_SIRA=['onay','yildiz','unlem','log','ln','lim','integral','belirli','toplam','seri','turev','kok','pi','sonsuz','delta'];
+  var MH_SIRA=['onay','yildiz','unlem','log','ln','lim','integral','toplam','seri','turev','kok','pi','sonsuz','delta'];
   var MF_F={M:'MFKatexMain',MI:'MFKatexMathI',S2:'MFKatexSize2'},MOLC={},FY=null;
   function fontYukle(){
     if(FY)return FY;
@@ -2181,7 +2186,8 @@ var SEKIL = (function () {
       var gx=son.clientX-c.ax,gy=son.clientY-c.ay;
       if(!c.boy&&Math.max(Math.abs(gx),Math.abs(gy))<8)return;
       c.boy=true;
-      if(SEKIL.kareMi&&SEKIL.kareMi[c.st.g]){var m=Math.max(Math.abs(gx),Math.abs(gy));gx=(gx<0?-1:1)*m;gy=(gy<0?-1:1)*m;}
+      if(SEKIL.oran&&SEKIL.oran[c.st.g]){var o=SEKIL.oran[c.st.g],m2=Math.max(Math.abs(gx),Math.abs(gy)/o);gx=(gx<0?-1:1)*m2;gy=(gy<0?-1:1)*m2*o;}
+      else if(SEKIL.kareMi&&SEKIL.kareMi[c.st.g]){var m=Math.max(Math.abs(gx),Math.abs(gy));gx=(gx<0?-1:1)*m;gy=(gy<0?-1:1)*m;}
       c.st.p=[Math.round((c.ax-r.left)/r.width*1e4)/1e4,Math.round((c.ay-r.top)/r.height*1e4)/1e4,Math.round((c.ax+gx-r.left)/r.width*1e4)/1e4,Math.round((c.ay+gy-r.top)/r.height*1e4)/1e4];
       canliCiz(c);return;
     }
