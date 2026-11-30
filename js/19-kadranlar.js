@@ -108,7 +108,7 @@
     o+='<g id="ks-don" class="ks-don"><line class="ks-direk" x1="74" y1="40" x2="74" y2="260"/><line class="ks-direk" x1="226" y1="40" x2="226" y2="260"/>'+
       '<g clip-path="url(#kdKap)"><path id="ks-ust" fill="url(#kdKum)"/><path id="ks-alt" fill="url(#kdKum)"/><line class="ks-akis" id="ks-akis" x1="150" x2="150"/><g id="ks-tane"></g></g>'+
       '<path class="ks-cam" d="'+camYol()+'"/><path class="ks-parlak" d="M'+f(150-yan(70)+9)+' 70Q'+f(150-yan(100)+12)+' 108 '+f(150-yan(128)+8)+' 132"/>'+
-      '<path class="ks-parlak" d="M'+f(150+yan(232)-10)+' 232Q'+f(150+yan(205)-12)+' 196 '+f(150+yan(178)-7)+' 172"/>'+
+      '<path class="ks-parlak" d="M'+f(150+yan(230)-12)+' 230Q'+f(150+yan(205)-16)+' 198 '+f(150+yan(182)-13)+' 177"/>'+
       '<rect class="ks-kapak" x="62" y="28" width="176" height="16" rx="8"/><rect class="ks-kapak" x="62" y="256" width="176" height="16" rx="8"/></g><g id="ks-bon"></g><g id="kd-z"></g>';
     svg.setAttribute('viewBox','0 0 300 398');svg.innerHTML=o;taneler=[];}
   function cizKs(k,dt){var p=oran(k),akan=S.calisiyor&&p>0&&p<1&&!donT;
