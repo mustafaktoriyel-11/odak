@@ -1392,6 +1392,9 @@ html.mf-gece .sn-izgara button.on,html.mf-gece .sn-liste button.on{background:va
   /* Çalışma: iki sütun */
   #pg-sayac.pg{display:none}
   body:not(.s-program):not(.s-istat):not(.s-mantik):not(.s-mevzuat):not(.s-kutuphane) #pg-sayac{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-auto-rows:auto;gap:16px 20px;align-items:start}
+  /* kaydırma önizlemesi: Çalışma başka sekmedeyken de (display:none kuralını aşar) gerçek yerleşimiyle görünür */
+  #pg-sayac.pg.onizle{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-auto-rows:auto;gap:16px 20px;align-items:start}
+  body.lv-odak #pg-sayac.pg.onizle{row-gap:0;column-gap:0}
   #pg-sayac>*{grid-column:2;margin:0!important}
   #pg-sayac>.yukle,#pg-sayac>.imza{grid-column:1/-1}
   #pg-sayac>.tb-masa{grid-column:1/-1;grid-row:1}

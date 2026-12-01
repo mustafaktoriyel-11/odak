@@ -847,6 +847,6 @@
     $('st-halka').addEventListener('click',function(){sayfa('program');window.scrollTo(0,0);});
   })();
   if(d.calisiyor&&kalanMs()<=0&&!sikBekliyor()){bitti();}
-  ciz();istatistik();
+  ciz();window.MF_SAYAC_CIZ=ciz;istatistik();
 })();
 

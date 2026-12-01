@@ -19,13 +19,13 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     if(document.querySelector('.pm-sheet.acik,#alarm.acik,#sik-sor.acik,#pm-curu.acik,#koc-onay.acik,#pm-not.acik,#pm-dnm.acik,#sil-p.acik'))return true;
     return !!(el&&el.closest&&el.closest('input,select,textarea,.kaydir,.pm-chips,.mt-sec,.mt-noktalar,.pr-gunler,.alt-nav,.st-cizim,.dg-cip,.dg-d,.kt-gor,.kt-ort,.kt-yan,.iz-test-ust'));
   }
-  var bekX=0,bekR=0,katman=false;
+  var bekX=0,bekR=0,katman=false,odTy=0,odKal=false;
   // Katman: kaydırma boyunca #pm, çıkan ve gelen sayfa kendi bileşik katmanında olsun (opaklık/dönüşüm yalnız derleyicide, her karede yeniden boyama yok)
   function katmanAc(){if(katman)return;katman=true;m.style.willChange='transform';if(sEl)sEl.style.willChange='opacity';if(hEl)hEl.style.willChange='opacity';}
   function katmanKapat(){katman=false;m.style.willChange='';if(sEl)sEl.style.willChange='';if(hEl)hEl.style.willChange='';}
   function uygula(x,gecis){
     var W=window.innerWidth,p=Math.min(1,Math.abs(x)/W);
-    m.style.transition=gecis||'none';m.style.transform=x?'translate3d('+x+'px,0,0)':'';
+    m.style.transition=gecis||'none';m.style.transform=(x||odTy)?'translate3d('+x+'px,'+odTy+'px,0)':'';
     if(sEl){sEl.style.transition=gecis?gecis.replace(/transform/g,'opacity'):'none';sEl.style.opacity=hEl?String(1-p*.85):String(1-p*.4);}
     if(hEl){hEl.style.transition=sEl.style.transition;hEl.style.opacity=String(Math.min(1,p*1.25));}
   }
@@ -35,12 +35,12 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     bekX=x;if(!bekR)bekR=requestAnimationFrame(function(){bekR=0;uygula(bekX);});
   }
   function temizle(){
-    window.MF_KAYIYOR=false;
+    window.MF_KAYIYOR=false;odTy=0;
     if(bekR){cancelAnimationFrame(bekR);bekR=0;}
     m.style.transition='';m.style.transform='';
     if(sEl){sEl.style.opacity='';sEl.style.transition='';}
     if(hEl){hEl.classList.remove('onizle');hEl.style.cssText='';}
-    katmanKapat();hEl=sEl=hedef=null;
+    katmanKapat();hEl=sEl=hedef=null;if(window.MF_ODAK_ONIZLE_KAPAT)window.MF_ODAK_ONIZLE_KAPAT(odKal);odKal=false;
   }
   function onizleKur(){
     SIRA[2]=window.LEX_TAKIP?window.LEX_TAKIP():'program';var i=SIRA.indexOf(simdiki()),j=i+yon;sEl=sayfaEl(simdiki());
@@ -50,7 +50,11 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     if(window.MF_HAZIRLA)window.MF_HAZIRLA(hedef);
     var pad=parseFloat(getComputedStyle(m).paddingLeft)||0;
     hEl.classList.add('onizle');var ic=m.clientWidth-2*pad,mw=parseFloat(getComputedStyle(hEl).maxWidth),w=isNaN(mw)?ic:Math.min(ic,mw); // geniş ekranda sekmeler ortada 980 px: önizleme de aynı yerde dursun (bitince yana sıçramasın)
-    hEl.style.top=(window.scrollY+(window.MF_ODAK_FARK?window.MF_ODAK_FARK():0))+'px';hEl.style.left=(pad+(ic-w)/2+yon*window.innerWidth)+'px';hEl.style.width=w+'px';hEl.style.opacity='0';katmanAc();
+    hEl.style.width=w+'px';   // odak önizlemesi ölçüm yapmadan önce genişlik belli olsun
+    var od=(hedef==='sayac'&&window.MF_ODAK_ONIZLE)?window.MF_ODAK_ONIZLE():null;   // Çalışma, sayaç çalışırken: önizleme odak yerleşimiyle
+    if(od){odTy=od.ty;m.style.transition='none';m.style.transform='translate3d(0,'+odTy+'px,0)';}
+    hEl.style.top=(window.scrollY+(od?od.top:(window.MF_ODAK_FARK?window.MF_ODAK_FARK():0)))+'px';hEl.style.left=(pad+(ic-w)/2+yon*window.innerWidth)+'px';hEl.style.width=w+'px';hEl.style.opacity='0';katmanAc();
+    if(od&&window.MF_ODAK_ONIZLE_SON){var od2=window.MF_ODAK_ONIZLE_SON();if(od2){odTy=od2.ty;m.style.transform='translate3d(0,'+odTy+'px,0)';hEl.style.top=(window.scrollY+od2.top)+'px';}}
   }
   var hk=false,devir=false,sonX=0,asim=0;   // hk: parmak Yolculuk haritasında; devir: sekme kaydırması haritadan devraldı
   function kamD(v){if(window.MF_IZ_KAM)MF_IZ_KAM.dondur(v);}
@@ -101,7 +105,7 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     var git=hedef,sure=Math.max(180,Math.min(340,(W-Math.abs(dx))/Math.max(.8,Math.abs(hiz))));
     ciz(-yon*W,'transform '+sure+'ms cubic-bezier(.25,.8,.25,1),opacity '+sure+'ms ease');
     setTimeout(function(){
-      var y=window.scrollY;temizle();if(window.MF_SAYFA)(window.LEX_GERI&&LEX_GERI.sekme(git)),window.MF_SAYFA(git);
+      var y=window.scrollY;odKal=true;temizle();if(window.MF_SAYFA)(window.LEX_GERI&&LEX_GERI.sekme(git)),window.MF_SAYFA(git);
       mesgul=false;
     },sure+20);
   },{passive:true});

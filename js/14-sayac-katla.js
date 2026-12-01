@@ -160,6 +160,34 @@
       void B.offsetWidth;B.classList.remove('oe-olc');
       return t1-t0;}catch(e){return 0;}
   };
+  // Yana kaydırırken Çalışma önizlemesi (sayaç çalışıyor): önizleme son odak yerleşimiyle gelir, kaydırma bitince hiçbir şey değişmez.
+  // Gövdeye lv-odak ve önizleme sayfasının katlanabilirleri uygulanır; giden sayfanın kayması (.ana kenar boşluğu) yatay kaydırma dönüşümüne eklenen dikey ty ile giderilir. Başlık (paylaşılan) bitişe kadar açık kalır.
+  var onz=null;
+  window.MF_ODAK_ONIZLE=function(){
+    try{if(onz)return onz.r;if(!/Duraklat/.test(bb.textContent)||sayacSayfasi())return null;
+      var B=document.body,m=$('pm'),h=document.querySelector('header.ust');if(!m)return null;
+      B.classList.add('oe-olc');var t0=m.getBoundingClientRect().top;
+      B.classList.add('lv-odak');var hl=hedefler().filter(function(e){return e!==h;});
+      hl.forEach(function(e){katla(e,true,true);});maskot();katla(mk,maskotsuz,true);
+      olc();var t1=m.getBoundingClientRect().top,tf=t1;
+      if(h){katla(h,true,true);tf=m.getBoundingClientRect().top;katla(h,false,true);}
+      onz={hl:hl,t0:t0,r:{ty:t0-t1,top:tf-t0}};void B.offsetWidth;B.classList.remove('oe-olc');return onz.r;
+    }catch(e){onz=null;return null;}
+  };
+  // Tablette son dikey ortalama (ortala) kaydırma bitince uygulanırdı: önizleme konumlandıktan sonra bir kez burada uygula, ty/üst konumu yeniden hesapla
+  window.MF_ODAK_ONIZLE_SON=function(){
+    try{if(!onz||innerWidth<760)return null;var B=document.body,m=$('pm'),h=document.querySelector('header.ust'),a0=acik;
+      B.classList.add('oe-olc');acik=true;try{ortala();}finally{acik=a0;}
+      var tr=m.style.transform;m.style.transform='';   // ölçüm kaydırma dönüşümü olmadan
+      var t1=m.getBoundingClientRect().top,tf=t1;if(h){katla(h,true,true);tf=m.getBoundingClientRect().top;katla(h,false,true);}
+      m.style.transform=tr;var t0=onz.t0;onz.r={ty:t0-t1,top:tf-t0};void B.offsetWidth;B.classList.remove('oe-olc');return onz.r;
+    }catch(e){return null;}
+  };
+  window.MF_ODAK_ONIZLE_KAPAT=function(kal){
+    if(!onz)return;var o=onz;onz=null;if(kal)return;
+    var B=document.body;B.classList.add('oe-olc');B.classList.remove('lv-odak');
+    o.hl.forEach(function(e){katla(e,false,true);});katla(mk,true,true);void B.offsetWidth;B.classList.remove('oe-olc');
+  };
   function guncelle(aninda){
     var on=/Duraklat/.test(bb.textContent)&&sayacSayfasi();
     if(on===acik)return;var ilk=acik===null;acik=on;bitirGecis();
@@ -207,7 +235,11 @@
   // odak açıkken sayfaya sonradan eklenen kartlar da katlansın
   new MutationObserver(function(ms){if(!acik)return;ms.forEach(function(m){[].forEach.call(m.addedNodes,function(n){if(n.nodeType===1&&n!==mk&&n.parentNode===sy&&n!==sy.querySelector('section.kart'))katla(n,true,true);});});}).observe(sy,{childList:true});
   // Kadran kutusu sonradan ölçü değiştirir (yeni kadran yüklenince 230 → 340 px): odak ölçeği yanlış ölçüyle hesaplanıp taşacak kadar büyük kalmasın; ölçü değişince geçişsiz yeniden sığdır
-  function yenidenSigdir(){if(!acik)return;var B=document.body;B.classList.add('oe-olc');olc();if(innerWidth>=760){clearTimeout(ortalaT);ortala();}void B.offsetWidth;B.classList.remove('oe-olc');}
+  function goster(){if(!saat._gizIlk)return;saat._gizIlk=0;saat.style.visibility='';}
+  function yenidenSigdir(){if(!acik){goster();return;}var B=document.body;B.classList.add('oe-olc');olc();if(innerWidth>=760){clearTimeout(ortalaT);ortala();}void B.offsetWidth;B.classList.remove('oe-olc');if(window.MF_KD_ORAN&&saat.querySelector('svg.kd'))goster();}
+  window.MF_ODAK_SIGDIR=yenidenSigdir;
   try{var roW=saat.offsetWidth,roH=saat.offsetHeight;new ResizeObserver(function(){var w=saat.offsetWidth,h=saat.offsetHeight;if(w===roW&&h===roH)return;roW=w;roH=h;yenidenSigdir();}).observe(saat);}catch(_){}
   (function(){var B=document.body;B.classList.add('oe-olc');guncelle(true);void B.offsetWidth;B.classList.remove('oe-olc');})();
+  // Açılışta çalışan sayaç: kadran dosyası (19) henüz yüklenmedi, kadran yer tutucu ölçüsünde; yanlış ölçekle bir kare bile görünmesin, ilk doğru sığdırmaya kadar gizli
+  if(acik&&!window.MF_KD_ORAN){saat._gizIlk=1;saat.style.visibility='hidden';setTimeout(function(){yenidenSigdir();goster();},1500);}
 })();

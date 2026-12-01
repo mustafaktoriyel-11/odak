@@ -280,4 +280,6 @@
   SECIM.forEach(function(x){var b=document.createElement('button');b.type='button';b.setAttribute('role','radio');b.dataset.v=x[0];b.innerHTML=mini(x[0])+'<span>'+x[1]+'</span>';
     b.addEventListener('click',function(){secim=x[0];try{localStorage.setItem(K,secim);}catch(e){}uygula();});kap.appendChild(b);});
   uygula();
+  // Kadran dosyası sayaçtan sonra yüklenir: ilk çizim ilk saniye tiğine (1 sn) kalırsa açılışta kadran boş/yanlış ölçüde görünüyordu; durumu hemen çiz (geçişsiz)
+  if(window.MF_SAYAC_CIZ){var B=document.body;B.classList.add('oe-olc');try{window.MF_SAYAC_CIZ();}catch(e){}void B.offsetWidth;B.classList.remove('oe-olc');if(window.MF_ODAK_SIGDIR)try{window.MF_ODAK_SIGDIR();}catch(e){}}
 })();
