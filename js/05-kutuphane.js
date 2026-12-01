@@ -2573,6 +2573,17 @@ var SEKIL = (function () {
     ctx.fillStyle='rgba(255,122,26,.95)';ctx.fillText(t,W-f*.9,H-f*.65);ctx.restore();
   }
   function blobYap(c,tip,kal){return new Promise(function(ok){c.toBlob(ok,tip,kal);});}
+  // dışa aktarırken çizimler, görüntüleyicideki gibi ayrı saydam katmanda çizilip resmin üstüne konur.
+  // (Fosforlu/boya 'multiply' ile doğrudan resmin üstüne çizilince koyu zeminde kararıp siyahımsı çıkıyordu.)
+  function notlariBas(ctx,notL,W,H){
+    if(!notL||!notL.length)return;
+    var cok=notL.some(function(st){return st.t==='f'||(st.t==='b'&&st.o===0);});
+    if(!cok){notL.forEach(function(st){cizgi(ctx,st,W,H);});return;}
+    var k=null;try{k=document.createElement('canvas');k.width=W;k.height=H;var kx=k.getContext('2d');if(!kx)throw 0;
+      notL.forEach(function(st){cizgi(kx,st,W,H);});ctx.drawImage(k,0,0);}
+    catch(e){notL.forEach(function(st){cizgi(ctx,st,W,H,true);});}   // bellek yetmezse: katmansız, karartmadan
+    if(k){k.width=k.height=0;}
+  }
   async function sayfaResmi(pdf,n,notL){
     var page=await pdf.getPage(n),v1=page.getViewport({scale:1});
     var olcek=Math.min(2.2,1700/Math.max(v1.width,1));if(v1.width*v1.height*olcek*olcek>6e6)olcek=Math.sqrt(6e6/(v1.width*v1.height));
@@ -2580,7 +2591,7 @@ var SEKIL = (function () {
     c.width=Math.max(1,Math.floor(vp.width));c.height=Math.max(1,Math.floor(vp.height));
     var ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);
     await page.render({canvasContext:ctx,viewport:vp}).promise;
-    (notL||[]).forEach(function(st){cizgi(ctx,st,c.width,c.height);});
+    notlariBas(ctx,notL,c.width,c.height);
     filigran(ctx,c.width,c.height);
     try{page.cleanup();}catch(e){}
     var b=await blobYap(c,'image/jpeg',.86);
@@ -2597,7 +2608,7 @@ var SEKIL = (function () {
       var c=document.createElement('canvas');c.width=Math.max(1,Math.round(w*k));c.height=Math.max(1,Math.round(h*k));
       var ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(im,0,0,c.width,c.height);
       var notL=(d.m.not&&d.m.not[1])||[];
-      notL.forEach(function(st){cizgi(ctx,st,c.width,c.height);});
+      notlariBas(ctx,notL,c.width,c.height);
       var b=await blobYap(c,tur==='png'?'image/png':'image/jpeg',.92);c.width=c.height=0;
       if(!b)throw new Error('uretim');return b;
     }finally{URL.revokeObjectURL(url);}
