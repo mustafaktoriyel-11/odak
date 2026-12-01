@@ -1,9 +1,9 @@
-# MF Odak devir notu (son güncelleme 1 Aralık 2026, sabah)
+# MF Odak devir notu (son güncelleme 1 Aralık 2026, öğle)
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
-- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v308**.
+- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v309**.
 - **Uygulama özellik olarak tamam; darboğaz Play yayını.** Play geliştirici hesabının adres doğrulaması bekliyor (aşağıda). Yeni büyük özellik yerine: cihaz kontrolü → Play kapalı test.
 - AAB: her `[apk]` etiketli commit'te GitHub Actions derler → https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab (yükleme anahtarıyla imzalı; anahtar yalnız Mustafa'da ve GitHub Secrets'ta).
 - Test APK (Play dışı, farklı imza; Play sürümünden önce telefondan kaldırılmalı): https://github.com/mustafaktoriyel-11/odak/releases/download/android-test/mf-odak-test.apk
@@ -51,7 +51,12 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - bc/ks her karede, öteki kadranlar saniyede 4 çizim (pil). Geçiş kuralı: animasyon sırasında viewBox/innerHTML değişmez. CSS'te kd-ks seçicilerinin kd-zd/kd-fb/kd-ay karşılıkları var; `14-sayac-katla.js` `kdUzun` = dijital dışı her kadran.
 - Önerilip **istenmeyenler:** Güneş saati, Kelime saati, Aruz kalıbı. Yeniden önerme.
 
-## 7. Sıradaki büyük iş: Not defterleri (Mustafa onayladı, 1 Aralık; ayrı oturumda başlanacak)
+## 7. Not defterleri — **1. aşama bitti (v309)**, sırada 2. aşama
+- v309'da olan: `Not defterlerim` sekmesi (`data-bol="not"`, `#kt-not-bol`), spiralsiz raf (`ciNot`, `ndHtml`), hazır ders defterleri sanal (`nd-h-<ders>`, `sanal`; ilk çizgide IndexedDB'ye yazılır), yeni defter formu (`#kt-not-sheet`), kayıt `meta` deposunda `tip:'not'` (`kagit`, `sayfa`, `not`), görüntüleyici `gorAc` → `notDefterAc`/`notOlcek` (CSS kâğıt), `ndGit` sayfa çevirme + atlama kutusu + kaydırma, 80. sayfada Yeni cilt, yedekte var; `dosyalar()` defterleri dışlar.
+- Telefonda bakılacak: kalem kaldırılınca hemen › dokunuşu yutuluyor mu; kaydırma/yakınlaştırma; okuma süresi sorusu defterlerde de çıkıyor (istenirse kapat).
+- Eksik (2. aşama): yeniden adlandır/sil (`⋯` yok), ders kapak tasarımları, sayfa küçük resimleri, PDF, tablette çift sayfa.
+
+### İlk plan (1 Aralık)
 Amaç: dosya yüklemeden, doğrudan **elle not alınan** defterler. Mustafa yüz yüze özel derste öğrencinin tabletinde de kullanacak (gizli anahtar/öğretmen kilidi fikri bunun yerine bırakıldı).
 - **Yer:** Kütüphane'de üçüncü sekme → `Soru defterim · Not defterlerim · Dosyalarım`. Menüye/Çalışma ekranına düğme eklenmez.
 - **Görünüm:** klasik defter (spiral **yok**, soru defterlerinden net ayrışsın: onlar üstten spiralli). Kapak tasarımları yapılacak (ders başına uygun kapak; iki renkli temalarda temanın iki rengi, kitap rafındaki gibi). Sayfalarda logo vs. **yok**.
