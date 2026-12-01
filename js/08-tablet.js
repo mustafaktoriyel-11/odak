@@ -29,10 +29,11 @@
     else if(o.bugunTamam)alt='<p><b>Bugünün seti tamam</b>'+(o.seri>0?' · Seri '+o.seri+' gün':'')+(o.sonraki?'<br>Sıradaki durak: '+o.sonraki:'')+'</p><button type="button" class="tb-yol-git ikincil">Haritaya git ›</button>';
     else alt='<p><b>Bugünün 5 sorusu hazır</b>'+(o.sonraki?'<br>Sıradaki durak: '+o.sonraki:'')+'</p><button type="button" class="tb-yol-git">Başla ›</button>';
     var hr='';if(o&&o.sinif&&o.x!=null)hr='<div class="tb-yol-harita" aria-hidden="true"><img alt="" loading="lazy" src="veri/izinde/harita.svg"><svg class="tb-yol-iz"></svg></div>';
-    yol.innerHTML=ust+hr+alt;if(hr)haritaYerlestir(o);var g=yol.querySelector('.tb-yol-git');if(g)g.onclick=function(){if(window.MF_SAYFA)window.MF_SAYFA('mantik');};}
+    yol.innerHTML=ust+hr+alt;if(hr)haritaYerlestir(o,true);var g=yol.querySelector('.tb-yol-git');if(g)g.onclick=function(){if(window.MF_SAYFA)window.MF_SAYFA('mantik');};}
   // mini harita: bulunulan durak ortada, sıradaki durağa kesik çizgi
-  var yolSon=null,yolZ=0;
-  function haritaYerlestir(o){yolSon=o;var k=yol.querySelector('.tb-yol-harita');if(!k)return;var W=k.clientWidth,H=k.clientHeight;if(!W||!H){return;}   /* gizli sekme: ResizeObserver görünür olunca yeniden çağırır (eskiden her 300 ms'de bir boşuna yoklanıyordu) */
+  var yolSon=null,yolZ=0,yolW0=0,yolH0=0;
+  function haritaYerlestir(o,zorla){yolSon=o;var k=yol.querySelector('.tb-yol-harita');if(!k)return;var W=k.clientWidth,H=k.clientHeight;if(!W||!H){return;}
+    if(!zorla&&Math.abs(W-yolW0)<=1&&Math.abs(H-yolH0)<=1&&k.querySelector('img').style.width)return;yolW0=W;yolH0=H;   /* gizli sekme: ResizeObserver görünür olunca yeniden çağırır (eskiden her 300 ms'de bir boşuna yoklanıyordu) */
     if(/(^|\s)lv-odak(\s|$)/.test(document.body.className)){clearTimeout(yolZ);yolZ=setTimeout(function(){haritaYerlestir(yolSon);},300);return;}
     var MW=2576,MH=1438,sc=Math.max(W/900,H/MH),cx=o.x,cy=o.y;if(o.nx!=null){cx=(o.x+o.nx)/2;cy=(o.y+o.ny)/2;var gx=Math.abs(o.nx-o.x)+160,gy=Math.abs(o.ny-o.y)+120;sc=Math.max(H/MH,Math.min(W/600,Math.min(W/gx,H/gy)));}
     var L=Math.min(0,Math.max(W-MW*sc,W/2-cx*sc)),T=Math.min(0,Math.max(H-MH*sc,H/2-cy*sc)),im=k.querySelector('img');
@@ -42,7 +43,7 @@
     if(o.nx!=null){var b=p(o.nx,o.ny);h+='<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" class="tb-iz-cizgi"/><circle cx="'+b[0]+'" cy="'+b[1]+'" r="5" class="tb-iz-sonraki"/>';}
     h+='<circle cx="'+a[0]+'" cy="'+a[1]+'" r="11" class="tb-iz-hale"/><circle cx="'+a[0]+'" cy="'+a[1]+'" r="6" class="tb-iz-burada"/>';sv.innerHTML=h;}
   // odak moduna girip çıkarken kutucuk boyutu akar (0 ↔ tam genişlik): ara boyutla yapılan yerleşim kalıcı kalmasın, boyut oturunca yeniden yerleştir
-  if(window.ResizeObserver){var yolG=0;new ResizeObserver(function(){clearTimeout(yolG);yolG=setTimeout(function(){if(yolSon)haritaYerlestir(yolSon);},150);}).observe(yol);}
+  if(window.ResizeObserver){var yolG=0;new ResizeObserver(function(){if(yolG)return;yolG=requestAnimationFrame(function(){yolG=0;if(yolSon)haritaYerlestir(yolSon);});}).observe(yol);}   /* rAF'ta birleşir (ilk görünür karede yerleşir), boyut ≤1 px değiştiyse işlem yok: geri besleme döngüsü olmaz */
   var yolW=innerWidth;addEventListener('resize',function(){if(innerWidth!==yolW){yolW=innerWidth;yolYaz();}});
   yolYaz();setTimeout(yolYaz,1500);setTimeout(yolYaz,4000);
   document.addEventListener('visibilitychange',function(){if(!document.hidden)yolYaz();});
