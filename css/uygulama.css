@@ -117,6 +117,12 @@ html.mf-gece .pm-tut-ip{background:var(--m-e6eafa);color:var(--m-1c2e8a)}html.mf
 .pm-sheet.acik{display:flex}.pm-sheet.gor{background:rgba(var(--z-0a1030-rgb),.55)}
 .sheet-k{width:100%;max-width:640px;background:var(--m-fafbff);border-radius:24px 24px 0 0;padding:10px 18px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -8px 30px rgba(var(--m-0f1e8c-rgb),.18);transform:translateY(100%);transition:transform .28s cubic-bezier(.2,.8,.2,1)}
 .pm-sheet.gor .sheet-k{transform:none}
+/* alt sayfa içeriği ekrandan uzunsa kendi içinde kayar; kaydırma arka sayfaya taşmaz */
+.pm-sheet .sheet-k{max-height:92vh;max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.pm-sheet,.kt-ort,.el-ort,.iz-pencere,#alarm,#alm-izn,#bil-izn,#sik-izn,#sik-sor,#pm-curu,#koc-onay,#pm-not,#pm-dnm,#sil-p,#ders-sec,#gzl{overscroll-behavior:contain}
+.kt-panel,.iz-p-ic,.el-panel,#gzl .gzl-i{overscroll-behavior:contain}
+/* js/31-kilit.js: herhangi bir kart/pencere açıkken arka plan kaydırılamaz */
+html.mf-kilit,html.mf-kilit body{overflow:hidden;overscroll-behavior:none}
 .sheet-tut{width:40px;height:5px;border-radius:3px;background:var(--m-c9d2f5);margin:0 auto 12px}
 .sheet-ust{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:12px}
 .sheet-ust b{font-size:19px;color:var(--m-1c2e8a)}.sheet-ust span{font-size:13px;color:var(--z-7a8099)}
@@ -1574,7 +1580,6 @@ html.mf-gece .bl-sw[aria-checked=true] i{background:var(--v-ff7a00)}
 html.mf-gece .bl-sec select{background:var(--z-232b52);border-color:var(--z-3a4ba0);color:#fff}
 html.mf-gece .bl-uyari{color:#FFA040}#pm-saat{cursor:pointer;-webkit-tap-highlight-color:transparent}.pm-ayar .pm-sinav{display:none;margin:0}.pm-ayar .pm-sinav.acik{display:flex}
 .ses-kunye{margin:10px 2px 0;font-size:13px;color:var(--m-1c2e8a);line-height:1.45}.ses-kunye small{font-size:11px;color:var(--z-7a8099)}.ses-kunye a{color:inherit}html.mf-gece .ses-kunye{color:var(--m-e8ecfa)}html.mf-gece .ses-kunye small{color:var(--z-aeb6d3)}
-.ses-pl{margin:12px 0 0;border:1.5px solid var(--m-e3e7f5);border-radius:14px;background:#fff;padding:0 12px}.ses-pl summary{cursor:pointer;list-style:none;padding:12px 0;font-weight:700;font-size:14.5px;color:var(--m-1c2e8a)}.ses-pl summary::-webkit-details-marker{display:none}.ses-pl summary small{font-weight:600;color:#c4302b;margin-left:6px;font-size:11.5px}.ses-pl-l{display:flex;flex-direction:column;gap:2px;padding-bottom:6px}.ses-pl-l a{display:block;padding:9px 4px;border-top:1px solid var(--m-e3e7f5);color:var(--m-1c2e8a);text-decoration:none;font-size:14px}.ses-pl-l a.ses-pl-ana{font-weight:800;color:var(--m-1e3bd6)}.ses-pl-p{display:block;padding:5px 4px 5px 22px;font-size:13px;color:var(--z-5a6180)}html.mf-gece .ses-pl-p{color:var(--z-aeb6d3)}.ses-pl-not{margin:0 0 10px;font-size:11.5px;color:var(--z-7a8099)}html.mf-gece .ses-pl{background:var(--z-232b52);border-color:var(--z-2e3766)}html.mf-gece .ses-pl summary,html.mf-gece .ses-pl-l a{color:var(--m-e8ecfa)}html.mf-gece .ses-pl-l a{border-top-color:var(--z-2e3766)}
 
 /* ---- Odak ekranı ---- */
 :root{--oeE:cubic-bezier(.22,.8,.26,1);--oeT:.6s}
@@ -1621,8 +1626,6 @@ body.oe-gecis .pm-saat .pm-muzik{opacity:0;visibility:hidden;pointer-events:none
 #pm-ses-p .ses-kartlar button small{font-size:11px;line-height:1.3}
 #pm-ses-p .ses-kartlar button.on::after{top:50%;right:9px;width:16px;height:16px;font-size:10px;margin-top:-8px}
 #pm-ses-p .ses-kunye{margin-top:8px;font-size:12.5px}
-#pm-ses-p .ses-pl{margin-top:8px;border-radius:12px}
-#pm-ses-p .ses-pl summary{padding:10px 0;font-size:13.5px}
 #pm-ses-p .ses-sev{margin:12px 2px 4px}
 #pm-ses-p .ses-sev-s{padding:6px 12px}
 #pm-ses-p .ses-not{margin:8px 2px 10px;font-size:11.5px}
@@ -1978,10 +1981,10 @@ html.mf-gece .pm-mod button.aktif[data-m="deneme"]{background:var(--m-3d5afe)}
 #pm-ses-p #ses-tamam{padding:15px;font-size:17px;font-weight:800;border-radius:14px}
 /* 5) Tüm aç-kapa işaretleri aynı ok (⌄, açılınca ⌃) */
 details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}
-details.kart>summary,details.ses-pl>summary{display:flex;align-items:center;gap:8px}
-details.kart>summary::after,details.ses-pl>summary::after,.pm-acc-b::after{content:"";display:inline-block;width:7px;height:7px;margin-left:auto;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s;opacity:.7;flex:none}
+details.kart>summary{display:flex;align-items:center;gap:8px}
+details.kart>summary::after,.pm-acc-b::after{content:"";display:inline-block;width:7px;height:7px;margin-left:auto;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s;opacity:.7;flex:none}
 .pm-acc-b::after{margin-left:10px;vertical-align:middle;font-size:0}
-details[open].kart>summary::after,details[open].ses-pl>summary::after,.pm-acc[open] .pm-acc-b::after{transform:rotate(-135deg) translate(-2px,0);content:""}
+details[open].kart>summary::after,.pm-acc[open] .pm-acc-b::after{transform:rotate(-135deg) translate(-2px,0);content:""}
 /* 6) Tek mavi: kraliyet mavisi var(--m-1e3bd6) (gece var(--m-3d5afe)) */
 .koc-zoom{background:var(--m-1e3bd6)}
 .an-btn,.sb-buyuk{background:var(--m-1e3bd6)}
@@ -1995,7 +1998,6 @@ html.mf-gece #pm-sinav{background-color:var(--z-232b52);border-color:var(--z-3a4
 .ust h1 small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11.5px}
 .kd .dj-link{text-decoration:none;font-weight:800}
 .imza a{text-decoration:none;font-weight:600;color:inherit;border-bottom:1px dotted currentColor}
-.ses-pl summary small{color:var(--z-7a8099)}
 .pm-acc-b{font-size:17px}
 /* Tek renk çizgi ikonlar (index.html #mf-ikonlar) — emojilerin yerine */
 .ic{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.22em;margin-right:.38em;flex:none;overflow:visible}
