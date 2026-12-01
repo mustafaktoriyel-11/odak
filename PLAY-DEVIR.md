@@ -68,7 +68,7 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 - **Fibonacci:** 1,1,2,3,5,8,13,21 kareleri (34×21), spiral içten dışa; her kareye kenarı kadar süre (toplam 54 pay), geçerli karenin çeyrek dairesi dolar. viewBox 300×304 (`MF_KD_ORAN` → 304/300). Geometri `FB` dizisinde (teğet sürekli yaylar).
 - İkisi de saniyede 4 çizim (pil); bc/ks her karede. CSS'te kd-ks geçen tüm seçicilere kd-zd/kd-fb eklendi; `14-sayac-katla.js` `kdUzun` = dijital dışı her kadran.
 - **Ay evreleri** (`ay`, v301): süre ilerledikçe yeni aydan dolunaya (oran·π evre açısı, terminatör yarım elips), çevrede turuncu ilerleme halkası, altta evre adı + % aydınlık. viewBox 300×398.
-- Öneri havuzu (sosyal/EA/sözel/dil için, Mustafa henüz seçmedi): Güneş saati (gölge döner), Aruz kalıbı (heceler dolar; sözel), Kelime saati (İngilizce harf ızgarası; dil).
+- Güneş saati, Aruz kalıbı, Kelime saati önerildi; Mustafa istemedi (1 Aralık). Kadran işi şimdilik tamam.
 - **Sıradaki:** Mustafa telefonda/tablette gündüz-gece, mola (yeşil) ve deneme kontrolü; geri bildirime göre ince ayar ; v300: Fibonacci sol alt köşede geçerli karenin oranı (φ ≈ 13/8 = 1,625).
 
 ## 30 Kasım–1 Aralık gecesi yapılanlar (v270–v286, hepsi main'de)
