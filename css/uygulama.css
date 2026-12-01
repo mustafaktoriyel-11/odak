@@ -2315,6 +2315,7 @@ html.mf-gece .sim-puan{background:var(--z-1a2142);border-color:var(--z-2f3970)}h
 
 /* ===== Yolculuk ilk giriş perdesi: iki kanat ortadan ayrılır ===== */
 .iz-perde{position:fixed;inset:0;z-index:59;pointer-events:none;overflow:hidden}
+.iz-perde-oniz{position:absolute;left:0;right:0;top:0;bottom:auto;height:100vh;z-index:5}   /* kaydırma önizlemesinde sayfanın içinde, sayfayla birlikte kayar */
 .iz-pd-k{position:absolute;top:0;bottom:0;width:50.5%;overflow:hidden;
   background:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/34px 34px,linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/34px 34px,radial-gradient(120% 90% at 50% 45%,var(--m-2346f5) 0%,var(--m-16207a) 55%,var(--z-0b1236) 100%);
   transition:transform 1.05s cubic-bezier(.7,0,.2,1);will-change:transform}

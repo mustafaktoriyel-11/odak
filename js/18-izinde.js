@@ -675,9 +675,8 @@
   function perdeAc(kur){
     var az=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
     var p=document.createElement('div');p.className='iz-perde';p.setAttribute('aria-hidden','true');
-    var amb='<div class="iz-pd-amb"><svg class="iz-pd-pus" viewBox="0 0 24 24"><use href="#i-pusula"/></svg><b>MATEMATİĞİN İZİNDE</b><small>Ishango\'dan Ankara\'ya</small></div>';
-    p.innerHTML='<div class="iz-pd-k sol"><div class="iz-pd-ic">'+amb+'</div></div><div class="iz-pd-k sag"><div class="iz-pd-ic">'+amb+'</div></div>';
-    document.body.appendChild(p);void p.offsetWidth;p.classList.add('gor');
+    p.innerHTML=perdeAmb();
+    document.body.appendChild(p);void p.offsetWidth;p.classList.add('gor');onizPerdeKaldir();
     var t0=Date.now(),bitti=false;
     function ac(){if(bitti)return;bitti=true;window.removeEventListener('mf-iz-hazir',hazir);
       var kalan=Math.max(0,(az?150:650)-(Date.now()-t0));
@@ -690,9 +689,17 @@
     var mo=new MutationObserver(function(){if(!document.body.classList.contains('s-mantik')){mo.disconnect();p.remove();bitti=true;}});mo.observe(document.body,{attributes:true,attributeFilter:['class']});
     setTimeout(function(){mo.disconnect();},5000);
   }
-  window.MF_MT=function(){if(aktif){soruCiz();return;}
-    if(!perdeGoruldu&&sinif()&&!(sonGiris&&$('iz-harita'))){perdeGoruldu=true;try{sessionStorage.setItem('mf-iz-perde','1');}catch(e){}perdeAc(giris);return;}
-    giris();};
+  // kaydırma önizlemesi: kapalı perde sayfayla birlikte kayarak gelir (ağır harita kurulumu yok); perde kaydırma bitip sekme açılınca açılır
+  function perdeAmb(){var amb='<div class="iz-pd-amb"><svg class="iz-pd-pus" viewBox="0 0 24 24"><use href="#i-pusula"/></svg><b>MATEMATİĞİN İZİNDE</b><small>Ishango\'dan Ankara\'ya</small></div>';
+    return '<div class="iz-pd-k sol"><div class="iz-pd-ic">'+amb+'</div></div><div class="iz-pd-k sag"><div class="iz-pd-ic">'+amb+'</div></div>';}
+  function onizPerde(){var pg=document.getElementById('pg-mantik');if(!pg||pg.querySelector('.iz-perde-oniz'))return;
+    var p=document.createElement('div');p.className='iz-perde iz-perde-oniz';p.setAttribute('aria-hidden','true');p.innerHTML=perdeAmb();pg.appendChild(p);}
+  function onizPerdeKaldir(){var x=document.querySelector('.iz-perde-oniz');if(x)x.remove();}
+  window.MF_MT=function(){if(aktif){onizPerdeKaldir();soruCiz();return;}
+    var gerek=!perdeGoruldu&&sinif()&&!(sonGiris&&$('iz-harita'));
+    if(gerek&&window.MF_KAYIYOR){onizPerde();return;}
+    if(gerek){perdeGoruldu=true;try{sessionStorage.setItem('mf-iz-perde','1');}catch(e){}perdeAc(giris);return;}
+    onizPerdeKaldir();giris();};
   rozet();
   if(location.hash==='#mantik'&&window.MF_SAYFA)window.MF_SAYFA('mantik');
   // uygulama açılınca boşta: Yolculuk verisini önceden yükle (sekme anında açılsın)

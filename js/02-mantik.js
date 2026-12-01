@@ -35,6 +35,7 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     bekX=x;if(!bekR)bekR=requestAnimationFrame(function(){bekR=0;uygula(bekX);});
   }
   function temizle(){
+    window.MF_KAYIYOR=false;
     if(bekR){cancelAnimationFrame(bekR);bekR=0;}
     m.style.transition='';m.style.transform='';
     if(sEl){sEl.style.opacity='';sEl.style.transition='';}
@@ -45,6 +46,7 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     SIRA[2]=window.LEX_TAKIP?window.LEX_TAKIP():'program';var i=SIRA.indexOf(simdiki()),j=i+yon;sEl=sayfaEl(simdiki());
     if(j<0||j>=SIRA.length){hedef=null;return;}
     hedef=SIRA[j];hEl=sayfaEl(hedef);
+    window.MF_KAYIYOR=true;   // hazırlayanlar bunu görüp ağır işi/perdeyi kaydırma bitince yapar
     if(window.MF_HAZIRLA)window.MF_HAZIRLA(hedef);
     var pad=parseFloat(getComputedStyle(m).paddingLeft)||0;
     hEl.classList.add('onizle');var ic=m.clientWidth-2*pad,mw=parseFloat(getComputedStyle(hEl).maxWidth),w=isNaN(mw)?ic:Math.min(ic,mw); // geniş ekranda sekmeler ortada 980 px: önizleme de aynı yerde dursun (bitince yana sıçramasın)
