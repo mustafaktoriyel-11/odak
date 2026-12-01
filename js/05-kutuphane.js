@@ -2863,6 +2863,7 @@ var SEKIL = (function () {
     a.bitti=true;clearTimeout(a.zt);
     a.an.forEach(function(x){try{x.cancel();}catch(e){}});
     if(NDB){NDB=false;if(!iptal&&G&&CZ.acik)ipucuYaz();}
+    if(a.rzOff)a.rzOff();
     if(a.gp)a.gp.style.visibility='';   // gerçek sayfa (biçimlenme sürerken gizliydi) kopyanın tam altında açılır
     if(a.kok.parentNode)a.kok.parentNode.removeChild(a.kok);
     a.btn.style.visibility='';
@@ -2872,7 +2873,31 @@ var SEKIL = (function () {
     KMESGUL=false;
     if(iptal){if(a.yeni&&a.m.sanal&&!notSay(a.m)){var i=st.meta.indexOf(a.m);if(i>=0)st.meta.splice(i,1);}}
   }
+  // v324: ekran (WebView) boyutu oturana dek bekler: tam ekran/sistem çubukları gizlenince Android görünüm alanını yeniden boyutlar ve
+  // işleme kısa süre duraklayabilir. Boyut değişmezse (zaten tam ekran, web) 250 ms sonra; değişirse son boyutlanmadan ~100 ms sonra başlar
+  function ekranOtur(cb){
+    var bit=false,t1=0,t2=0,ilk=false,vp=window.visualViewport;
+    function son(){
+      if(bit)return;bit=true;clearTimeout(t1);clearTimeout(t2);
+      window.removeEventListener('resize',rz);if(vp)vp.removeEventListener('resize',rz);
+      cb();
+    }
+    function rz(){if(!ilk){ilk=true;t2=setTimeout(son,700);}clearTimeout(t1);t1=setTimeout(son,100);}
+    window.addEventListener('resize',rz);if(vp)vp.addEventListener('resize',rz);
+    t1=setTimeout(son,250);
+  }
   function ndAc(btn,id,ders){
+    if(KMESGUL||G||ND_ANI)return;
+    // v324: tam ekran, dokunuşta (kullanıcı hareketi) ve açılış animasyonundan ÖNCE istenir; ölçümler yeni boyuta göre yapılır
+    KMESGUL=true;
+    try{if(!tamEkranMi())tamEkranIste();yerelTam(true);}catch(x){}
+    ekranOtur(function(){
+      KMESGUL=false;
+      if(btn&&!btn.isConnected){var l=document.querySelectorAll('.nd-df'),i;btn=null;for(i=0;i<l.length;i++)if(l[i].getAttribute('data-nd')===id){btn=l[i];break;}}
+      ndAc2(btn,id,ders);
+    });
+  }
+  function ndAc2(btn,id,ders){
     if(KMESGUL||G||ND_ANI)return;
     var m=bul(id),yeni=false;
     if(!m){m=hazirYap(ders||id);st.meta.push(m);yeni=true;}
@@ -2905,7 +2930,9 @@ var SEKIL = (function () {
     var A={kok:kok,btn:btn,m:m,yeni:yeni,an:[],bitti:false,zt:0,gecti:false};ND_ANI=A;
     if(window.LEX_GERI)window.LEX_GERI.ekle('nd-ani',function(){A.geriden=true;ndAniBitir(A,true);});
     function an(el,kf,o){o.fill='forwards';var x=el.animate(kf,o);A.an.push(x);return x;}
-    function solMu(){var f=an(kok,[{opacity:1},{opacity:0}],{duration:200,easing:'ease-out'});f.onfinish=function(){ndAniBitir(A,false);};A.zt=setTimeout(function(){ndAniBitir(A,false);},700);}
+    function rzDin(){A.rz=true;if(A.gh&&!A.ab){A.ab=true;A.an.forEach(function(x){try{x.cancel();}catch(e){}});if(A.gh.parentNode)A.gh.parentNode.removeChild(A.gh);solMu();}}   // v324: geçiş sürerken ekran boyutu değişti: hayalet bırakılır, gerçek sayfa görünür, kaplama kısa süre solar
+    window.addEventListener('resize',rzDin);A.rzOff=function(){window.removeEventListener('resize',rzDin);};
+    function solMu(){if(A.gp)A.gp.style.visibility='';var f=an(kok,[{opacity:1},{opacity:0}],{duration:200,easing:'ease-out'});f.onfinish=function(){ndAniBitir(A,false);};A.zt=setTimeout(function(){ndAniBitir(A,false);},700);}
     function adim3(){
       if(A.bitti||A.gecti)return;A.gecti=true;
       if(!A.geriden&&window.LEX_GERI)window.LEX_GERI.dus('nd-ani');
@@ -2914,20 +2941,24 @@ var SEKIL = (function () {
       try{gorAc(m.id);}catch(x){setTimeout(function(){throw x;},0);}
       var g=G,ss=g&&g.nd&&g.ndS;
       if(!ss||!ss.el||!ss.el.animate){solMu();return;}
-      A.gor=true;A.gp=ss.el;ss.el.style.visibility='hidden';
+      A.gor=true;A.gp=ss.el;   // gerçek sayfa ancak ölçüm geçerliyse, hayaletle aynı karede gizlenir
       if(window.LEX_GERI){window.LEX_GERI.ekle('nd-ani2',function(){A.geriden=true;ndAniBitir(A,true);});A.g2=true;}
       A.zt=setTimeout(function(){ndAniBitir(A,false);},1400);
-      requestAnimationFrame(function(){
-        if(A.bitti)return;
+      var gecer=function(r,oran){var iw=window.innerWidth,ih=window.innerHeight;return r.width>20&&r.height>20&&r.left>=-2&&r.top>=-2&&r.right<=iw+2&&r.bottom<=ih+2&&(!oran||Math.abs(r.height/r.width-1.414)<.03);};
+      var olc=false;
+      function olc1(){
+        if(olc||A.bitti)return;olc=true;
+        clearTimeout(duzT);try{duzenUygula();}catch(x){}   // görüntüleyicinin kendi sığdırması ölçümden ÖNCE bitsin (sonradan yeniden sığdırma sıçraması olmasın)
         var T=ss.el.getBoundingClientRect(),q=say.getBoundingClientRect();
-        if(G!==g||!T.width||!T.height||!q.width||!q.height){solMu();return;}
+        if(G!==g||A.rz||window.innerWidth!==vw||window.innerHeight!==vh||!gecer(T,true)||!gecer(q,false)){solMu();return;}   // geçersiz ölçüm: hayalet yok, gerçek sayfa görünür kalır, kısa çapraz geçiş
+        ss.el.style.visibility='hidden';
         var sx=q.width/T.width,sy=q.height/T.height;
         var gh=document.createElement('div');gh.className='kt-nd-sayfa kt-nd-'+(m.kagit||'bos');
         gh.style.cssText='position:absolute;margin:0;left:'+T.left+'px;top:'+T.top+'px;width:'+ss.cw+'px;height:'+ss.ch+'px;transform-origin:0 0;pointer-events:none;--k:'+ss.el.style.getPropertyValue('--k');
         var bt=m.baslik&&m.baslik[ss.n];
         if(bt){var h=document.createElement('input');h.type='text';h.className='nd-bas';h.value=bt;h.readOnly=true;h.tabIndex=-1;h.setAttribute('aria-hidden','true');h.style.pointerEvents='none';gh.appendChild(h);}   // gerçek sayfadaki gibi input: metin dikey konumu birebir aynı
         if(ss.not&&ss.not.width){var cv=document.createElement('canvas');cv.className='kt-not';cv.width=ss.not.width;cv.height=ss.not.height;cv.getContext('2d').drawImage(ss.not,0,0);gh.appendChild(cv);}
-        kok.appendChild(gh);
+        kok.appendChild(gh);A.gh=gh;
         say.style.visibility='hidden';gol.style.visibility='hidden';   // tek görüntü: açık sayfa yerine hayalet (aynı karede)
         var rx=function(r){return (r/sx)+'px';},ry=function(r){return (r/sy)+'px';};
         var D=380,ez='cubic-bezier(.2,.75,.25,1)';
@@ -2936,7 +2967,9 @@ var SEKIL = (function () {
         an(kit,[{transform:'none',opacity:1},{transform:'translateX('+(-(kr.width*.7))+'px)',opacity:0}],{duration:250,easing:'ease-in'});   // açık kapak sola kayıp solar
         an(ort,[{opacity:1},{opacity:0}],{duration:D,easing:'ease-out'});
         f.onfinish=function(){ndAniBitir(A,false);};   // gerçek sayfa tam altında: kaldırma görünmez
-      });
+      }
+      requestAnimationFrame(olc1);
+      setTimeout(olc1,300);   // işleme duraklarsa (rAF gelmezse) yine de ölçülür
     }
     function adim2(){
       if(A.bitti)return;
