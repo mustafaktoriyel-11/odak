@@ -46,6 +46,17 @@ T = [
     ('html.mf-renk-zumrut',           parlak(158, .9, .32, 0), None),
     ('html.mf-renk-bordo',            parlak(343, .85, .55, 0), None),
     ('html.mf-gece.mf-renk-bordo',    parlak(343, .85, .55, 1), None),
+    # Lacivert: mavinin koyu, ağırbaşlı hâli
+    ('html.mf-renk-lacivert',         parlak(228, 0, 0, 0, us=1.55, sabitS=.5), None),
+    # Petrol mavisi (koyu turkuaz)
+    ('html.mf-renk-petrol',           parlak(190, .8, .4, 0), None),
+    ('html.mf-gece.mf-renk-petrol',   parlak(190, .8, .4, 1), None),
+    # Mürdüm (erik moru): mor ile bordo arası
+    ('html.mf-renk-murdum',           parlak(300, .6, .45, 0), None),
+    ('html.mf-gece.mf-renk-murdum',   parlak(300, .6, .45, 1), None),
+    # Haki: zeytin yeşili
+    ('html.mf-renk-haki',             parlak(54, 0, 0, 0, us=.85, sabitS=.3), parlak(60, 0, 0, 0, sabitS=.05)),
+    ('html.mf-gece.mf-renk-haki',     parlak(54, 0, 0, 0, us=1.05, sabitS=.3), parlak(60, 0, 0, 0, sabitS=.05)),
     # Grafit: vurgular koyulaştırılmış nötr gri (lum^1.3), zeminler aynı parlaklıkta nötr
     ('html.mf-renk-grafit',           parlak(220, 0, 0, 0, us=1.3, sabitS=.06), parlak(220, 0, 0, 0, sabitS=.04)),
     # Vizon: sıcak gri-kahve vurgu, zeminler sıcak nötr

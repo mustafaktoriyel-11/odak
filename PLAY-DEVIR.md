@@ -3,7 +3,7 @@
 Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. Mustafa her şeyi **telefondan** yapıyor: adımlar kısa, Türkçe, mobil ekrana göre olmalı. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## Durum
-- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v293** (`sw.js` → `SURUM`).
+- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v298** (`sw.js` → `SURUM`).
 - **AAB hazır:** her `[apk]` etiketli commit'te GitHub Actions derler. Play'e yüklenecek dosya:
   https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab
   (yükleme anahtarıyla imzalı; anahtar ve şifreleri yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -56,7 +56,9 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 - Turuncu (eylem rengi) bilerek sabit.
 - Bilerek mavi kalanlar: kitap/mantık çizimleri, İzinde haritası, paylaşım kartı (js/29), Android bildirim rengi, manifest theme_color (PWA görev çubuğu mavi kalır; Android uygulamasında sorun yok).
 - v292: **Grafit** (#36383C) ve **Vizon** (#897967 bej-gri, v297; daha açığı beyaz yazıyı okunmaz yapar) eklendi. Nötr mavi-griler, gri metinler ve gece lacivert zeminleri `--z-*` değişkenleri (89 ton, ~600 yer); yalnız Grafit/Vizon bunları nötr/sıcak griye çevirir, öteki temalarda lacivert kalır. JS içindeki lacivertler (#141B3F: salon, İzinde, 00-android) ve MainActivity zemini henüz sabit.
-- **Sıradaki:** Grafit/Vizon gündüz-gece telefonda kontrol; gerekirse ton ince ayarı (`tasarim/renk-temalari.py` içindeki T listesi).
+- v298: **10 renklik palet** (seçicide 5×2): Mavi, Lacivert #1A254F, Mor, Mürdüm #803080, Bordo, Petrol #195965, Zümrüt, Haki #656036, Vizon, Grafit. Yeni renk eklemek: `tasarim/renk-temalari.py` T listesine satır + `js/20-ayarlar.js` R listesi + index.html erken betik regex'i.
+- Denetim: `python3 tasarim/renk-denetim.py` (WCAG kontrast, ΔE2000 ayırt edilebilirlik, turuncudan uzaklık). Bilinen uyarılar: vizon kontrast 4,2 (Mustafa açık bej-gri istedi, bilinçli); mavi~mor ΔE 8,6 (ölçütün mavi-mor bölgesindeki zayıflığı, gözle belirgin farklı).
+- **Sıradaki:** telefonda yeni dört rengi gündüz/gece kontrol.
 - İş bölümü (Mustafa'nın tercihi): Opus plan + ton seçimi + inceleme; Sonnet mekanik dönüşüm/görsel denetim; Haiku dökümler.
 - Not: bulut oturumunda yerel sunucu + headless Chrome ile ekran görüntüsü izin denetiminde reddedildi; görsel kontrolü Mustafa telefondan ekran görüntüsüyle yapıyor.
 

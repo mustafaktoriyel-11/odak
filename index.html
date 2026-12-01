@@ -17,7 +17,7 @@
 (function(){function giris(t){return t&&t.closest&&t.closest('input,textarea,[contenteditable]');}
 document.addEventListener('selectstart',function(e){var t=e.target.nodeType===1?e.target:e.target.parentElement;if(!giris(t))e.preventDefault();},true);
 document.addEventListener('contextmenu',function(e){if(!giris(e.target))e.preventDefault();},true);})();</script>
-<script>try{if(localStorage.getItem('mf-tema')==='gece')document.documentElement.classList.add('mf-gece');var mfR=localStorage.getItem('mf-renk');if(mfR&&/^(mor|zumrut|bordo|grafit|vizon)$/.test(mfR))document.documentElement.classList.add('mf-renk-'+mfR);}catch(e){}</script>
+<script>try{if(localStorage.getItem('mf-tema')==='gece')document.documentElement.classList.add('mf-gece');var mfR=localStorage.getItem('mf-renk');if(mfR&&/^(lacivert|mor|murdum|bordo|petrol|zumrut|haki|vizon|grafit)$/.test(mfR))document.documentElement.classList.add('mf-renk-'+mfR);}catch(e){}</script>
 <script>/* yerel hata kaydı: son 20 hata yalnız bu cihazda 'mf-hata' anahtarında tutulur, hiçbir yere gönderilmez */
 (function(){function k(m){try{var l=JSON.parse(localStorage.getItem('mf-hata')||'[]');if(!Array.isArray(l))l=[];l.push([Date.now(),String(m).slice(0,300)]);localStorage.setItem('mf-hata',JSON.stringify(l.slice(-20)));}catch(e){}}
 addEventListener('error',function(e){if(e.message)k(e.message+' @'+String(e.filename||'').split('/').pop()+':'+e.lineno);});
