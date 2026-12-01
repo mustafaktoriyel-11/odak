@@ -1342,7 +1342,7 @@ html.mf-gece .sn-izgara button.on,html.mf-gece .sn-liste button.on{background:va
 .tb-hat[hidden]{display:none}.tb-hat b{font-size:15px}.tb-hat button{align-self:flex-end;min-height:40px;padding:0 18px;border:0;border-radius:10px;background:var(--m-1e3bd6);color:#fff;font:inherit;font-weight:800;cursor:pointer}
 html.mf-gece .tb-hat{background:#3A2A14;border-color:#A8651F;color:#FFFFFF}
 #pm-odak-c{flex-wrap:nowrap;gap:6px}#pm-odak-c button{min-width:0;padding-left:4px;padding-right:4px}#pm-odak-c button[data-v="ozel"]{margin-left:2px;flex:1.3}
-#pm-odak-c button[data-v="serbest"] .cip-sonsuz{width:24px;height:12px;display:inline-block;vertical-align:middle}#pm-odak-c button[data-v="serbest"]{flex:0 0 46px;min-width:46px;font-size:22px;line-height:1;padding-left:0;padding-right:0;text-align:center}
+#pm-odak-c button[data-v="serbest"]{flex:0 0 46px;min-width:46px;font-size:22px;line-height:1;padding-left:0;padding-right:0;text-align:center}
 /* Bugün kartı */
 .tb-elle{display:block;width:100%;margin-top:12px;min-height:46px;border:1.5px dashed var(--m-c9d2f5);border-radius:14px;background:none;color:var(--m-1e3bd6);font:inherit;font-size:14.5px;font-weight:800;cursor:pointer}
 html.mf-gece .tb-elle{border-color:var(--z-3a4577);color:var(--m-9db0ff)}

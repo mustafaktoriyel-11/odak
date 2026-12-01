@@ -413,12 +413,10 @@
   $('pm-ozel').addEventListener('change',function(){$('pm-ozel').value=odakDk();sureDegisti();});
   ozelNot();
   // --- cip secicileri (gizli select'leri yonetir; mantik ayni kalir) ---
-  // ∞ yazı karakteri bazı Android'lerde renkli emoji yazı tipinden çizilir (tema rengini almaz): SVG, currentColor
-  var SONSUZ='<svg class="cip-sonsuz" viewBox="0 0 32 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M16 8C13 3.5 10.5 2 8 2a6 6 0 0 0 0 12c2.5 0 5-1.5 8-6s5.5-6 8-6a6 6 0 0 1 0 12c-2.5 0-5-1.5-8-6z"/></svg>';
   var CIP_AD={'25':'25 dk','40':'40 dk','ozel':'Özel','serbest':'∞'};
   function cipKur(sid,kid){
     var sel=$(sid),kap=$(kid);
-    [].forEach.call(sel.options,function(o){var b=document.createElement('button');b.type='button';b.setAttribute('role','radio');b.dataset.v=o.value;if(o.value==='serbest')b.innerHTML=SONSUZ;else b.textContent=CIP_AD[o.value]||o.text;
+    [].forEach.call(sel.options,function(o){var b=document.createElement('button');b.type='button';b.setAttribute('role','radio');b.dataset.v=o.value;b.textContent=CIP_AD[o.value]||o.text;
       b.addEventListener('click',function(){if(sel.disabled||sel.value===o.value)return;sel.value=o.value;sel.dispatchEvent(new Event('change'));cipGuncelle();});kap.appendChild(b);});
   }
   var seansDurum=false,seansT=null;
