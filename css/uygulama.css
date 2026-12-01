@@ -166,10 +166,10 @@ html.mf-gece #pm-seviye{background:linear-gradient(90deg,var(--m-5b78ff) 0,var(-
 #pm-odak-c button{flex:1;min-width:60px;border-radius:12px}
 #pm-odak-c button[data-v="ozel"]{margin-left:8px;border-radius:999px;border:1.5px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,var(--v-ff8a1f),var(--m-1e3bd6)) border-box;font-weight:700}
 #pm-odak-c button[data-v="ozel"]::before{content:"\2726\00a0";color:var(--vy-ff8a1f)}
-#pm-odak-c button[data-v="ozel"].on{background:linear-gradient(135deg,var(--m-1e3bd6),#5B3FE0 60%,var(--v-ff8a1f) 140%) padding-box,linear-gradient(135deg,var(--v-ff8a1f),var(--m-1e3bd6)) border-box;color:#fff;box-shadow:0 4px 12px rgba(91,63,224,.35)}
+#pm-odak-c button[data-v="ozel"].on{background:linear-gradient(135deg,var(--m-1e3bd6),var(--m-3d5afe) 60%,var(--v-ff8a1f) 140%) padding-box,linear-gradient(135deg,var(--v-ff8a1f),var(--m-1e3bd6)) border-box;color:#fff;box-shadow:0 4px 12px rgba(var(--m-1e3bd6-rgb),.35)}
 #pm-odak-c button[data-v="ozel"].on::before{color:var(--v-ffd2a6)}
 html.mf-gece #pm-odak-c button[data-v="ozel"]{background:linear-gradient(var(--z-232b52),var(--z-232b52)) padding-box,linear-gradient(135deg,var(--v-ff8a1f),var(--m-6f86ff)) border-box}
-html.mf-gece #pm-odak-c button[data-v="ozel"].on{background:linear-gradient(135deg,var(--m-3d5afe),#6A4BFF 60%,var(--v-ff8a1f) 140%) padding-box,linear-gradient(135deg,var(--v-ff8a1f),var(--m-6f86ff)) border-box}
+html.mf-gece #pm-odak-c button[data-v="ozel"].on{background:linear-gradient(135deg,var(--m-3d5afe),var(--m-6f86ff) 60%,var(--v-ff8a1f) 140%) padding-box,linear-gradient(135deg,var(--v-ff8a1f),var(--m-6f86ff)) border-box}
 html.mf-gece .pm-alan{color:var(--z-aeb6d3)}
 html.mf-gece .pm-chips button{background:var(--z-232b52);border-color:var(--z-3a4ba0);color:var(--m-b7c5ff)}
 html.mf-gece .pm-chips button.on{background:var(--m-3d5afe);border-color:var(--m-3d5afe);color:#fff}
@@ -1342,7 +1342,7 @@ html.mf-gece .sn-izgara button.on,html.mf-gece .sn-liste button.on{background:va
 .tb-hat[hidden]{display:none}.tb-hat b{font-size:15px}.tb-hat button{align-self:flex-end;min-height:40px;padding:0 18px;border:0;border-radius:10px;background:var(--m-1e3bd6);color:#fff;font:inherit;font-weight:800;cursor:pointer}
 html.mf-gece .tb-hat{background:#3A2A14;border-color:#A8651F;color:#FFFFFF}
 #pm-odak-c{flex-wrap:nowrap;gap:6px}#pm-odak-c button{min-width:0;padding-left:4px;padding-right:4px}#pm-odak-c button[data-v="ozel"]{margin-left:2px;flex:1.3}
-#pm-odak-c button[data-v="serbest"]{flex:0 0 46px;min-width:46px;font-size:22px;line-height:1;padding-left:0;padding-right:0;text-align:center}
+#pm-odak-c button[data-v="serbest"] .cip-sonsuz{width:24px;height:12px;display:inline-block;vertical-align:middle}#pm-odak-c button[data-v="serbest"]{flex:0 0 46px;min-width:46px;font-size:22px;line-height:1;padding-left:0;padding-right:0;text-align:center}
 /* Bugün kartı */
 .tb-elle{display:block;width:100%;margin-top:12px;min-height:46px;border:1.5px dashed var(--m-c9d2f5);border-radius:14px;background:none;color:var(--m-1e3bd6);font:inherit;font-size:14.5px;font-weight:800;cursor:pointer}
 html.mf-gece .tb-elle{border-color:var(--z-3a4577);color:var(--m-9db0ff)}
