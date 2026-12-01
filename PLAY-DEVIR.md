@@ -3,7 +3,7 @@
 Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. Mustafa her şeyi **telefondan** yapıyor: adımlar kısa, Türkçe, mobil ekrana göre olmalı. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## Durum
-- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v301** (`sw.js` → `SURUM`).
+- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v302** (`sw.js` → `SURUM`).
 - **AAB hazır:** her `[apk]` etiketli commit'te GitHub Actions derler. Play'e yüklenecek dosya:
   https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab
   (yükleme anahtarıyla imzalı; anahtar ve şifreleri yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -64,7 +64,7 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 
 ## Yeni kadranlar (1 Aralık, v299)
 - `js/19-kadranlar.js` `SECIM`: Dijital, **Zaman diski** (`zd`), Birim çember, Kum saati, **Fibonacci** (`fb`).
-- **Zaman diski:** Time Timer tarzı; kalan süre turuncu (`--kd-v`) dilim, kenarı saat yönünde 0'a ilerler, etiketler saat yönünün tersine. Ölçek 60 dk; daha uzun sürede 120/180… dk. Serbestte saatlik geçen süre. viewBox 300×398 (birim çember ile aynı yerleşim).
+- **Zaman diski:** Time Timer tarzı; kalan süre turuncu (`--kd-v`) dilim, kenarı saat yönünde 0'a ilerler, etiketler saat yönünün tersine. Ölçek süreye uyar (v302; 1 dk turda dilim görünmüyordu): 1 dk (etiket saniye), 5, 10, 15, 20, 30, 60 dk, sonra 60'ın katları; birim (dk/sn) 0 etiketinin yanında. Serbestte saatlik geçen süre. viewBox 300×398 (birim çember ile aynı yerleşim).
 - **Fibonacci:** 1,1,2,3,5,8,13,21 kareleri (34×21), spiral içten dışa; her kareye kenarı kadar süre (toplam 54 pay), geçerli karenin çeyrek dairesi dolar. viewBox 300×304 (`MF_KD_ORAN` → 304/300). Geometri `FB` dizisinde (teğet sürekli yaylar).
 - İkisi de saniyede 4 çizim (pil); bc/ks her karede. CSS'te kd-ks geçen tüm seçicilere kd-zd/kd-fb eklendi; `14-sayac-katla.js` `kdUzun` = dijital dışı her kadran.
 - **Ay evreleri** (`ay`, v301): süre ilerledikçe yeni aydan dolunaya (oran·π evre açısı, terminatör yarım elips), çevrede turuncu ilerleme halkası, altta evre adı + % aydınlık. viewBox 300×398.

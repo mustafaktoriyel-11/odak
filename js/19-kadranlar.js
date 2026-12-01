@@ -129,19 +129,25 @@
   function cevir(){var g=$('ks-don');if(!g||donT)return;donT=1;g.classList.add('don');g.style.transform='rotate(180deg)';
     setTimeout(function(){g.classList.remove('don');g.style.transform='';donT=0;},900);}
   // zaman diski (Time Timer tarzı): kalan süre renkli dilim; dilimin kenarı saat yönünde 0'a doğru ilerler.
-  // Kadran 60 dk (5'er etiket); daha uzun sürelerde 120/180/240… dk ölçeğine geçer. Serbestte geçen dakika (saatlik) dilimi büyür.
-  var ZR=100,zdOl=0;
+  // Ölçek süreye uyar (v302): 1, 5, 10, 15, 20, 30, 60 dk, sonra 60'ın katları; 1 dk'da etiketler saniye. Serbestte 60 dk (geçen süre büyür).
+  // ZO: [ölçek dk, etiket sayısı, etiket adımı, birim]
+  var ZR=100,zdOl=0,ZO=[[1,12,5,'sn'],[5,5,1,'dk'],[10,10,1,'dk'],[15,15,1,'dk'],[20,10,2,'dk'],[30,6,5,'dk'],[60,12,5,'dk']];
   function zdN(a,r){return [C+r*Math.sin(a),C-r*Math.cos(a)];}
   function kurZd(){
     var o='<circle class="zd-yuz" cx="150" cy="150" r="120"/>';
-    for(var i=0;i<60;i++){var a=i*Math.PI/30,u=i%5===0,p=zdN(a,104),q=zdN(a,u?116:111);
-      o+='<line class="zd-tik'+(u?' u':'')+'" x1="'+f(p[0])+'" y1="'+f(p[1])+'" x2="'+f(q[0])+'" y2="'+f(q[1])+'"/>';}
-    for(i=0;i<12;i++){var e=zdN(-i*Math.PI/6,135);o+='<text class="zd-et" id="zd-e'+i+'" x="'+f(e[0])+'" y="'+f(e[1]+4.5)+'"></text>';}
-    o+='<path class="zd-dilim" id="zd-dilim"/><line class="zd-kenar" id="zd-kenar" x1="150" y1="150"/><circle class="zd-dugme" cx="150" cy="150" r="15"/><circle cx="150" cy="150" r="4" class="kd-y"/><g id="kd-z"></g>';
+    for(var i=0;i<60;i++){var a=i*Math.PI/30,p=zdN(a,104),q=zdN(a,111);
+      o+='<line class="zd-tik" id="zd-t'+i+'" x1="'+f(p[0])+'" y1="'+f(p[1])+'" x2="'+f(q[0])+'" y2="'+f(q[1])+'"/>';}
+    for(i=0;i<15;i++)o+='<text class="zd-et" id="zd-e'+i+'"></text>';
+    o+='<text class="zd-birim" id="zd-birim" x="160" y="19.5"></text><path class="zd-dilim" id="zd-dilim"/><line class="zd-kenar" id="zd-kenar" x1="150" y1="150"/><circle class="zd-dugme" cx="150" cy="150" r="15"/><circle cx="150" cy="150" r="4" class="kd-y"/><g id="kd-z"></g>';
     svg.setAttribute('viewBox','0 0 300 398');svg.innerHTML=o;zdOl=0;}
-  function cizZd(k){
-    var dk=S.serbest?60:Math.max(60,Math.ceil(S.toplam/3600000-1e-9)*60); // ölçek (dk)
-    if(dk!==zdOl){zdOl=dk;for(var i=0;i<12;i++)$('zd-e'+i).textContent=String(i*dk/12);}
+  function zdOlcek(){if(S.serbest)return ZO[6];var t=S.toplam/60000-1e-6;
+    for(var i=0;i<ZO.length;i++)if(t<=ZO[i][0])return ZO[i];var m=Math.ceil(t/60)*60;return [m,12,m/12,'dk'];}
+  function cizZd(k){var z=zdOlcek(),dk=z[0],n=z[1];
+    if(dk!==zdOl){zdOl=dk;var uz=60/n;
+      for(var i=0;i<60;i++){var u=i%uz===0,t=$('zd-t'+i),q=zdN(i*Math.PI/30,u?116:111);t.setAttribute('class','zd-tik'+(u?' u':''));t.setAttribute('x2',f(q[0]));t.setAttribute('y2',f(q[1]));}
+      for(i=0;i<15;i++){var e=$('zd-e'+i);if(i>=n){e.textContent='';continue;}var c=zdN(-i*2*Math.PI/n,135);
+        e.setAttribute('x',f(c[0]));e.setAttribute('y',f(c[1]+4.5));e.textContent=String(i*z[2]);}
+      $('zd-birim').textContent=z[3];}
     var q=S.serbest?oran(k):Math.min(1,k/(dk*60000)),a=q*2*Math.PI,d='';
     if(q>=0.9999)d='M150 '+(C-ZR)+'A'+ZR+' '+ZR+' 0 1 1 150 '+(C+ZR)+'A'+ZR+' '+ZR+' 0 1 1 150 '+(C-ZR)+'Z';
     else if(q>0.0005){var p=zdN(-a,ZR);d='M150 150L'+f(p[0])+' '+f(p[1])+'A'+ZR+' '+ZR+' 0 '+(a>Math.PI?1:0)+' 1 150 '+(C-ZR)+'Z';}

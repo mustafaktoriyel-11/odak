@@ -1715,6 +1715,7 @@ html.mf-gece .kd .ks-kapak{fill:var(--z-2a3470)}html.mf-gece .kd .ks-direk{strok
 .kd .zd-yuz{fill:var(--kd-zem);stroke:var(--kd-cizgi);stroke-width:2}
 .kd .zd-tik{stroke:var(--kd-ince);stroke-width:1.2;opacity:.5}.kd .zd-tik.u{stroke-width:2.4;opacity:.9;stroke-linecap:round}
 .kd .zd-et{fill:var(--kd-ince);font-size:13px;font-weight:700;text-anchor:middle;font-family:Roboto,system-ui,sans-serif}
+.kd .zd-birim{fill:var(--kd-ince);font-size:10px;font-weight:700;letter-spacing:.5px;text-anchor:start;font-family:Roboto,system-ui,sans-serif;opacity:.7}
 .kd .zd-dilim{fill:var(--kd-v)}.kd .zd-kenar{stroke:var(--kd-v2);stroke-width:2;stroke-linecap:round}
 .kd .zd-dugme{fill:var(--kd-kart);stroke:var(--kd-cizgi);stroke-width:2}
 /* Fibonacci spirali */
