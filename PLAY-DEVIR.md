@@ -3,7 +3,7 @@
 Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. Mustafa her şeyi **telefondan** yapıyor: adımlar kısa, Türkçe, mobil ekrana göre olmalı. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## Durum
-- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v286** (`sw.js` → `SURUM`).
+- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v289** (`sw.js` → `SURUM`).
 - **AAB hazır:** her `[apk]` etiketli commit'te GitHub Actions derler. Play'e yüklenecek dosya:
   https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab
   (yükleme anahtarıyla imzalı; anahtar ve şifreleri yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -47,19 +47,16 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 - Mustafa'nın telefonunda Yolculuk önizleme modunu kapat (Ayarlar → sürüm yazısına 5 dokunuş).
 - Gerçek cihazda bakılacaklar: kilit ekranı sayacı, sıkı modda kilitli telefonla tur bitişi, 25 dk kilitli turda "süre doldu" bildirimi, çevrimdışı Yolculuk, pil.
 
-## Sıradaki iş: vurgu rengi seçeneği (Mustafa onayladı, 1 Aralık)
-- Hedef: Ayarlar'da ana vurgu rengi seçimi — **Mavi (varsayılan), Mor, Bordo, koyu Yeşil (zümrüt)**. Turuncu (Başlat vb.) ve öteki renkler aynı kalır.
-- Durum: renkler kodda sabit yazılı (css/uygulama.css'te ~1.700 hex; ana mavi `#1E3BD6` 175 yerde, lacivert `#1C2E8A` 90; js/index.html'de ~430). Gece modu ~300 `html.mf-gece` kuralıyla üstüne yazıyor.
-- Plan (iki parça, kotayı bölmek için):
-  1. Mavi aileyi CSS değişkenlerine çevir (`--v1` ana, `--v2` koyu, `--v3` açık zemin, `--v4` çok açık, gece karşılıkları), seçimi `html` sınıfıyla uygula (`mf-renk-mor` vb.), localStorage `mf-renk`. Önce tek renk (Mor) + Ayarlar seçici; gündüz/gece tüm ekranlar kontrol.
-  2. Bordo ve zümrüt yeşil tonlarını **elle** seç (otomatik ton kaydırma yeşilde soluk nane çıktı), ekle.
-- Logo "M!" mavi kalıyor; renkli başlıkta yabancı duruyor → başlıkta beyaz/tek renk logo ya da renk başına logo sürümü kararı verilecek.
-- Deneme görseli: mavi→mor/yeşil/bordo otomatik ton kaydırması (yalnız önizleme, kodda değişiklik yok). Mor en uyumlu bulundu.
-- İş bölümü (Mustafa'nın tercihi: kotayı iyi kullanmak için Sonnet ve Haiku ile ortak çalış):
-  - **Opus (ana oturum):** plan, renk tonlarının seçimi, son inceleme ve commit.
-  - **Sonnet alt ajanı:** mekanik dönüşüm — css/uygulama.css'teki mavi aile hex'lerini değişkenlere çevirme (bölüm bölüm), gece modu karşılıkları; ekran görüntülerinde görsel denetim.
-  - **Haiku alt ajanı:** listeler ve sayımlar (hangi hex nerede, kaç yerde kaldı), js/ ve index.html'deki sabit renklerin dökümü, basit kontrol listeleri.
-  - Alt ajanlara dosya bölgesi ve tam talimat ver; aynı dosyayı aynı anda iki ajana düzenletme.
+## Vurgu rengi (1 Aralık, v287–v289)
+- **Yapıldı:** css/uygulama.css başında `:root{--m-<varsayılan-hex>:…}`: canlı mavi tonlar (41 ton, ~580 yer) değişken. Gri-mavi nötrler ve gece lacivert zeminleri (#141B3F, #1A2142, #232B52, #2F3970, #3A4BA0…) **değişken değil**.
+- Temalar: `html.mf-renk-mor|zumrut|bordo{…}` + gece karşılıkları `html.mf-gece.mf-renk-mor|bordo{…}` (canlı orta tonlar yumuşatıldı). localStorage `mf-renk`, index.html 20. satırdaki erken betik sınıfı açılışta ekler. Seçici: Ayarlar → Renk (`js/20-ayarlar.js` sonu, `R` listesi).
+- Ton üretimi: mor = 33° ton kaydırma; zümrüt (ton 158°) ve bordo (343°) = **maviyle aynı bağıl parlaklık** korunarak (kontrast mavidekiyle aynı). Ana tonlar: mor #661ED6, zümrüt #125D41, bordo #992143.
+- Başlık logosu (v289): `icon-192.png` yerine satır içi SVG, beyaz kare, M vurgu renginde, ! turuncu.
+- Turuncu (eylem rengi) bilerek sabit.
+- Bilerek mavi kalanlar: kitap/mantık çizimleri, İzinde haritası, paylaşım kartı (js/29), Android bildirim rengi, manifest theme_color (PWA görev çubuğu mavi kalır; Android uygulamasında sorun yok).
+- **Sıradaki:** Grafit (siyah) ve Vizon temaları, ikisi de elle ton. Grafit için gece zeminleri nötr griye dönmeli → önce gece lacivert zeminlerini de değişkene çevir (`--z-*`). Vizon: turuncuyla karışma riski, koyu seçilmeli.
+- İş bölümü (Mustafa'nın tercihi): Opus plan + ton seçimi + inceleme; Sonnet mekanik dönüşüm/görsel denetim; Haiku dökümler.
+- Not: bulut oturumunda yerel sunucu + headless Chrome ile ekran görüntüsü izin denetiminde reddedildi; görsel kontrolü Mustafa telefondan ekran görüntüsüyle yapıyor.
 
 ## 30 Kasım–1 Aralık gecesi yapılanlar (v270–v286, hepsi main'de)
 - v270 kadran geçişinde takılma · v271 yazı seçimi kapalı · v272 kitap içi Dosya ekle · v273–274 kitap içinde dikey kitap rafı + tutma sesi
