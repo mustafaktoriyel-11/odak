@@ -13,6 +13,7 @@ public class MainActivity extends BridgeActivity {
     @Override
     public void onCreate(Bundle savedInstanceState) {
         registerPlugin(MfKilitPlugin.class);   // kilit ekranı / bildirim alanı sayacı
+        registerPlugin(MfElYazisi.class);      // başlığa kalemle yazma (ML Kit el yazısı tanıma)
         super.onCreate(savedInstanceState);
         View web = getBridge().getWebView();
         View kap = (View) web.getParent();
