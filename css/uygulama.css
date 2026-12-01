@@ -2657,15 +2657,21 @@ html.mf-renk-sk .kt-bk,html.mf-renk-sl .kt-bk,html.mf-renk-sb .kt-bk,html.mf-ren
 .kt-raf .kt-bk.bos{filter:none;opacity:1}
 .kt-raf .kt-bk.bos .kb-kap{filter:none}
 
-/* raf: koyu ceviz */
+/* raf: temadan türeyen koyu lake (--m-16207a her temada yeniden yazılır: mavi=gece mavisi, bordo=koyu kan kırmızısı, grafit=grafit); pirinç/yaldız kenar */
+.kt-raf,.kt-sirt-raf{--rl:color-mix(in srgb,var(--m-16207a) 46%,#08090F);--rd:color-mix(in srgb,var(--m-16207a) 24%,#030409);--rb:color-mix(in srgb,var(--m-16207a) 58%,#0A0B12)}
+/* iki renkli temalarda kitaplar zaten temanın iki rengini taşıdığı için raf renksiz abanoz: kitaplarla karışmasın */
+html.mf-renk-sk :is(.kt-raf,.kt-sirt-raf),html.mf-renk-sl :is(.kt-raf,.kt-sirt-raf),html.mf-renk-sb :is(.kt-raf,.kt-sirt-raf),html.mf-renk-bm :is(.kt-raf,.kt-sirt-raf){--rl:#1A1918;--rd:#0B0A0A;--rb:#232120}
+html.mf-renk-sb :is(.kt-raf,.kt-sirt-raf){--rl:#4A4642;--rd:#2A2725;--rb:#5A5551}   /* siyah-beyaz: siyah kitaplar abanozda kaybolmasın, sıcak gri */
+html.mf-gece.mf-renk-sk :is(.kt-raf,.kt-sirt-raf),html.mf-gece.mf-renk-sl :is(.kt-raf,.kt-sirt-raf),html.mf-gece.mf-renk-sb :is(.kt-raf,.kt-sirt-raf),html.mf-gece.mf-renk-bm :is(.kt-raf,.kt-sirt-raf){--rl:#121110;--rd:#070606;--rb:#191817}
+html.mf-gece.mf-renk-sb :is(.kt-raf,.kt-sirt-raf){--rl:#3A3734;--rd:#1E1C1A;--rb:#46423E}
 .kt-raf{margin:10px 0 26px;padding:6px 0 14px;border-radius:16px;
-  background:linear-gradient(180deg,rgba(255,255,255,.07),transparent 24%),repeating-linear-gradient(90deg,rgba(0,0,0,.14) 0 1px,transparent 1px 3px,rgba(255,255,255,.012) 3px 4px),repeating-linear-gradient(90deg,transparent 0 41px,rgba(0,0,0,.2) 41px 42px),linear-gradient(180deg,#46301F,#2F1E13);
-  box-shadow:inset 0 0 0 1px rgba(0,0,0,.45),inset 0 10px 14px -8px rgba(0,0,0,.6),0 1px 0 rgba(255,255,255,.5)}
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.022) 0 1px,transparent 1px 5px),radial-gradient(125% 85% at 50% 38%,transparent 42%,rgba(0,0,0,.5)),linear-gradient(180deg,color-mix(in srgb,var(--rb) 82%,#fff) 0,var(--rb) 16%,var(--rl) 72%,var(--rd));
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.08),inset 0 10px 14px -8px rgba(0,0,0,.6),0 1px 0 rgba(255,255,255,.5)}
 .kt-raf .kt-hucre{padding:22px 9px 9px}
 .kt-raf .kt-hucre::before{height:46%;background:linear-gradient(0deg,rgba(0,0,0,.4),transparent)}
 .kt-raf .kt-hucre::after{bottom:-17px;height:26px;
-  background:radial-gradient(ellipse 54% 5px at 50% 1px,rgba(0,0,0,.75),transparent),repeating-linear-gradient(180deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px),
-  linear-gradient(180deg,#5B3B27 0,#4C3020 8px,#F0D68C 8px,#F0D68C 9px,#BC9640 9px,#8C6B28 11px,#56361F 11px,#3C2416 17px,rgba(0,0,0,.5) 17px,transparent 26px)}
+  background:radial-gradient(ellipse 54% 5px at 50% 1px,rgba(0,0,0,.75),transparent),
+  linear-gradient(180deg,color-mix(in srgb,var(--rl) 86%,#fff) 0,var(--rl) 8px,#F0D68C 8px,#F0D68C 9px,#B8913A 9px,#7E5F22 10px,color-mix(in srgb,var(--rl) 62%,#fff) 10px,color-mix(in srgb,var(--rl) 78%,#fff) 11px,var(--rl) 14px,var(--rd) 17px,rgba(0,0,0,.5) 17px,transparent 26px)}
 /* sayfa kesiti (yaldız kenarlı) */
 .kt-raf .kt-bk::before{top:4px;bottom:-1px;left:10px;right:-4px;border-radius:0 3px 3px 0;
   background:linear-gradient(0deg,#7A5A1E 0 1.5px,transparent 1.5px),linear-gradient(90deg,transparent 30%,rgba(60,35,5,.4)),repeating-linear-gradient(180deg,#F2D78F 0 .8px,#C99E46 .8px 1.6px);
@@ -2693,9 +2699,9 @@ html.mf-renk-sk .kt-bk,html.mf-renk-sl .kt-bk,html.mf-renk-sb .kt-bk,html.mf-ren
 .kt-raf .kt-bk.ac .kb-kap{box-shadow:-6px 6px 14px rgba(0,0,0,.45)}
 
 /* ---------- sırtlar ---------- */
-.kt-sirt-raf{background:linear-gradient(180deg,rgba(255,255,255,.07),transparent 24%),repeating-linear-gradient(90deg,rgba(0,0,0,.14) 0 1px,transparent 1px 3px),linear-gradient(180deg,#46301F,#2F1E13);
-  border-bottom:0;padding-bottom:17px;height:182px;box-shadow:inset 0 10px 14px -8px rgba(0,0,0,.6),inset 0 0 0 1px rgba(0,0,0,.4)}
-.kt-sirt-raf::after{content:"";position:absolute;left:0;right:0;bottom:0;height:17px;background:linear-gradient(180deg,#4C3020 0,#4C3020 1px,#F0D68C 1px,#F0D68C 2px,#BC9640 2px,#8C6B28 4px,#56361F 4px,#3C2416 17px);pointer-events:none}
+.kt-sirt-raf{background:repeating-linear-gradient(90deg,rgba(255,255,255,.022) 0 1px,transparent 1px 5px),radial-gradient(125% 90% at 50% 40%,transparent 42%,rgba(0,0,0,.5)),linear-gradient(180deg,color-mix(in srgb,var(--rb) 82%,#fff) 0,var(--rb) 18%,var(--rl) 72%,var(--rd));
+  border-bottom:0;padding-bottom:17px;height:182px;box-shadow:inset 0 10px 14px -8px rgba(0,0,0,.6),inset 0 0 0 1px rgba(0,0,0,.45)}
+.kt-sirt-raf::after{content:"";position:absolute;left:0;right:0;bottom:0;height:17px;background:linear-gradient(180deg,color-mix(in srgb,var(--rl) 86%,#fff) 0,color-mix(in srgb,var(--rl) 86%,#fff) 1px,#F0D68C 1px,#F0D68C 2px,#B8913A 2px,#7E5F22 3px,color-mix(in srgb,var(--rl) 62%,#fff) 3px,color-mix(in srgb,var(--rl) 78%,#fff) 4px,var(--rl) 7px,var(--rd) 17px);pointer-events:none}
 .kt-sirt-raf button.kt-sr{z-index:1;margin-bottom:-1px;border-radius:2px 2px 0 0;color:var(--gt);
   background:linear-gradient(90deg,rgba(0,0,0,.4),rgba(255,255,255,.15) 24%,rgba(255,255,255,0) 50%,rgba(0,0,0,.32)),linear-gradient(180deg,var(--k1),var(--k2));
   box-shadow:1px 0 2px rgba(0,0,0,.55),-1px 0 1px rgba(0,0,0,.3)}
@@ -2712,10 +2718,11 @@ html.mf-renk-sk .kt-bk,html.mf-renk-sl .kt-bk,html.mf-renk-sb .kt-bk,html.mf-ren
 .kt-sirt-raf .sr-ic small{position:absolute;bottom:-27px;left:50%;transform:translateX(-50%);min-width:18px;padding:3px 3px 2px;border-radius:2px;background:var(--pl);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--gt) 35%,transparent);text-align:center;font:700 8.5px/1 Roboto,sans-serif;letter-spacing:.06em;color:var(--gt);opacity:1;text-shadow:none}
 
 /* ---------- gece: raf malzemeleri kararır ---------- */
-html.mf-gece .kt-raf,html.mf-gece .kt-sirt-raf{background:linear-gradient(180deg,rgba(255,255,255,.05),transparent 24%),repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px),linear-gradient(180deg,#38261A,#24160E);box-shadow:inset 0 0 0 1px rgba(0,0,0,.6),inset 0 10px 14px -8px rgba(0,0,0,.8)}
+html.mf-gece .kt-raf,html.mf-gece .kt-sirt-raf{--rl:color-mix(in srgb,var(--m-16207a) 34%,#04050A);--rd:color-mix(in srgb,var(--m-16207a) 17%,#020306);--rb:color-mix(in srgb,var(--m-16207a) 44%,#07080D);background:repeating-linear-gradient(90deg,rgba(255,255,255,.022) 0 1px,transparent 1px 5px),radial-gradient(125% 85% at 50% 38%,transparent 42%,rgba(0,0,0,.5)),linear-gradient(180deg,color-mix(in srgb,var(--rb) 82%,#fff) 0,var(--rb) 16%,var(--rl) 72%,var(--rd));box-shadow:inset 0 0 0 1px rgba(0,0,0,.6),inset 0 10px 14px -8px rgba(0,0,0,.8)}
 html.mf-gece .kt-raf .kt-hucre::before{background:linear-gradient(0deg,rgba(0,0,0,.55),transparent)}
-html.mf-gece .kt-raf .kt-hucre::after{background:radial-gradient(ellipse 54% 5px at 50% 1px,rgba(0,0,0,.8),transparent),repeating-linear-gradient(180deg,rgba(0,0,0,.14) 0 1px,transparent 1px 3px),linear-gradient(180deg,#4A3220 0,#3C2819 8px,#CDB06E 8px,#CDB06E 9px,#9A7A30 9px,#6F5420 11px,#46301E 11px,#2E1D12 17px,rgba(0,0,0,.55) 17px,transparent 26px)}
-html.mf-gece .kt-sirt-raf::after{background:linear-gradient(180deg,#3C2819 0,#3C2819 1px,#CDB06E 1px,#CDB06E 2px,#9A7A30 2px,#6F5420 4px,#46301E 4px,#2E1D12 17px)}
+html.mf-gece .kt-raf .kt-hucre::after{background:radial-gradient(ellipse 54% 5px at 50% 1px,rgba(0,0,0,.75),transparent),
+  linear-gradient(180deg,color-mix(in srgb,var(--rl) 86%,#fff) 0,var(--rl) 8px,#F0D68C 8px,#F0D68C 9px,#B8913A 9px,#7E5F22 10px,color-mix(in srgb,var(--rl) 62%,#fff) 10px,color-mix(in srgb,var(--rl) 78%,#fff) 11px,var(--rl) 14px,var(--rd) 17px,rgba(0,0,0,.5) 17px,transparent 26px)}
+html.mf-gece .kt-sirt-raf::after{background:linear-gradient(180deg,color-mix(in srgb,var(--rl) 86%,#fff) 0,color-mix(in srgb,var(--rl) 86%,#fff) 1px,#F0D68C 1px,#F0D68C 2px,#B8913A 2px,#7E5F22 3px,color-mix(in srgb,var(--rl) 62%,#fff) 3px,color-mix(in srgb,var(--rl) 78%,#fff) 4px,var(--rl) 7px,var(--rd) 17px)}
 
 /* v307: soru defterleri — inceltilmiş kapaklar (kraft kart cilt); teller, delikler ve dokular saf CSS + küçük satır içi SVG */
 :is(#sq-defterler,.nd-ani-ctx){--sq-gr:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='110' height='110'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.7' numOctaves='1' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0 0 0 -.32'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}

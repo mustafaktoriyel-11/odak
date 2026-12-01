@@ -15,7 +15,14 @@
   function ekle(k,fn){if(bekle){sira.push([k,fn]);return;}gercekEkle(k,fn);}
   function dus(k){
     for(var i=sira.length-1;i>=0;i--)if(!k||sira[i][0]===k){sira.splice(i,1);return true;}   // henüz eklenmemiş olanı sıradan çıkar
-    var u=ust();if(u&&!u.iptal&&(!k||u.k===k)){u.iptal=true;geriBekle();history.back();return true;}return false;}
+    // üstte iptal edilmiş (geri çekilmesi süren) kayıtlar olabilir: onları atlayıp ilk canlı kayda bak
+    var j=G.length-1;while(j>=0&&G[j].iptal)j--;
+    var u=G[j];if(!u||(k&&u.k!==k))return false;
+    u.iptal=true;
+    if(j===G.length-1){geriBekle();history.back();}
+    else if(!bekle){geriBekle();history.go(-(G.length-j));}   // geri çekilme bekleyen yoksa üstteki iptallerle birlikte çek
+    // bekleyen geri çekilme varsa popstate, iptal edilmiş kayıtları (bunu da) zaten atlar
+    return true;}
   function hepsi(){sira=[];if(!G.length)return;
     var canli=G.filter(function(x){return !x.iptal&&x.k!=='tab';}).reverse();
     G.forEach(function(x){x.iptal=true;});geriBekle();history.go(-G.length);
