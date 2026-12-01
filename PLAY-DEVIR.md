@@ -3,7 +3,7 @@
 Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. Mustafa her şeyi **telefondan** yapıyor: adımlar kısa, Türkçe, mobil ekrana göre olmalı. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## Durum
-- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v291** (`sw.js` → `SURUM`).
+- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v292** (`sw.js` → `SURUM`).
 - **AAB hazır:** her `[apk]` etiketli commit'te GitHub Actions derler. Play'e yüklenecek dosya:
   https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab
   (yükleme anahtarıyla imzalı; anahtar ve şifreleri yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -55,7 +55,8 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 - Başlık logosu (v290): beyaz kare; özgün glif (`tasarim/ikon/glyph.png`) `img/logo-m.png` (CSS maske, vurgu renginde) + `img/logo-unlem.png` (turuncu) olarak ayrıldı.
 - Turuncu (eylem rengi) bilerek sabit.
 - Bilerek mavi kalanlar: kitap/mantık çizimleri, İzinde haritası, paylaşım kartı (js/29), Android bildirim rengi, manifest theme_color (PWA görev çubuğu mavi kalır; Android uygulamasında sorun yok).
-- **Sıradaki:** Grafit (siyah) ve Vizon temaları, ikisi de elle ton. Grafit için gece zeminleri nötr griye dönmeli → önce gece lacivert zeminlerini de değişkene çevir (`--z-*`). Vizon: turuncuyla karışma riski, koyu seçilmeli.
+- v292: **Grafit** (#36383C) ve **Vizon** (#554539) eklendi. Nötr mavi-griler, gri metinler ve gece lacivert zeminleri `--z-*` değişkenleri (89 ton, ~600 yer); yalnız Grafit/Vizon bunları nötr/sıcak griye çevirir, öteki temalarda lacivert kalır. JS içindeki lacivertler (#141B3F: salon, İzinde, 00-android) ve MainActivity zemini henüz sabit.
+- **Sıradaki:** Grafit/Vizon gündüz-gece telefonda kontrol; gerekirse ton ince ayarı (`tasarim/renk-temalari.py` içindeki T listesi).
 - İş bölümü (Mustafa'nın tercihi): Opus plan + ton seçimi + inceleme; Sonnet mekanik dönüşüm/görsel denetim; Haiku dökümler.
 - Not: bulut oturumunda yerel sunucu + headless Chrome ile ekran görüntüsü izin denetiminde reddedildi; görsel kontrolü Mustafa telefondan ekran görüntüsüyle yapıyor.
 
