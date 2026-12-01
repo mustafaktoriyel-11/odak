@@ -2987,7 +2987,7 @@ var SEKIL = (function () {
       if(cv.width!==pw||cv.height!==ph){cv.width=pw;cv.height=ph;s.eyV=[];}
       if(!s.eyV.length)s.eyT0=ev.timeStamp;
       s.eyR=r;s.eyD=dpr;
-      s.eyAk={id:ev.pointerId,p:[],x0:ev.clientX,y0:ev.clientY,ta:ev.timeStamp,boy:0};
+      s.eyAk={id:ev.pointerId,p:[],x0:ev.clientX,y0:ev.clientY,ta:ev.timeStamp,boy:0,ci:0};
       if(EYH===null&&eyP())eyDurum(g,s);
       eyNokta(s,ev);
       if(s.eyBar&&!s.eyBar.hidden&&s.eyKip==='aday')eyBarYaz(g,s,'yaz');
@@ -3009,7 +3009,7 @@ var SEKIL = (function () {
       var l=ev.getCoalescedEvents?ev.getCoalescedEvents():null;
       if(l&&l.length)l.forEach(function(e2){eyNokta(s,e2);});else eyNokta(s,ev);
       a.boy=Math.max(a.boy,Math.hypot(ev.clientX-a.x0,ev.clientY-a.y0));
-      eyCiz(s);
+      if(!s.eyRaf)s.eyRaf=requestAnimationFrame(function(){s.eyRaf=0;eyCizEk(s);});   // karede bir, yalnız yeni parça
     });
     bi.addEventListener('pointerup',son);bi.addEventListener('pointercancel',son);
   }
@@ -3029,6 +3029,19 @@ var SEKIL = (function () {
       for(var i=3;i<p.length;i+=3)x.lineTo(p[i],p[i+1]);
       x.stroke();
     });
+  }
+  // canlı çizimde yalnız son çizilen noktadan sonrasını ekle (tüm mürekkebi her harekette baştan çizmek uzun yazıda kalemi geride bırakıyordu)
+  function eyCizEk(s){
+    var cv=s.eyCv,a=s.eyAk;if(!cv||!a)return;
+    var p=a.p,n=p.length;if(n<3)return;
+    var x=cv.getContext('2d'),k=s.eyD||1;
+    if(s.eyBi&&!s.eyBi.classList.contains('ey-yaz'))s.eyBi.classList.add('ey-yaz');
+    x.setTransform(k,0,0,k,0,0);x.strokeStyle='#1B2559';x.lineWidth=1.6;x.lineCap='round';x.lineJoin='round';
+    var i=Math.max(0,a.ci-3);
+    x.beginPath();x.moveTo(p[i],p[i+1]);
+    if(n<=3)x.lineTo(p[0]+.1,p[1]);
+    for(var j=i+3;j<n;j+=3)x.lineTo(p[j],p[j+1]);
+    x.stroke();a.ci=n;
   }
   function eyIptal(s){   // tamponu ve şeridi temizle
     if(!s||!s.eyBar)return;
