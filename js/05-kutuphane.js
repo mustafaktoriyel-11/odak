@@ -975,7 +975,9 @@
   var TUM_D='\u0001tum',TUM_R=['#27397F','#141F52'];
   var DF_IKON='<path d="M12 8h22a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H12zM12 8v36M8 14h8M8 22h8M8 30h8M8 38h8M20 18h12M20 25h12M20 32h8"/>';
   function defterAd(d){return d===TUM_D?'Tüm sorular':d;}
-  function defterRenk(d){if(d===TUM_D){var t=ikiliTema();return t?ikiliRenk(t,true):TUM_R;}return renkOf(d);}
+  // iki renkli temada defterler kendi ızgara sırasına göre dönüşümlü (Tüm sorular 0. sırada, ana renk); DFS: defter → konum
+  var DFS={};
+  function defterRenk(d){var t=ikiliTema();if(d===TUM_D)return t?ikiliRenk(t,true):TUM_R;if(t&&DFS[d]!=null)return ikiliRenk(t,DFS[d]%2===0);return renkOf(d);}
   function defterHtml(d,top,tek,ogr,i){
     var r=defterRenk(d),eg=[-2.2,1.4,-.8,2,-1.6,.9][i%6];
     var ik='<svg class="df-lo" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+(d===TUM_D?DF_IKON:(IKON[d]||IKON_GEN))+'</svg>';
@@ -1057,6 +1059,7 @@
       var dolu=sira.filter(function(d){return sy[d];}),bosD=sira.filter(function(d){return !sy[d]&&(!sd||sd.indexOf(d)>=0);});
       if(sy[DIG])dolu.push(DIG);
       var dl=(tumu.length?[TUM_D]:[]).concat(dolu,bosD);
+      DFS={};dl.forEach(function(d,i){DFS[d]=i;});
       dfr.innerHTML=dl.map(function(d,i){
         var l=d===TUM_D?tumu:tumu.filter(function(m){return m.ders===d;}),o=l.filter(function(m){return durumu(m)==='ogrendim';}).length;
         return defterHtml(d,l.length,l.length-o,o,i);}).join('');

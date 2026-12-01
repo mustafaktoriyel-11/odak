@@ -54,4 +54,4 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - v264–269 sayaç büyüme/küçülme geçişi (telefon CSS+FLIP, tablet ölçüm + Web Animations); kitap rafı.
 - v270–286 kadran geçiş düzeltmesi, kitap içi dikey raf, soru defterleri, Salon Ödüller köşesi + müzik, kalem şekil/mühür araçları, kapak simgeleri.
 - v287–298 vurgu rengi sistemi, 10 renk, yeni logo glifi.
-- v299–302 yeni kadranlar · v303–304 iki renkli temalar + turuncunun temaya bağlanması · v305 kadran önizlemeleri · v306 defter kapağı açılışı · v307 iki renkli kitap/defter kapakları · v308 istatistik grafiği vurgu sütunu temaya bağlandı.
+- v299–302 yeni kadranlar · v303–304 iki renkli temalar + turuncunun temaya bağlanması · v305 kadran önizlemeleri · v306 defter kapağı açılışı · v307 iki renkli kitap/defter kapakları · v308 istatistik grafiği vurgu sütunu temaya bağlandı; iki renkli temada defterler kendi ızgara sırasına göre dönüşümlü (`DFS`).
