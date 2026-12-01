@@ -2781,6 +2781,28 @@ var SEKIL = (function () {
     return l;
   }
   function trBuyuk(t){t=String(t==null?'':t);try{return t.toLocaleUpperCase('tr');}catch(x){return t.replace(/i/g,'İ').replace(/ı/g,'I').toUpperCase();}}   // CSS text-transform tr yerelini yok sayabiliyor: büyük harf JS'te
+  // not defteri kapağı açılırken: sırtın esneme sesi + havalanan kapağın hışırtısı + sonda kapağın yatışı (kalın karton/kumaş)
+  function kapakSes(){
+    try{
+      var C=window.AudioContext||window.webkitAudioContext;if(!C)return;
+      if(!KAC)KAC=new C();
+      var ac=KAC;if(ac.state==='suspended'&&ac.resume)ac.resume();
+      var t=ac.currentTime+.02,m=ac.createGain();m.gain.value=.55;m.connect(ac.destination);
+      if(!KNOISE){var n=Math.floor(ac.sampleRate*.6),b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0),i;for(i=0;i<n;i++)d[i]=Math.random()*2-1;KNOISE=b;}
+      function gur(g,a,tb,tz,pk){g.gain.setValueAtTime(.0001,tb);g.gain.exponentialRampToValueAtTime(pk,tb+a);g.gain.exponentialRampToValueAtTime(.0001,tz);}
+      function gurultu(tb,sure,tip,f0,f1,q,pk,atak,ofs){
+        var s=ac.createBufferSource();s.buffer=KNOISE;var f=ac.createBiquadFilter(),g=ac.createGain();
+        f.type=tip;f.Q.value=q;f.frequency.setValueAtTime(f0,tb);f.frequency.exponentialRampToValueAtTime(f1,tb+sure);
+        gur(g,atak,tb,tb+sure,pk);s.connect(f);f.connect(g);g.connect(m);s.start(tb,ofs||0);s.stop(tb+sure+.02);
+      }
+      gurultu(t,.12,'bandpass',260,520,5,.30,.03);          // 1) sırt esner: kısa, boğuk gıcırtı
+      gurultu(t+.05,.34,'bandpass',700,2200,1.1,.34,.12,.2); // 2) kapak havalanır: yükselen hışırtı (hava akımı)
+      var o=ac.createOscillator(),g2=ac.createGain();       // 3) kapak yatar: yumuşak tok vuruş
+      o.type='sine';o.frequency.setValueAtTime(140,t+.38);o.frequency.exponentialRampToValueAtTime(60,t+.56);
+      gur(g2,.008,t+.38,t+.6,.7);o.connect(g2);g2.connect(m);o.start(t+.38);o.stop(t+.62);
+      gurultu(t+.38,.16,'lowpass',2600,900,.8,.22,.006,.35); // 4) yatarken kâğıt sürtünmesi
+    }catch(e){}
+  }
   function klipsSes(){   // mıknatıslı kapama dili: çok kısa "tık"
     try{
       var C=window.AudioContext||window.webkitAudioContext;if(!C)return;
@@ -2882,7 +2904,7 @@ var SEKIL = (function () {
     }
     function adim2b(){
       if(A.bitti||A.acti)return;A.acti=true;clearTimeout(A.zt);
-      kitapSes(0);
+      kapakSes();
       var k=an(kapak,[{transform:'rotateY(0deg)'},{transform:'rotateY(-112deg)'}],{duration:450,easing:'cubic-bezier(.4,.05,.3,1)'});
       an(gol,[{opacity:1},{opacity:0}],{duration:450,easing:'ease-out'});
       k.onfinish=adim3;
