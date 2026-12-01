@@ -3,7 +3,7 @@
 Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. Mustafa her şeyi **telefondan** yapıyor: adımlar kısa, Türkçe, mobil ekrana göre olmalı. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## Durum
-- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v292** (`sw.js` → `SURUM`).
+- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v293** (`sw.js` → `SURUM`).
 - **AAB hazır:** her `[apk]` etiketli commit'te GitHub Actions derler. Play'e yüklenecek dosya:
   https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab
   (yükleme anahtarıyla imzalı; anahtar ve şifreleri yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -52,7 +52,7 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 - Temalar: `html.mf-renk-mor|zumrut|bordo{…}` + gece karşılıkları `html.mf-gece.mf-renk-mor|bordo{…}` (canlı orta tonlar yumuşatıldı). localStorage `mf-renk`, index.html 20. satırdaki erken betik sınıfı açılışta ekler. Seçici: Ayarlar → Renk (`js/20-ayarlar.js` sonu, `R` listesi).
 - Açık mavi-gri zeminler de (v291, 24 ton) değişken. Tüm tema kuralları `tasarim/renk-temalari.py` ile :root'tan yeniden üretilir (depo kökünde çalıştır).
 - Ton üretimi: mor = 33° ton kaydırma; zümrüt (ton 158°) ve bordo (343°) = **maviyle aynı bağıl parlaklık** korunarak (kontrast mavidekiyle aynı). Ana tonlar: mor #661ED6, zümrüt #125D41, bordo #992143.
-- Başlık logosu (v290): beyaz kare; özgün glif (`tasarim/ikon/glyph.png`) `img/logo-m.png` (CSS maske, vurgu renginde) + `img/logo-unlem.png` (turuncu) olarak ayrıldı.
+- Başlık logosu (v293): kutusuz özgün glif `img/logo-glif.png` (beyaz M + turuncu !, `tasarim/ikon/glyph.png`ten), her temada aynı.
 - Turuncu (eylem rengi) bilerek sabit.
 - Bilerek mavi kalanlar: kitap/mantık çizimleri, İzinde haritası, paylaşım kartı (js/29), Android bildirim rengi, manifest theme_color (PWA görev çubuğu mavi kalır; Android uygulamasında sorun yok).
 - v292: **Grafit** (#36383C) ve **Vizon** (#554539) eklendi. Nötr mavi-griler, gri metinler ve gece lacivert zeminleri `--z-*` değişkenleri (89 ton, ~600 yer); yalnız Grafit/Vizon bunları nötr/sıcak griye çevirir, öteki temalarda lacivert kalır. JS içindeki lacivertler (#141B3F: salon, İzinde, 00-android) ve MainActivity zemini henüz sabit.

@@ -16,9 +16,8 @@ html{background:var(--m-eceff7);color-scheme:light;min-height:100%}
 body{font-family:Roboto,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--m-eceff7);color:var(--z-27325e);-webkit-tap-highlight-color:transparent}
 .ust{background:linear-gradient(135deg,var(--m-2346f5),var(--m-0f1e8c));color:#fff;padding:calc(14px + env(safe-area-inset-top)) 16px 64px;position:relative}
 .ust-ic{max-width:640px;margin:0 auto;display:flex;align-items:center;gap:12px}
-.ust img,.ust .ust-logo{width:44px;height:44px;flex:none;border-radius:22%;box-shadow:0 4px 10px rgba(0,0,0,.25)}
-.ust-logo{position:relative;display:block;background:#fff}.ust-logo i{position:absolute;inset:0}.ust-logo .lg-m{background:var(--m-1e3bd6);-webkit-mask:url(../img/logo-m.png) center/100% 100% no-repeat;mask:url(../img/logo-m.png) center/100% 100% no-repeat}.ust-logo .lg-u{background:url(../img/logo-unlem.png) center/100% 100% no-repeat}
-html.mf-gece .ust-logo .lg-m{background:var(--m-1c2e8a)}
+.ust img{width:44px;height:44px;border-radius:22%;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+.ust .ust-glif{width:auto;height:32px;flex:none;border-radius:0;box-shadow:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.22))}
 .ust h1{margin:0;font-size:20px;line-height:1.2}
 .ust h1 small{display:block;font-size:12px;font-weight:400;opacity:.8}
 .ust .bosluk{flex:1}
