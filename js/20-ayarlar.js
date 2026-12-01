@@ -42,7 +42,7 @@
   function uygula(v){R.forEach(function(r){h.classList.remove('mf-renk-'+r.v);});if(v!=='mavi')h.classList.add('mf-renk-'+v);
     var m=document.querySelector('meta[name=theme-color]'),r=R.filter(function(x){return x.v===v;})[0];if(m&&r)m.setAttribute('content',r.c);
     Array.prototype.forEach.call(k.querySelectorAll('button[data-v]'),function(b){var on=b.getAttribute('data-v')===v;b.classList.toggle('on',on);b.setAttribute('aria-checked',on?'true':'false');});
-    if(window.MF_IST_YENILE)window.MF_IST_YENILE();if(window.MF_DNM_YENILE)window.MF_DNM_YENILE();}
+    if(window.MF_IST_YENILE)window.MF_IST_YENILE();if(window.MF_DNM_YENILE)window.MF_DNM_YENILE();if(window.MF_KT_YENILE)window.MF_KT_YENILE();}
   function dg(r){return '<button type="button" role="radio" data-v="'+r.v+'" style="--rk:'+r.c+(r.c2?';--rk2:'+r.c2:'')+'"><i aria-hidden="true"></i><span>'+r.ad+'</span></button>';}
   k.innerHTML=R.filter(function(r){return !r.c2;}).map(dg).join('')+'<div class="ay-renk-bas" role="presentation">İki renk</div><div class="ay-renk-ik" role="presentation">'+R.filter(function(r){return r.c2;}).map(dg).join('')+'</div>';
   k.addEventListener('click',function(e){var b=e.target.closest('button[data-v]');if(!b)return;var v=b.getAttribute('data-v');
