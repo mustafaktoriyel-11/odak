@@ -757,19 +757,35 @@
   kaydir.addEventListener('touchstart',function(e){
     var g=G;if(!g||e.touches.length!==2)return;
     if(CZ.acik&&CZ.ciziyor&&CZ.ciziyor.tip==='pen')return;   // kalem açıkken de iki parmakla zum (kalem yazarken değil)
+    if(CZ.acik&&CZ.kalemVar){   // avuç reddi: kalem yakınken / geniş temas varken zum başlamaz
+      if(Date.now()-CZ.penT<800)return;
+      for(var i=0;i<2;i++){var tc=e.touches[i],ry=Math.max(tc.radiusX||0,tc.radiusY||0);if(ry>22)return;}
+    }
     if(CZ.acik)secTemizle();
     var c=pnMerkez(e.touches);
-    PN={d0:pnMesafe(e.touches),c0:c,c:c,f:1,z0:g.zoom,ox:kaydir.scrollLeft+c.x-ic.offsetLeft,oy:kaydir.scrollTop+c.y-ic.offsetTop};
+    PN={act:false,d0:pnMesafe(e.touches),c0:c,c:c,f:1,z0:g.zoom,ox:kaydir.scrollLeft+c.x-ic.offsetLeft,oy:kaydir.scrollTop+c.y-ic.offsetTop};
     ic.style.transformOrigin=PN.ox+'px '+PN.oy+'px';ic.style.willChange='transform';
   },{passive:true});
   kaydir.addEventListener('touchmove',function(e){
     if(!PN)return;if(e.touches.length<2)return;
     if(e.cancelable)e.preventDefault();
-    var z=Math.max(.5,Math.min(4,PN.z0*pnMesafe(e.touches)/PN.d0));
-    PN.f=z/PN.z0;PN.c=pnMerkez(e.touches);
+    var ds=pnMesafe(e.touches),cn=pnMerkez(e.touches);
+    if(!PN.act){   // ölü bölge: küçük oynamalar zumu değiştirmez
+      if(Math.abs(ds/PN.d0-1)<=.06&&Math.hypot(cn.x-PN.c0.x,cn.y-PN.c0.y)<=12)return;
+      PN.act=true;PN.d0=ds;   // eşikte zıplamasın: ölçek 1'den başlar
+    }
+    var z=Math.max(.5,Math.min(4,PN.z0*ds/PN.d0));
+    PN.f=z/PN.z0;PN.c=cn;
     ic.style.transform='translate('+(PN.c.x-PN.c0.x)+'px,'+(PN.c.y-PN.c0.y)+'px) scale('+PN.f+')';
     sayfaEl.textContent=Math.round(z*100)+'%';
   },{passive:false});
+  function pnIptal(){   // kalem inince pinch'i geri al, zum değişmez
+    if(!PN)return;PN=null;
+    ic.style.transform='';ic.style.transformOrigin='';ic.style.willChange='';
+    var g=G;if(!g)return;
+    if(g.nd){ndSayfaYaz(g);return;}
+    sayfaEl.textContent=g.m.tur==='pdf'?'':Math.round(g.zoom*100)+'%';if(g.m.tur==='pdf')sayfaGoster(g);
+  }
   function pnBitir(){
     var p=PN,g=G;if(!p)return;PN=null;
     if(CZ.acik)CZ.kay=kaydirParmak();   // kalan parmakla kaydırma zıplamasın
@@ -2286,11 +2302,13 @@ var SEKIL = (function () {
     var c0=CZ.ciziyor;
     if(e.pointerType==='pen'){
       if(!CZ.kalemVar){CZ.kalemVar=true;ipucuYaz();}
+      pnIptal();
       CZ.parmak={};CZ.kay=null; // kalem inince bekleyen avuç/parmak izleri atılır
       if(c0&&c0.id!==e.pointerId){cancelAnimationFrame(c0.raf);CZ.ciziyor=null;canliKaldir(c0);notCiz(g,c0.s);}
     }
     // kalemle yazarken (ve hemen sonrasında) gelen dokunuşlar avuçtur: yok say
     if(e.pointerType==='touch'&&((c0&&c0.tip==='pen')||Date.now()-CZ.penT<350)){if(e.cancelable)e.preventDefault();return;}
+    if(e.pointerType==='touch'&&CZ.kalemVar&&Math.max(e.width||0,e.height||0)>44){if(e.cancelable)e.preventDefault();return;}   // geniş temas = avuç
     var parmakla=e.pointerType==='touch'&&(CZ.kalemVar||Object.keys(CZ.parmak).length>0);
     if(e.pointerType==='touch'){CZ.parmak[e.pointerId]={x:e.clientX,y:e.clientY};}
     if(parmakla||(e.pointerType==='touch'&&Object.keys(CZ.parmak).length>1)){
@@ -2466,6 +2484,7 @@ var SEKIL = (function () {
     if(yeni)canliCiz(c);
     if(c.ctx2)c.ink=inkIz(c,e);
   }
+  ['pointermove','pointerover','pointerenter'].forEach(function(n){kaydir.addEventListener(n,function(e){if(e.pointerType==='pen')CZ.penT=Date.now();});});   // kalem havadayken de izle (avuç reddi)
   kaydir.addEventListener('pointermove',function(e){
     var g=G;if(!CZ.acik||!g)return;
     if(e.pointerType==='touch'&&CZ.parmak[e.pointerId]){
