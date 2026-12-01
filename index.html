@@ -722,6 +722,14 @@ var KOC_URL='https://script.google.com/macros/s/AKfycbzbFUmUiOH8SKpDHL0BRuQdUU1W
     <h3 id="kt-ds-b" class="kt-sh-baslik"><svg class="ic" aria-hidden="true"><use href="#i-paylas"/></svg>Çizimlerimle kaydet</h3>
     <p class="pm-kucuk" id="kt-ds-ad" style="margin:0 0 10px"></p>
     <div id="kt-ds-sec">
+      <button type="button" class="kt-mn-b" data-s="nd-bu" id="kt-ds-nbu" hidden>Bu sayfa · PDF</button>
+      <button type="button" class="kt-mn-b" data-s="nd-ar" id="kt-ds-nar" hidden>Sayfa aralığı · PDF</button>
+      <div class="kt-ds-ar" id="kt-ds-arf" hidden>
+        <label>Başlangıç<input type="number" id="kt-ds-a1" inputmode="numeric" min="1" max="80" step="1"></label>
+        <label>Bitiş<input type="number" id="kt-ds-a2" inputmode="numeric" min="1" max="80" step="1"></label>
+        <button type="button" class="mt-btn2" id="kt-ds-ar-ok">Hazırla</button>
+      </div>
+      <button type="button" class="kt-mn-b" data-s="nd-tum" id="kt-ds-ntum" hidden>Bütün defter · PDF</button>
       <button type="button" class="kt-mn-b" data-s="notlu" id="kt-ds-notlu">Notlu sayfalar · PDF</button>
       <button type="button" class="kt-mn-b" data-s="tum" id="kt-ds-tum">Bütün PDF · notlarla</button>
       <button type="button" class="kt-mn-b" data-s="resim" id="kt-ds-resim">Bu sayfa · resim (JPG)</button>
