@@ -779,11 +779,12 @@ var KOC_URL='https://script.google.com/macros/s/AKfycbzbFUmUiOH8SKpDHL0BRuQdUU1W
       <button type="button" id="kt-nd-ileri" aria-label="Sonraki sayfa"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9.5 5.5 6.5 6.5-6.5 6.5"/></svg></button>
     </div>
   </div>
-  <div class="kt-nd-atla" id="kt-nd-atla" hidden role="group" aria-label="Sayfaya git">
-    <label for="kt-nd-no">Sayfa</label>
-    <input type="number" id="kt-nd-no" min="1" max="80" inputmode="numeric">
-    <button type="button" id="kt-nd-git">Git</button>
-    <button type="button" id="kt-nd-atla-kapat" aria-label="Kapat">×</button>
+  <div class="kt-nd-atla" id="kt-nd-atla" hidden role="dialog" aria-label="İçindekiler">
+    <div class="nd-ic-ust"><b>İçindekiler</b><button type="button" id="kt-nd-atla-kapat" aria-label="Kapat">×</button></div>
+    <input type="search" id="kt-nd-ara" class="nd-ic-ara" placeholder="Başlıkta ara" aria-label="Başlıkta ara" hidden>
+    <div class="nd-ic-liste" id="kt-nd-liste"></div>
+    <p class="nd-ic-bos" id="kt-nd-bos" hidden></p>
+    <div class="nd-ic-git"><label for="kt-nd-no">Sayfaya git (1–80)</label><input type="number" id="kt-nd-no" min="1" max="80" inputmode="numeric"><button type="button" id="kt-nd-git">Git</button></div>
   </div>
 </div>
 <div id="kt-not-sheet" class="kt-ort" hidden>
