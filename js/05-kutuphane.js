@@ -2869,6 +2869,7 @@ var SEKIL = (function () {
     a.btn.style.visibility='';
     if(a.g2&&window.LEX_GERI&&!a.geriden)window.LEX_GERI.dus('nd-ani2');
     if(iptal&&a.gor&&G&&G.m===a.m){kapat();if(window.LEX_GERI)window.LEX_GERI.dus('kt-gor');}
+    else if(iptal&&!G){yerelTam(false);tamEkranBirak();}   // görüntüleyici açılmadan iptal: dokunuşta gizlenen sistem çubukları geri gelsin
     if(ND_ANI===a)ND_ANI=null;
     KMESGUL=false;
     if(iptal){if(a.yeni&&a.m.sanal&&!notSay(a.m)){var i=st.meta.indexOf(a.m);if(i>=0)st.meta.splice(i,1);}}
