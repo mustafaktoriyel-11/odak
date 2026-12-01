@@ -1,11 +1,11 @@
-# MF Odak devir notu (son güncelleme 1 Aralık 2026, öğle)
+# MF Odak devir notu (son güncelleme 1 Aralık 2026, 14:35)
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
 - Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v319**.
 - 🧊 **ÖZELLİK DONDURMA (Mustafa, 1 Aralık): kement son özellikti. Play kapalı testine kadar yeni özellik yok, önerme;** yalnız hata düzeltme + §4'teki kontroller.
-- **Uygulama özellik olarak tamam; darboğaz Play yayını.** Play geliştirici hesabının adres doğrulaması bekliyor (aşağıda). Yeni büyük özellik yerine: cihaz kontrolü → Play kapalı test.
+- **Uygulama özellik olarak tamam; darboğaz Play yayını.** Doğrulama geçti (1 Aralık); sıradaki iş: Play Console'da uygulamayı kurup kapalı testi başlatmak (§3).
 - AAB: her `[apk]` etiketli commit'te GitHub Actions derler → https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab (yükleme anahtarıyla imzalı; anahtar yalnız Mustafa'da ve GitHub Secrets'ta).
 - Test APK (Play dışı, farklı imza; Play sürümünden önce telefondan kaldırılmalı): https://github.com/mustafaktoriyel-11/odak/releases/download/android-test/mf-odak-test.apk
 
@@ -19,15 +19,14 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 
 ## 3. Play Console süreci
 - Hesap kişisel, 29 Kasım'da açıldı; satıcı değil, dağıtım yalnız Türkiye.
-- ⏳ **1 Aralık: yeni adres belgesi yüklendi** — basılı (postayla gelen) kredi kartı hesap özeti, ad + adres üstte birlikte, kesim 5 Kasım 2026, renkli fotoğraf, dört köşe görünür. Mustafa adres eşleşmesini ve kabul listesini kontrol etti, "her şey tamam" dedi. **Sonuç bekleniyor.** Onaylanırsa aşağıdaki "Doğrulama geçince" adımlarına geç; reddedilirse gerekçeyi oku, Vodafone faturası yedek plan.
-- (Önceki) **Adres doğrulaması reddedildi (30 Kasım):** "belge türü desteklenmiyor". Gönderilen Enpara kart ekstresi (dijital PDF, adres yalnız dipnotta) — **aynısını tekrar gönderme** (deneme hakkı sınırlı). Kimlik sorun değil; faturası yok, kimlik kartında adres yok.
-  - **Plan:** Vodafone faturası. Vodafone'daki yanlış adres için Mustafa 30 Kasım'da düzeltme istedi (~3 gün). Fatura gelince: (1) adres ödeme profilindekiyle birebir mi (yalnız posta kodu farkı var), (2) faturayı yazdır, dört köşesi görünen, parlamasız **renkli fotoğraf** çek (tarama/SB filtre yok), (3) Tüm uygulamalar → banner → Kimliği doğrula. **Yüklemeden önce fotoğrafı Claude'a göstermek istiyor.** Ödeme profilini yanlış adrese çevirme.
+- ✅ **1 Aralık öğleden sonra: Play Console kimlik/adres doğrulaması GEÇTİ.** Mustafa akşam aşağıdaki adımları yapıp kapalı testi başlatmayı planlıyor. (Eski red/Vodafone planı artık gereksiz.)
+- Kural teyit edildi (1 Aralık, Play yardım sayfası): en az 12 testçi, 14 gün kesintisiz katılım; üretim erişimi sonra başvuruyla. Linki **kapalı kanal incelemesi geçmeden paylaşma** (incelenmemiş kanalda testçi hata görür); 15–20 testçi hedefle, birkaç günde bir uygulamayı açsınlar.
 - Doğrulama geçince sırayla:
   1. Uygulama oluştur (MF Odak, Türkçe, Uygulama, Ücretsiz).
   2. Mağaza girişi: kısa açıklama `Odaklan, süreni ölç, gelişimini gör: YKS ve LGS için çalışma arkadaşın`; uzun açıklama `play/magaza-metni.md`. Görseller Mustafa'nın telefonunda (8 ekran görüntüsü 1080×1920 + özellik grafiği 1024×500), simge `play-ikon-512.png`. İstenirse uzun açıklamaya kitap rafı, yeni kadranlar ve renk temaları eklenir — **iki renkli temalardan kulüp çağrışımıyla söz edilmez** (en fazla "iki renkli temalar").
   3. Uygulama içeriği: gizlilik https://www.mustafaktoriyel.com/p/gizlilik-politikasi.html · reklam yok · kategori Eğitim · hedef yaş 13-15, 16-17, 18+ · veri güvenliği: cihaz kimliği (rastgele C-XXXXXX), uygulama etkinliği, isteğe bağlı koç verileri, soru hata bildirimi; satılmaz, HTTPS, silme e-postayla, hesap yok · izinler INTERNET, POST_NOTIFICATIONS, SCHEDULE_EXACT_ALARM ("zamanlayıcı bitişi"; USE_EXACT_ALARM yok), RECEIVE_BOOT_COMPLETED, WAKE_LOCK, VIBRATE.
-  4. Kapalı test kanalı → AAB yükle → Play App Signing: Google'ın anahtarı (varsayılan).
-  5. Test kullanıcıları: Google Grubu `mf-odak-test@googlegroups.com` ("MF Odak Beta", herkes katılabilir). Kural: en az 12 testçi, 14 gün kesintisiz (hedef 15-20; güncel kuralı teyit et).
+  4. Kapalı test kanalı → AAB yükle (son derleme v319, `android-play` sürümü) → Play App Signing: Google'ın anahtarı (varsayılan).
+  5. Test kullanıcıları: Google Grubu `mf-odak-test@googlegroups.com` ("MF Odak Beta", herkes katılabilir). Kural: en az 12 testçi, 14 gün kesintisiz (hedef 15-20; 1 Aralık teyit edildi).
   6. ⚠️ **HATIRLAT:** AAB kapalı teste yüklenip grup eklenince Mustafa'ya hatırlat ve `beta/index.html` içinde `var ACIK = false;` → `true` (commit, `[apk]` olmadan). Beta sayfası https://odak.mustafaktoriyel.com/beta/ şimdi "yakında" gösteriyor; Mustafa linki Instagram'da (mustafaktoriyel) paylaşıyor.
 
 ## 4. Telefonda/tablette bakılacaklar (Mustafa'nın geri bildirimi bekleniyor)
