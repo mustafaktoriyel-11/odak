@@ -50,7 +50,7 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     if(window.MF_HAZIRLA)window.MF_HAZIRLA(hedef);
     var pad=parseFloat(getComputedStyle(m).paddingLeft)||0;
     hEl.classList.add('onizle');var ic=m.clientWidth-2*pad,mw=parseFloat(getComputedStyle(hEl).maxWidth),w=isNaN(mw)?ic:Math.min(ic,mw); // geniş ekranda sekmeler ortada 980 px: önizleme de aynı yerde dursun (bitince yana sıçramasın)
-    hEl.style.top=window.scrollY+'px';hEl.style.left=(pad+(ic-w)/2+yon*window.innerWidth)+'px';hEl.style.width=w+'px';hEl.style.opacity='0';katmanAc();
+    hEl.style.top=(window.scrollY+(window.MF_ODAK_FARK?window.MF_ODAK_FARK():0))+'px';hEl.style.left=(pad+(ic-w)/2+yon*window.innerWidth)+'px';hEl.style.width=w+'px';hEl.style.opacity='0';katmanAc();
   }
   var hk=false,devir=false,sonX=0,asim=0;   // hk: parmak Yolculuk haritasında; devir: sekme kaydırması haritadan devraldı
   function kamD(v){if(window.MF_IZ_KAM)MF_IZ_KAM.dondur(v);}

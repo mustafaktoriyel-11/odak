@@ -147,6 +147,19 @@
     hl.forEach(function(e){try{e.animate([{opacity:0},{opacity:1}],{duration:450,delay:100,easing:'ease',fill:'backwards'});}catch(_){}});
     B.classList.remove('oe-gecis');
   }
+  // Çalışma açıkken (odak yerleşimi) yana kaydırma önizlemesi: gelen sekme, odak kenar boşluğuyla değil kesin yerleşimdeki yerinde belirsin; fark (px, çoğunlukla negatif) önizleme üst konumuna eklenir
+  window.MF_ODAK_FARK=function(){
+    try{if(!acik||!document.body.classList.contains('lv-odak'))return 0;
+      var B=document.body,m=$('pm');if(!m)return 0;var h=document.querySelector('header.ust'),t0=m.getBoundingClientRect().top;
+      var a=h?[h.getAttribute('class'),h.getAttribute('style')]:null;
+      B.classList.add('oe-olc');B.classList.remove('lv-odak');
+      if(h){h.classList.remove('oe-kt','oe-kapan','seans-gizli');h.style.height='auto';h.style.overflow='';}
+      var t1=m.getBoundingClientRect().top;
+      B.classList.add('lv-odak');
+      if(h){if(a[0]==null)h.removeAttribute('class');else h.setAttribute('class',a[0]);if(a[1]==null)h.removeAttribute('style');else h.setAttribute('style',a[1]);}
+      void B.offsetWidth;B.classList.remove('oe-olc');
+      return t1-t0;}catch(e){return 0;}
+  };
   function guncelle(aninda){
     var on=/Duraklat/.test(bb.textContent)&&sayacSayfasi();
     if(on===acik)return;var ilk=acik===null;acik=on;bitirGecis();
@@ -179,11 +192,22 @@
     if(on&&!ilk&&!aninda)window.scrollTo({top:0,behavior:az.matches?'auto':'smooth'});
   }
   new MutationObserver(function(){guncelle(false);}).observe(bb,{childList:true,characterData:true,subtree:true});
-  new MutationObserver(function(){guncelle(true);}).observe(document.body,{attributes:true,attributeFilter:['class']});
+  // Sekme değişimi (s-* sınıfları) sırasında odak yerleşimi geçişsiz, tek seferde değişir: yoksa gelen sekme dikey kayar, dönüşte kadran yeniden ölçeklenir
+  var sonSekme='';
+  function sekmeOf(){var m=/(?:^|\s)(s-(?:program|istat|mantik|mevzuat|kutuphane))(?:\s|$)/.exec(document.body.className);return m?m[1]:'';}
+  sonSekme=sekmeOf();
+  new MutationObserver(function(){
+    var yeni=sekmeOf(),B=document.body;
+    if(yeni!==sonSekme){sonSekme=yeni;B.classList.add('oe-olc');bitirGecis();guncelle(true);if(acik){clearTimeout(ortalaT);ortala();}void B.offsetWidth;B.classList.remove('oe-olc');return;}
+    guncelle(true);
+  }).observe(document.body,{attributes:true,attributeFilter:['class']});
   addEventListener('resize',function(){if(acik)olc();});
   // seansGizle, LV_KATLA'dan önce çalıştıysa seans-gizli ile gizlenmiş öğeleri katla durumuna al
   ['pm-ders-k','pm-odak-k','pm-ozel-k'].forEach(function(i){var e=$(i);if(e&&e.classList.contains('seans-gizli'))katla(e,true,true);});
   // odak açıkken sayfaya sonradan eklenen kartlar da katlansın
   new MutationObserver(function(ms){if(!acik)return;ms.forEach(function(m){[].forEach.call(m.addedNodes,function(n){if(n.nodeType===1&&n!==mk&&n.parentNode===sy&&n!==sy.querySelector('section.kart'))katla(n,true,true);});});}).observe(sy,{childList:true});
-  guncelle(true);
+  // Kadran kutusu sonradan ölçü değiştirir (yeni kadran yüklenince 230 → 340 px): odak ölçeği yanlış ölçüyle hesaplanıp taşacak kadar büyük kalmasın; ölçü değişince geçişsiz yeniden sığdır
+  function yenidenSigdir(){if(!acik)return;var B=document.body;B.classList.add('oe-olc');olc();if(innerWidth>=760){clearTimeout(ortalaT);ortala();}void B.offsetWidth;B.classList.remove('oe-olc');}
+  try{var roW=saat.offsetWidth,roH=saat.offsetHeight;new ResizeObserver(function(){var w=saat.offsetWidth,h=saat.offsetHeight;if(w===roW&&h===roH)return;roW=w;roH=h;yenidenSigdir();}).observe(saat);}catch(_){}
+  (function(){var B=document.body;B.classList.add('oe-olc');guncelle(true);void B.offsetWidth;B.classList.remove('oe-olc');})();
 })();
