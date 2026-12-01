@@ -47,7 +47,7 @@
     mk.innerHTML='<div class="om-i"><svg viewBox="0 0 120 120"><use href="#'+(as?'mf-aslan':'mf-kedi')+'"/></svg></div>';}
   function gvh(){var v=innerHeight;try{if(window.visualViewport&&visualViewport.height)v=Math.min(v,Math.round(visualViewport.height));}catch(_){}return v;}
   function olc(){
-    var B=Math.max(saat.offsetWidth,saat.offsetHeight)||230,kdUzun=saat.classList.contains('kd-bc')||saat.classList.contains('kd-ks'),gen=innerWidth>=760,nav=$('alt-nav');
+    var B=Math.max(saat.offsetWidth,saat.offsetHeight)||230,kdUzun=!saat.classList.contains('kd-dj'),gen=innerWidth>=760,nav=$('alt-nav');
     var nr=nav?nav.getBoundingClientRect():null;
     // alttaki menü şeridi (mobil/dikey tablet) yer kaplar; yatay tablette menü solda dikey, yer kaplamaz
     var navH=(nr&&nr.left<5&&nr.width>=innerWidth*.9)?Math.max(0,innerHeight-nr.top):0;

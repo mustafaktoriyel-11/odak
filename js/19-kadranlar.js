@@ -1,10 +1,10 @@
-// Kadranlar: Dijital (varsayılan), Birim çember, Kum saati. (Eski İletki kadranı 22 Kasım'da kaldırıldı.)
+// Kadranlar: Dijital (varsayılan), Zaman diski, Birim çember, Kum saati, Fibonacci spirali. (Eski İletki kadranı 22 Kasım'da kaldırıldı.)
 // Seçim: Odak ayarlarında "Kadran" çipleri, localStorage 'mf-kadran'. Sayaç durumu 01-sayac.js ciz() → window.MF_KADRAN(s).
 // Rakamlar: MF rakamları — yalnız doğru parçası ve çember yayıyla (cetvel + pergel) çizilmiş özel glifler; yalnız sayaçta kullanılır.
 (function(){
   'use strict';
   var h=document.getElementById('pm-saat'),kap=document.getElementById('pm-kadran-c');if(!h||!kap)return;
-  var NS='http://www.w3.org/2000/svg',K='mf-kadran',SECIM=[['dj','Dijital'],['bc','Birim çember'],['ks','Kum saati']];
+  var NS='http://www.w3.org/2000/svg',K='mf-kadran',SECIM=[['dj','Dijital'],['zd','Zaman diski'],['bc','Birim çember'],['ks','Kum saati'],['fb','Fibonacci']];
   var secim='dj';try{secim=localStorage.getItem(K)||'dj';}catch(e){}
   if(!SECIM.some(function(x){return x[0]===secim;}))secim='dj';
   function f(n){return n.toFixed(2);}
@@ -128,6 +128,53 @@
     zYaz(k,52,356,72,382,null,276,276);}
   function cevir(){var g=$('ks-don');if(!g||donT)return;donT=1;g.classList.add('don');g.style.transform='rotate(180deg)';
     setTimeout(function(){g.classList.remove('don');g.style.transform='';donT=0;},900);}
+  // zaman diski (Time Timer tarzı): kalan süre renkli dilim; dilimin kenarı saat yönünde 0'a doğru ilerler.
+  // Kadran 60 dk (5'er etiket); daha uzun sürelerde 120/180/240… dk ölçeğine geçer. Serbestte geçen dakika (saatlik) dilimi büyür.
+  var ZR=100,zdOl=0;
+  function zdN(a,r){return [C+r*Math.sin(a),C-r*Math.cos(a)];}
+  function kurZd(){
+    var o='<circle class="zd-yuz" cx="150" cy="150" r="120"/>';
+    for(var i=0;i<60;i++){var a=i*Math.PI/30,u=i%5===0,p=zdN(a,104),q=zdN(a,u?116:111);
+      o+='<line class="zd-tik'+(u?' u':'')+'" x1="'+f(p[0])+'" y1="'+f(p[1])+'" x2="'+f(q[0])+'" y2="'+f(q[1])+'"/>';}
+    for(i=0;i<12;i++){var e=zdN(-i*Math.PI/6,135);o+='<text class="zd-et" id="zd-e'+i+'" x="'+f(e[0])+'" y="'+f(e[1]+4.5)+'"></text>';}
+    o+='<path class="zd-dilim" id="zd-dilim"/><line class="zd-kenar" id="zd-kenar" x1="150" y1="150"/><circle class="zd-dugme" cx="150" cy="150" r="15"/><circle cx="150" cy="150" r="4" class="kd-y"/><g id="kd-z"></g>';
+    svg.setAttribute('viewBox','0 0 300 398');svg.innerHTML=o;zdOl=0;}
+  function cizZd(k){
+    var dk=S.serbest?60:Math.max(60,Math.ceil(S.toplam/3600000-1e-9)*60); // ölçek (dk)
+    if(dk!==zdOl){zdOl=dk;for(var i=0;i<12;i++)$('zd-e'+i).textContent=String(i*dk/12);}
+    var q=S.serbest?oran(k):Math.min(1,k/(dk*60000)),a=q*2*Math.PI,d='';
+    if(q>=0.9999)d='M150 '+(C-ZR)+'A'+ZR+' '+ZR+' 0 1 1 150 '+(C+ZR)+'A'+ZR+' '+ZR+' 0 1 1 150 '+(C-ZR)+'Z';
+    else if(q>0.0005){var p=zdN(-a,ZR);d='M150 150L'+f(p[0])+' '+f(p[1])+'A'+ZR+' '+ZR+' 0 '+(a>Math.PI?1:0)+' 1 150 '+(C-ZR)+'Z';}
+    $('zd-dilim').setAttribute('d',d);
+    var kn=$('zd-kenar'),pk=zdN(-a,ZR);kn.setAttribute('x2',f(pk[0]));kn.setAttribute('y2',f(pk[1]));kn.style.opacity=q>0.0005&&q<0.9999?1:0;
+    zYaz(k,52,352,72,380,null,276,276);}
+  // Fibonacci spirali: 1,1,2,3,5,8,13,21 kareleri (34×21 altın dikdörtgen). Spiral içten dışa çizilir;
+  // her kareye kenarıyla orantılı süre düşer (yay uzunluğu), geçerli karenin çeyrek dairesi dolar.
+  // FB: [x, y, kenar, merkez x, merkez y, başlangıç x, y, bitiş x, y] (birim kare), yaylar teğet sürekli.
+  var FB=[[24,5,1,25,6,24,6,25,5],[25,5,1,25,6,25,5,26,6],[24,6,2,24,6,26,6,24,8],[21,5,3,24,5,24,8,21,5],[21,0,5,26,5,21,5,26,0],[26,0,8,26,8,26,0,34,8],[21,8,13,21,8,34,8,21,21],[0,0,21,21,0,21,21,0,0]],
+      FS=8.4,FX=7.2,FY=16,FT=54,fbI=[];
+  FB.forEach(function(b){var t0=Math.atan2(b[6]-b[4],b[5]-b[3]),t1=Math.atan2(b[8]-b[4],b[7]-b[3]),dl=t1-t0;
+    while(dl>Math.PI)dl-=2*Math.PI;while(dl<-Math.PI)dl+=2*Math.PI;
+    fbI.push({cx:FX+b[3]*FS,cy:FY+b[4]*FS,r:b[2]*FS,t0:t0,dl:dl,s:b[2]});});
+  function fbN(g,u){var t=g.t0+g.dl*u;return [g.cx+g.r*Math.cos(t),g.cy+g.r*Math.sin(t)];}
+  function fbYay(g,u){var p=fbN(g,u);return 'A'+f(g.r)+' '+f(g.r)+' 0 0 '+(g.dl>0?1:0)+' '+f(p[0])+' '+f(p[1]);}
+  var FO=[.34,.3,.27,.24,.2,.17,.14,.11];
+  function kurFb(){var o='',iz='',a=fbN(fbI[0],0);
+    FB.forEach(function(b,i){var g=fbI[i],x=FX+b[0]*FS,y=FY+b[1]*FS,w=b[2]*FS;
+      o+='<path class="fb-dilim" id="fb-d'+i+'" style="fill-opacity:'+FO[i]+'"/><rect class="fb-kare" x="'+f(x)+'" y="'+f(y)+'" width="'+f(w)+'" height="'+f(w)+'"/>';
+      if(b[2]>=5){var fs=Math.min(30,w*.32);o+='<text class="fb-sayi" x="'+f(x+w/2)+'" y="'+f(y+w/2+fs*.35)+'" style="font-size:'+f(fs)+'px">'+b[2]+'</text>';}
+      iz+=fbYay(g,1);});
+    o+='<path class="fb-iz" d="M'+f(a[0])+' '+f(a[1])+iz+'"/><path class="fb-yol" id="fb-yol"/><circle class="bc-hale" id="fb-hale" r="11"/><circle class="bc-n" id="fb-n" r="6"/><g id="kd-z"></g>';
+    svg.setAttribute('viewBox','0 0 300 304');svg.innerHTML=o;}
+  function cizFb(k){var p=oran(k)*FT,a=fbN(fbI[0],0),d='M'+f(a[0])+' '+f(a[1]),uc=a;
+    for(var i=0;i<fbI.length;i++){var g=fbI[i],u=Math.max(0,Math.min(1,(p-(i?fbOn[i]:0))/g.s)),dd=$('fb-d'+i);
+      if(u<=0){dd.setAttribute('d','');continue;}
+      var b=fbN(g,0);d+=fbYay(g,u);uc=fbN(g,u);
+      dd.setAttribute('d','M'+f(g.cx)+' '+f(g.cy)+'L'+f(b[0])+' '+f(b[1])+fbYay(g,u)+'Z');}
+    $('fb-yol').setAttribute('d',p>0.01?d:'');
+    ['fb-n','fb-hale'].forEach(function(i){$(i).setAttribute('cx',f(uc[0]));$(i).setAttribute('cy',f(uc[1]));});
+    zYaz(k,52,262,72,292,null,276,276);}
+  var fbOn=[0];for(var j=1;j<FB.length;j++)fbOn.push(fbOn[j-1]+FB[j-1][2]);
   // dijital
   function kurDj(){svg.setAttribute('viewBox','0 0 300 222'); // kutu hep odak ölçüsünde; dinlenmede kompakt görünüm CSS negatif kenar boşluğuyla (kd-bas/kd-dn sınıfları)
     svg.innerHTML='<g id="dj-ust-g" class="dj-ust-g"><rect id="dj-ust-r" class="dj-ust-r" y="10" height="22" rx="11"/><text class="dj-ust" id="dj-ust" x="150" y="25"></text></g>'+
@@ -173,20 +220,20 @@
   // v270: odak geçişinde kadranı seyreltme (saniyede 4 çizim) kaldırıldı — bc/ks başlatırken kesik kesik ilerliyordu.
   // Tablette geçiş artık FLIP (transform) ile yürüdüğü için her kare çizim, odak ekranındaki normal çizimle aynı yükte.
   function ciz(dt){if(!S)return;var k=kNow();
-    if(kurulan!==secim){kurulan=secim;if(secim==='bc')kurBc();else if(secim==='ks')kurKs();else kurDj();}
-    if(secim==='bc')cizBc(k);else if(secim==='ks')cizKs(k,dt||0);else cizDj(k);}
+    if(kurulan!==secim){kurulan=secim;if(secim==='bc')kurBc();else if(secim==='ks')kurKs();else if(secim==='zd')kurZd();else if(secim==='fb')kurFb();else kurDj();}
+    if(secim==='bc')cizBc(k);else if(secim==='ks')cizKs(k,dt||0);else if(secim==='zd')cizZd(k);else if(secim==='fb')cizFb(k);else cizDj(k);}
   function dongu(t){raf=0;if(!S||document.hidden)return;var dt=Math.min(.1,(t-son)/1000);son=t;
-    // kum saati her karede, diğerleri saniyede bir yeter (pil)
-    if(secim!=='dj'||saliseVar()||t-sonCiz>250){sonCiz=t;ciz(dt);}
+    // birim çember ve kum saati her karede; dijital, zaman diski, Fibonacci saniyede 4 kez yeter (pil)
+    if(secim==='bc'||secim==='ks'||saliseVar()||t-sonCiz>250){sonCiz=t;ciz(dt);}
     if(S.calisiyor||donT)raf=requestAnimationFrame(dongu);}
   function uyan(){if(!raf){son=performance.now();raf=requestAnimationFrame(dongu);}}
   // odak ekranı yerleşimi için (14-sayac-katla.js): odak hâlindeki en-boy oranı, etiket yüksekliği, maskot olur mu
   window.MF_KD_ORAN=function(){var y=h.querySelector('.pm-yazi'),e=(y?y.offsetHeight:20)+6;
-    if(secim==='dj')return {ra:(222-(S&&S.mod==='deneme'?66:0))/300,e:e,maskot:false};return {ra:398/300,e:e,maskot:false};};
+    if(secim==='dj')return {ra:(222-(S&&S.mod==='deneme'?66:0))/300,e:e,maskot:false};return {ra:(secim==='fb'?304:398)/300,e:e,maskot:false};};
   window.MF_KADRAN=function(s){S=s;h.classList.toggle('kd-mola',!!s.mola);h.classList.toggle('kd-deneme',s.mod==='deneme'&&!s.mola);h.classList.toggle('kd-dn',s.mod==='deneme');ciz(0);uyan();};
   document.addEventListener('visibilitychange',function(){if(!document.hidden)uyan();});
   new MutationObserver(function(){if(S){ciz(0);uyan();}}).observe(document.body,{attributes:true,attributeFilter:['class']});
-  function uygula(){['kd-bc','kd-ks','kd-dj'].forEach(function(c){h.classList.remove(c);});h.classList.add('kd-'+secim);
+  function uygula(){['kd-bc','kd-ks','kd-zd','kd-fb','kd-dj'].forEach(function(c){h.classList.remove(c);});h.classList.add('kd-'+secim);
     kurulan='';svg.innerHTML='';ciz(0);uyan();
     [].forEach.call(kap.children,function(b){var on=b.dataset.v===secim;b.classList.toggle('on',on);b.setAttribute('aria-checked',on);});}
   SECIM.forEach(function(x){var b=document.createElement('button');b.type='button';b.setAttribute('role','radio');b.dataset.v=x[0];b.textContent=x[1];

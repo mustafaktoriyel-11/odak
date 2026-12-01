@@ -1691,12 +1691,12 @@ html.mf-gece .iz-sahne .iz-sh-kart:not(.kilit){background:rgba(var(--z-0c102c-rg
 html.mf-gece .pm-saat{--kd-yazi:var(--m-e6eafa);--kd-ince:var(--z-aeb6d3);--kd-sn:var(--m-c9d2f2);--kd-cizgi:var(--z-2f3970);--kd-mavi:var(--m-9fb2ff);--kd-zem:var(--z-141a40);--kd-kart:var(--z-0f1330)}
 .pm-saat.kd-mola{--kd-v:#1FA463;--kd-v2:#12804B}.pm-saat.kd-deneme{--kd-v:#C2410C;--kd-v2:#9A3412}
 .pm-saat>svg.kd{display:none;transform:none;width:100%;height:auto;overflow:visible}
-.pm-saat.kd-bc,.pm-saat.kd-ks,.pm-saat.kd-dj{height:auto;width:min(300px,86vw);container-type:normal}
+.pm-saat.kd-bc,.pm-saat.kd-ks,.pm-saat.kd-zd,.pm-saat.kd-fb,.pm-saat.kd-dj{height:auto;width:min(300px,86vw);container-type:normal}
 .pm-saat.kd-dj{width:min(340px,92vw)}
-.pm-saat.kd-bc>svg:not(.kd),.pm-saat.kd-ks>svg:not(.kd),.pm-saat.kd-dj>svg:not(.kd),.pm-saat.kd-bc .pm-sure,.pm-saat.kd-ks .pm-sure,.pm-saat.kd-dj .pm-sure{display:none}
-.pm-saat.kd-bc>svg.kd,.pm-saat.kd-ks>svg.kd,.pm-saat.kd-dj>svg.kd{display:block}
-.pm-saat.kd-bc .pm-yazi,.pm-saat.kd-ks .pm-yazi,.pm-saat.kd-dj .pm-yazi{position:static;margin-top:2px}
-.pm-saat.kd-bc .pm-etiket,.pm-saat.kd-ks .pm-etiket,.pm-saat.kd-dj .pm-etiket{margin-top:0;max-width:90%}
+.pm-saat.kd-bc>svg:not(.kd),.pm-saat.kd-ks>svg:not(.kd),.pm-saat.kd-zd>svg:not(.kd),.pm-saat.kd-fb>svg:not(.kd),.pm-saat.kd-dj>svg:not(.kd),.pm-saat.kd-bc .pm-sure,.pm-saat.kd-ks .pm-sure,.pm-saat.kd-zd .pm-sure,.pm-saat.kd-fb .pm-sure,.pm-saat.kd-dj .pm-sure{display:none}
+.pm-saat.kd-bc>svg.kd,.pm-saat.kd-ks>svg.kd,.pm-saat.kd-zd>svg.kd,.pm-saat.kd-fb>svg.kd,.pm-saat.kd-dj>svg.kd{display:block}
+.pm-saat.kd-bc .pm-yazi,.pm-saat.kd-ks .pm-yazi,.pm-saat.kd-zd .pm-yazi,.pm-saat.kd-fb .pm-yazi,.pm-saat.kd-dj .pm-yazi{position:static;margin-top:2px}
+.pm-saat.kd-bc .pm-etiket,.pm-saat.kd-ks .pm-etiket,.pm-saat.kd-zd .pm-etiket,.pm-saat.kd-fb .pm-etiket,.pm-saat.kd-dj .pm-etiket{margin-top:0;max-width:90%}
 .kd .kd-v{fill:var(--kd-v)}.kd .kd-y{fill:var(--kd-yazi)}.kd .kd-st1{stop-color:var(--kd-v)}.kd .kd-st2{stop-color:var(--kd-v2)}
 .kd .bc-cember{fill:none;stroke:var(--kd-cizgi);stroke-width:2.5}.kd .bc-eksen{stroke:var(--kd-ince);stroke-width:1.2;opacity:.55}
 .kd .bc-tik{stroke:var(--kd-ince);stroke-width:1.4;opacity:.7}.kd .bc-yazi{fill:var(--kd-ince);font-size:13px;text-anchor:middle;font-style:italic;font-family:Georgia,serif}
@@ -1711,19 +1711,30 @@ html.mf-gece .kd .ks-kapak{fill:var(--z-2a3470)}html.mf-gece .kd .ks-direk{strok
 .kd .ks-parlak{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;opacity:.55}html.mf-gece .kd .ks-parlak{opacity:.18}
 .kd .ks-akis{stroke:url(#kdKum);stroke-width:2.4;stroke-linecap:round}
 .kd .ks-don{transform-origin:150px 150px;transform-box:view-box}.kd .ks-don.don{transition:transform .9s cubic-bezier(.6,0,.3,1)}
+/* zaman diski */
+.kd .zd-yuz{fill:var(--kd-zem);stroke:var(--kd-cizgi);stroke-width:2}
+.kd .zd-tik{stroke:var(--kd-ince);stroke-width:1.2;opacity:.5}.kd .zd-tik.u{stroke-width:2.4;opacity:.9;stroke-linecap:round}
+.kd .zd-et{fill:var(--kd-ince);font-size:13px;font-weight:700;text-anchor:middle;font-family:Roboto,system-ui,sans-serif}
+.kd .zd-dilim{fill:var(--kd-v)}.kd .zd-kenar{stroke:var(--kd-v2);stroke-width:2;stroke-linecap:round}
+.kd .zd-dugme{fill:var(--kd-kart);stroke:var(--kd-cizgi);stroke-width:2}
+/* Fibonacci spirali */
+.kd .fb-kare{fill:none;stroke:var(--kd-cizgi);stroke-width:1.4}.kd .fb-dilim{fill:var(--kd-v)}
+.kd .fb-iz{fill:none;stroke:var(--kd-ince);stroke-width:1.3;stroke-dasharray:3 4;opacity:.45}
+.kd .fb-yol{fill:none;stroke:var(--kd-v);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.kd .fb-sayi{fill:var(--kd-ince);font-family:Georgia,serif;font-style:italic;text-anchor:middle;opacity:.75}
 .kd .dj-ust-r{fill:var(--kd-zem);stroke:var(--kd-cizgi)}.kd .dj-ust-g{cursor:pointer}
 .kd .dj-ust{fill:var(--kd-ince);font-size:10.5px;font-weight:700;letter-spacing:1.8px;text-anchor:middle;font-family:Roboto,system-ui,sans-serif}.kd .dj-ust.dur{fill:var(--kd-v)}
 .kd #kd-z{transition:opacity .3s,transform var(--oeT) var(--oeE);transform:translate(0,calc(var(--kzy,0)*1px)) scale(var(--kzk,1))}
 body.lv-odak .kd #kd-z,body.oe-gecis .kd #kd-z{transform:none}
 /* Dinlenmede kompakt kutu: svg kutusu odak ölçüsünde sabit (viewBox değişmez), fazlalık negatif kenar boşluğuyla gizlenir; odakta boşluk 0'a CSS ile akar (% = kadran genişliği; 300 birim) */
-.pm-saat.kd-bc,.pm-saat.kd-ks,.pm-saat.kd-dj{display:flow-root}
-.pm-saat.kd-bc>svg.kd,.pm-saat.kd-ks>svg.kd{margin-bottom:-8.667%;transition:margin var(--oeT) var(--oeE)}
-body.lv-odak .pm-saat.kd-bc>svg.kd,body.lv-odak .pm-saat.kd-ks>svg.kd{margin-bottom:0}
+.pm-saat.kd-bc,.pm-saat.kd-ks,.pm-saat.kd-zd,.pm-saat.kd-fb,.pm-saat.kd-dj{display:flow-root}
+.pm-saat.kd-bc>svg.kd,.pm-saat.kd-ks>svg.kd,.pm-saat.kd-zd>svg.kd,.pm-saat.kd-fb>svg.kd{margin-bottom:-8.667%;transition:margin var(--oeT) var(--oeE)}
+body.lv-odak .pm-saat.kd-bc>svg.kd,body.lv-odak .pm-saat.kd-ks>svg.kd,body.lv-odak .pm-saat.kd-zd>svg.kd,body.lv-odak .pm-saat.kd-fb>svg.kd{margin-bottom:0}
 .pm-saat.kd-dj>svg.kd{margin-top:-10%;margin-bottom:-6.667%;transition:margin var(--oeT) var(--oeE)}
 .pm-saat.kd-dj.kd-bm>svg.kd{margin-top:0;margin-bottom:0}
 .pm-saat.kd-dj.kd-dn>svg.kd{margin-bottom:-28.667%}
 .pm-saat.kd-dj.kd-dn.kd-bm>svg.kd{margin-bottom:-22%}
-@media (min-width:760px){.pm-saat.kd-bc>svg.kd,.pm-saat.kd-ks>svg.kd,.pm-saat.kd-dj>svg.kd{transition:none}} /* tablet: kutu boşlukları geçişte animasyonsuz (yerleşim bir kez, FLIP ile görsel akış) */
+@media (min-width:760px){.pm-saat.kd-bc>svg.kd,.pm-saat.kd-ks>svg.kd,.pm-saat.kd-zd>svg.kd,.pm-saat.kd-fb>svg.kd,.pm-saat.kd-dj>svg.kd{transition:none}} /* tablet: kutu boşlukları geçişte animasyonsuz (yerleşim bir kez, FLIP ile görsel akış) */
 .kd #dj-pnl{transition:transform var(--oeT) var(--oeE)}
 .pm-saat.kd-dj:not(.kd-bas) #dj-pnl{transform:translateY(-20px)}.kd #kd-z path{transition:stroke .8s}
 .kd .dj-bitis{fill:var(--kd-ince);font-size:12.5px;text-anchor:middle;font-family:Roboto,system-ui,sans-serif}.kd .dj-bs{fill:var(--kd-yazi);font-weight:800}
@@ -1769,8 +1780,8 @@ html.mf-gece .pm-saat .pm-etiket{color:var(--m-c3cbea)}
 html.mf-gece #pm-odak-c button[data-v="ozel"]:not(.on){background:var(--z-232b52);border:1px solid var(--z-3a4ba0)}
 #pm-odak-c button[data-v="ozel"]{margin-left:0;border-radius:12px;font-weight:600}
 .pm-saat.kd-dj{width:min(340px,88vw)}
-.pm-saat.kd-bc .pm-muzik,.pm-saat.kd-ks .pm-muzik,.pm-saat.kd-dj .pm-muzik{right:-2px}
-.pm-saat.kd-bc .ay-btn,.pm-saat.kd-ks .ay-btn,.pm-saat.kd-dj .ay-btn{left:-2px}
+.pm-saat.kd-bc .pm-muzik,.pm-saat.kd-ks .pm-muzik,.pm-saat.kd-zd .pm-muzik,.pm-saat.kd-fb .pm-muzik,.pm-saat.kd-dj .pm-muzik{right:-2px}
+.pm-saat.kd-bc .ay-btn,.pm-saat.kd-ks .ay-btn,.pm-saat.kd-zd .ay-btn,.pm-saat.kd-fb .ay-btn,.pm-saat.kd-dj .ay-btn{left:-2px}
 .ay-surum{text-align:center;font-size:11.5px;color:var(--z-7a8099);margin:10px 0 0}
 /* Ders/süre seçim düğmeleri (js/21-secim.js) */
 .sc-satir{display:flex;gap:10px;justify-content:center;margin:0 0 14px}
@@ -1956,8 +1967,8 @@ html.mf-gece .bk-kara{fill:#4A4030}html.mf-gece .bk-kara2{fill:#55492F}html.mf-g
 /* <defs> içindeki asıl semboller görünmez; animasyonları yalnız <use> kopyalarında çalışsın (boşta CPU) */
 .iz-defs *{animation:none!important}
 /* geniş ekran: kadran yazıları ekran genişliğiyle büyümesin (cqw kapsayıcısız → görüntü alanına göre hesaplanıyordu) */
-.pm-saat.kd-bc .pm-etiket,.pm-saat.kd-ks .pm-etiket,.pm-saat.kd-dj .pm-etiket{font-size:min(4.6cqw,16px);margin-top:min(2.4cqw,10px)}
-.pm-saat.kd-bc .tb-ders-ad,.pm-saat.kd-ks .tb-ders-ad,.pm-saat.kd-dj .tb-ders-ad{font-size:min(4.8cqw,20px);margin-top:min(1cqw,4px)}
+.pm-saat.kd-bc .pm-etiket,.pm-saat.kd-ks .pm-etiket,.pm-saat.kd-zd .pm-etiket,.pm-saat.kd-fb .pm-etiket,.pm-saat.kd-dj .pm-etiket{font-size:min(4.6cqw,16px);margin-top:min(2.4cqw,10px)}
+.pm-saat.kd-bc .tb-ders-ad,.pm-saat.kd-ks .tb-ders-ad,.pm-saat.kd-zd .tb-ders-ad,.pm-saat.kd-fb .tb-ders-ad,.pm-saat.kd-dj .tb-ders-ad{font-size:min(4.8cqw,20px);margin-top:min(1cqw,4px)}
 @media (min-width:760px){
   /* sağ sütun kendi içeriği kadar: "Bu hafta" kartı boş uzamasın */
   #pg-sayac>.tb-yan{align-self:start}
