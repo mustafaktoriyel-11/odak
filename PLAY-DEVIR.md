@@ -3,7 +3,7 @@
 Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. Mustafa her şeyi **telefondan** yapıyor: adımlar kısa, Türkçe, mobil ekrana göre olmalı. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## Durum
-- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v289** (`sw.js` → `SURUM`).
+- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v291** (`sw.js` → `SURUM`).
 - **AAB hazır:** her `[apk]` etiketli commit'te GitHub Actions derler. Play'e yüklenecek dosya:
   https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab
   (yükleme anahtarıyla imzalı; anahtar ve şifreleri yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -50,8 +50,9 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 ## Vurgu rengi (1 Aralık, v287–v289)
 - **Yapıldı:** css/uygulama.css başında `:root{--m-<varsayılan-hex>:…}`: canlı mavi tonlar (41 ton, ~580 yer) değişken. Gri-mavi nötrler ve gece lacivert zeminleri (#141B3F, #1A2142, #232B52, #2F3970, #3A4BA0…) **değişken değil**.
 - Temalar: `html.mf-renk-mor|zumrut|bordo{…}` + gece karşılıkları `html.mf-gece.mf-renk-mor|bordo{…}` (canlı orta tonlar yumuşatıldı). localStorage `mf-renk`, index.html 20. satırdaki erken betik sınıfı açılışta ekler. Seçici: Ayarlar → Renk (`js/20-ayarlar.js` sonu, `R` listesi).
+- Açık mavi-gri zeminler de (v291, 24 ton) değişken. Tüm tema kuralları `tasarim/renk-temalari.py` ile :root'tan yeniden üretilir (depo kökünde çalıştır).
 - Ton üretimi: mor = 33° ton kaydırma; zümrüt (ton 158°) ve bordo (343°) = **maviyle aynı bağıl parlaklık** korunarak (kontrast mavidekiyle aynı). Ana tonlar: mor #661ED6, zümrüt #125D41, bordo #992143.
-- Başlık logosu (v289): `icon-192.png` yerine satır içi SVG, beyaz kare, M vurgu renginde, ! turuncu.
+- Başlık logosu (v290): beyaz kare; özgün glif (`tasarim/ikon/glyph.png`) `img/logo-m.png` (CSS maske, vurgu renginde) + `img/logo-unlem.png` (turuncu) olarak ayrıldı.
 - Turuncu (eylem rengi) bilerek sabit.
 - Bilerek mavi kalanlar: kitap/mantık çizimleri, İzinde haritası, paylaşım kartı (js/29), Android bildirim rengi, manifest theme_color (PWA görev çubuğu mavi kalır; Android uygulamasında sorun yok).
 - **Sıradaki:** Grafit (siyah) ve Vizon temaları, ikisi de elle ton. Grafit için gece zeminleri nötr griye dönmeli → önce gece lacivert zeminlerini de değişkene çevir (`--z-*`). Vizon: turuncuyla karışma riski, koyu seçilmeli.
