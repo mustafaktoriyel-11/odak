@@ -971,6 +971,8 @@ html.mf-gece #kt-soru-bol .sq-df-bos{color:var(--m-c9d0f2)}
 /* sayfa başlığı: kâğıda basılmış ince satır (ızgara birimi --k ile ölçeklenir) */
 .nd-bas{position:absolute;z-index:1;left:13%;right:5%;top:0;height:calc(var(--k) * 2);box-sizing:border-box;margin:0;padding:0;border:0;border-radius:3px;background:transparent;
   color:#2B3350;font:600 calc(var(--k) * 1.25)/calc(var(--k) * 2) system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;outline:none;-webkit-user-select:text;user-select:text;-webkit-appearance:none;appearance:none}
+#kt-gor-sayfa.nd-say{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);cursor:pointer}
+#kt-gor-sayfa.nd-say svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 .nd-bas::placeholder{color:rgba(60,70,100,.36);font-weight:500}
 .nd-bas:focus{background:rgba(255,226,120,.3)}
 .nd-bas-st{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;pointer-events:none}
