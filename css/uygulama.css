@@ -608,6 +608,8 @@ html.mf-gece .mt-tyt{background:#3A2A1C;border-color:#5C3F22;color:#FFB066!impor
 /* --- istatistik paneli --- */
 .st-kok{--y1:#2a78d6;--y2:#eb6834;--y3:#1baf7a;--y4:#eda100;--y5:#e87ba4;--y6:#7d5bd0;--y7:#14a3bf;--ydiger:var(--z-b8bed3);--ust:var(--m-fafbff);--izgara:var(--m-e3e7fa);--yazi:var(--z-141b3f);--yazi2:var(--z-7a8099);--vurgu:#2a78d6;--soluk:var(--m-cdd3ea)}
 html.mf-gece .st-kok{--y1:#3987e5;--y2:#d95926;--y3:#199e70;--y4:#c98500;--y5:#d55181;--y6:#9a7be6;--y7:#1aa5c0;--ydiger:var(--z-4a5480);--ust:var(--z-1a2142);--izgara:var(--z-2f3970);--yazi:var(--m-e6eafa);--yazi2:var(--z-aeb6d3);--vurgu:#3987e5;--soluk:var(--z-3a4580)}
+/* İstatistik sütunları: renkli temalarda vurgu rengini alır (mavide #2a78d6 kalır) */
+html[class*="mf-renk-"] .st-kok{--vurgu:var(--m-1e3bd6)}html.mf-gece[class*="mf-renk-"] .st-kok{--vurgu:var(--m-5b78ff)}
 .st-kpi{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 4px}
 .st-kpi div{background:#fff;border:1px solid var(--m-e3e7fa);border-radius:14px;padding:10px 12px}
 .st-kpi span{display:block;font-size:12px;color:var(--yazi2)}
