@@ -51,7 +51,7 @@
   function panoH(){var nav=document.getElementById('alt-nav'),nr=nav?nav.getBoundingClientRect():null;
     var navH=(nr&&nr.left<5&&nr.width>=innerWidth*.9)?Math.max(0,innerHeight-nr.top):0;
     var ust=sayfa.getBoundingClientRect().top+window.scrollY;
-    sayfa.style.setProperty('--tbH',Math.max(560,Math.round(innerHeight-ust-navH-32))+'px');}
+    document.documentElement.style.setProperty('--tbH',Math.max(560,Math.round(innerHeight-ust-navH-32))+'px');}   /* html'de: kaydırma önizlemesi bitince 02-mantik hEl.style.cssText='' ile #pg-sayac'ın satır içi stilini siliyordu, --tbH de gidip sütunlar kısalıyordu */
   var panoW=0;panoH();panoW=innerWidth;addEventListener('resize',function(){if(innerWidth!==panoW){panoW=innerWidth;panoH();}});setTimeout(panoH,600);
   // alt kutucuklar (odak modu rehberi, simülatör/konular, odak turu nedir, imza) tablette tek satırda
   var alt=document.createElement('div');alt.className='tb-alt';
