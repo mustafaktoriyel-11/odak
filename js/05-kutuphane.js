@@ -946,7 +946,11 @@
 
   // ---------- bölüm seçimi ----------
   var SEK_AD='mf-kut-sek';
-  function sekmeOku(){var s='';try{s=localStorage.getItem(SEK_AD)||'';}catch(e){}return s==='dosya'?'dosya':s==='not'?'not':'soru';}
+  function sekmeOku(){
+    var s='',eski=false;try{s=localStorage.getItem(SEK_AD)||'';eski=!!localStorage.getItem('mf-kut-son-ders');}catch(e){}
+    if(s==='dosya'||s==='not'||s==='soru')return s;
+    return eski?'soru':'not';   // yeni kullanıcı dolu ders defterleri rafıyla başlar; soru eklemiş eski kullanıcı soru defterinde kalır
+  }
   function bolUygula(){
     var kb=document.querySelectorAll('#kt-bolumler .kt-bol');
     for(var i=0;i<kb.length;i++){
