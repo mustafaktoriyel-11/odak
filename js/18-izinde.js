@@ -697,6 +697,6 @@
   if(location.hash==='#mantik'&&window.MF_SAYFA)window.MF_SAYFA('mantik');
   // uygulama açılınca boşta: Yolculuk verisini önceden yükle (sekme anında açılsın)
   (function onYukle(){var f=function(){temelVeri().then(function(){return bilgiYukle();}).then(function(){var x=sinif();mantikHavuz();
-      if(x)return sorular(x);})['catch'](function(){});};
+      if(x)return Promise.resolve(sorular(x)).then(function(){return new Promise(function(ok){setTimeout(ok,1500);});}).then(katex);})['catch'](function(){});};   // KaTeX da boşta yüklensin: Yolculuk'a ilk kaydırışta/geçişte betik çalıştırma takılması olmasın
     if(window.requestIdleCallback)requestIdleCallback(f,{timeout:4000});else setTimeout(f,2500);})();
 })();

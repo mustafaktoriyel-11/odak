@@ -252,7 +252,8 @@
     if(secim==='bc')cizBc(k);else if(secim==='ks')cizKs(k,dt||0);else if(secim==='zd')cizZd(k);else if(secim==='fb')cizFb(k);else if(secim==='ay')cizAy(k);else cizDj(k);}
   function dongu(t){raf=0;if(!S||document.hidden)return;var dt=Math.min(.1,(t-son)/1000);son=t;
     // birim çember ve kum saati her karede; dijital, zaman diski, Fibonacci, ay saniyede 4 kez yeter (pil)
-    if(secim==='bc'||secim==='ks'||saliseVar()||t-sonCiz>250){sonCiz=t;ciz(dt);}
+    var gizli=/(^|\s)s-(kutuphane|program|istat|mantik)(\s|$)/.test(document.body.className);   // Çalışma sekmesi görünmüyorsa (başka sekme / kaydırma) kare başına çizme: ana iş parçacığı serbest kalsın
+    if(gizli?t-sonCiz>500:(secim==='bc'||secim==='ks'||saliseVar()||t-sonCiz>250)){sonCiz=t;ciz(dt);}
     if(S.calisiyor||donT)raf=requestAnimationFrame(dongu);}
   function uyan(){if(!raf){son=performance.now();raf=requestAnimationFrame(dongu);}}
   // odak ekranı yerleşimi için (14-sayac-katla.js): odak hâlindeki en-boy oranı, etiket yüksekliği, maskot olur mu

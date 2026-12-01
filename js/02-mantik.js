@@ -19,17 +19,27 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     if(document.querySelector('.pm-sheet.acik,#alarm.acik,#sik-sor.acik,#pm-curu.acik,#koc-onay.acik,#pm-not.acik,#pm-dnm.acik,#sil-p.acik'))return true;
     return !!(el&&el.closest&&el.closest('input,select,textarea,.kaydir,.pm-chips,.mt-sec,.mt-noktalar,.pr-gunler,.alt-nav,.st-cizim,.dg-cip,.dg-d,.kt-gor,.kt-ort,.kt-yan,.iz-test-ust'));
   }
-  function ciz(x,gecis){
+  var bekX=0,bekR=0,katman=false;
+  // Katman: kaydırma boyunca #pm, çıkan ve gelen sayfa kendi bileşik katmanında olsun (opaklık/dönüşüm yalnız derleyicide, her karede yeniden boyama yok)
+  function katmanAc(){if(katman)return;katman=true;m.style.willChange='transform';if(sEl)sEl.style.willChange='opacity';if(hEl)hEl.style.willChange='opacity';}
+  function katmanKapat(){katman=false;m.style.willChange='';if(sEl)sEl.style.willChange='';if(hEl)hEl.style.willChange='';}
+  function uygula(x,gecis){
     var W=window.innerWidth,p=Math.min(1,Math.abs(x)/W);
     m.style.transition=gecis||'none';m.style.transform=x?'translate3d('+x+'px,0,0)':'';
     if(sEl){sEl.style.transition=gecis?gecis.replace(/transform/g,'opacity'):'none';sEl.style.opacity=hEl?String(1-p*.85):String(1-p*.4);}
     if(hEl){hEl.style.transition=sEl.style.transition;hEl.style.opacity=String(Math.min(1,p*1.25));}
   }
+  function ciz(x,gecis){
+    if(bekR){cancelAnimationFrame(bekR);bekR=0;}
+    if(gecis||!x){uygula(x,gecis);return;}
+    bekX=x;if(!bekR)bekR=requestAnimationFrame(function(){bekR=0;uygula(bekX);});
+  }
   function temizle(){
+    if(bekR){cancelAnimationFrame(bekR);bekR=0;}
     m.style.transition='';m.style.transform='';
     if(sEl){sEl.style.opacity='';sEl.style.transition='';}
     if(hEl){hEl.classList.remove('onizle');hEl.style.cssText='';}
-    hEl=sEl=hedef=null;
+    katmanKapat();hEl=sEl=hedef=null;
   }
   function onizleKur(){
     SIRA[2]=window.LEX_TAKIP?window.LEX_TAKIP():'program';var i=SIRA.indexOf(simdiki()),j=i+yon;sEl=sayfaEl(simdiki());
@@ -38,7 +48,7 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     if(window.MF_HAZIRLA)window.MF_HAZIRLA(hedef);
     var pad=parseFloat(getComputedStyle(m).paddingLeft)||0;
     hEl.classList.add('onizle');var ic=m.clientWidth-2*pad,mw=parseFloat(getComputedStyle(hEl).maxWidth),w=isNaN(mw)?ic:Math.min(ic,mw); // geniş ekranda sekmeler ortada 980 px: önizleme de aynı yerde dursun (bitince yana sıçramasın)
-    hEl.style.top=window.scrollY+'px';hEl.style.left=(pad+(ic-w)/2+yon*window.innerWidth)+'px';hEl.style.width=w+'px';hEl.style.opacity='0';
+    hEl.style.top=window.scrollY+'px';hEl.style.left=(pad+(ic-w)/2+yon*window.innerWidth)+'px';hEl.style.width=w+'px';hEl.style.opacity='0';katmanAc();
   }
   var hk=false,devir=false,sonX=0,asim=0;   // hk: parmak Yolculuk haritasında; devir: sekme kaydırması haritadan devraldı
   function kamD(v){if(window.MF_IZ_KAM)MF_IZ_KAM.dondur(v);}

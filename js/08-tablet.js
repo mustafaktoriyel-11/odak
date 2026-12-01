@@ -32,7 +32,8 @@
     yol.innerHTML=ust+hr+alt;if(hr)haritaYerlestir(o);var g=yol.querySelector('.tb-yol-git');if(g)g.onclick=function(){if(window.MF_SAYFA)window.MF_SAYFA('mantik');};}
   // mini harita: bulunulan durak ortada, sıradaki durağa kesik çizgi
   var yolSon=null,yolZ=0;
-  function haritaYerlestir(o){yolSon=o;var k=yol.querySelector('.tb-yol-harita');if(!k)return;var W=k.clientWidth,H=k.clientHeight;if(!W||!H||/(^|\s)lv-odak(\s|$)/.test(document.body.className)){clearTimeout(yolZ);yolZ=setTimeout(function(){haritaYerlestir(yolSon);},300);return;}
+  function haritaYerlestir(o){yolSon=o;var k=yol.querySelector('.tb-yol-harita');if(!k)return;var W=k.clientWidth,H=k.clientHeight;if(!W||!H){return;}   /* gizli sekme: ResizeObserver görünür olunca yeniden çağırır (eskiden her 300 ms'de bir boşuna yoklanıyordu) */
+    if(/(^|\s)lv-odak(\s|$)/.test(document.body.className)){clearTimeout(yolZ);yolZ=setTimeout(function(){haritaYerlestir(yolSon);},300);return;}
     var MW=2576,MH=1438,sc=Math.max(W/900,H/MH),cx=o.x,cy=o.y;if(o.nx!=null){cx=(o.x+o.nx)/2;cy=(o.y+o.ny)/2;var gx=Math.abs(o.nx-o.x)+160,gy=Math.abs(o.ny-o.y)+120;sc=Math.max(H/MH,Math.min(W/600,Math.min(W/gx,H/gy)));}
     var L=Math.min(0,Math.max(W-MW*sc,W/2-cx*sc)),T=Math.min(0,Math.max(H-MH*sc,H/2-cy*sc)),im=k.querySelector('img');
     im.style.width=(MW*sc)+'px';im.style.height=(MH*sc)+'px';im.style.left=L+'px';im.style.top=T+'px';
