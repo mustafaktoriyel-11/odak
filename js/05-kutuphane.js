@@ -3228,6 +3228,7 @@ var SEKIL = (function () {
     ndAtlaKapat();ndGit(g,n);
   });
   sayfaEl.addEventListener('click',ndAtlaAc);
+  $('kt-nd-ic').addEventListener('click',ndAtlaAc);
   sayfaEl.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();ndAtlaAc();}});
   $('kt-nd-git').addEventListener('click',ndAtlaGit);
   ndNo.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();ndAtlaGit();}else if(e.key==='Escape')ndAtlaKapat();});

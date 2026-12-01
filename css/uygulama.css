@@ -951,6 +951,7 @@ html.mf-gece #kt-soru-bol .sq-df-bos{color:var(--m-c9d0f2)}
 .kt-nd-gez[hidden],.kt-nd-atla[hidden],.kt-nd-cilt[hidden]{display:none}
 .kt-nd-ok{display:flex;gap:8px}
 .kt-nd-ok button{width:46px;height:46px;border:0;border-radius:23px;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;background:rgba(var(--z-141b3f-rgb),.82);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.4),0 0 0 1px rgba(255,255,255,.2)}
+.kt-nd-ok button.kt-nd-ic{width:auto;padding:0 16px;gap:7px;font:inherit;font-size:14px;font-weight:700}
 .kt-nd-ok button:disabled{opacity:.35}
 .kt-nd-ok button:active:not(:disabled){filter:brightness(1.25)}
 .kt-nd-cilt{border:0;border-radius:16px;padding:9px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;background:linear-gradient(135deg,var(--v-ffa040),var(--v-ff7a00));color:#3A1E00;box-shadow:0 2px 10px rgba(0,0,0,.4)}
