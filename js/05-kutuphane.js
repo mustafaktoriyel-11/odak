@@ -1898,14 +1898,26 @@ var SEKIL = (function () {
     if(!FY&&L0.some(function(st){return st.t==='d'&&MH[st.d];}))fontYukle();
     L0.forEach(function(st){cizgi(ctx,st,W,H);});
   }
+  // uygulama arka plana giderken bekleyen not kaydı hemen yazılsın
+  function notAcil(){if(G&&CZ.yazT){clearTimeout(CZ.yazT);CZ.yazT=0;notYaz(G,true);}}
+  document.addEventListener('visibilitychange',function(){if(document.hidden)notAcil();});
+  window.addEventListener('pagehide',notAcil);
   function notYaz(g,hemen){
     clearTimeout(CZ.yazT);
     if(g.nd)ndCiltGuncelle(g);
     var yaz=function(){
+      CZ.yazT=0;
       if(g.m.tip==='not'&&g.m.sanal){if(!notSay(g.m))return;delete g.m.sanal;}   // hazır defter ilk çizgiye kadar saklanmaz
       metaYaz(g.m).catch(function(){bildir('Not kaydedilemedi. Depolama dolu olabilir.');});
     };
-    if(hemen)yaz();else CZ.yazT=setTimeout(yaz,600);
+    if(hemen){yaz();return;}
+    // yazarken kaydetme: tüm kayıt (bütün sayfaların çizgileri) her seferinde kopyalanıp yazıldığı için sayfa doldukça kalem gecikiyordu.
+    // Kalem 1,5 sn durunca, çizim sürmüyorsa ve tarayıcı boştayken yazılır; kapatırken/sayfa değişirken hemen yazılır.
+    var dene=function(){
+      if(CZ.ciziyor){CZ.yazT=setTimeout(dene,800);return;}
+      if(window.requestIdleCallback)requestIdleCallback(yaz,{timeout:1500});else yaz();
+    };
+    CZ.yazT=setTimeout(dene,1500);
   }
   function damgaSatir(){
     var d=$('kt-ciz-damga');d.hidden=CZ.arac!=='d';
@@ -2981,9 +2993,13 @@ var SEKIL = (function () {
     ['pointerdown','click'].forEach(function(o){br.addEventListener(o,function(ev){ev.stopPropagation();});});
     s.eyV=[];s.eyCv=cv;s.eyBar=br;s.eyBi=bi;s.eyTok=0;s.eyT=0;s.eyAk=null;s.eyPen=false;
     bi.addEventListener('mousedown',function(ev){if(s.eyPen)ev.preventDefault();});   // kalemle yazarken klavye açılmasın
+    // Android'in kendi "kalemle metin kutusuna yaz" özelliği düzenlenebilir kutuda kalemi yakalıyordu: kutu salt okunur durur,
+    // parmakla dokunulunca (klavye) yazılabilir olur
+    bi.readOnly=true;
+    bi.addEventListener('blur',function(){bi.readOnly=true;});
     bi.addEventListener('pointerdown',function(ev){
       var ok=ev.pointerType==='pen'||(ev.pointerType==='touch'&&CZ.acik&&!CZ.kalemVar);
-      if(!ok||G!==g||g.ndBusy||EYH==='hata'||!eyP())return;
+      if(!ok||G!==g||g.ndBusy||EYH==='hata'||!eyP()){bi.readOnly=false;return;}
       ev.preventDefault();ev.stopPropagation();s.eyPen=true;
       try{bi.setPointerCapture(ev.pointerId);}catch(x){}
       clearTimeout(s.eyT);s.eyTok++;
@@ -3001,7 +3017,7 @@ var SEKIL = (function () {
       s.eyAk=null;s.eyPen=false;
       try{bi.releasePointerCapture(ev.pointerId);}catch(x){}
       if(ev.type==='pointercancel'||(!s.eyV.length&&a.boy<6&&ev.timeStamp-a.ta<450)){   // dokunuş: klavye ile yazma
-        if(ev.type==='pointerup'){try{bi.focus();}catch(x){}}
+        if(ev.type==='pointerup'){bi.readOnly=false;try{bi.focus();}catch(x){}}
         eyCiz(s);return;
       }
       if(a.p.length)s.eyV.push(a.p);
