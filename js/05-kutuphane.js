@@ -994,8 +994,10 @@
   function defterHtml(d,top,tek,ogr,i){
     var r=defterRenk(d),eg=[-2.2,1.4,-.8,2,-1.6,.9][i%6];
     var ik='<svg class="df-lo" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+(d===TUM_D?DF_IKON:(IKON[d]||IKON_GEN))+'</svg>';
-    return '<div class="df-hucre"><button type="button" class="sq-df'+(top?'':' bos')+'" data-defter="'+esc(d)+'" style="'+renkVar(r)+';--eg:'+eg+'deg" aria-label="'+esc(defterAd(d))+' defteri, '+top+' soru">'+
-      '<span class="df-sayfa" aria-hidden="true"></span><span class="df-kap"><span class="df-etiket">'+ik+'<b lang="tr">'+esc(defterAd(d))+'</b><small>'+(!top?'boş':tek?tek+' tekrar':'hepsi öğrenildi')+(ogr&&tek?' · '+ogr+' ✓':'')+'</small></span></span>'+
+    var ad=defterAd(d),alt=(!top?'boş':tek?tek+' tekrar':'hepsi öğrenildi')+(ogr&&tek?' · '+ogr+' ✓':'');
+    // v307: kapak katmanları — df-kap (karton/PP) > df-lo (kabartma amblem) + df-etiket (mikro başlık, ad, sayaç) + df-tab (köşe sekmesi); df-spiral tel; Tüm sorular .tum
+    return '<div class="df-hucre"><button type="button" class="sq-df'+(top?'':' bos')+(d===TUM_D?' tum':'')+'" data-defter="'+esc(d)+'" style="'+renkVar(r)+';--eg:'+eg+'deg" aria-label="'+esc(ad)+' defteri, '+top+' soru">'+
+      '<span class="df-sayfa" aria-hidden="true"></span><span class="df-kap">'+ik+'<span class="df-etiket"><em class="df-mik">'+(d===TUM_D?'ARŞİV':'SORU DEFTERİ')+'</em><b lang="tr">'+esc(ad)+'</b><small>'+alt+'</small></span><i class="df-tab"></i></span>'+
       '<span class="df-spiral" aria-hidden="true"></span></button></div>';
   }
   // defter açma sesi: spiral tel şıkırtısı + kapak/sayfa hışırtısı
