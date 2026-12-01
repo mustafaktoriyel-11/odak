@@ -62,6 +62,13 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 - İş bölümü (Mustafa'nın tercihi): Opus plan + ton seçimi + inceleme; Sonnet mekanik dönüşüm/görsel denetim; Haiku dökümler.
 - Not: bulut oturumunda yerel sunucu + headless Chrome ile ekran görüntüsü izin denetiminde reddedildi; görsel kontrolü Mustafa telefondan ekran görüntüsüyle yapıyor.
 
+## Sıradaki iş: yeni kadranlar (Mustafa 1 Aralık'ta yeni oturuma bıraktı)
+- Mevcut: Dijital, Birim çember, Kum saati (`js/19-kadranlar.js`, `SECIM` listesi; localStorage `mf-kadran`).
+- Öneri (Mustafa'ya sunuldu, onay bekliyor):
+  1. **Zaman diski** (Time Timer tarzı): kalan süre küçülen renkli dilim; tek bakışta okunur, en kullanışlısı.
+  2. **Fibonacci spirali**: altın oran kareleri süre ilerledikçe dolar; matematik kimliğine uygun imza kadran; altında küçük dijital süre.
+- Kurallar: tablet geçişinde (`js/14-sayac-katla.js`) viewBox/innerHTML değişmez; renkler `--m-*` değişkenleriyle (10 tema + gece); animasyon hafif (pil).
+
 ## 30 Kasım–1 Aralık gecesi yapılanlar (v270–v286, hepsi main'de)
 - v270 kadran geçişinde takılma · v271 yazı seçimi kapalı · v272 kitap içi Dosya ekle · v273–274 kitap içinde dikey kitap rafı + tutma sesi
 - v275–276 Soru defteri: ders başına spiralli defter · v284 defterler soru yokken de görünür
