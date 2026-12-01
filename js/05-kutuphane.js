@@ -2301,7 +2301,8 @@ var SEKIL = (function () {
     if(cv.width!==pw||cv.height!==ph){cv.width=pw;cv.height=ph;}
     cv.style.cssText='position:fixed;left:'+kr.left+'px;top:'+kr.top+'px;width:'+kr.width+'px;height:'+kr.height+'px;pointer-events:none;z-index:2';
     if(cv.parentNode!==kaydir.parentNode||cv.previousSibling!==kaydir)kaydir.parentNode.insertBefore(cv,kaydir.nextSibling);
-    var ctx=cv.getContext('2d');ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,pw,ph);
+    var ctx=cv.getContext('2d');ctx.setTransform(1,0,0,1,0,0);ctx.setLineDash([]);   // kement kesikli çizgisi canlı kaleme bulaşmasın
+    ctx.clearRect(0,0,pw,ph);
     // sayfa tuvali koordinatları (0..W) → görünen alan pikseli: mevcut çizim kodu değişmeden çalışır
     var sx=pw/kr.width,k=c.r.width*sx/c.W;
     ctx.setTransform(k,0,0,k,(c.r.left-kr.left)*sx,(c.r.top-kr.top)*sx);
