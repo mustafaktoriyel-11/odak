@@ -996,7 +996,7 @@
       ciSoru();try{window.scrollTo(0,0);}catch(e){}}
     defterSes();if(az||!btn){git();return;}
     KMESGUL=true;btn.classList.add('ac');
-    setTimeout(function(){try{git();}finally{KMESGUL=false;}},460);
+    setTimeout(function(){try{git();}finally{KMESGUL=false;}},640); // v306: kapak sonuna dek açık görünür (solmaz), sayfa sonra açılır
   }
   function defterKapat(geriden){
     if(!SQ.defter)return;

@@ -886,10 +886,10 @@ html.mf-gece #kt-kart .kt-dust{border-bottom-color:var(--z-2f3350)}
 .df-etiket small{display:block;font-size:10px;font-weight:600;color:var(--z-6b7499);white-space:nowrap}
 /* açılış: kapak spiral üstünden yukarı kalkar, çizgili sayfa görünür */
 .sq-df.ac{z-index:5;pointer-events:none;transform:rotate(0deg) scale(1.08)}
-.sq-df.ac .df-kap{animation:dfAc .44s cubic-bezier(.4,.05,.35,1) forwards}
+.sq-df.ac .df-kap{animation:dfAc .62s cubic-bezier(.35,.1,.3,1) forwards}
 /* v276: kapak arka yüze dönmeden (Android WebView'de backface güvenilmez) dik konuma kadar kalkar, sonda solar; aşırı perspektif bozulması yok */
-@keyframes dfAc{0%{transform:rotateX(0);opacity:1;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 1px 2px rgba(0,0,0,.2)}
-  60%{opacity:1}100%{transform:rotateX(82deg);opacity:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 12px 18px rgba(var(--z-141b3f-rgb),.35)}}
+@keyframes dfAc{0%{transform:rotateX(0);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 1px 2px rgba(0,0,0,.2)}
+  100%{transform:rotateX(88deg);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 14px 22px rgba(var(--z-141b3f-rgb),.35)}}
 /* açık defter şeridi ve çizgili sayfa zemini */
 #kt-kart .sq-dust{margin-bottom:10px}
 #kt-kart .sq-ddefter{width:18px;height:24px;border-radius:2px 2px 3px 3px;position:relative;box-shadow:none;background:linear-gradient(160deg,var(--c1,var(--m-2f52e0)),var(--c2,var(--m-1530a8)))}
