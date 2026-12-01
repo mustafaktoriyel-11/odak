@@ -2191,8 +2191,9 @@ var SEKIL = (function () {
     c.cv=CZ.cv;c.ctx=ctx;
     ctx.setTransform(sx,0,0,sx,-kr.left*sx,-kr.top*sx);
     ctx.beginPath();c.pts.forEach(function(q,i){if(i)ctx.lineTo(q[0],q[1]);else ctx.moveTo(q[0],q[1]);});
-    ctx.closePath();ctx.fillStyle='rgba(46,123,224,.10)';ctx.fill();
-    ctx.setLineDash([8,6]);ctx.lineWidth=2;ctx.lineJoin='round';ctx.strokeStyle='#2E7BE0';ctx.stroke();
+    var tr=(getComputedStyle(document.documentElement).getPropertyValue('--m-1e3bd6-rgb')||'46,123,224').trim();   // kement tema renginde
+    ctx.closePath();ctx.fillStyle='rgba('+tr+',.10)';ctx.fill();
+    ctx.setLineDash([8,6]);ctx.lineWidth=2;ctx.lineJoin='round';ctx.strokeStyle='rgb('+tr+')';ctx.stroke();
   }
   function secHareket(g,c,L){
     var son=L[L.length-1];
