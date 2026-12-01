@@ -55,7 +55,7 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 - Başlık logosu (v293): kutusuz özgün glif `img/logo-glif.png` (beyaz M + turuncu !, `tasarim/ikon/glyph.png`ten), her temada aynı.
 - Turuncu (eylem rengi) bilerek sabit.
 - Bilerek mavi kalanlar: kitap/mantık çizimleri, İzinde haritası, paylaşım kartı (js/29), Android bildirim rengi, manifest theme_color (PWA görev çubuğu mavi kalır; Android uygulamasında sorun yok).
-- v292: **Grafit** (#36383C) ve **Vizon** (#554539) eklendi. Nötr mavi-griler, gri metinler ve gece lacivert zeminleri `--z-*` değişkenleri (89 ton, ~600 yer); yalnız Grafit/Vizon bunları nötr/sıcak griye çevirir, öteki temalarda lacivert kalır. JS içindeki lacivertler (#141B3F: salon, İzinde, 00-android) ve MainActivity zemini henüz sabit.
+- v292: **Grafit** (#36383C) ve **Vizon** (#816956, v295 açıldı) eklendi. Nötr mavi-griler, gri metinler ve gece lacivert zeminleri `--z-*` değişkenleri (89 ton, ~600 yer); yalnız Grafit/Vizon bunları nötr/sıcak griye çevirir, öteki temalarda lacivert kalır. JS içindeki lacivertler (#141B3F: salon, İzinde, 00-android) ve MainActivity zemini henüz sabit.
 - **Sıradaki:** Grafit/Vizon gündüz-gece telefonda kontrol; gerekirse ton ince ayarı (`tasarim/renk-temalari.py` içindeki T listesi).
 - İş bölümü (Mustafa'nın tercihi): Opus plan + ton seçimi + inceleme; Sonnet mekanik dönüşüm/görsel denetim; Haiku dökümler.
 - Not: bulut oturumunda yerel sunucu + headless Chrome ile ekran görüntüsü izin denetiminde reddedildi; görsel kontrolü Mustafa telefondan ekran görüntüsüyle yapıyor.

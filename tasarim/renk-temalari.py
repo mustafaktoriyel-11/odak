@@ -46,7 +46,9 @@ T = [
     # Grafit: vurgular koyulaştırılmış nötr gri (lum^1.3), zeminler aynı parlaklıkta nötr
     ('html.mf-renk-grafit',           parlak(220, 0, 0, 0, us=1.3, sabitS=.06), parlak(220, 0, 0, 0, sabitS=.04)),
     # Vizon: sıcak gri-kahve vurgu, zeminler sıcak nötr
-    ('html.mf-renk-vizon',            parlak(26, 0, 0, 0, us=1.1, sabitS=.2), parlak(28, 0, 0, 0, sabitS=.07)),
+    ('html.mf-renk-vizon',            parlak(26, 0, 0, 0, us=.75, sabitS=.2), parlak(28, 0, 0, 0, sabitS=.07)),
+    # gece: düğme tonları açılmasın (beyaz yazı okunsun)
+    ('html.mf-gece.mf-renk-vizon',    parlak(26, 0, 0, 0, us=1.0, sabitS=.2), parlak(28, 0, 0, 0, sabitS=.07)),
 ]
 
 def yaz(kok, f):
