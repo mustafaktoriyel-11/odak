@@ -1,5 +1,7 @@
 // Günlük mantık testi kaldırıldı (v117); yerine "Matematiğin İzinde" geldi: js/18-izinde.js
 
+// tema vurgu rengi (turuncu ya da iki renkli temanın ikinci rengi); grafiklerde öne çıkan sütun
+function mfVurgu(){try{return getComputedStyle(document.documentElement).getPropertyValue('--v-ff8a1f').trim()||'#FF8A1F';}catch(e){return '#FF8A1F';}}
 // localStorage JSON okuyucu: bozuk ya da beklenmeyen türde değer varsayılana döner (v ile aynı tür: dizi / nesne)
 function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON.parse(x);
   if(Array.isArray(v))return Array.isArray(j)?j:v;return (j&&typeof j==='object'&&!Array.isArray(j))?j:v;}catch(e){return v;}}
@@ -122,7 +124,7 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     var o=olcek(mx),band=iw/n,bw=Math.min(24,Math.max(3,band*.62)),svg='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Çalışma süresi grafiği">';
     for(var t=0;t<=o.ust;t+=o.adim){var y=mt+ih-ih*t/o.ust;svg+='<line x1="'+ml+'" x2="'+W+'" y1="'+y+'" y2="'+y+'" stroke="'+css('--izgara')+'" stroke-width="1"/><text x="'+(ml-6)+'" y="'+(y+4)+'" text-anchor="end" font-size="10" fill="'+css('--yazi2')+'">'+(o.ust>=120?String(t/60).replace('.',',')+' sa':t+' dk')+'</text>';}
     veri.forEach(function(d,i){var x=ml+band*i+(band-bw)/2,h=d.v?Math.max(2,ih*d.v/o.ust):0,y=mt+ih-h,rr=Math.min(4,bw/2,h);
-      var renk=renkFn?renkFn(i):(i===vurguIdx?'#FF8A1F':css('--vurgu'));
+      var renk=renkFn?renkFn(i):(i===vurguIdx?mfVurgu():css('--vurgu'));
       svg+='<g data-i="'+i+'">'+(h?'<path class="bar" d="M'+x+','+(mt+ih)+'V'+(y+rr)+'Q'+x+','+y+' '+(x+rr)+','+y+'H'+(x+bw-rr)+'Q'+(x+bw)+','+y+' '+(x+bw)+','+(y+rr)+'V'+(mt+ih)+'Z" fill="'+renk+'"/>':'')+
         '<rect class="hit" x="'+(ml+band*i)+'" y="'+mt+'" width="'+band+'" height="'+(ih+mb)+'"/>'+
         (d.etk?'<text x="'+(ml+band*i+band/2)+'" y="'+(H-5)+'" text-anchor="middle" font-size="10" fill="'+css('--yazi2')+'">'+esc(d.etk)+'</text>':'')+'</g>';});
@@ -271,7 +273,7 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     var svg='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Deneme toplam net grafiği">';
     for(var t=0;t<=o.ust;t+=o.adim){var y=mt+ih-ih*t/o.ust;svg+='<line x1="'+ml+'" x2="'+W+'" y1="'+y+'" y2="'+y+'" stroke="'+css('--izgara')+'"/><text x="'+(ml-6)+'" y="'+(y+4)+'" text-anchor="end" font-size="10" fill="'+css('--yazi2')+'">'+t+'</text>';}
     veri.forEach(function(d,i){var v=Math.max(0,d.v||0),x=x0+band*i+(band-bw)/2,h=v?Math.max(2,ih*v/o.ust):0,y=mt+ih-h,rr=Math.min(4,bw/2,h);
-      svg+='<g data-i="'+i+'">'+(h?'<path class="bar" d="M'+x+','+(mt+ih)+'V'+(y+rr)+'Q'+x+','+y+' '+(x+rr)+','+y+'H'+(x+bw-rr)+'Q'+(x+bw)+','+y+' '+(x+bw)+','+(y+rr)+'V'+(mt+ih)+'Z" fill="'+(i===son?'#FF8A1F':css('--vurgu'))+'"/>':'')+
+      svg+='<g data-i="'+i+'">'+(h?'<path class="bar" d="M'+x+','+(mt+ih)+'V'+(y+rr)+'Q'+x+','+y+' '+(x+rr)+','+y+'H'+(x+bw-rr)+'Q'+(x+bw)+','+y+' '+(x+bw)+','+(y+rr)+'V'+(mt+ih)+'Z" fill="'+(i===son?mfVurgu():css('--vurgu'))+'"/>':'')+
         (i===son?'<text x="'+(x+bw/2)+'" y="'+(y-4)+'" text-anchor="middle" font-size="11" font-weight="800" fill="'+css('--yazi')+'">'+nY(d.v)+'</text>':'')+
         '<rect class="hit" x="'+(x0+band*i)+'" y="0" width="'+band+'" height="'+H+'"/>'+
         ((son-i)%etAdim===0?'<text x="'+(x0+band*i+band/2)+'" y="'+(H-5)+'" text-anchor="middle" font-size="10" fill="'+css('--yazi2')+'">'+esc(d.etk)+'</text>':'')+'</g>';});
@@ -283,7 +285,7 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     veri.forEach(function(d,i){var v=d.v,x=x0+band*i+(band-bw)/2;
       if(v===null){svg+='<g data-i="'+i+'"><rect x="'+(x+bw/2-1.5)+'" y="'+(H-3)+'" width="3" height="3" rx="1.5" fill="'+css('--soluk')+'"/><rect class="hit" x="'+(x0+band*i)+'" y="0" width="'+band+'" height="'+H+'"/></g>';return;}
       var h=Math.max(v>0?2:0,H*Math.max(0,v)/ust),y=H-h,rr=Math.min(3,bw/2,h);
-      svg+='<g data-i="'+i+'">'+(h?'<path class="bar" d="M'+x+','+H+'V'+(y+rr)+'Q'+x+','+y+' '+(x+rr)+','+y+'H'+(x+bw-rr)+'Q'+(x+bw)+','+y+' '+(x+bw)+','+(y+rr)+'V'+H+'Z" fill="'+(i===son?'#FF8A1F':css('--vurgu'))+'"/>':'')+'<rect class="hit" x="'+(x0+band*i)+'" y="0" width="'+band+'" height="'+H+'"/></g>';});
+      svg+='<g data-i="'+i+'">'+(h?'<path class="bar" d="M'+x+','+H+'V'+(y+rr)+'Q'+x+','+y+' '+(x+rr)+','+y+'H'+(x+bw-rr)+'Q'+(x+bw)+','+y+' '+(x+bw)+','+(y+rr)+'V'+H+'Z" fill="'+(i===son?mfVurgu():css('--vurgu'))+'"/>':'')+'<rect class="hit" x="'+(x0+band*i)+'" y="0" width="'+band+'" height="'+H+'"/></g>';});
     return svg+'<line x1="0" x2="'+W+'" y1="'+H+'" y2="'+H+'" stroke="'+css('--soluk')+'"/></svg>';
   }
   function dgIpucu(kap,veri){[].forEach.call(kap.querySelectorAll('g[data-i]'),function(g){var d=veri[+g.dataset.i];

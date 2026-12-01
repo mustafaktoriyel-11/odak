@@ -3,7 +3,7 @@
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
-- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v307**, hepsi `main`'de.
+- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v308**.
 - **Uygulama özellik olarak tamam; darboğaz Play yayını.** Play geliştirici hesabının adres doğrulaması bekliyor (aşağıda). Yeni büyük özellik yerine: cihaz kontrolü → Play kapalı test.
 - AAB: her `[apk]` etiketli commit'te GitHub Actions derler → https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab (yükleme anahtarıyla imzalı; anahtar yalnız Mustafa'da ve GitHub Secrets'ta).
 - Test APK (Play dışı, farklı imza; Play sürümünden önce telefondan kaldırılmalı): https://github.com/mustafaktoriyel-11/odak/releases/download/android-test/mf-odak-test.apk
@@ -42,7 +42,7 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - **Tek renkli (10):** Mavi, Lacivert, Mor, Mürdüm, Bordo, Petrol, Zümrüt, Haki, Vizon, Grafit. Turuncu her birinde sabit; Grafit/Vizon nötrleri de griye çevirir.
 - **İki renkli (4, `İki renk` satırı):** `sk` Sarı-Kırmızı #A90432/#FDB912 · `sl` Sarı-Lacivert #163962/#FFED00 · `sb` Siyah-Beyaz (gündüz siyah düğme/beyaz yazı, gece beyaz düğme/siyah yazı, nötr gri zeminler) · `bm` Bordo-Mavi #902F2F/#4FBFF0. Kaynak tonlar birebir korunur (Mustafa: "takım renklerinden uzaklaşmayalım"). **Kulüp adı, arma, figür hiçbir yerde (kod yorumu dahil) geçmez** — marka riski; Mustafa'ya bu anlatıldı, kabul etti.
 - İki renkli temada kitap rafı, dikey sırtlar, açık kitap şeridi ve soru defterleri de iki rengi alır (raf sırasına göre dönüşümlü ana/vurgu kapak + öteki renkte şerit): `IKILI`, `ikiliRenk`, `renkOf`, `IKS` (js/05-kutuphane.js); `mf-kitap-renk` eşlemesi değişmez; tema değişince `MF_KT_YENILE`. Tek renkli temalarda raf eskisi gibi (her ders kendi rengi) — Mustafa böyle istedi.
-- **Bilerek sabit kalanlar:** deneme turuncusu, uyarılar, ödül/rozet, açılış animasyonu, logo glifi, Salon/İzinde/maskot çizimleri, kitap rafı tahtası. JS'te hâlâ sabit turuncu: mantık grafiği vurgusu (02-mantik.js, 22-mantik-ciz.js), Android bildirim ikon rengi, paylaşım kartı (js/29). JS'teki lacivertler (#141B3F) ve manifest theme_color da sabit.
+- **Bilerek sabit kalanlar:** deneme turuncusu, uyarılar, ödül/rozet, açılış animasyonu, logo glifi, Salon/İzinde/maskot çizimleri, kitap rafı tahtası. İstatistik grafiklerindeki öne çıkan sütun v308'den beri tema vurgusu (`mfVurgu()`, js/02-mantik.js — dosya adı eski mantık testinden kalma). JS'te hâlâ sabit turuncu: İzinde soru şekilleri (22-mantik-ciz.js, sorunun parçası, kalsın), Android bildirim ikon rengi, paylaşım kartı (js/29). JS'teki lacivertler (#141B3F) ve manifest theme_color da sabit.
 
 ## 6. Kadranlar (`js/19-kadranlar.js`)
 - Seçim (`SECIM`, 3×2 ızgara, her birinde küçük önizleme `mini()`): Dijital · **Zaman diski** `zd` · Birim çember `bc` · Kum saati `ks` · **Fibonacci** `fb` · **Ay evreleri** `ay`.
@@ -54,4 +54,4 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - v264–269 sayaç büyüme/küçülme geçişi (telefon CSS+FLIP, tablet ölçüm + Web Animations); kitap rafı.
 - v270–286 kadran geçiş düzeltmesi, kitap içi dikey raf, soru defterleri, Salon Ödüller köşesi + müzik, kalem şekil/mühür araçları, kapak simgeleri.
 - v287–298 vurgu rengi sistemi, 10 renk, yeni logo glifi.
-- v299–302 yeni kadranlar · v303–304 iki renkli temalar + turuncunun temaya bağlanması · v305 kadran önizlemeleri · v306 defter kapağı açılışı · v307 iki renkli kitap/defter kapakları.
+- v299–302 yeni kadranlar · v303–304 iki renkli temalar + turuncunun temaya bağlanması · v305 kadran önizlemeleri · v306 defter kapağı açılışı · v307 iki renkli kitap/defter kapakları · v308 istatistik grafiği vurgu sütunu temaya bağlandı.
