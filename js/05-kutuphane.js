@@ -227,8 +227,8 @@
   var IKILI={sk:{m:['#BE1240','#86032A'],a:['#FDB912','#D99A00'],k:'#5C0A1E'},sl:{m:['#21497A','#0E2847'],a:['#FFED00','#DCCB00'],k:'#0E2847'},sb:{m:['#2E2E2E','#0F0F0F'],a:['#FFFFFF','#DADADA'],k:'#111111'},bm:{m:['#A23A3A','#702020'],a:['#6FCBF3','#2F9FD3'],k:'#4A1616'}};
   function ikiliTema(){var l=document.documentElement.classList,k;for(k in IKILI)if(l.contains('mf-renk-'+k))return IKILI[k];return null;}
   // tema rengi: tek=true → ana renk; değilse sırt indeksi çiftse ana, tekse vurgu rengi. [c1,c2,c3(şerit),c4(yazı)]
-  function ikiliRenk(t,tek){var m=t.m,a=t.a;return tek?[m[0],m[1],a[0],'#FFFFFF']:[a[0],a[1],m[0],t.k];}
-  function renkVar(r){return '--c1:'+r[0]+';--c2:'+r[1]+(r[2]?';--c3:'+r[2]+';--c4:'+r[3]:'');}
+  function ikiliRenk(t,tek){/* 5. eleman c5: yaldız yazı rengi (kitap rafında koyu plaka üstünde) */var m=t.m,a=t.a;return tek?[m[0],m[1],a[0],'#FFFFFF',a[0]]:[a[0],a[1],m[0],t.k,a[0]];}
+  function renkVar(r){return '--c1:'+r[0]+';--c2:'+r[1]+(r[2]?';--c3:'+r[2]+';--c4:'+r[3]+(r[4]?';--c5:'+r[4]:''):'');}
   // IKS: raftaki sıra (ders → konum); iki renkli temada renkler raf sırasına göre dönüşümlü (yan yana kitaplar hep farklı), her görünümde aynı ders aynı renk
   var IKS=null;
   function renkOf(ad,sira){ad=String(ad);
@@ -279,9 +279,10 @@
   };
   var IKON_GEN='<path d="M10 6h24a4 4 0 0 1 4 4v32H14a4 4 0 0 1-4-4zM10 38a4 4 0 0 1 4-4h24M17 14h14M17 20h10"/>';
   function ikonHtml(d){return '<svg class="kb-lo" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+(IKON[d]||IKON_GEN)+'</svg>';}
+  function kbBuyuk(t){t=String(t==null?'':t);try{return t.toLocaleUpperCase('tr');}catch(x){return t.replace(/i/g,'İ').replace(/ı/g,'I').toUpperCase();}}   // büyük harf JS'te (CSS text-transform tr yerelini yok sayabiliyor)
   function kitapHtml(d,n,sira){
     var r=renkOf(d,sira);
-    return '<div class="kt-hucre"><button type="button" class="kt-bk'+(n?'':' bos')+'" data-ders="'+esc(d)+'" style="'+renkVar(r)+'" aria-label="'+esc(d)+', '+(n?n+' dosya':'dosya yok')+'"><span class="kb-sf" aria-hidden="true"><b>'+esc(d)+'</b></span><span class="kb-kap"><i class="kb-cilt"></i><span class="kb-ic">'+ikonHtml(d)+'<b class="kb-ad" lang="tr">'+esc(d)+'</b><small>'+(n?n+' dosya':'boş')+'</small></span></span></button></div>';
+    return '<div class="kt-hucre"><button type="button" class="kt-bk'+(n?'':' bos')+'" data-ders="'+esc(d)+'" style="'+renkVar(r)+'" aria-label="'+esc(d)+', '+(n?n+' dosya':'dosya yok')+'"><span class="kb-sf" aria-hidden="true"><b>'+esc(d)+'</b></span><span class="kb-kap"><i class="kb-cilt"></i><span class="kb-ic">'+ikonHtml(d)+'<b class="kb-ad" lang="tr">'+esc(kbBuyuk(d))+'</b><small>'+kbBuyuk(n?n+' dosya':'boş')+'</small></span></span></button></div>';
   }
   // raftaki son satırı boş gözlerle tamamla (raf tahtası tam genişlikte görünsün)
   function dolgu(){
@@ -314,9 +315,10 @@
   // v273: kitap içinde, dosyaların altında öteki kitaplar rafa dikine dizili sırtlar olarak durur; sırta dokununca o kitaba geçilir
   function sirtHtml(d,n,sira){
     var r=renkOf(d,sira),h=0,i;for(i=0;i<d.length;i++)h=(h*31+d.charCodeAt(i))|0;
-    var boy=88+((h>>>0)%4)*4; // sırt boyları hafif farklı (% olarak), gerçek raf gibi
-    return '<button type="button" class="kt-sr'+(n?'':' bos')+'" data-ders="'+esc(d)+'" style="'+renkVar(r)+';--sb:'+boy+'%" aria-label="'+esc(d)+' kitabına geç, '+(n?n+' dosya':'dosya yok')+'">'+
-      '<span class="sr-ic">'+ikonHtml(d)+'<b class="sr-ad" lang="tr">'+esc(d)+'</b><small>'+(n||'')+'</small></span></button>';
+    var boy=88+((h>>>0)%4)*4, // sırt boyları hafif farklı (% olarak), gerçek raf gibi
+        uw=d.split(/\s+/).reduce(function(m,w){return Math.max(m,w.length);},0); // en uzun kelime: yazı boyu
+    return '<button type="button" class="kt-sr'+(n?'':' bos')+'" data-ders="'+esc(d)+'" style="'+renkVar(r)+';--sb:'+boy+'%;--sf:'+(uw<=7?11:uw<=8?10:uw<=9?9:8)+'px" aria-label="'+esc(d)+' kitabına geç, '+(n?n+' dosya':'dosya yok')+'">'+
+      '<span class="sr-ic">'+ikonHtml(d)+'<b class="sr-ad" lang="tr">'+esc(kbBuyuk(d))+'</b><small>'+(n||'')+'</small></span></button>';
   }
   function sirtCiz(acik){
     var el=$('kt-sirtlar');if(!el)return;
