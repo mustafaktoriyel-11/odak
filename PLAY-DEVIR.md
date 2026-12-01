@@ -51,7 +51,20 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - bc/ks her karede, öteki kadranlar saniyede 4 çizim (pil). Geçiş kuralı: animasyon sırasında viewBox/innerHTML değişmez. CSS'te kd-ks seçicilerinin kd-zd/kd-fb/kd-ay karşılıkları var; `14-sayac-katla.js` `kdUzun` = dijital dışı her kadran.
 - Önerilip **istenmeyenler:** Güneş saati, Kelime saati, Aruz kalıbı. Yeniden önerme.
 
-## 7. Geçmiş özet
+## 7. Sıradaki büyük iş: Not defterleri (Mustafa onayladı, 1 Aralık; ayrı oturumda başlanacak)
+Amaç: dosya yüklemeden, doğrudan **elle not alınan** defterler. Mustafa yüz yüze özel derste öğrencinin tabletinde de kullanacak (gizli anahtar/öğretmen kilidi fikri bunun yerine bırakıldı).
+- **Yer:** Kütüphane'de üçüncü sekme → `Soru defterim · Not defterlerim · Dosyalarım`. Menüye/Çalışma ekranına düğme eklenmez.
+- **Görünüm:** klasik defter (spiral **yok**, soru defterlerinden net ayrışsın: onlar üstten spiralli). Kapak tasarımları yapılacak (ders başına uygun kapak; iki renkli temalarda temanın iki rengi, kitap rafındaki gibi). Sayfalarda logo vs. **yok**.
+- **Kâğıt:** kareli / çizgili / çizgisiz seçeneği (defter oluşturulurken).
+- **Sayfalar:** sabit **80 sayfa**, **çevirmeli** (sağdan sola; tablette istenirse iki sayfa yan yana). Yalnız dolu sayfalar saklanır. 80 sayfa gezinmesi için sayfa numarası + hızlı atlama/küçük resimler gerekecek. Defter dolunca "yeni defter (2. cilt)" önerisi.
+- **Kalem doğrudan deftere bağlı:** defter açılınca kalem hazır (mevcut kalem: kama kalınlık, şekiller, mühürler, KaTeX işaretleri, silgi; `kt-ciz-*`, js/05-kutuphane.js).
+- **Dışarıdan dosya yükleme yok.** Klavye ile yazı (metin kutusu) **sonraki aşama**.
+- **İçerik başlangıcı:** öğrencinin sınıf/alan derslerinin her birinden birer defter hazır gelir (`sinifDersler()`; boşlar soluk görünür, ilk çizgiye kadar hiçbir şey saklanmaz); öğrenci istediği adla yeni defter oluşturabilir (ad, kâğıt türü, kapak).
+- **PDF olarak indirilebilir/paylaşılabilir** (sayfa görüntülerinden basit PDF; kütüphane yoksa elle yazılmış küçük PDF üretici yeterli).
+- **Yedekleme:** defterler "Yedek al"a girmeli.
+- Öneri aşamalar: (1) sekme + defter rafı + oluşturma + kâğıt türleri + çevirmeli sayfa + kalem + kayıt + yedek; (2) kapak tasarımları, sayfa küçük resimleri/atlama, PDF, yeniden adlandır/sil; (3) klavye metin kutusu. İş bölümü: Opus tasarım/inceleme, Sonnet uygulama, Haiku döküm.
+
+## 8. Geçmiş özet
 - v264–269 sayaç büyüme/küçülme geçişi (telefon CSS+FLIP, tablet ölçüm + Web Animations); kitap rafı.
 - v270–286 kadran geçiş düzeltmesi, kitap içi dikey raf, soru defterleri, Salon Ödüller köşesi + müzik, kalem şekil/mühür araçları, kapak simgeleri.
 - v287–298 vurgu rengi sistemi, 10 renk, yeni logo glifi.
