@@ -663,7 +663,7 @@
   ['kt-ciz-ac','kt-ciz-bar','kt-ciz-fly','kt-ciz-ipucu','kt-nd-gez','kt-nd-atla'].forEach(function(k){govde.appendChild($(k));});   // kalem düğmesi: sol kenarda, aşağıya yakın (Lex Odak gibi)
   // Android uygulaması: kalem modunda gezinme ve durum çubukları gizlenir (web'in tam ekran isteği WebView'de bunu yapmıyor)
   function yerelTam(a){try{var K=window.Capacitor&&window.Capacitor.Plugins&&window.Capacitor.Plugins.MfKilit;if(K&&K.tamEkran)K.tamEkran({acik:!!a}).catch(function(){});}catch(e){}}
-  document.addEventListener('visibilitychange',function(){if(!document.hidden&&CZ.acik)yerelTam(true);});
+  document.addEventListener('visibilitychange',function(){if(!document.hidden&&CZ.acik&&!NDB)yerelTam(true);});   // v331: açılış animasyonu sürerken değil
   var pdfjsP=null;
   function pdfjsYukle(){
     if(!pdfjsP){
@@ -1997,8 +1997,7 @@ var SEKIL = (function () {
     var g=G;if(!g||CZ.acik)return;
     CZ.acik=true;CZ.geri=[];CZ.fly=false;gor.classList.add('ciz');bar.hidden=false;acBtn.setAttribute('aria-pressed','true');
     renkCiz();ipucuYaz();
-    if(!tamEkranMi())tamEkranIste();
-    yerelTam(true);
+    if(!NDB){if(!tamEkranMi())tamEkranIste();yerelTam(true);}   // v331: defter açılış animasyonunda tam ekran animasyon bitince
     CZ.z0=g.zoom;CZ.sig=true;duzLw=0;
     duzenIste();
     if(window.LEX_GERI)window.LEX_GERI.ekle('kt-ciz',function(){cizKapat(false,true);});
@@ -2957,6 +2956,24 @@ var SEKIL = (function () {
     if(!T||kaAyni(T,A.L)||n>=3){cb();return;}
     var V=kaKutu(A.kit);kaYerles(A,T);kaGit(A,T,180,function(){kaUyum(A,cb,n+1);},V);
   }
+  // v331: tam ekrana geç; sayfa yeni alana yumuşak büyür (FLIP: eski dikdörtgenden yenisine)
+  function ndTamGir(){
+    var g=G,el=g&&g.ndS&&g.ndS.el,r0=el&&el.getBoundingClientRect();
+    if(!tamEkranMi())tamEkranIste();
+    yerelTam(true);
+    if(!el||azHareket()||!el.animate||!r0||!r0.width)return;
+    var son=function(){return window.innerWidth+','+window.innerHeight+','+el.getBoundingClientRect().width;};
+    kaOtur(son,function(){
+      if(G!==g||!el.isConnected)return;
+      clearTimeout(duzT);try{duzenUygula();}catch(x){}
+      var r1=el.getBoundingClientRect();
+      if(!r1.width||(Math.abs(r1.width-r0.width)<2&&Math.abs(r1.left-r0.left)<2&&Math.abs(r1.top-r0.top)<2))return;
+      var sx=r0.width/r1.width,sy=r0.height/r1.height,an=el.animate([{transformOrigin:'0 0',transform:'translate('+(r0.left-r1.left)+'px,'+(r0.top-r1.top)+'px) scale('+sx+','+sy+')'},{transformOrigin:'0 0',transform:'none'}],{duration:260,easing:KA_EZ});
+      var iptal=function(){try{an.cancel();}catch(x){}kaydir.removeEventListener('pointerdown',iptal,true);};   // çizim başlarsa koordinatlar bozulmasın
+      kaydir.addEventListener('pointerdown',iptal,true);
+      an.onfinish=an.oncancel=function(){kaydir.removeEventListener('pointerdown',iptal,true);};
+    },160,600);
+  }
   function ndAniBitir(a,iptal){
     if(!a||a.bitti)return;
     a.bitti=true;clearTimeout(a.zt);clearTimeout(a.zt2);clearTimeout(a.rzT);
@@ -2968,6 +2985,7 @@ var SEKIL = (function () {
     if(a.kind==='nd'&&a.m){var f2=ndFlt(a.m.id);if(f2)f2.style.visibility='';}
     if(a.btn)a.btn.style.visibility='';
     if(a.tur==='ac'&&NDB){NDB=false;if(!iptal&&G&&CZ.acik)ipucuYaz();}
+    if(a.tur==='ac'&&a.kind==='nd'&&!iptal&&G&&G.m===a.m&&CZ.acik)ndTamGir();   // v331: tam ekrana animasyondan sonra geçilir
     if(a.g2&&window.LEX_GERI&&!a.geriden)window.LEX_GERI.dus('nd-ani');
     if(a.tur==='ac'&&iptal){
       if(G&&G.m===a.m){kapat();if(window.LEX_GERI)window.LEX_GERI.dus('kt-gor');}
@@ -2987,11 +3005,10 @@ var SEKIL = (function () {
     var m=bul(id),yeni=false;
     if(!m){m=hazirYap(ders||id);st.meta.push(m);yeni=true;}
     KMESGUL=true;
-    // tam ekran dokunuşta (kullanıcı hareketi) istenir; gerçek görüntüleyici HEMEN, görünmez açılır (kalem çubuğu dahil son yerleşim)
-    try{if(!tamEkranMi())tamEkranIste();yerelTam(true);}catch(x){}
+    // v331: tam ekran animasyon bitince (ndTamGir); gerçek görüntüleyici HEMEN, görünmez açılır
     if(btn&&!btn.isConnected)btn=null;
     if(!btn)btn=ndFlt(m.id);
-    if(azHareket()||!btn||!document.documentElement.animate){KMESGUL=false;gorAc(m.id);return;}
+    if(azHareket()||!btn||!document.documentElement.animate){try{if(!tamEkranMi())tamEkranIste();yerelTam(true);}catch(x){}KMESGUL=false;gorAc(m.id);return;}
     var A={tur:'ac',kind:'nd',m:m,yeni:yeni,btn:btn,bitti:false,an:[]};ND_ANI=A;
     A.kok=kaEl('nd-ani');A.ort=kaEl('nd-ani-ort',A.kok);document.body.appendChild(A.kok);
     kaAn(A,A.ort,[{opacity:0},{opacity:1}],{duration:240,easing:'ease-out'});   // dokunuş geri bildirimi: arka plan kararır
@@ -3019,8 +3036,13 @@ var SEKIL = (function () {
       kaKur(A,b,'nd',T,{kagit:m.kagit,k:A.kFn(),baslik:m.baslik&&m.baslik[ss.n],not:ss.not});
       b.style.visibility='hidden';
       var fr=A.r;
-      kaGit(A,A.L,400,adim2,{cx:fr.cx,cy:fr.cy,w:fr.w,h:fr.h});   // büyü: raftaki yerden SON sayfa dikdörtgenine
-      A.zt2=setTimeout(adim2,1000);
+      A.kit.style.transform=kaDonus(A.L,{cx:fr.cx,cy:fr.cy,w:fr.w,h:fr.h});   // beklerken raftaki boyutta dursun (büyük hâli bir an görünmesin)
+      // v331: ağır kare önce boyansın (iki raf), sonra büyüme başlar (ışınlanma yok)
+      requestAnimationFrame(function(){requestAnimationFrame(function(){
+        if(A.bitti)return;
+        kaGit(A,A.L,400,adim2,{cx:fr.cx,cy:fr.cy,w:fr.w,h:fr.h});   // büyü: raftaki yerden SON sayfa dikdörtgenine
+        A.zt2=setTimeout(adim2,1000);
+      });});
     }
     function adim2(){   // mıknatıslı kapama dili: hafif kalkar, sağ kenar çevresinde arkaya devrilir
       if(A.bitti||A.a2)return;A.a2=true;clearTimeout(A.zt2);
@@ -3114,7 +3136,7 @@ var SEKIL = (function () {
   function kaAcSade(btn,tur,git,o){
     var r=btn&&btn.getBoundingClientRect();
     if(azHareket()||!btn||!r.width||!r.height||!document.documentElement.animate){if(o.sesAz)o.sesAz();git();return;}
-    var vw=window.innerWidth,vh=window.innerHeight,w=btn.offsetWidth||r.width,h=btn.offsetHeight||r.height,sc=Math.max(1,Math.min(vw*.78/w,vh*.68/h));
+    var vw=window.innerWidth,vh=window.innerHeight,w=btn.offsetWidth||r.width,h=btn.offsetHeight||r.height,sc=Math.max(1,Math.min(vw*.5/w,vh*.42/h,2.4));   // v331: ekranı kaplamasın, ortada ölçülü büyüsün
     var A={tur:tur,kind:tur,btn:btn,bitti:false,an:[]};ND_ANI=A;KMESGUL=true;
     kaKur(A,btn,tur,{cx:vw/2,cy:vh*.5,w:w*sc,h:h*sc},null);
     btn.style.visibility='hidden';
@@ -3122,9 +3144,13 @@ var SEKIL = (function () {
     kaAn(A,A.ort,[{opacity:0},{opacity:1}],{duration:300,easing:'ease-out'});
     if(o.sesBasla)o.sesBasla();
     if(A.eg)kaAn(A,A.kl,[{transform:'rotate('+A.eg+'deg)'},{transform:'rotate(0deg)'}],{duration:400,easing:KA_EZ});
-    kaGit(A,A.L,400,ac,{cx:A.r.cx,cy:A.r.cy,w:A.r.w,h:A.r.h});
-    A.zt2=setTimeout(ac,1000);
     A.zt=setTimeout(function(){A.git();ndAniBitir(A,false);},4000);
+    A.kit.style.transform=kaDonus(A.L,{cx:A.r.cx,cy:A.r.cy,w:A.r.w,h:A.r.h});   // beklerken raftaki boyutta
+    requestAnimationFrame(function(){requestAnimationFrame(function(){   // v331: ağır kare boyansın, sonra büyüsün
+      if(A.bitti)return;
+      kaGit(A,A.L,400,ac,{cx:A.r.cx,cy:A.r.cy,w:A.r.w,h:A.r.h});
+      A.zt2=setTimeout(ac,1000);
+    });});
     function ac(){
       if(A.bitti||A.a2)return;A.a2=true;clearTimeout(A.zt2);
       if(o.sesAc)o.sesAc();
