@@ -231,13 +231,13 @@
   function renkVar(r){return '--c1:'+r[0]+';--c2:'+r[1]+(r[2]?';--c3:'+r[2]+';--c4:'+r[3]:'');}
   // IKS: raftaki sıra (ders → konum); iki renkli temada renkler raf sırasına göre dönüşümlü (yan yana kitaplar hep farklı), her görünümde aynı ders aynı renk
   var IKS=null;
-  function renkOf(ad){ad=String(ad);
+  function renkOf(ad,sira){ad=String(ad);
     if(!RMAP){try{RMAP=JSON.parse(localStorage.getItem('mf-kitap-renk')||'{}')||{};}catch(e){RMAP={};}}
     if(RMAP[ad]==null||!RENKLER[RMAP[ad]]){var say=RENKLER.map(function(){return 0;}),k,h=5381,i,en=1e9,sec=0;for(k in RMAP)if(RENKLER[RMAP[k]])say[RMAP[k]]++;
       for(i=0;i<ad.length;i++)h=((h<<5)+h+ad.charCodeAt(i))|0;h=(h>>>0)%RENKLER.length;
       for(i=0;i<RENKLER.length;i++){var j=(h+i)%RENKLER.length;if(say[j]<en){en=say[j];sec=j;}}
       RMAP[ad]=sec;try{localStorage.setItem('mf-kitap-renk',JSON.stringify(RMAP));}catch(e){}}
-    var t=ikiliTema();if(t){if(!IKS){IKS={};try{rafSira().forEach(function(k,i){IKS[k.d]=i;});}catch(e){}}return ikiliRenk(t,(IKS[ad]!=null?IKS[ad]:RMAP[ad])%2===0);}
+    var t=ikiliTema();if(t){if(!IKS){IKS={};try{rafSira().forEach(function(k,i){IKS[k.d]=i;});}catch(e){}}return ikiliRenk(t,(sira!=null?sira:IKS[ad]!=null?IKS[ad]:RMAP[ad])%2===0);}
     return RENKLER[RMAP[ad]];}
   // ---------- sınıfa göre dersler ----------
   var ORTA_L=['Matematik','Türkçe','Fen Bilimleri','Sosyal Bilgiler','İngilizce','Din Kültürü'];
@@ -279,8 +279,8 @@
   };
   var IKON_GEN='<path d="M10 6h24a4 4 0 0 1 4 4v32H14a4 4 0 0 1-4-4zM10 38a4 4 0 0 1 4-4h24M17 14h14M17 20h10"/>';
   function ikonHtml(d){return '<svg class="kb-lo" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+(IKON[d]||IKON_GEN)+'</svg>';}
-  function kitapHtml(d,n){
-    var r=renkOf(d);
+  function kitapHtml(d,n,sira){
+    var r=renkOf(d,sira);
     return '<div class="kt-hucre"><button type="button" class="kt-bk'+(n?'':' bos')+'" data-ders="'+esc(d)+'" style="'+renkVar(r)+'" aria-label="'+esc(d)+', '+(n?n+' dosya':'dosya yok')+'"><span class="kb-sf" aria-hidden="true"><b>'+esc(d)+'</b></span><span class="kb-kap"><i class="kb-cilt"></i><span class="kb-ic">'+ikonHtml(d)+'<b class="kb-ad" lang="tr">'+esc(d)+'</b><small>'+(n?n+' dosya':'boş')+'</small></span></span></button></div>';
   }
   // raftaki son satırı boş gözlerle tamamla (raf tahtası tam genişlikte görünsün)
@@ -309,11 +309,11 @@
   }
   function rafCiz(){
     var rs=rafSira();IKS={};rs.forEach(function(k,i){IKS[k.d]=i;});
-    $('kt-kitaplar').innerHTML=rs.map(function(k){return kitapHtml(k.d,k.n);}).join('');
+    $('kt-kitaplar').innerHTML=rs.map(function(k,i){return kitapHtml(k.d,k.n,i);}).join('');
   }
   // v273: kitap içinde, dosyaların altında öteki kitaplar rafa dikine dizili sırtlar olarak durur; sırta dokununca o kitaba geçilir
-  function sirtHtml(d,n){
-    var r=renkOf(d),h=0,i;for(i=0;i<d.length;i++)h=(h*31+d.charCodeAt(i))|0;
+  function sirtHtml(d,n,sira){
+    var r=renkOf(d,sira),h=0,i;for(i=0;i<d.length;i++)h=(h*31+d.charCodeAt(i))|0;
     var boy=88+((h>>>0)%4)*4; // sırt boyları hafif farklı (% olarak), gerçek raf gibi
     return '<button type="button" class="kt-sr'+(n?'':' bos')+'" data-ders="'+esc(d)+'" style="'+renkVar(r)+';--sb:'+boy+'%" aria-label="'+esc(d)+' kitabına geç, '+(n?n+' dosya':'dosya yok')+'">'+
       '<span class="sr-ic">'+ikonHtml(d)+'<b class="sr-ad" lang="tr">'+esc(d)+'</b><small>'+(n||'')+'</small></span></button>';
@@ -322,7 +322,7 @@
     var el=$('kt-sirtlar');if(!el)return;
     var l=rafSira().filter(function(k){return k.d!==acik;});
     el.hidden=!l.length;
-    $('kt-sirt-raf').innerHTML=l.map(function(k){return sirtHtml(k.d,k.n);}).join('');
+    $('kt-sirt-raf').innerHTML=l.map(function(k,i){return sirtHtml(k.d,k.n,i);}).join('');
   }
   var rafGen=0,rafT=0;
   function rafDuzen(){dolgu();kbSigdir();}
