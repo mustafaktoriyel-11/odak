@@ -164,16 +164,20 @@
       o+='<path class="fb-dilim" id="fb-d'+i+'" style="fill-opacity:'+FO[i]+'"/><rect class="fb-kare" x="'+f(x)+'" y="'+f(y)+'" width="'+f(w)+'" height="'+f(w)+'"/>';
       if(b[2]>=5){var fs=Math.min(30,w*.32);o+='<text class="fb-sayi" x="'+f(x+w/2)+'" y="'+f(y+w/2+fs*.35)+'" style="font-size:'+f(fs)+'px">'+b[2]+'</text>';}
       iz+=fbYay(g,1);});
-    o+='<path class="fb-iz" d="M'+f(a[0])+' '+f(a[1])+iz+'"/><path class="fb-yol" id="fb-yol"/><circle class="bc-hale" id="fb-hale" r="11"/><circle class="bc-n" id="fb-n" r="6"/><g id="kd-z"></g>';
-    svg.setAttribute('viewBox','0 0 300 304');svg.innerHTML=o;}
+    o+='<path class="fb-iz" d="M'+f(a[0])+' '+f(a[1])+iz+'"/><path class="fb-yol" id="fb-yol"/><text class="fb-oran" id="fb-oran" x="'+f(FX+0.7*FS)+'" y="'+f(FY+20.3*FS)+'"></text><circle class="bc-hale" id="fb-hale" r="11"/><circle class="bc-n" id="fb-n" r="6"/><g id="kd-z"></g>';
+    svg.setAttribute('viewBox','0 0 300 304');svg.innerHTML=o;fbSon=-1;}
   function cizFb(k){var p=oran(k)*FT,a=fbN(fbI[0],0),d='M'+f(a[0])+' '+f(a[1]),uc=a;
     for(var i=0;i<fbI.length;i++){var g=fbI[i],u=Math.max(0,Math.min(1,(p-(i?fbOn[i]:0))/g.s)),dd=$('fb-d'+i);
       if(u<=0){dd.setAttribute('d','');continue;}
       var b=fbN(g,0);d+=fbYay(g,u);uc=fbN(g,u);
       dd.setAttribute('d','M'+f(g.cx)+' '+f(g.cy)+'L'+f(b[0])+' '+f(b[1])+fbYay(g,u)+'Z');}
+    var ak=0;while(ak<fbI.length-1&&p>=fbOn[ak+1])ak++;if(ak!==fbSon){fbSon=ak;$('fb-oran').textContent=fbOran(ak);}
     $('fb-yol').setAttribute('d',p>0.01?d:'');
     ['fb-n','fb-hale'].forEach(function(i){$(i).setAttribute('cx',f(uc[0]));$(i).setAttribute('cy',f(uc[1]));});
     zYaz(k,52,262,72,292,null,276,276);}
+  // Ardışık Fibonacci oranı altın orana yaklaşır: geçerli karede F(n)/F(n-1) gösterilir (ilk karede φ'nin kendisi)
+  var fbSon=-1;function vir(x){return String(+x.toFixed(3)).replace('.',',');}
+  function fbOran(i){return i<1?'φ ≈ 1,618':'φ ≈ '+FB[i][2]+'/'+FB[i-1][2]+' = '+vir(FB[i][2]/FB[i-1][2]);}
   var fbOn=[0];for(var j=1;j<FB.length;j++)fbOn.push(fbOn[j-1]+FB[j-1][2]);
   // dijital
   function kurDj(){svg.setAttribute('viewBox','0 0 300 222'); // kutu hep odak ölçüsünde; dinlenmede kompakt görünüm CSS negatif kenar boşluğuyla (kd-bas/kd-dn sınıfları)

@@ -3,7 +3,7 @@
 Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. Mustafa her şeyi **telefondan** yapıyor: adımlar kısa, Türkçe, mobil ekrana göre olmalı. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## Durum
-- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v299** (`sw.js` → `SURUM`).
+- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v300** (`sw.js` → `SURUM`).
 - **AAB hazır:** her `[apk]` etiketli commit'te GitHub Actions derler. Play'e yüklenecek dosya:
   https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab
   (yükleme anahtarıyla imzalı; anahtar ve şifreleri yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -67,7 +67,7 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 - **Zaman diski:** Time Timer tarzı; kalan süre turuncu (`--kd-v`) dilim, kenarı saat yönünde 0'a ilerler, etiketler saat yönünün tersine. Ölçek 60 dk; daha uzun sürede 120/180… dk. Serbestte saatlik geçen süre. viewBox 300×398 (birim çember ile aynı yerleşim).
 - **Fibonacci:** 1,1,2,3,5,8,13,21 kareleri (34×21), spiral içten dışa; her kareye kenarı kadar süre (toplam 54 pay), geçerli karenin çeyrek dairesi dolar. viewBox 300×304 (`MF_KD_ORAN` → 304/300). Geometri `FB` dizisinde (teğet sürekli yaylar).
 - İkisi de saniyede 4 çizim (pil); bc/ks her karede. CSS'te kd-ks geçen tüm seçicilere kd-zd/kd-fb eklendi; `14-sayac-katla.js` `kdUzun` = dijital dışı her kadran.
-- **Sıradaki:** Mustafa telefonda/tablette gündüz-gece, mola (yeşil) ve deneme kontrolü; geri bildirime göre ince ayar (ör. Fibonacci'de oran yazısı 21/13 ≈ φ).
+- **Sıradaki:** Mustafa telefonda/tablette gündüz-gece, mola (yeşil) ve deneme kontrolü; geri bildirime göre ince ayar ; v300: Fibonacci sol alt köşede geçerli karenin oranı (φ ≈ 13/8 = 1,625).
 
 ## 30 Kasım–1 Aralık gecesi yapılanlar (v270–v286, hepsi main'de)
 - v270 kadran geçişinde takılma · v271 yazı seçimi kapalı · v272 kitap içi Dosya ekle · v273–274 kitap içinde dikey kitap rafı + tutma sesi
