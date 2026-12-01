@@ -1,10 +1,10 @@
-// Kadranlar: Dijital (varsayılan), Zaman diski, Birim çember, Kum saati, Fibonacci spirali. (Eski İletki kadranı 22 Kasım'da kaldırıldı.)
+// Kadranlar: Dijital (varsayılan), Zaman diski, Birim çember, Kum saati, Fibonacci spirali, Ay evreleri. (Eski İletki kadranı 22 Kasım'da kaldırıldı.)
 // Seçim: Odak ayarlarında "Kadran" çipleri, localStorage 'mf-kadran'. Sayaç durumu 01-sayac.js ciz() → window.MF_KADRAN(s).
 // Rakamlar: MF rakamları — yalnız doğru parçası ve çember yayıyla (cetvel + pergel) çizilmiş özel glifler; yalnız sayaçta kullanılır.
 (function(){
   'use strict';
   var h=document.getElementById('pm-saat'),kap=document.getElementById('pm-kadran-c');if(!h||!kap)return;
-  var NS='http://www.w3.org/2000/svg',K='mf-kadran',SECIM=[['dj','Dijital'],['zd','Zaman diski'],['bc','Birim çember'],['ks','Kum saati'],['fb','Fibonacci']];
+  var NS='http://www.w3.org/2000/svg',K='mf-kadran',SECIM=[['dj','Dijital'],['zd','Zaman diski'],['bc','Birim çember'],['ks','Kum saati'],['fb','Fibonacci'],['ay','Ay evreleri']];
   var secim='dj';try{secim=localStorage.getItem(K)||'dj';}catch(e){}
   if(!SECIM.some(function(x){return x[0]===secim;}))secim='dj';
   function f(n){return n.toFixed(2);}
@@ -179,6 +179,24 @@
   var fbSon=-1;function vir(x){return String(+x.toFixed(3)).replace('.',',');}
   function fbOran(i){return i<1?'φ ≈ 1,618':'φ ≈ '+FB[i][2]+'/'+FB[i-1][2]+' = '+vir(FB[i][2]/FB[i-1][2]);}
   var fbOn=[0];for(var j=1;j<FB.length;j++)fbOn.push(fbOn[j-1]+FB[j-1][2]);
+  // Ay evreleri: süre ilerledikçe ay yeni aydan dolunaya büyür (aydınlık taraf sağda, Kuzey Yarımküre'den görünüş).
+  // Evre açısı θ = oran·π; ayrım çizgisi (terminatör) yatay yarıçapı R·|cos θ| olan yarım elips. Çevrede turuncu ilerleme halkası.
+  var AY=[150,140,92],ayEv='';
+  function kurAy(){var x=AY[0],y=AY[1],r=AY[2],o='<defs><clipPath id="ayKes"><path id="ay-kes"/></clipPath></defs>';
+    o+='<circle class="ay-iz" cx="'+x+'" cy="'+y+'" r="110"/><path class="ay-il" id="ay-il"/><circle class="ay-gok" cx="'+x+'" cy="'+y+'" r="'+r+'"/>';
+    o+='<g clip-path="url(#ayKes)"><circle class="ay-isik" cx="'+x+'" cy="'+y+'" r="'+r+'"/>';
+    [[-30,-34,17],[28,-8,12],[-14,30,22],[40,40,9],[-48,8,8],[10,-56,7],[52,-36,6]].forEach(function(c){o+='<circle class="ay-krater" cx="'+(x+c[0])+'" cy="'+(y+c[1])+'" r="'+c[2]+'"/>';});
+    o+='</g><text class="ay-ad" id="ay-ad" x="150" y="276"></text><g id="kd-z"></g>';
+    svg.setAttribute('viewBox','0 0 300 398');svg.innerHTML=o;ayEv='';}
+  function cizAy(k){var p=oran(k),x=AY[0],y=AY[1],r=AY[2],th=p*Math.PI,rx=Math.abs(Math.cos(th))*r,d='';
+    if(p>0.004)d='M'+x+' '+(y-r)+'A'+r+' '+r+' 0 0 1 '+x+' '+(y+r)+'A'+f(rx)+' '+r+' 0 0 '+(th<Math.PI/2?0:1)+' '+x+' '+(y-r)+'Z';
+    $('ay-kes').setAttribute('d',d);
+    var a=p*2*Math.PI,R2=110;$('ay-il').setAttribute('d',p<=0.0005?'':p>=0.9999?'M'+x+' '+(y-R2)+'A'+R2+' '+R2+' 0 1 1 '+x+' '+(y+R2)+'A'+R2+' '+R2+' 0 1 1 '+x+' '+(y-R2):
+      'M'+x+' '+(y-R2)+'A'+R2+' '+R2+' 0 '+(a>Math.PI?1:0)+' 1 '+f(x+R2*Math.sin(a))+' '+f(y-R2*Math.cos(a)));
+    var ad=p<0.04?'Yeni ay':p<0.46?'Hilal':p<0.54?'İlk dördün':p<0.96?'Şişkin ay':'Dolunay',
+        ev=ad+' · %'+Math.round(50*(1-Math.cos(th)))+' aydınlık';
+    if(ev!==ayEv){ayEv=ev;$('ay-ad').textContent=ev;}
+    zYaz(k,52,352,72,380,null,276,276);}
   // dijital
   function kurDj(){svg.setAttribute('viewBox','0 0 300 222'); // kutu hep odak ölçüsünde; dinlenmede kompakt görünüm CSS negatif kenar boşluğuyla (kd-bas/kd-dn sınıfları)
     svg.innerHTML='<g id="dj-ust-g" class="dj-ust-g"><rect id="dj-ust-r" class="dj-ust-r" y="10" height="22" rx="11"/><text class="dj-ust" id="dj-ust" x="150" y="25"></text></g>'+
@@ -224,10 +242,10 @@
   // v270: odak geçişinde kadranı seyreltme (saniyede 4 çizim) kaldırıldı — bc/ks başlatırken kesik kesik ilerliyordu.
   // Tablette geçiş artık FLIP (transform) ile yürüdüğü için her kare çizim, odak ekranındaki normal çizimle aynı yükte.
   function ciz(dt){if(!S)return;var k=kNow();
-    if(kurulan!==secim){kurulan=secim;if(secim==='bc')kurBc();else if(secim==='ks')kurKs();else if(secim==='zd')kurZd();else if(secim==='fb')kurFb();else kurDj();}
-    if(secim==='bc')cizBc(k);else if(secim==='ks')cizKs(k,dt||0);else if(secim==='zd')cizZd(k);else if(secim==='fb')cizFb(k);else cizDj(k);}
+    if(kurulan!==secim){kurulan=secim;if(secim==='bc')kurBc();else if(secim==='ks')kurKs();else if(secim==='zd')kurZd();else if(secim==='fb')kurFb();else if(secim==='ay')kurAy();else kurDj();}
+    if(secim==='bc')cizBc(k);else if(secim==='ks')cizKs(k,dt||0);else if(secim==='zd')cizZd(k);else if(secim==='fb')cizFb(k);else if(secim==='ay')cizAy(k);else cizDj(k);}
   function dongu(t){raf=0;if(!S||document.hidden)return;var dt=Math.min(.1,(t-son)/1000);son=t;
-    // birim çember ve kum saati her karede; dijital, zaman diski, Fibonacci saniyede 4 kez yeter (pil)
+    // birim çember ve kum saati her karede; dijital, zaman diski, Fibonacci, ay saniyede 4 kez yeter (pil)
     if(secim==='bc'||secim==='ks'||saliseVar()||t-sonCiz>250){sonCiz=t;ciz(dt);}
     if(S.calisiyor||donT)raf=requestAnimationFrame(dongu);}
   function uyan(){if(!raf){son=performance.now();raf=requestAnimationFrame(dongu);}}
@@ -237,7 +255,7 @@
   window.MF_KADRAN=function(s){S=s;h.classList.toggle('kd-mola',!!s.mola);h.classList.toggle('kd-deneme',s.mod==='deneme'&&!s.mola);h.classList.toggle('kd-dn',s.mod==='deneme');ciz(0);uyan();};
   document.addEventListener('visibilitychange',function(){if(!document.hidden)uyan();});
   new MutationObserver(function(){if(S){ciz(0);uyan();}}).observe(document.body,{attributes:true,attributeFilter:['class']});
-  function uygula(){['kd-bc','kd-ks','kd-zd','kd-fb','kd-dj'].forEach(function(c){h.classList.remove(c);});h.classList.add('kd-'+secim);
+  function uygula(){['kd-bc','kd-ks','kd-zd','kd-fb','kd-ay','kd-dj'].forEach(function(c){h.classList.remove(c);});h.classList.add('kd-'+secim);
     kurulan='';svg.innerHTML='';ciz(0);uyan();
     [].forEach.call(kap.children,function(b){var on=b.dataset.v===secim;b.classList.toggle('on',on);b.setAttribute('aria-checked',on);});}
   SECIM.forEach(function(x){var b=document.createElement('button');b.type='button';b.setAttribute('role','radio');b.dataset.v=x[0];b.textContent=x[1];
