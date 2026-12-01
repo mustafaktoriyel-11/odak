@@ -753,7 +753,9 @@
   function pnMesafe(t){var a=t[0],b=t[1];return Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)||1;}
   function pnMerkez(t){var r=kaydir.getBoundingClientRect();return {x:(t[0].clientX+t[1].clientX)/2-r.left,y:(t[0].clientY+t[1].clientY)/2-r.top};}
   kaydir.addEventListener('touchstart',function(e){
-    var g=G;if(!g||CZ.acik||e.touches.length!==2)return;
+    var g=G;if(!g||e.touches.length!==2)return;
+    if(CZ.acik&&CZ.ciziyor&&CZ.ciziyor.tip==='pen')return;   // kalem açıkken de iki parmakla zum (kalem yazarken değil)
+    if(CZ.acik)secTemizle();
     var c=pnMerkez(e.touches);
     PN={d0:pnMesafe(e.touches),c0:c,c:c,f:1,z0:g.zoom,ox:kaydir.scrollLeft+c.x-ic.offsetLeft,oy:kaydir.scrollTop+c.y-ic.offsetTop};
     ic.style.transformOrigin=PN.ox+'px '+PN.oy+'px';ic.style.willChange='transform';
@@ -768,6 +770,7 @@
   },{passive:false});
   function pnBitir(){
     var p=PN,g=G;if(!p)return;PN=null;
+    if(CZ.acik)CZ.kay=kaydirParmak();   // kalan parmakla kaydırma zıplamasın
     ic.style.transform='';ic.style.transformOrigin='';ic.style.willChange='';
     if(!g)return;
     var z=Math.round(p.z0*p.f*100)/100;z=Math.max(.5,Math.min(4,z));
@@ -1964,7 +1967,7 @@ var SEKIL = (function () {
   }
   function ipucuYaz(){
     var t={k:'Kalemle yaz',f:'Yazının üzerinden geç, düz boyanır',c:'Yazının altından çiz, düz çizgi olur',b:'Kapalı bir şekil çiz ya da çizdiğin şeklin içine dokun: içi boyanır',g:'Sürükle: şekil o boyda çizilir · dokun: normal boy',d:'Kalemle sürükle: damga o boyda çizilir · dokun: normal boy',s:'Silmek istediğin çizginin üzerinden geç',e:'Çevresini çizerek seç · çerçeveyi sürükle · köşeden büyüt'}[CZ.arac];
-    ipucuGoster(t+(CZ.kalemVar?' · parmakla kaydır':' · iki parmakla kaydır')+(CZ.arac!=='s'&&CZ.arac!=='e'?' · renk/kalınlık için araca dokun':''));
+    ipucuGoster(t+(CZ.kalemVar?' · parmakla kaydır, iki parmakla yakınlaştır':' · iki parmakla kaydır ve yakınlaştır')+(CZ.arac!=='s'&&CZ.arac!=='e'?' · renk/kalınlık için araca dokun':''));
   }
   var ipT=0;
   function ipucuGoster(t){ipucu.textContent=t;ipucu.classList.add('goster');clearTimeout(ipT);ipT=setTimeout(function(){ipucu.classList.remove('goster');},3800);}
@@ -2455,7 +2458,7 @@ var SEKIL = (function () {
     if(e.pointerType==='touch'&&CZ.parmak[e.pointerId]){
       CZ.parmak[e.pointerId]={x:e.clientX,y:e.clientY};
       if(!CZ.ciziyor||CZ.ciziyor.id!==e.pointerId){
-        var k=kaydirParmak();if(CZ.kay&&k&&k.n===CZ.kay.n){kaydir.scrollLeft-=k.x-CZ.kay.x;kaydir.scrollTop-=k.y-CZ.kay.y;}
+        var k=kaydirParmak();if(!PN&&CZ.kay&&k&&k.n===CZ.kay.n){kaydir.scrollLeft-=k.x-CZ.kay.x;kaydir.scrollTop-=k.y-CZ.kay.y;}   // zum sürerken kaydırmayı zum yapar
         CZ.kay=k;return;
       }
     }
