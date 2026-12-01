@@ -6,7 +6,7 @@ name: Android APK
 # Hız için APK her push'ta değil: commit mesajında [apk] varsa, elle başlatılınca ya da her gece derlenir.
 on:
   push:
-    branches: [main]
+    branches: [main, kement]   # kement: yalnız test APK'sı (android-kement), AAB ve android-play/android-test'e dokunmaz
   schedule:
     - cron: '17 1 * * *'   # her gece 04:17 (Türkiye)
   workflow_dispatch:
@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: android
+  group: android-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -157,8 +157,10 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon || { echo 'Bağımlılık indirme hatası, 60 sn sonra yeniden deneniyor'; sleep 60; ./gradlew assembleDebug --no-daemon; }
           cp app/build/outputs/apk/debug/app-debug.apk ../mf-odak-test.apk
+          cp app/build/outputs/apk/debug/app-debug.apk ../mf-odak-kement.apk
 
       - name: Yayın paketi (AAB, Play için)
+        if: github.ref == 'refs/heads/main'
         working-directory: android
         run: |
           if [ -n "$MF_JKS_B64" ]; then
@@ -178,12 +180,14 @@ jobs:
           keytool -printcert -jarfile ../mf-odak.aab | grep -E 'Owner|SHA256' || true
 
       - uses: actions/upload-artifact@v4
+        if: github.ref == 'refs/heads/main'
         with:
           name: mf-odak-aab-${{ env.IMZA }}
           path: mf-odak.aab
           retention-days: 30
 
       - name: Sürüme koy (android-test)
+        if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: android-test
@@ -196,7 +200,7 @@ jobs:
 
       # Play paketi: yalnız gerçek yükleme anahtarıyla imzalıysa ayrı, indirilebilir sürüme konur (telefondan indirip Play Console'a yüklemek için)
       - name: AAB'yi sürüme koy (android-play)
-        if: env.IMZA == 'play'
+        if: github.ref == 'refs/heads/main' && env.IMZA == 'play'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: android-play
@@ -207,3 +211,16 @@ jobs:
             Sürüm: ${{ env.MF_SURUM_ADI }} · versionCode ${{ env.MF_SURUM_KODU }}
             Derleme: ${{ github.sha }}
           files: mf-odak.aab
+
+      # kement deneme dalı: yalnız ayrı test sürümü (android-kement)
+      - name: Sürüme koy (android-kement)
+        if: github.ref == 'refs/heads/kement'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: android-kement
+          name: Kement (Seç aracı) deneme sürümü (test APK)
+          prerelease: true
+          body: |
+            Kalemle seç, taşı, büyüt, kopyala, sil denemesi. Telefona kurmak için mf-odak-kement.apk dosyasını indir.
+            Derleme: ${{ github.sha }}
+          files: mf-odak-kement.apk
