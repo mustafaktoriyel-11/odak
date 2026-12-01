@@ -1,11 +1,11 @@
-# MF Odak devir notu (son güncelleme 2 Aralık 2026, 02:05)
+# MF Odak devir notu (son güncelleme 2 Aralık 2026, 02:30)
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
-- ▶️ **Yeni oturum önce:** Mustafa v330'u telefon + tablette kontrol edecek (liste §7d sonunda). Sorun varsa önce düzelt; temizse **Play Console kurulumu + kapalı test** (§3, AAB = son derleme). Kapalı test başlayınca beta sayfasını aç (`beta/index.html` → `ACIK = true`).
+- ▶️ **Yeni oturum önce:** Mustafa v331'i telefon + tablette kontrol edecek (§7e; v330 listesi §7d sonunda). Sorun varsa önce düzelt; temizse **Play Console kurulumu + kapalı test** (§3, AAB = son derleme). Kapalı test başlayınca beta sayfasını aç (`beta/index.html` → `ACIK = true`).
 - Not: Bu gece yeni özellik değil ama çok tasarım/animasyon cilası yapıldı (§7d). Dondurma geçerli; yalnız hata ve cila.
-- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v330**.
+- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v331**.
 - 🧊 **ÖZELLİK DONDURMA (Mustafa, 1 Aralık): kement son özellikti. Play kapalı testine kadar yeni özellik yok, önerme;** yalnız hata düzeltme + §4'teki kontroller.
 - **Uygulama özellik olarak tamam; darboğaz Play yayını.** Doğrulama geçti (1 Aralık); sıradaki iş: Play Console'da uygulamayı kurup kapalı testi başlatmak (§3).
 - AAB: her `[apk]` etiketli commit'te GitHub Actions derler → https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab (yükleme anahtarıyla imzalı; anahtar yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -27,7 +27,7 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
   1. Uygulama oluştur (MF Odak, Türkçe, Uygulama, Ücretsiz).
   2. Mağaza girişi: kısa açıklama `Odaklan, süreni ölç, gelişimini gör: YKS ve LGS için çalışma arkadaşın`; uzun açıklama `play/magaza-metni.md`. Görseller Mustafa'nın telefonunda (8 ekran görüntüsü 1080×1920 + özellik grafiği 1024×500), simge `play-ikon-512.png`. İstenirse uzun açıklamaya kitap rafı, yeni kadranlar ve renk temaları eklenir — **iki renkli temalardan kulüp çağrışımıyla söz edilmez** (en fazla "iki renkli temalar").
   3. Uygulama içeriği: gizlilik https://www.mustafaktoriyel.com/p/gizlilik-politikasi.html · reklam yok · kategori Eğitim · hedef yaş 13-15, 16-17, 18+ · veri güvenliği: cihaz kimliği (rastgele C-XXXXXX), uygulama etkinliği, isteğe bağlı koç verileri, soru hata bildirimi; satılmaz, HTTPS, silme e-postayla, hesap yok · izinler INTERNET, POST_NOTIFICATIONS, SCHEDULE_EXACT_ALARM ("zamanlayıcı bitişi"; USE_EXACT_ALARM yok), RECEIVE_BOOT_COMPLETED, WAKE_LOCK, VIBRATE.
-  4. Kapalı test kanalı → AAB yükle (son derleme v319, `android-play` sürümü) → Play App Signing: Google'ın anahtarı (varsayılan).
+  4. Kapalı test kanalı → AAB yükle (en son derleme, `android-play` sürümü) → Play App Signing: Google'ın anahtarı (varsayılan).
   5. Test kullanıcıları: Google Grubu `mf-odak-test@googlegroups.com` ("MF Odak Beta", herkes katılabilir). Kural: en az 12 testçi, 14 gün kesintisiz (hedef 15-20; 1 Aralık teyit edildi).
   6. ⚠️ **HATIRLAT:** AAB kapalı teste yüklenip grup eklenince Mustafa'ya hatırlat ve `beta/index.html` içinde `var ACIK = false;` → `true` (commit, `[apk]` olmadan). Beta sayfası https://odak.mustafaktoriyel.com/beta/ şimdi "yakında" gösteriyor; Mustafa linki Instagram'da (mustafaktoriyel) paylaşıyor.
 
@@ -91,6 +91,13 @@ Amaç: dosya yüklemeden, doğrudan **elle not alınan** defterler. Mustafa yüz
 - **Diğer:** kart açıkken arka plan kaydırılamaz (`js/31-kilit.js`, `html.mf-kilit`); arka plan sesi kartında öneri listesi ve üst bilgi kaldırıldı; dışa aktarılan resim/PDF'te fosforlu kararmıyor (`notlariBas`); geri yığını `dus` üstteki iptalleri atlar.
 - **v330'da telefonda bakılacak:** not defteri açılış (sıçrama/boş ekran yok mu) ve kapanışta rafa dönüş; soru defteri/kitap büyüyüp açılma; lake raf (siyah-beyazda siyah kitaplar ayrışıyor mu); tablet dikey 'Bu hafta' kısalmıyor mu, yatay Matematiğin İzinde titriyor mu; fosforlu kayıt; kart açıkken arka plan; ilk Başla'da izin yok; deri raf yavaş telefonda akıcı mı; el yazısı Türkçe isabeti.
 - **Maskot kuralı:** aslan/kedi her temada doğal renginde kalır; arma/kalkan içinde çizilmez, temaya göre boyanmaz; kulüp adı/lakabı yok.
+
+## 7e. v331 (2 Aralık gece) — telefonda kontrol bekliyor
+- **Not defteri açılış sıçraması (videoyla teyit):** dokunuşta tam ekran isteniyordu → sistem çubukları ~0,2 sn sonra gizlenip raf tek karede kayıyor, Android koyu kare gösteriyordu. Artık tam ekran animasyon bitince (`ndTamGir`, `ndAniBitir`'den; `cizAc` ve visibilitychange `NDB` sürerken tam ekran istemez); sayfa yeni alana 260 ms FLIP ile büyür, pointerdown iptal eder. Mustafa'nın seçimi.
+- **Işınlanma:** büyüme ağır karede başlıyordu; artık kaplama raftaki boyutta kurulur, `kaGit` iki rAF sonra (ndAc `basla` + `kaAcSade`).
+- **Soru defteri/kitap:** `kaAcSade` ölçeği `min(vw*.5/w, vh*.42/h, 2.4)` — ekranı kaplamaz.
+- Bakılacak: açılışta kayma/koyu kare yok mu, sonra yumuşak büyüme; **kapanışta** tam ekrandan çıkarken raf bir kare kayıyor mu (dokunulmadı); web'de animasyon sonrası tam ekran isteği kabul ediliyor mu.
+- Performans (Grok değerlendirmesi, 2 Aralık): önerilerin çoğu zaten var (vektör çizgi + kalıcı tuvale artımlı çizim, tek sayfa öğesi, çizgi bazlı silgi, CSS kâğıt). Tek gerçek nokta: defter tüm sayfalarıyla tek kayıt yazılıyor → sayfa bazlı saklama **Play testinden sonra**. Dolu sayfada kalem akıcı (Mustafa tablet testi).
 
 ## 8. Geçmiş özet
 - v264–269 sayaç büyüme/küçülme geçişi (telefon CSS+FLIP, tablet ölçüm + Web Animations); kitap rafı.
