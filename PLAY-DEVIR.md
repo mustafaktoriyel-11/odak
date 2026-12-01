@@ -3,7 +3,7 @@
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
-- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v319**.
+- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v330**.
 - 🧊 **ÖZELLİK DONDURMA (Mustafa, 1 Aralık): kement son özellikti. Play kapalı testine kadar yeni özellik yok, önerme;** yalnız hata düzeltme + §4'teki kontroller.
 - **Uygulama özellik olarak tamam; darboğaz Play yayını.** Doğrulama geçti (1 Aralık); sıradaki iş: Play Console'da uygulamayı kurup kapalı testi başlatmak (§3).
 - AAB: her `[apk]` etiketli commit'te GitHub Actions derler → https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab (yükleme anahtarıyla imzalı; anahtar yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -78,6 +78,16 @@ Amaç: dosya yüklemeden, doğrudan **elle not alınan** defterler. Mustafa yüz
 ## 7c. v313–v319 (1 Aralık öğleden sonra)
 - v313 el yazısı kapasitif kalem/parmakla da (kalem modunda, kalem algılanmamış cihazda) · v314 sayfalarda yazılı **İçindekiler** düğmesi (sağ alt) · v315 kâğıt çizgileri `--m-1e3bd6-rgb` tema renginde, iki renkli temada kenar çizgisi `--nd-kenar` vurgu renginde; Seç çerçevesi tema renginde · v316 Seç'ten sonra canlı kalemin kesikli çizilmesi düzeltildi (`ustKur` → `setLineDash([])`) · v317 sekme sırası **Dosyalarım · Not defterlerim · Soru defterim**, yeni kullanıcıda varsayılan Not defterlerim (`mf-kut-son-ders` varsa soru) · v318 kapaklar **kumaş bant** (V3; ad `trBuyuk()` ile Türkçe büyük harf) + **mıknatıslı kapama dili** (`.nd-klips`; açılışta kalkar, sağ kenarda devrilir, `klipsSes`) · v319 kapak açılış sesi `kapakSes()`.
 - Mustafa telefonda kontrol edecek (1 Aralık akşamı): kapak dili animasyonu gerçek hızda, kapak sesi seviyesi/tınısı, uzun sayfa sayısı ("27 SAYFA") kapakta, el yazısı Türkçe isabeti, tema renkli çizgiler.
+
+## 7d. 1–2 Aralık gecesi (v320–v330) — telefonda kontrol bekliyor
+- **Performans:** sekme kaydırması (geçici katman, rAF, harita yoklaması yalnız odakta, KaTeX önyükleme, gizli kadran 500 ms); Yolculuk perdesi kaydırma bitince açılır (önizlemede kapalı perde sayfayla gelir).
+- **Sayaç:** çalışırken sekme geçişinde dikey sıçrama/kadran ölçeklenmesi yok (`oe-olc`, `MF_ODAK_FARK`, `MF_ODAK_ONIZLE`); soğuk açılışta kadran doğru boyutla görünür (`MF_ODAK_SIGDIR`); küçük sayaç `js/30-mini-sayac.js` (Lex'ten).
+- **Tablet:** Matematiğin İzinde kartı önizlemede de tablet düzeninde; `--tbH` artık `<html>`'de (kaydırma temizliği siliyordu → 'Bu hafta' kısalıyordu).
+- **Not defteri:** el yazısı başlık (tuval hizası, salt okunur kutu, geniş alan), yazarken kayıt ertelenir (1,5 sn + boşta); açılış baştan: görüntüleyici gizli açılır, ekran oturunca sayfa ölçülür, defter tam o yere açılır; kapanışta rafa döner; soru defteri/kitap da büyüyüp açılır (`kaAcSade`). Kalem açıkken iki parmakla zum. Seç'ten sonra kesikli çizgi düzeltildi.
+- **Tasarım:** kitap rafı deri klasik + temaya bağlı lake raf (iki renkli temada abanoz, siyah-beyazda sıcak gri); soru defterleri kraft kart; boş kitap/defterler soluk değil; Kütüphane yeni kullanıcıda **Dosyalarım** ile açılır; sekme sırası Dosyalarım · Not defterlerim · Soru defterim.
+- **İzinler:** ilk Başla'da hiçbir izin sorulmaz; bildirim izni 3 tamamlanan oturumdan sonra açıklamalı kartla (`#bil-izn`, `MF_IZIN`, `mf-izin-plan`), tam zamanlı alarm izinden ≥3 oturum sonra ve başka günde.
+- **Diğer:** kart açıkken arka plan kaydırılamaz (`js/31-kilit.js`, `html.mf-kilit`); arka plan sesi kartında öneri listesi ve üst bilgi kaldırıldı; dışa aktarılan resim/PDF'te fosforlu kararmıyor (`notlariBas`); geri yığını `dus` üstteki iptalleri atlar.
+- **Maskot kuralı:** aslan/kedi her temada doğal renginde kalır; arma/kalkan içinde çizilmez, temaya göre boyanmaz; kulüp adı/lakabı yok.
 
 ## 8. Geçmiş özet
 - v264–269 sayaç büyüme/küçülme geçişi (telefon CSS+FLIP, tablet ölçüm + Web Animations); kitap rafı.
