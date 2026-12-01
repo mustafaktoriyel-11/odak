@@ -2339,7 +2339,7 @@ var SEKIL = (function () {
     if(cv.width!==pw||cv.height!==ph){cv.width=pw;cv.height=ph;}
     cv.style.cssText='position:fixed;left:'+kr.left+'px;top:'+kr.top+'px;width:'+kr.width+'px;height:'+kr.height+'px;pointer-events:none;z-index:2';
     if(cv.parentNode!==kaydir.parentNode||cv.previousSibling!==kaydir)kaydir.parentNode.insertBefore(cv,kaydir.nextSibling);
-    var ctx=cv.getContext('2d');ctx.setTransform(1,0,0,1,0,0);ctx.setLineDash([]);   // kement kesikli çizgisi canlı kaleme bulaşmasın
+    var ctx=cv.getContext('2d',{desynchronized:true});ctx.setTransform(1,0,0,1,0,0);ctx.setLineDash([]);   // desynchronized (düşük gecikme) ilk getContext'te verilmeli; setLineDash: kement kesikli çizgisi canlı kaleme bulaşmasın
     ctx.clearRect(0,0,pw,ph);
     // sayfa tuvali koordinatları (0..W) → görünen alan pikseli: mevcut çizim kodu değişmeden çalışır
     var sx=pw/kr.width,k=c.r.width*sx/c.W;
@@ -2440,7 +2440,9 @@ var SEKIL = (function () {
     var d=c.dA?Math.abs(ev.clientX-c.dA[0])+Math.abs(ev.clientY-c.dA[1]):99;
     if(d>4){c.dA=[ev.clientX,ev.clientY];clearTimeout(c.dT);c.dT=setTimeout(function(){duzDene(c);},550);}
   }
-  function hareket(e){
+  var HAM=('onpointerrawupdate' in window);   // ham kalem olayı: pointermove'dan daha sık/erken
+  function hamKalem(c,e){return HAM&&e.pointerType==='pen'&&c&&c.tip==='pen'&&c.id===e.pointerId&&c.st&&c.st.t==='k'&&!c.silgi&&!c.sec&&!c.duz;}
+  function hareket(e,ham){
     var g=G,c=CZ.ciziyor;if(!g||!c||c.id!==e.pointerId)return;
     if(e.cancelable)e.preventDefault();
     var L=(e.getCoalescedEvents&&e.getCoalescedEvents())||[];if(!L.length)L=[e];
@@ -2476,14 +2478,18 @@ var SEKIL = (function () {
     if(t==='k'&&c.duz){duzUc(c,[(son.clientX-r.left)/r.width,(son.clientY-r.top)/r.height]);canliCiz(c);return;}
     var yeni=false;for(var i=0;i<L.length;i++)if(ekleNokta(c,L[i]))yeni=true;
     if(t==='k')duzIzle(c,son);
-    if(c.ctx2){
+    if(c.ctx2&&!ham){
       var PE=c.ink?[]:(e.getPredictedEvents&&e.getPredictedEvents())||[];
       c.pr=PE.slice(0,3).map(function(v){return [(v.clientX-r.left)/r.width,(v.clientY-r.top)/r.height];});
       yeni=true;
     }
-    if(yeni)canliCiz(c);
-    if(c.ctx2)c.ink=inkIz(c,e);
+    if(yeni){if(ham)plan(c);else canliCiz(c);}   // ham yolda karede en çok bir kez çiz
+    if(c.ctx2&&!ham)c.ink=inkIz(c,e);
   }
+  if(HAM)kaydir.addEventListener('pointerrawupdate',function(e){
+    var g=G,c=CZ.ciziyor;if(!g||!CZ.acik||!hamKalem(c,e))return;
+    hareket(e,true);
+  });
   ['pointermove','pointerover','pointerenter'].forEach(function(n){kaydir.addEventListener(n,function(e){if(e.pointerType==='pen')CZ.penT=Date.now();});});   // kalem havadayken de izle (avuç reddi)
   kaydir.addEventListener('pointermove',function(e){
     var g=G;if(!CZ.acik||!g)return;
@@ -2493,6 +2499,16 @@ var SEKIL = (function () {
         var k=kaydirParmak();if(!PN&&CZ.kay&&k&&k.n===CZ.kay.n){kaydir.scrollLeft-=k.x-CZ.kay.x;kaydir.scrollTop-=k.y-CZ.kay.y;}   // zum sürerken kaydırmayı zum yapar
         CZ.kay=k;return;
       }
+    }
+    var c=CZ.ciziyor;
+    if(hamKalem(c,e)){   // noktalar pointerrawupdate'ten geliyor; burada yalnız tahmin/ink izi
+      if(e.cancelable)e.preventDefault();CZ.penT=Date.now();
+      if(c.ctx2){
+        var PE=c.ink?[]:(e.getPredictedEvents&&e.getPredictedEvents())||[],r=c.r;
+        c.pr=PE.slice(0,3).map(function(v){return [(v.clientX-r.left)/r.width,(v.clientY-r.top)/r.height];});
+        plan(c);c.ink=inkIz(c,e);
+      }
+      return;
     }
     hareket(e);
   });
