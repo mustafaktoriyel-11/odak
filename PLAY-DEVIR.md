@@ -18,7 +18,8 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 
 ## 3. Play Console süreci
 - Hesap kişisel, 29 Kasım'da açıldı; satıcı değil, dağıtım yalnız Türkiye.
-- ⏸️ **Adres doğrulaması reddedildi (30 Kasım):** "belge türü desteklenmiyor". Gönderilen Enpara kart ekstresi (dijital PDF, adres yalnız dipnotta) — **aynısını tekrar gönderme** (deneme hakkı sınırlı). Kimlik sorun değil; faturası yok, kimlik kartında adres yok.
+- ⏳ **1 Aralık: yeni adres belgesi yüklendi** — basılı (postayla gelen) kredi kartı hesap özeti, ad + adres üstte birlikte, kesim 5 Kasım 2026, renkli fotoğraf, dört köşe görünür. Mustafa adres eşleşmesini ve kabul listesini kontrol etti, "her şey tamam" dedi. **Sonuç bekleniyor.** Onaylanırsa aşağıdaki "Doğrulama geçince" adımlarına geç; reddedilirse gerekçeyi oku, Vodafone faturası yedek plan.
+- (Önceki) **Adres doğrulaması reddedildi (30 Kasım):** "belge türü desteklenmiyor". Gönderilen Enpara kart ekstresi (dijital PDF, adres yalnız dipnotta) — **aynısını tekrar gönderme** (deneme hakkı sınırlı). Kimlik sorun değil; faturası yok, kimlik kartında adres yok.
   - **Plan:** Vodafone faturası. Vodafone'daki yanlış adres için Mustafa 30 Kasım'da düzeltme istedi (~3 gün). Fatura gelince: (1) adres ödeme profilindekiyle birebir mi (yalnız posta kodu farkı var), (2) faturayı yazdır, dört köşesi görünen, parlamasız **renkli fotoğraf** çek (tarama/SB filtre yok), (3) Tüm uygulamalar → banner → Kimliği doğrula. **Yüklemeden önce fotoğrafı Claude'a göstermek istiyor.** Ödeme profilini yanlış adrese çevirme.
 - Doğrulama geçince sırayla:
   1. Uygulama oluştur (MF Odak, Türkçe, Uygulama, Ücretsiz).
