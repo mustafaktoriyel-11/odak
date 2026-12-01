@@ -35,7 +35,7 @@
 (function(){
   'use strict';
   var k=document.getElementById('ay-renk');if(!k)return;
-  var R=[{v:'mavi',ad:'Mavi',c:'#1E3BD6'},{v:'mor',ad:'Mor',c:'#661ED6'},{v:'zumrut',ad:'Zümrüt',c:'#125D41'},{v:'bordo',ad:'Bordo',c:'#992143'},{v:'grafit',ad:'Grafit',c:'#36383C'},{v:'vizon',ad:'Vizon',c:'#90806D'}];
+  var R=[{v:'mavi',ad:'Mavi',c:'#1E3BD6'},{v:'mor',ad:'Mor',c:'#661ED6'},{v:'zumrut',ad:'Zümrüt',c:'#125D41'},{v:'bordo',ad:'Bordo',c:'#992143'},{v:'grafit',ad:'Grafit',c:'#36383C'},{v:'vizon',ad:'Vizon',c:'#897967'}];
   var h=document.documentElement;
   function simdi(){var s='mavi';try{s=localStorage.getItem('mf-renk')||'mavi';}catch(e){}return R.some(function(r){return r.v===s;})?s:'mavi';}
   function uygula(v){R.forEach(function(r){h.classList.remove('mf-renk-'+r.v);});if(v!=='mavi')h.classList.add('mf-renk-'+v);

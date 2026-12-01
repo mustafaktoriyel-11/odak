@@ -33,7 +33,10 @@ def parlak(hue, sk, tavan, gece, us=1.0, sabitS=None):   # aynı bağıl parlakl
         H, L, S = colorsys.rgb_to_hls(r, g, b)
         S2 = sabitS if sabitS is not None else min(S*sk, tavan if L > 0.8 else 1)
         if gece and 0.45 <= L <= 0.75: S2 *= 0.62
-        return bul(hue, S2, lum(r, g, b)**us)
+        l = lum(r, g, b)
+        # us<1 (açma) yalnız koyu/orta tonlara: açık zeminler ve çubuklar beyazlaşmasın
+        hedef = l + (l**us - l)*max(0, 1-l/0.5) if us < 1 else l**us
+        return bul(hue, S2, hedef)
     return f
 
 # (seçici, --m fonksiyonu, --z fonksiyonu ya da None)
