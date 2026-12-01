@@ -35,14 +35,16 @@
 (function(){
   'use strict';
   var k=document.getElementById('ay-renk');if(!k)return;
-  var R=[{v:'mavi',ad:'Mavi',c:'#1E3BD6'},{v:'lacivert',ad:'Lacivert',c:'#1A254F'},{v:'mor',ad:'Mor',c:'#661ED6'},{v:'murdum',ad:'Mürdüm',c:'#803080'},{v:'bordo',ad:'Bordo',c:'#992143'},{v:'petrol',ad:'Petrol',c:'#195965'},{v:'zumrut',ad:'Zümrüt',c:'#125D41'},{v:'haki',ad:'Haki',c:'#656036'},{v:'vizon',ad:'Vizon',c:'#897967'},{v:'grafit',ad:'Grafit',c:'#36383C'}];
+  var R=[{v:'mavi',ad:'Mavi',c:'#1E3BD6'},{v:'lacivert',ad:'Lacivert',c:'#1A254F'},{v:'mor',ad:'Mor',c:'#661ED6'},{v:'murdum',ad:'Mürdüm',c:'#803080'},{v:'bordo',ad:'Bordo',c:'#992143'},{v:'petrol',ad:'Petrol',c:'#195965'},{v:'zumrut',ad:'Zümrüt',c:'#125D41'},{v:'haki',ad:'Haki',c:'#656036'},{v:'vizon',ad:'Vizon',c:'#897967'},{v:'grafit',ad:'Grafit',c:'#36383C'},
+    {v:'sk',ad:'Sarı-Kırmızı',c:'#A90432',c2:'#FDB912'},{v:'sl',ad:'Sarı-Lacivert',c:'#163962',c2:'#FFED00'},{v:'sb',ad:'Siyah-Beyaz',c:'#151515',c2:'#FFFFFF'},{v:'bm',ad:'Bordo-Mavi',c:'#902F2F',c2:'#4FBFF0'}];
   var h=document.documentElement;
   function simdi(){var s='mavi';try{s=localStorage.getItem('mf-renk')||'mavi';}catch(e){}return R.some(function(r){return r.v===s;})?s:'mavi';}
   function uygula(v){R.forEach(function(r){h.classList.remove('mf-renk-'+r.v);});if(v!=='mavi')h.classList.add('mf-renk-'+v);
     var m=document.querySelector('meta[name=theme-color]'),r=R.filter(function(x){return x.v===v;})[0];if(m&&r)m.setAttribute('content',r.c);
-    Array.prototype.forEach.call(k.children,function(b){var on=b.getAttribute('data-v')===v;b.classList.toggle('on',on);b.setAttribute('aria-checked',on?'true':'false');});
+    Array.prototype.forEach.call(k.querySelectorAll('button[data-v]'),function(b){var on=b.getAttribute('data-v')===v;b.classList.toggle('on',on);b.setAttribute('aria-checked',on?'true':'false');});
     if(window.MF_IST_YENILE)window.MF_IST_YENILE();if(window.MF_DNM_YENILE)window.MF_DNM_YENILE();}
-  k.innerHTML=R.map(function(r){return '<button type="button" role="radio" data-v="'+r.v+'" style="--rk:'+r.c+'"><i aria-hidden="true"></i><span>'+r.ad+'</span></button>';}).join('');
+  function dg(r){return '<button type="button" role="radio" data-v="'+r.v+'" style="--rk:'+r.c+(r.c2?';--rk2:'+r.c2:'')+'"><i aria-hidden="true"></i><span>'+r.ad+'</span></button>';}
+  k.innerHTML=R.filter(function(r){return !r.c2;}).map(dg).join('')+'<div class="ay-renk-bas" role="presentation">İki renk</div><div class="ay-renk-ik" role="presentation">'+R.filter(function(r){return r.c2;}).map(dg).join('')+'</div>';
   k.addEventListener('click',function(e){var b=e.target.closest('button[data-v]');if(!b)return;var v=b.getAttribute('data-v');
     try{if(v==='mavi')localStorage.removeItem('mf-renk');else localStorage.setItem('mf-renk',v);}catch(x){}uygula(v);});
   uygula(simdi());

@@ -3,7 +3,7 @@
 Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. Mustafa her şeyi **telefondan** yapıyor: adımlar kısa, Türkçe, mobil ekrana göre olmalı. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## Durum
-- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v302** (`sw.js` → `SURUM`).
+- Uygulama: **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v303** (`sw.js` → `SURUM`).
 - **AAB hazır:** her `[apk]` etiketli commit'te GitHub Actions derler. Play'e yüklenecek dosya:
   https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab
   (yükleme anahtarıyla imzalı; anahtar ve şifreleri yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -61,6 +61,12 @@ Bu not, Play Console sürecini başka bir Claude oturumunda sürdürmek için. M
 - **Sıradaki:** telefonda yeni dört rengi gündüz/gece kontrol.
 - İş bölümü (Mustafa'nın tercihi): Opus plan + ton seçimi + inceleme; Sonnet mekanik dönüşüm/görsel denetim; Haiku dökümler.
 - Not: bulut oturumunda yerel sunucu + headless Chrome ile ekran görüntüsü izin denetiminde reddedildi; görsel kontrolü Mustafa telefondan ekran görüntüsüyle yapıyor.
+
+## İki renkli temalar (1 Aralık, v303)
+- Turuncu eylem ailesi de değişken: `:root{--v-*}` (22 ton) + `--v-*-rgb`, metin olarak kullanılanlar `--vy-*` (gündüz beyaza karşı ≥3:1'e koyulaşır), turuncu zemin üstü yazı `--v-yazi`. Dönüştürülmeyenler bilerek turuncu: deneme, uyarılar, ödül/rozet, açılış animasyonu, Salon/İzinde/maskot çizimleri, kitap rafı tahtası; JS'teki turuncular (grafik vurgusu 02-mantik/22-mantik-ciz, bildirim ikon rengi, paylaşım kartı) henüz sabit.
+- Temalar (ad yok, yalnız renk): `sk` Sarı-Kırmızı #A90432/#FDB912 · `sl` Sarı-Lacivert #163962/#FFED00 · `sb` Siyah-Beyaz (gündüz siyah düğme beyaz yazı, gece beyaz düğme siyah yazı, nötr gri zeminler) · `bm` Bordo-Mavi #902F2F/#4FBFF0. Kaynak tonlar birebir (sk ana ton 1/255 sapma). Seçicide "İki renk" satırı, çapraz bölünmüş örnek.
+- Üretim: `tasarim/renk-temalari.py` (T listesinde --v fonksiyonu da var), denetim `tasarim/renk-denetim.py` (ikili tablo). Kulüp adı kodda/mağazada/görselde geçmemeli (marka riski).
+- v303 ayrıca: soru defteri kapağı artık kullanıcıya doğru açılıyor (`@keyframes dfAc` rotateX +82°).
 
 ## Yeni kadranlar (1 Aralık, v299)
 - `js/19-kadranlar.js` `SECIM`: Dijital, **Zaman diski** (`zd`), Birim çember, Kum saati, **Fibonacci** (`fb`).

@@ -52,3 +52,26 @@ for d, a, b in ciftler[:8]: print('  %-9s %-9s %5.1f' % (a, b, d))
 for d, a, b in ciftler:
     if d < 15: sorun.append('%s ~ %s karışabilir (ΔE %.1f)' % (a, b, d))
 print('\nSorunlar:' if sorun else '\nSorun yok.'); [print('  -', x) for x in sorun]
+
+# ---- İkili temalar: eylem rengi (--v) denetimi ----
+def blok(sec):
+    m = re.search(re.escape(sec)+r'\{([^}]*)\}', s)
+    return dict(re.findall(r'--([a-z0-9-]+):([^;]+);', m.group(1))) if m else {}
+print('\nİkili temalar (eylem rengi --v):')
+print('%-4s %-6s %8s %8s %-8s %-8s %9s %9s' % ('tema', 'mod', 'ana', '--v', 'yazı', '--vy', 'yazı/v', 'vy-zemin'))
+sorun2 = []
+for ad in ('sk', 'sl', 'sb', 'bm'):
+    gun = blok('html.mf-renk-'+ad); gec = dict(gun, **blok('html.mf-gece.mf-renk-'+ad))
+    for mod, d, zem, esik in (('gündüz', gun, BEYAZ, 3.0), ('gece', gec, '#141B3F', 4.5)):
+        ana, v, yz, vy = d['m-1e3bd6'], d['v-ff8a1f'], d['v-yazi'], d['vy-ff8a1f']
+        k1, k2 = kontrast(yz, v), kontrast(vy, zem)
+        print('%-4s %-6s %8s %8s %-8s %-8s %9.2f %9.2f' % (ad, mod, ana, v, yz, vy, k1, k2))
+        if k1 < 4.5: sorun2.append('%s %s: --v-yazi / --v-ff8a1f kontrastı %.2f (<4.5)' % (ad, mod, k1))
+        if k2 < esik: sorun2.append('%s %s: --vy-ff8a1f / zemin kontrastı %.2f (<%s)' % (ad, mod, k2, esik))
+HEDEF = {'sk': ('#A90432', '#FDB912'), 'sl': ('#163962', '#FFED00'), 'sb': ('#151515', '#151515'), 'bm': ('#902F2F', '#4FBFF0')}
+for ad, (m, v) in HEDEF.items():
+    g = blok('html.mf-renk-'+ad)
+    fark = max(abs(a-b) for a, b in zip([int(g['m-1e3bd6'][i:i+2], 16) for i in (1, 3, 5)], [int(m[i:i+2], 16) for i in (1, 3, 5)]))
+    if fark > 3: sorun2.append('%s: ana ton hedeften %d/255 uzak' % (ad, fark))
+    if g['v-ff8a1f'].upper() != v: sorun2.append('%s: taban vurgu %s (hedef %s)' % (ad, g['v-ff8a1f'], v))
+print('\nİkili tema sorunları:' if sorun2 else '\nİkili temalarda sorun yok.'); [print('  -', x) for x in sorun2]
