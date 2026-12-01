@@ -1,11 +1,11 @@
-# MF Odak devir notu (son güncelleme 2 Aralık 2026, 02:30)
+# MF Odak devir notu (son güncelleme 2 Aralık 2026, 02:50)
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
-- ▶️ **Yeni oturum önce:** Mustafa v331'i telefon + tablette kontrol edecek (§7e; v330 listesi §7d sonunda). Sorun varsa önce düzelt; temizse **Play Console kurulumu + kapalı test** (§3, AAB = son derleme). Kapalı test başlayınca beta sayfasını aç (`beta/index.html` → `ACIK = true`).
+- ▶️ **Yeni oturum önce:** Mustafa v335'i telefon + tablette kontrol edecek (§7f); kalem-hiz deneme dalı (v334) sonucu bekleniyor. Sorun varsa önce düzelt; temizse **Play Console kurulumu + kapalı test** (§3, AAB = son derleme). Kapalı test başlayınca beta sayfasını aç (`beta/index.html` → `ACIK = true`).
 - Not: Bu gece yeni özellik değil ama çok tasarım/animasyon cilası yapıldı (§7d). Dondurma geçerli; yalnız hata ve cila.
-- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v331**.
+- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v335**.
 - 🧊 **ÖZELLİK DONDURMA (Mustafa, 1 Aralık): kement son özellikti. Play kapalı testine kadar yeni özellik yok, önerme;** yalnız hata düzeltme + §4'teki kontroller.
 - **Uygulama özellik olarak tamam; darboğaz Play yayını.** Doğrulama geçti (1 Aralık); sıradaki iş: Play Console'da uygulamayı kurup kapalı testi başlatmak (§3).
 - AAB: her `[apk]` etiketli commit'te GitHub Actions derler → https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab (yükleme anahtarıyla imzalı; anahtar yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -98,6 +98,13 @@ Amaç: dosya yüklemeden, doğrudan **elle not alınan** defterler. Mustafa yüz
 - **Soru defteri/kitap:** `kaAcSade` ölçeği `min(vw*.5/w, vh*.42/h, 2.4)` — ekranı kaplamaz.
 - Bakılacak: açılışta kayma/koyu kare yok mu, sonra yumuşak büyüme; **kapanışta** tam ekrandan çıkarken raf bir kare kayıyor mu (dokunulmadı); web'de animasyon sonrası tam ekran isteği kabul ediliyor mu.
 - Performans (Grok değerlendirmesi, 2 Aralık): önerilerin çoğu zaten var (vektör çizgi + kalıcı tuvale artımlı çizim, tek sayfa öğesi, çizgi bazlı silgi, CSS kâğıt). Tek gerçek nokta: defter tüm sayfalarıyla tek kayıt yazılıyor → sayfa bazlı saklama **Play testinden sonra**. Dolu sayfada kalem akıcı (Mustafa tablet testi).
+
+## 7f. v332–v335 (2 Aralık gece)
+- **v332 avuç reddi:** kalem modunda (kalem görülmüşse) zum başlamaz: kalem havada/yakın (pointermove pen hover → `CZ.penT`, 800 ms), dokunuş yarıçapı >22 px; ±%6 / 12 px ölü bölge; kalem inince `pnIptal()` zumu geri alır; geniş temas (>44 px) pointerdown'da yok sayılır. Eşikler tahmini.
+- **v333 not defteri PDF:** Çizimlerimle kaydet penceresinde Bu sayfa / Sayfa aralığı / Bütün defter (1→son dolu sayfa, aradaki boşlar dahil). A4 150 dpi JPEG sayfalar, `ndKagitCiz` CSS kâğıdını taklit eder (k=W/34, kenar %11, çizgi 2 px düşük alfa). `ndSayfaResmi`, `ndDsUret`. Gerçek el yazısıyla test edilmedi.
+- **kalem-hiz dalı (v334, deneme):** canlı tuval `{desynchronized:true}` (`ustKur`), kalem noktaları `pointerrawupdate`'ten (rAF ile `plan`). APK: elle başlatılan dal derlemesi → `android-deneme` sürümü (workflow'a eklendi). Mustafa titreme/akıcılık sonucuna göre main'e alınır ya da atılır.
+- **v335 not defteri açılışı yeniden yazıldı** (Mustafa: "Dosyalarım'daki kitap gibi açılsın, takılma olmasın"): kitap gibi ortada ölçülü büyür (`kaAcSade` ölçeği), klips + kapak, kapak açılınca ve kaplama durağanken `gorAc` (görünmez) → oturunca çapraz geçiş → `ndTamGir` (tam ekran + FLIP). Kapanış da ortada kitap boyunda. `kaUyum` silindi.
+- Grok performans değerlendirmesi: çoğu zaten var; sayfa bazlı saklama Play testinden sonra.
 
 ## 8. Geçmiş özet
 - v264–269 sayaç büyüme/küçülme geçişi (telefon CSS+FLIP, tablet ölçüm + Web Animations); kitap rafı.
