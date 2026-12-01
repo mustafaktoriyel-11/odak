@@ -6,7 +6,7 @@ name: Android APK
 # Hız için APK her push'ta değil: commit mesajında [apk] varsa, elle başlatılınca ya da her gece derlenir.
 on:
   push:
-    branches: [main, el-yazisi]   # el-yazisi: yalnız test APK'sı (android-eltest), AAB ve android-play/android-test'e dokunmaz
+    branches: [main]
   schedule:
     - cron: '17 1 * * *'   # her gece 04:17 (Türkiye)
   workflow_dispatch:
@@ -164,7 +164,6 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon || { echo 'Bağımlılık indirme hatası, 60 sn sonra yeniden deneniyor'; sleep 60; ./gradlew assembleDebug --no-daemon; }
           cp app/build/outputs/apk/debug/app-debug.apk ../mf-odak-test.apk
-          cp app/build/outputs/apk/debug/app-debug.apk ../mf-odak-eltest.apk
 
       - name: Yayın paketi (AAB, Play için)
         if: github.ref == 'refs/heads/main'
@@ -219,15 +218,3 @@ jobs:
             Derleme: ${{ github.sha }}
           files: mf-odak.aab
 
-      # el-yazisi deneme dalı: yalnız ayrı test sürümü (android-eltest)
-      - name: Sürüme koy (android-eltest)
-        if: github.ref == 'refs/heads/el-yazisi'
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: android-eltest
-          name: El yazısı deneme sürümü (test APK)
-          prerelease: true
-          body: |
-            Başlığa kalemle yazma denemesi (ML Kit). Telefona kurmak için mf-odak-eltest.apk dosyasını indir.
-            Derleme: ${{ github.sha }}
-          files: mf-odak-eltest.apk

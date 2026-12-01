@@ -3,7 +3,8 @@
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
-- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v310**.
+- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v312**.
+- 🧊 **ÖZELLİK DONDURMA (Mustafa, 1 Aralık): kement son özellikti. Play kapalı testine kadar yeni özellik yok, önerme;** yalnız hata düzeltme + §4'teki kontroller.
 - **Uygulama özellik olarak tamam; darboğaz Play yayını.** Play geliştirici hesabının adres doğrulaması bekliyor (aşağıda). Yeni büyük özellik yerine: cihaz kontrolü → Play kapalı test.
 - AAB: her `[apk]` etiketli commit'te GitHub Actions derler → https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab (yükleme anahtarıyla imzalı; anahtar yalnız Mustafa'da ve GitHub Secrets'ta).
 - Test APK (Play dışı, farklı imza; Play sürümünden önce telefondan kaldırılmalı): https://github.com/mustafaktoriyel-11/odak/releases/download/android-test/mf-odak-test.apk
@@ -69,6 +70,11 @@ Amaç: dosya yüklemeden, doğrudan **elle not alınan** defterler. Mustafa yüz
 - **PDF olarak indirilebilir/paylaşılabilir** (sayfa görüntülerinden basit PDF; kütüphane yoksa elle yazılmış küçük PDF üretici yeterli).
 - **Yedekleme:** defterler "Yedek al"a girmeli.
 - Öneri aşamalar: (1) sekme + defter rafı + oluşturma + kâğıt türleri + çevirmeli sayfa + kalem + kayıt + yedek; (2) kapak tasarımları, sayfa küçük resimleri/atlama, PDF, yeniden adlandır/sil; (3) klavye metin kutusu. İş bölümü: Opus tasarım/inceleme, Sonnet uygulama, Haiku döküm.
+
+## 7b. v312: el yazısı başlık + kement (dallar birleştirildi)
+- **El yazısı (ML Kit Digital Ink, "tr"):** yerel eklenti `android-ayar/java/MfElYazisi.java` (`durum`/`indir`/`tani`), MainActivity'de `registerPlugin`; Gradle bağımlılığı workflow'da (`digital-ink-recognition:18.1.0`). Yalnız Android uygulamasında, yalnız kalem (`pointerType==='pen'`) ile, kalem modunda başlık şeridine yazınca ~0,9 sn sonra 3 aday (`ey*` fonksiyonları, `EYH` durum). Model açılıştan 15 sn sonra **sormadan** indirilir (Mustafa: 20 MB küçük); başarısızsa şeride yazınca "Şimdi indir". Web'de değişiklik yok. Ücretsiz, cihazda; Veri güvenliği formunu etkilemez.
+- **Kement "Seç" aracı** (`data-a="e"`): çevresini çiz → çerçeve + köşe tutamaçları; taşı, orantılı büyüt (0,2–5), Kopyala, Sil; her işlem tek geri al (`{tur:'sec',n,snap}`); `secTemizle()` araç/sayfa/zoom/kapatmada. `.lx-i` simgeleri artık ince hat (önceden dolu görünüyordu).
+- Telefonda bakılacak: el yazısı Türkçe isabeti (ğ ş ı), kementin PDF/resim üstünde çalışması, parmakla telefonda seçim.
 
 ## 8. Geçmiş özet
 - v264–269 sayaç büyüme/küçülme geçişi (telefon CSS+FLIP, tablet ölçüm + Web Animations); kitap rafı.
