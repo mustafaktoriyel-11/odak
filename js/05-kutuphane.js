@@ -2780,12 +2780,29 @@ var SEKIL = (function () {
     st.meta.filter(function(m){return m.tip==='not'&&!ids[m.id];}).sort(function(a,b){return (a.eklendi||0)-(b.eklendi||0);}).forEach(function(m){l.push(m);});
     return l;
   }
+  function trBuyuk(t){t=String(t==null?'':t);try{return t.toLocaleUpperCase('tr');}catch(x){return t.replace(/i/g,'İ').replace(/ı/g,'I').toUpperCase();}}   // CSS text-transform tr yerelini yok sayabiliyor: büyük harf JS'te
+  function klipsSes(){   // mıknatıslı kapama dili: çok kısa "tık"
+    try{
+      var C=window.AudioContext||window.webkitAudioContext;if(!C)return;
+      if(!KAC)KAC=new C();
+      var ac=KAC;if(ac.state==='suspended'&&ac.resume)ac.resume();
+      var t=ac.currentTime+.01;
+      if(!KNOISE){var n=Math.floor(ac.sampleRate*.6),b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0),i;for(i=0;i<n;i++)d[i]=Math.random()*2-1;KNOISE=b;}
+      var s=ac.createBufferSource();s.buffer=KNOISE;var f=ac.createBiquadFilter(),g2=ac.createGain();
+      f.type='bandpass';f.frequency.value=4200;f.Q.value=.9;
+      g2.gain.setValueAtTime(.0001,t);g2.gain.exponentialRampToValueAtTime(.05,t+.002);g2.gain.exponentialRampToValueAtTime(.0001,t+.017);
+      s.connect(f);f.connect(g2);g2.connect(ac.destination);s.start(t,0,.03);
+      var o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.setValueAtTime(150,t);o.frequency.exponentialRampToValueAtTime(70,t+.05);
+      g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.03,t+.006);g.gain.exponentialRampToValueAtTime(.0001,t+.07);
+      o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+.09);
+    }catch(x){}
+  }
   function ndHtml(m,i){
     var r=renkOf(m.ders||m.ad,i),n=notSay(m),bos=!n;
     var ik='<svg class="nd-lo" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+(IKON[m.ders]||IKON_GEN)+'</svg>';
     return '<div class="nd-hucre"><button type="button" class="nd-df'+(bos?' bos':'')+'" data-nd="'+esc(m.id)+'" data-ders="'+esc(m.ders||'')+'" style="'+renkVar(r)+'" aria-label="'+esc(m.ad)+' defteri, '+(n?n+' sayfa':'boş')+'">'+
       '<span class="nd-sayfa" aria-hidden="true"></span><span class="nd-kap"><span class="nd-cilt" aria-hidden="true"></span>'+ik+
-      '<span class="nd-etiket"><b lang="tr">'+esc(m.ad)+'</b><small>'+(n?n+' sayfa':'Boş')+'</small></span></span></button></div>';
+      '<span class="nd-etiket"><b lang="tr">'+esc(trBuyuk(m.ad))+'</b><small>'+trBuyuk(n?n+' sayfa':'Boş')+'</small></span><i class="nd-klips" aria-hidden="true"></i></span></button></div>';
   }
   function ciNot(){
     var el=$('nd-izgara');if(!el)return;
@@ -2832,6 +2849,8 @@ var SEKIL = (function () {
     }catch(x){}
     var gol=e('nd-ani-gol',sah),kapak=e('nd-ani-kapak',sah);
     var on=kap.cloneNode(true);on.classList.add('nd-ani-on');kapak.appendChild(on);
+    var las=on.querySelector('.nd-klips'),lar=null;   // klips kapakla dönmesin: kapaktan çıkarılıp sahneye, kendi 3B sarmalayıcısına taşınır
+    if(las){on.removeChild(las);lar=e('nd-ani-klips',sah);lar.appendChild(las);e('nd-klips-ar',lar);}
     e('nd-ani-ic',kapak);
     document.body.appendChild(kok);
     btn.style.visibility='hidden';
@@ -2849,6 +2868,20 @@ var SEKIL = (function () {
     }
     function adim2(){
       if(A.bitti)return;
+      if(!lar){adim2b();return;}
+      // kapama dili: hafif kalkar (80ms), sonra sağ kenar çevresinde arkaya devrilir (240ms), sonra kapak açılır
+      klipsSes();
+      var g1=an(lar,[{transform:'scale(1)',filter:'drop-shadow(0 0 0 rgba(0,0,0,0))'},{transform:'scale(1.03)',filter:'drop-shadow(0 3px 3px rgba(0,0,0,.45))'}],{duration:80,easing:'ease-out'});
+      g1.onfinish=function(){
+        if(A.bitti)return;clearTimeout(A.zt);
+        var g2=an(lar,[{transform:'scale(1.03) rotateY(0deg)',opacity:1,filter:'drop-shadow(0 3px 3px rgba(0,0,0,.45))'},{transform:'scale(1) rotateY(-110deg)',opacity:1,offset:.55},{transform:'scale(1) rotateY(-170deg)',opacity:0,filter:'drop-shadow(0 1px 1px rgba(0,0,0,.2))'}],{duration:240,easing:'ease-in-out'});
+        g2.onfinish=adim2b;
+        A.zt=setTimeout(adim2b,600);
+      };
+      A.zt=setTimeout(adim2b,500);
+    }
+    function adim2b(){
+      if(A.bitti||A.acti)return;A.acti=true;clearTimeout(A.zt);
       kitapSes(0);
       var k=an(kapak,[{transform:'rotateY(0deg)'},{transform:'rotateY(-112deg)'}],{duration:450,easing:'cubic-bezier(.4,.05,.3,1)'});
       an(gol,[{opacity:1},{opacity:0}],{duration:450,easing:'ease-out'});
