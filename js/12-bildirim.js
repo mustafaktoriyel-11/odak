@@ -179,6 +179,7 @@ $('bl-kaydet').addEventListener('click',function(){
 function aciksa(){var l=document.querySelectorAll('.pm-sheet.acik');return l.length>0;}
 function sormaUygun(){
  if(!HAZIR||desteksiz||izin()!=='default')return false;
+ if(window.MF_IZIN&&!MF_IZIN.hatirlatmaUygun())return false;   // sayaç bildirimi kartı önce; aynı gün iki izin penceresi yok
  if(document.visibilityState&&document.visibilityState!=='visible')return false;
  var a=oku();
  if(typeof a.acik!=='undefined')return false;
@@ -189,7 +190,7 @@ function sormaUygun(){
  var d=lj('pm-durum');if(d&&d.calisiyor===true)return false;
  return !aciksa();
 }
-function sorKontrol(){if(!Q.st.acik&&sormaUygun()){var a=oku();$('bl-qac').textContent=(a.s1||'17:00')+" ve "+(a.s2||'21:30')+"'da kısa bir not. İstediğin zaman kapatabilirsin.";Q.ac();}}
+function sorKontrol(){if(!Q.st.acik&&sormaUygun()){var a=oku();$('bl-qac').textContent=(a.s1||'17:00')+" ve "+(a.s2||'21:30')+"'da kısa bir not. İstediğin zaman kapatabilirsin.";Q.ac();if(window.MF_IZIN)MF_IZIN.isaretle();}}
 function sorDegil(){Q.kapatTikla();}
 $('bl-hayir').addEventListener('click',sorDegil);
 Q.el.addEventListener('click',function(e){if(e.target===Q.el)sorDegil();});

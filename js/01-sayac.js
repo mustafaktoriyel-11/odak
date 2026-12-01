@@ -317,7 +317,7 @@
     try{if(navigator.serviceWorker&&!window.Capacitor)navigator.serviceWorker.ready.then(function(r){r.getNotifications({tag:'mf-odak'}).then(function(ns){ns.forEach(function(n){n.close();});});});}catch(e){}
     if(yeniden!==true)tutGuncelle();
   }
-  $('alarm-tamam').addEventListener('click',alarmDurdur);
+  $('alarm-tamam').addEventListener('click',function(){alarmDurdur();setTimeout(function(){try{if(window.MF_IZIN&&!sikiAktif())window.MF_IZIN.sor();}catch(e){}},700);});   // sakin an: bitiş ekranı kapanınca izin kartı (3 tur sonra)
   function zil(){
     try{zilHazir();zilA.muted=false;zilA.currentTime=0;var p=zilA.play();if(p&&p.catch)p.catch(zilEski);}catch(e){zilEski();}
   }
@@ -377,7 +377,7 @@
     if(eski==='odak'){basla();}else{sesGuncelle();}
     ciz();
   }
-  function basla(){try{if('Notification' in window&&Notification.permission==='default')Notification.requestPermission();}catch(e){}
+  function basla(){   // Başla hiçbir izin sormaz (izinler birkaç tur sonra, 00-android.js › MF_IZIN)
     zilHazir();waHazir();if(d.mod==='odak'&&d.kalan===d.toplam)d.serbest=$('pm-odak').value==='serbest';d.calisiyor=true;d.bitis=Date.now()+d.kalan;if(d.mod==='odak'&&!d.ders)d.ders=$('pm-ders').value;kaydet();sesGuncelle();ciz();}
   // --- dugme incelikleri: titresim, cift dokunma korumasi, basili tutarak bitir ---
   function titre(ms){try{if(navigator.vibrate)navigator.vibrate(ms);}catch(e){}}

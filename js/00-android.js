@@ -4,6 +4,77 @@
      böylece mevcut paylaşma kodu (mantık sonucu, kütüphane, yedek) değişmeden çalışır. Vazgeçilince AbortError fırlatır.
    - <a download>: WebView indirmez; dosya telefonun Belgeler › MF Odak klasörüne kaydedilir.
    - MF_DOSYA_KAYDET(blob, ad): dosyayı Belgeler › MF Odak klasörüne kalıcı kaydeder (yedek için). Söz: {yol, uri} */
+/* İzin planı (web + Android): "Başla" hiçbir izin sormaz. Bildirim izni, en az 3 TAMAMLANAN odak turundan sonra (pm-kayit'taki tur sayısı),
+   bitiş ekranı kapanınca açıklamalı bir kartla sorulur. "Şimdi değil" → 3 tur sonra yeniden (en çok 2 kez). Tam zamanlı alarm (yalnız Android):
+   bildirim izni verildikten en az 3 tur sonra. Aynı gün ikinci bir izin penceresi çıkmaz (12-bildirim.js hatırlatma sorusu dahil).
+   Durum: localStorage 'mf-izin-plan' {bn: kart kaç kez gösterildi, bs: son sorudaki tur sayısı, bg: bildirim izninin verildiği andaki tur sayısı, gun: son izin penceresinin günü} */
+(function(){
+  var K='mf-izin-plan',ESIK=3,EN_COK=2;
+  function oku(){try{var a=JSON.parse(localStorage.getItem(K)||'null');return (a&&typeof a==='object')?a:{};}catch(e){return {};}}
+  function yaz(a){try{localStorage.setItem(K,JSON.stringify(a));}catch(e){}}
+  function bugun(){var x=new Date();return x.getFullYear()+'-'+(x.getMonth()+1)+'-'+x.getDate();}
+  function oturum(){var t=0;try{var k=JSON.parse(localStorage.getItem('pm-kayit')||'null')||{};for(var g in k)if(k.hasOwnProperty(g))t+=+(k[g]&&k[g].p)||0;}catch(e){}return t;}
+  function capLN(){var C=window.Capacitor;return C&&C.Plugins&&C.Plugins.LocalNotifications;}
+  function capKL(){var C=window.Capacitor;return C&&C.Plugins&&C.Plugins.MfKilit;}
+  var M={oturum:oturum,
+    isaretle:function(){var a=oku();a.gun=bugun();yaz(a);},
+    bugunSoruldu:function(){if(oku().gun===bugun())return true;try{var b=JSON.parse(localStorage.getItem('mf-bildirim')||'null');if(b&&b.tsonsor&&new Date(b.tsonsor).toDateString()===new Date().toDateString())return true;}catch(e){}return false;},
+    // 12-bildirim.js günlük hatırlatma sorusu: bugün başka izin sorulmadıysa ve sayaç bildirimi kartı hâlâ beklemiyorsa
+    hatirlatmaUygun:function(){return !M.bugunSoruldu()&&(oku().bn||0)>=EN_COK;},
+    bildirimDurum:function(){   // söz: 'granted' | 'default' (sorulabilir) | 'denied' | 'yok'
+      var LN=capLN();
+      if(LN&&LN.checkPermissions)return LN.checkPermissions().then(function(x){var d=x&&x.display;return d==='granted'?'granted':((d==='prompt'||d==='prompt-with-rationale')?'default':'denied');},function(){return 'yok';});
+      if(capKL())return Promise.resolve('default');
+      if(!('Notification' in window))return Promise.resolve('yok');
+      var p=Notification.permission;return Promise.resolve(p==='granted'?'granted':(p==='denied'?'denied':'default'));
+    },
+    istek:function(){
+      var LN=capLN(),KL=capKL();
+      try{if(LN&&LN.requestPermissions)return LN.requestPermissions().then(function(x){return x&&x.display;},function(){return 'denied';});
+        if(KL&&KL.izinIste)return KL.izinIste().then(function(x){return x&&x.izin;},function(){return 'denied';});
+        if('Notification' in window)return Promise.resolve(Notification.requestPermission());}catch(e){}
+      return Promise.resolve('denied');
+    },
+    mesgul:function(){
+      if(document.hidden)return true;
+      return document.querySelectorAll('.pm-sheet.acik,#alarm.acik,#alm-izn.acik,#bil-izn.acik,#sik-izn.acik,#sik-sor.acik,.el-ort:not([hidden])').length>0;
+    },
+    sor:function(){
+      if(M._ist)return;var n=oturum();if(n<ESIK||M.bugunSoruldu()||M.mesgul())return;
+      M._ist=true;
+      M.bildirimDurum().then(function(d){
+        if(M.bugunSoruldu()||M.mesgul())return;
+        var a=oku();
+        if(d==='granted'){
+          if(typeof a.bg!=='number'){a.bg=n;yaz(a);return;}   // izin başka yoldan verilmiş: sayım şimdi başlar
+          if(n>=a.bg+ESIK&&M.almSor)M.almSor();
+          return;
+        }
+        if(d!=='default')return;   // reddedilmiş / desteklenmiyor: yeniden sorulamaz
+        if((a.bn||0)>=EN_COK)return;
+        if(typeof a.bs==='number'&&n<a.bs+ESIK)return;
+        M.kartAc();
+      }).catch(function(){}).then(function(){M._ist=false;});
+    },
+    kartAc:function(){
+      var p=document.getElementById('bil-izn');if(!p)return;
+      var a=oku();a.bn=(a.bn||0)+1;a.bs=oturum();a.gun=bugun();yaz(a);
+      p.classList.add('acik');if(window.LEX_GERI)LEX_GERI.ekle('bil',function(){p.classList.remove('acik');});
+    }
+  };
+  window.MF_IZIN=M;
+  function kapat(){var p=document.getElementById('bil-izn');p.classList.remove('acik');if(window.LEX_GERI)LEX_GERI.dus('bil');}
+  document.addEventListener('DOMContentLoaded',function(){
+    var p=document.getElementById('bil-izn');if(!p)return;
+    document.getElementById('bil-izn-sonra').addEventListener('click',kapat);
+    document.getElementById('bil-izn-ac').addEventListener('click',function(){
+      kapat();
+      M.istek().then(function(d){
+        if(d==='granted'){var a=oku();a.bg=oturum();yaz(a);if(window.MF_IZIN_VERILDI)try{window.MF_IZIN_VERILDI();}catch(e){}}
+      }).catch(function(){});
+    });
+  });
+})();
 (function(){
   var CAP=window.Capacitor;if(!CAP)return;
   var P=CAP.Plugins||{},Fs=P.Filesystem,Sh=P.Share,SS=P.SplashScreen;
@@ -53,7 +124,7 @@
   // Kilit ekranı / bildirim alanı sayacı (yerel eklenti MfKilit). Sayaç durumu değişince 01-sayac.js çağırır.
   var KL=P.MfKilit;
   if(KL){
-    var sonDurum='',izinSoruldu=false;
+    var sonDurum='';
     // Süre bitişi için telefonun kendi alarm bildirimi: uygulama arka plandayken ya da ekran kilitliyken de çalar
     var LNp=P.LocalNotifications,kanalHazir=null;
     function sureKanal(){if(!kanalHazir)kanalHazir=LNp.createChannel({id:'sure-pi',name:'Süre doldu',description:'Odak turu ya da mola bitince (π Çanı)',importance:5,visibility:1,vibration:true,sound:'mf_alarm.ogg'}).catch(function(){});return kanalHazir;}
@@ -70,7 +141,7 @@
     // uygulama açıkken süre biterse uygulamanın kendi zili çalar; telefon bildirimi tekrar etmesin
     window.MF_SURE_GORULDU=function(){try{KL.titresimIptal().catch(function(){});}catch(e){}if(!LNp)return;LNp.cancel({notifications:[{id:7100}]}).catch(function(){});if(LNp.removeDeliveredNotifications)LNp.removeDeliveredNotifications({notifications:[{id:7100}]}).catch(function(){});};
     // Android 12+: "Alarmlar ve hatırlatıcılar" izni kapalıysa süre doldu bildirimi telefon uykudayken dakikalarca gecikebilir.
-    // İlk tur başlayınca (bildirim izninden sonra) kısa bir açıklamayla sistem ayarı açılır; en çok 3 kez, aralarında 3 gün.
+    // Bildirim izninden en az 3 tur sonra (MF_IZIN.sor, bitiş ekranı kapanınca) kısa bir açıklamayla sistem ayarı açılır; en çok 3 kez, aralarında 3 gün.
     var sonS=null,ALM_K='mf-alarm-izin';
     function almSor(){
       if(!LNp||!LNp.checkExactNotificationSetting||!LNp.changeExactNotificationSetting)return;
@@ -79,7 +150,7 @@
       LNp.checkExactNotificationSetting().then(function(r){
         if(!r||r.exact_alarm==='granted')return;
         var p=document.getElementById('alm-izn');if(!p)return;
-        k.n++;k.t=Date.now();try{localStorage.setItem(ALM_K,JSON.stringify(k));}catch(e){}
+        k.n++;k.t=Date.now();try{localStorage.setItem(ALM_K,JSON.stringify(k));}catch(e){}if(window.MF_IZIN)MF_IZIN.isaretle();
         p.classList.add('acik');if(window.LEX_GERI)LEX_GERI.ekle('alm',function(){p.classList.remove('acik');});
       }).catch(function(){});
     }
@@ -99,8 +170,10 @@
       sonS=s;var a=JSON.stringify(s);if(a===sonDurum)return;sonDurum=a;sureBildirim(s);
       if(s.gizle){KL.gizle().catch(function(){});return;}
       var yaz=function(){KL.goster(s).catch(function(){});};
-      if(!izinSoruldu&&s.calisiyor){izinSoruldu=true;var y2=function(){yaz();if(!s.serbest)setTimeout(almSor,600);};KL.izinIste().then(y2,y2);}else yaz();
+      yaz();   // izin yoksa eklenti sessizce hiçbir şey göstermez; izin Başla'da değil, birkaç tur sonra sorulur (MF_IZIN)
     };
+    window.MF_IZIN_VERILDI=function(){if(sonS){sonDurum='';window.MF_KILIT(sonS);}};   // izin yeni verildiyse çalışan sayacın kilit ekranı kartını hemen kur
+    window.MF_IZIN.almSor=function(){almSor();};
     KL.addListener('eylem',function(e){try{if(window.MF_KILIT_EYLEM)window.MF_KILIT_EYLEM(e&&e.eylem);}catch(x){}});
   }
 

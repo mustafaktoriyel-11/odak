@@ -351,7 +351,7 @@ a.addEventListener('animationend',function(e){if(e.target===a&&(e.animationName=
 <li><b>Odaklanma:</b> Ayarlar → Odaklanma → <i>+</i> → Çalışma. İzin verilen kişileri ve uygulamaları seç.</li>
 <li><b>Rehberli Erişim:</b> Ayarlar → Erişilebilirlik → <i>Rehberli Erişim</i>'i aç. Bu sayfadayken yan tuşa üç kez basarak telefonu sadece bu ekrana kilitle.</li>
 </ul>
-<p class="pm-kucuk"><svg class="ic" aria-hidden="true"><use href="#i-zil"/></svg>Süre bitince ekran kilitliyken de zil çalar. İlk başlatışta çıkan bildirim sorusuna <b>İzin ver</b> dersen kilit ekranında uyarı da görünür.</p>
+<p class="pm-kucuk"><svg class="ic" aria-hidden="true"><use href="#i-zil"/></svg>Süre bitince ekran kilitliyken de zil çalar. Birkaç tur bitirdikten sonra çıkan bildirim sorusuna <b>İzin ver</b> dersen kilit ekranında uyarı da görünür.</p>
 <p class="pm-kucuk">Menü adları telefon modeline göre biraz farklı olabilir.</p>
 </details>
 <section class="kart pm-koc" id="pm-koc" hidden>
@@ -595,6 +595,11 @@ a.addEventListener('animationend',function(e){if(e.target===a&&(e.animationName=
 <p>Telefon kilitliyken "süre doldu" bildiriminin gecikmeden gelmesi için bir izin gerekiyor.</p>
 <p style="font-size:13px;margin-bottom:14px">Açılacak ekranda <b style="display:inline;font-size:inherit;color:inherit">izin ver</b> anahtarını aç, sonra geri dön. Turun bu sırada bozulmaz.</p>
 <div class="sik-sor-b"><button type="button" id="alm-izn-ac">Ayarı aç</button><button type="button" id="alm-izn-sonra">Şimdi değil</button></div></div></div>
+<div id="bil-izn" role="dialog" aria-modal="true" aria-labelledby="bil-izn-b"><div>
+<svg class="ic bil-izn-ik" aria-hidden="true"><use href="#i-zil"/></svg>
+<b id="bil-izn-b">Sayaç bitince haber verelim mi?</b>
+<p>Telefon kilitliyken süreni görürsün, sayaç bitince bildirim gelir. İstediğin zaman ayarlardan kapatabilirsin.</p>
+<div class="sik-sor-b"><button type="button" id="bil-izn-ac">İzin ver</button><button type="button" id="bil-izn-sonra">Şimdi değil</button></div></div></div>
 <div id="sik-izn" role="dialog" aria-modal="true" aria-labelledby="sik-izn-b"><div>
 <svg class="sik-sor-ik" viewBox="0 0 120 120" aria-hidden="true"><use href="#mf-aslan"/></svg>
 <b id="sik-izn-b">Aslan nöbette!</b>
