@@ -204,6 +204,20 @@ jobs:
             Derleme: ${{ github.sha }}
           files: mf-odak-test.apk
 
+      # Deneme dalı (elle başlatılınca): ayrı sürüme konur, main'in test APK'sına ve Play paketine dokunmaz
+      - name: Deneme dalı sürümü (android-deneme)
+        if: github.ref != 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: android-deneme
+          target_commitish: ${{ github.sha }}
+          name: Android deneme dalı
+          prerelease: true
+          body: |
+            Deneme dalı: ${{ github.ref_name }} · derleme ${{ github.sha }}
+            Telefona kurmak için mf-odak-test.apk dosyasını indir (test APK'sının üstüne kurulur).
+          files: mf-odak-test.apk
+
       # Play paketi: yalnız gerçek yükleme anahtarıyla imzalıysa ayrı, indirilebilir sürüme konur (telefondan indirip Play Console'a yüklemek için)
       - name: AAB'yi sürüme koy (android-play)
         if: github.ref == 'refs/heads/main' && env.IMZA == 'play'
