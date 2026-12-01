@@ -954,8 +954,8 @@ html.mf-gece #kt-soru-bol .sq-df-bos{color:var(--m-c9d0f2)}
 .nd-onizle{display:block;width:100%;max-width:62px;aspect-ratio:1/1.1;border-radius:3px;background-color:#FFFEF9;box-shadow:inset 0 0 0 1px #D8D3C8;--k:8px}
 :root{--nd-kenar:220,70,75}
 html.mf-renk-sk,html.mf-renk-sl,html.mf-renk-bm{--nd-kenar:var(--v-ff7a00-rgb)}   /* iki renkli: kenar çizgisi vurgu renginde */
-.nd-p-kare,.kt-nd-kare{background-image:linear-gradient(rgba(var(--m-1e3bd6-rgb),.27) 1px,transparent 1px),linear-gradient(90deg,rgba(var(--m-1e3bd6-rgb),.27) 1px,transparent 1px);background-size:var(--k) var(--k)}
-.nd-p-cizgi,.kt-nd-cizgi{background-image:linear-gradient(90deg,transparent 11%,rgba(var(--nd-kenar),.55) 11%,rgba(var(--nd-kenar),.55) calc(11% + 1.5px),transparent calc(11% + 1.5px)),linear-gradient(rgba(var(--m-1e3bd6-rgb),.29) 1px,transparent 1px);background-size:100% 100%,100% var(--k);background-position:0 0,0 calc(var(--k) * 2 - 1px)}
+.nd-p-kare,.kt-nd-kare{background-image:linear-gradient(rgba(var(--m-1e3bd6-rgb),.27) var(--nd-cz,1px),transparent var(--nd-cz,1px)),linear-gradient(90deg,rgba(var(--m-1e3bd6-rgb),.27) var(--nd-cz,1px),transparent var(--nd-cz,1px));background-size:var(--k) var(--k)}
+.nd-p-cizgi,.kt-nd-cizgi{background-image:linear-gradient(90deg,transparent 11%,rgba(var(--nd-kenar),.55) 11%,rgba(var(--nd-kenar),.55) calc(11% + var(--nd-cz,1px) * 1.5),transparent calc(11% + var(--nd-cz,1px) * 1.5)),linear-gradient(rgba(var(--m-1e3bd6-rgb),.29) var(--nd-cz,1px),transparent var(--nd-cz,1px));background-size:100% 100%,100% var(--k);background-position:0 0,0 calc(var(--k) * 2 - var(--nd-cz,1px))}
 /* açık defter sayfası: kâğıt gece modunda da açık renk kalır */
 .kt-nd-sayfa{position:relative;margin:0 auto;background-color:#FFFEF9;border-radius:2px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.45);transform-origin:50% 50%}
 .kt-nd-sayfa canvas.kt-not{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
@@ -2629,3 +2629,21 @@ html.mf-renk-sk .df-lo,html.mf-renk-sl .df-lo,html.mf-renk-sb .df-lo,html.mf-ren
 .kt-sel-pil button:active{background:rgba(255,255,255,.16)}
 .kt-sel-pil .lx-i{width:18px;height:18px;display:block}
 html.mf-gece .kt-sel-pil{background:var(--z-0e1330)}
+
+/* ---- küçük sayaç (Lex Odak'tan; v320): diğer sekmelerde ve görüntüleyicide ---- */
+.tb-mini{position:fixed;z-index:9500;right:12px;bottom:calc(82px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:4px;padding:4px 4px 4px 12px;border-radius:999px;background:var(--z-141b3f);color:#fff;box-shadow:0 6px 20px rgba(var(--z-141b3f-rgb),.32);font-variant-numeric:tabular-nums;max-width:calc(100vw - 24px)}
+.tb-mini[hidden]{display:none}
+.tb-mini svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tb-mini .tm-git{display:flex;align-items:center;gap:8px;border:0;background:none;color:inherit;font:inherit;padding:6px 4px;cursor:pointer;min-height:40px;min-width:0}
+.tb-mini .tm-ik svg{display:block;width:18px;height:18px;opacity:.9}
+.tb-mini .tm-sure{font-size:17px;font-weight:800}.tb-mini .tm-ad{font-size:13px;opacity:.85;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tb-mini .tm-dur{flex:none;width:40px;height:40px;border:0;border-radius:50%;background:var(--v-ff8a1f);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.tb-mini .tm-dur svg{width:18px;height:18px;stroke-width:2.6}.tb-mini .tm-dur path[d^="M8.5"]{fill:currentColor;stroke-width:1.5}
+.tb-mini.mola{background:#2E6B55}.tb-mini.durdu{background:#5A5F78}
+body:not(.s-program):not(.s-istat):not(.s-mantik):not(.s-kutuphane) .tb-mini:not(.gor-acik){display:none}
+@media (min-width:1000px) and (orientation:landscape){.tb-mini{bottom:16px;right:16px}}
+/* görüntüleyicide: sağ alttaki sayfa düğmeleriyle çakışmasın diye sol alt; kalem açıkken sol araç çubuğunun yanına */
+body:has(#kt-gor:not([hidden])) .tb-mini{right:auto;left:calc(12px + env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom))}
+body:has(#kt-gor.ciz:not([hidden])) .tb-mini{left:calc(64px + 12px + env(safe-area-inset-left,0px))}
+body:has(.kt-ort:not([hidden])) .tb-mini,body:has(.pm-sheet.acik) .tb-mini{display:none!important}
+body:has(#kt-nd-gez:not([hidden])) .tb-mini{bottom:calc(84px + env(safe-area-inset-bottom))}   /* defterde İçindekiler/‹ › satırının üstünde */

@@ -2862,6 +2862,7 @@ var SEKIL = (function () {
     var sah=e('nd-ani-sah',kit);sah.style.zoom=sc;
     var say=e('nd-ani-say kt-nd-'+(m.kagit||'bos'),sah);
     say.style.setProperty('--k',(r.width/34)+'px');
+    say.style.setProperty('--nd-cz',(1/sc)+'px');   // sahne zoom'la büyüdüğü için çizgi kalınlığı 1px'e geri ölçeklenir (yoksa kalın çizgili görünüyordu)
     var bs=m.baslik&&m.baslik[m.sayfa||1];
     if(bs){var h=e('nd-bas nd-bas-st',say);h.textContent=bs;}
     try{   // o sayfadaki çizgiler
