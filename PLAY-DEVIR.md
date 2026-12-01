@@ -1,8 +1,10 @@
-# MF Odak devir notu (son güncelleme 1 Aralık 2026, 14:35)
+# MF Odak devir notu (son güncelleme 2 Aralık 2026, 02:05)
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
+- ▶️ **Yeni oturum önce:** Mustafa v330'u telefon + tablette kontrol edecek (liste §7d sonunda). Sorun varsa önce düzelt; temizse **Play Console kurulumu + kapalı test** (§3, AAB = son derleme). Kapalı test başlayınca beta sayfasını aç (`beta/index.html` → `ACIK = true`).
+- Not: Bu gece yeni özellik değil ama çok tasarım/animasyon cilası yapıldı (§7d). Dondurma geçerli; yalnız hata ve cila.
 - Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v330**.
 - 🧊 **ÖZELLİK DONDURMA (Mustafa, 1 Aralık): kement son özellikti. Play kapalı testine kadar yeni özellik yok, önerme;** yalnız hata düzeltme + §4'teki kontroller.
 - **Uygulama özellik olarak tamam; darboğaz Play yayını.** Doğrulama geçti (1 Aralık); sıradaki iş: Play Console'da uygulamayı kurup kapalı testi başlatmak (§3).
@@ -87,6 +89,7 @@ Amaç: dosya yüklemeden, doğrudan **elle not alınan** defterler. Mustafa yüz
 - **Tasarım:** kitap rafı deri klasik + temaya bağlı lake raf (iki renkli temada abanoz, siyah-beyazda sıcak gri); soru defterleri kraft kart; boş kitap/defterler soluk değil; Kütüphane yeni kullanıcıda **Dosyalarım** ile açılır; sekme sırası Dosyalarım · Not defterlerim · Soru defterim.
 - **İzinler:** ilk Başla'da hiçbir izin sorulmaz; bildirim izni 3 tamamlanan oturumdan sonra açıklamalı kartla (`#bil-izn`, `MF_IZIN`, `mf-izin-plan`), tam zamanlı alarm izinden ≥3 oturum sonra ve başka günde.
 - **Diğer:** kart açıkken arka plan kaydırılamaz (`js/31-kilit.js`, `html.mf-kilit`); arka plan sesi kartında öneri listesi ve üst bilgi kaldırıldı; dışa aktarılan resim/PDF'te fosforlu kararmıyor (`notlariBas`); geri yığını `dus` üstteki iptalleri atlar.
+- **v330'da telefonda bakılacak:** not defteri açılış (sıçrama/boş ekran yok mu) ve kapanışta rafa dönüş; soru defteri/kitap büyüyüp açılma; lake raf (siyah-beyazda siyah kitaplar ayrışıyor mu); tablet dikey 'Bu hafta' kısalmıyor mu, yatay Matematiğin İzinde titriyor mu; fosforlu kayıt; kart açıkken arka plan; ilk Başla'da izin yok; deri raf yavaş telefonda akıcı mı; el yazısı Türkçe isabeti.
 - **Maskot kuralı:** aslan/kedi her temada doğal renginde kalır; arma/kalkan içinde çizilmez, temaya göre boyanmaz; kulüp adı/lakabı yok.
 
 ## 8. Geçmiş özet
