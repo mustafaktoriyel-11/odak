@@ -57,8 +57,9 @@ img{max-width:100%;height:auto}
 .mf-logo,.mf-logo-bolum .widget{display:flex;align-items:center;gap:12px;color:#fff;margin:0}
 .mf-logo-bolum,.mf-logo-bolum .section{margin:0;padding:0}
 .mf-logo:hover{color:#fff}
-.mf-amblem{width:40px;height:40px;border-radius:11px;background:linear-gradient(135deg,var(--mavi-a),var(--mavi-k2));display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;color:#fff;letter-spacing:-.5px;flex:none}
-.mf-amblem b{color:var(--turuncu)}
+.mf-amblem{width:40px;height:40px;flex:none;display:block;line-height:0}
+.mf-glif{width:100%;height:100%;display:block}
+.mf-amblem svg{width:100%;height:100%;display:block}
 .mf-ad{font-weight:700;font-size:19px;letter-spacing:.2px}
 .mf-menu{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 auto}
 .mf-menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;color:var(--ln-ust);font-weight:500;font-size:14px}
@@ -142,10 +143,9 @@ html.mf-gece .mf-gunes{display:block}
 /* Yazi kartlari */
 .mf-izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
 .mf-kart{background:var(--kart);border-radius:18px;overflow:hidden;box-shadow:var(--golge);display:flex;flex-direction:column}
-.mf-kart-g{display:block;height:160px;background:var(--gorsel-z);overflow:hidden}
+.mf-kart-g{display:flex;align-items:center;justify-content:center;height:160px;background:var(--gorsel-z);overflow:hidden}
 .mf-kart-g img{width:100%;height:100%;object-fit:cover;display:block}
-.mf-bos{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--metin2);font-weight:900;font-size:28px}
-.mf-bos b{color:var(--turuncu)}
+.mf-bos{width:96px;height:76px;display:block;color:var(--metin2);opacity:.9}
 .mf-kart-ic{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .mf-chip{align-self:flex-start;background:var(--chip-m-bg);color:var(--chip-m-fg);font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;line-height:1.2}
 .mf-chip:hover{color:var(--chip-m-fg);filter:brightness(.96)}
@@ -158,7 +158,7 @@ html.mf-gece .mf-gunes{display:block}
 .mf-tarih{font-size:12px;color:var(--metin3)}
 /* Yazar kutusu */
 .mf-yazar{background:var(--kart);border-radius:20px;padding:24px;display:flex;flex-wrap:wrap;align-items:center;gap:20px;border:1px solid var(--kenar)}
-.mf-foto{width:72px;height:72px;border-radius:50%;background:var(--gorsel-z);color:var(--metin2);font-size:11px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;flex:none}
+.mf-foto{width:72px;height:72px;padding:17px;box-sizing:border-box;border-radius:50%;background:var(--gorsel-z);color:var(--metin2);font-size:11px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;flex:none}
 .mf-foto img{width:100%;height:100%;object-fit:cover}
 .mf-yazar-m{flex:999 1 320px;min-width:0}
 .mf-yazar-m b{display:block;font-size:18px;color:var(--baslik)}
@@ -216,7 +216,7 @@ html.mf-gece .mf-gunes{display:block}
 .mf-ust{padding:12px 16px 14px}
 .mf-ust-ic{flex-wrap:wrap;gap:10px;min-height:0}
 .mf-hamburger{display:flex;width:44px;margin-left:-8px;border:0}
-.mf-amblem{width:34px;height:34px;border-radius:10px;font-size:16px}
+.mf-amblem{width:34px;height:34px}
 .mf-ad{font-size:17px}
 .mf-logo-bolum{flex:1 1 auto;min-width:0}
 .mf-aksiyon{margin-right:-8px}
@@ -272,14 +272,14 @@ html.mf-gece .mf-gunes{display:block}
 .mf-izgara{grid-template-columns:1fr;gap:12px}
 .mf-kart{flex-direction:row;gap:12px;padding:12px;border-radius:16px;box-shadow:0 3px 12px rgba(20,27,63,.08)}
 .mf-kart-g{flex:none;width:88px;height:88px;border-radius:12px}
-.mf-bos{font-size:20px}
+.mf-bos{width:52px;height:41px}
 .mf-kart-ic{padding:0;gap:6px}
 .mf-chip{font-size:11px;padding:4px 9px}
 .mf-kart h3{font-size:16px}
 .mf-ozet{display:none}
 .mf-yazar{border-radius:18px;padding:18px;flex-direction:column;align-items:stretch;gap:14px;margin-top:6px}
 .mf-yazar-ust{display:flex;align-items:center;gap:14px}
-.mf-foto{width:56px;height:56px;font-size:10px}
+.mf-foto{width:56px;height:56px;padding:13px;font-size:10px}
 .mf-yazar-m{flex:1 1 auto;min-width:0}
 .mf-yazar-ust{min-width:0}
 .mf-yazar-m b{font-size:16px}
@@ -298,6 +298,7 @@ html.mf-gece .mf-gunes{display:block}
 ]]></b:skin>
 </head>
 <body expr:class='data:view.isHomepage ? &quot;mf-ev&quot; : &quot;mf-ic&quot;'>
+<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><defs><linearGradient id="mf-lg-z" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2346F5"/><stop offset="1" stop-color="#0F1E8C"/></linearGradient><linearGradient id="mf-lg-u" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA53A"/><stop offset="1" stop-color="#FF7F1F"/></linearGradient><g id="mf-glif"><path d="M96 150V391M96 150L212 288L327 150V391" fill="none" stroke="currentColor" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/><polygon points="397,118 450,118 439,300 408,300" fill="url(#mf-lg-u)"/><circle cx="423.5" cy="361.5" r="31.5" fill="url(#mf-lg-u)"/></g></defs></svg>
 <a class='mf-atla' href='#mf-icerik'>İçeriğe geç</a>
 <header class="mf-ust" id="mf-ust">
 <div class="mf-ust-ic">
@@ -305,7 +306,7 @@ html.mf-gece .mf-gunes{display:block}
 <b:section class="mf-logo-bolum" id="ust" maxwidgets="1" showaddelement="no">
 <b:widget id='Header1' locked='false' title='MustaFaktoriyel (Üst Bilgi)' type='Header' version='2' visible='true'>
 <b:includable id='main' var='this'>
-<a class='mf-logo' expr:href='data:blog.homepageUrl' aria-label='MustaFaktoriyel ana sayfa'><span class='mf-amblem' aria-hidden='true'>M<b>!</b></span><span class='mf-ad'><data:title/></span></a>
+<a class='mf-logo' expr:href='data:blog.homepageUrl' aria-label='MustaFaktoriyel ana sayfa'><span class='mf-amblem' aria-hidden='true'><svg viewBox='0 0 512 512' focusable='false'><rect width='512' height='512' rx='141' fill='url(#mf-lg-z)'/><use href='#mf-glif' style='color:#fff'/></svg></span><span class='mf-ad'><data:title/></span></a>
 </b:includable>
 </b:widget>
 </b:section>
@@ -422,7 +423,7 @@ html.mf-gece .mf-gunes{display:block}
 <b:if cond='data:post.featuredImage'>
 <img alt='' loading='lazy' expr:src='data:post.featuredImage'/>
 <b:else/>
-<span class='mf-bos'>M<b>!</b></span>
+<span class='mf-bos'><svg class='mf-glif' viewBox='64 112 396 312' focusable='false' aria-hidden='true'><use href='#mf-glif'/></svg></span>
 </b:if>
 </a>
 <div class='mf-kart-ic'>
@@ -482,7 +483,7 @@ html.mf-gece .mf-gunes{display:block}
 <section class="mf-yazar" aria-label="Yazar">
 <div class="mf-yazar-ust">
 <!-- DOLDUR: Yazar fotoğrafı. Profile1 widget'ı tema altında gösteriliyor; buraya foto adresi (img) eklenebilir -->
-<div class="mf-foto" aria-hidden="true">M!</div>
+<div class="mf-foto" aria-hidden="true"><svg class="mf-glif" viewBox="64 112 396 312" focusable="false" aria-hidden="true"><use href="#mf-glif"/></svg></div>
 <div class="mf-yazar-m"><b>Mustafa Gökdemir</b>
 <!-- DOLDUR: Kısa tanıtım (branş, deneyim, bir cümle) -->
 <span>Matematik öğretmeni. Konu anlatımları, denemeler ve MF Odak.</span></div>
