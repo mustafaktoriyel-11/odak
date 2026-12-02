@@ -41,6 +41,11 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
   - Contempo'ya özgü kaydırma/parlama düzeltmeleri — yeni temada gereksiz
 - AdSense ve Google Analytics `b:include`'ları korunmalı.
 
+## 4b. Yedekten taşınanlar (3 Aralık)
+- Mustafa'nın yedeği geldi; HTML1'den taşındı: konu takip (`mf-takip`, değer `{"<konu adı>":1}` — biçim değişmedi), JSON-LD, Atatürk sözü (`mf-soz-son`), AdSense head betiği, bağlantılar (YKS → `/p/yks.html`, puan → `/p/yks-puan-hesaplama.html`, uygulama → odak.mustafaktoriyel.com, veri silme → odak.mustafaktoriyel.com/veri-silme/, yazar → `/p/mustafa-gokdemir.html`).
+- **WhatsApp numarası depodaki `mf-tema.xml`'de BOŞ** (`MF_WA_NUMARA = ''`). Mustafa'ya gönderilen yükleme kopyası (`mf-tema-yukle.xml`, depoda değil) numaralı. Tema değişince yükleme kopyası yeniden üretilir: aynı dosya + tek satır numara (numara eski yedekte ve uygulamanın `js/27-gizlilik.js` dosyasında).
+- Taşınmayan, Mustafa'ya sorulan: YKS Sonuç Simülatörü bandı, "Nasıl Çalışmalıyım?" kartı (`/p/nasil-calismaliyim.html`), sağ alttaki yüzen WhatsApp düğmesi.
+
 ## 5. Uygulama planı (Blogger'a geçiş)
 1. Mustafa ikinci bir **deneme blogu** açar (Blogger'da ücretsiz). Yeni tema önce orada denenir.
 2. Tema XML'i yazılır: zorunlular — `b:skin`, en az bir `b:section`, `Blog1` widget; sayfa adresleri ve yazılar temadan bağımsız (değişmez). `/p/gizlilik-politikasi.html` adresi Play'e kayıtlı, bozulmamalı.

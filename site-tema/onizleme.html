@@ -337,6 +337,43 @@ html.mf-gece .mf-soru-i{background:var(--turuncu-z);color:var(--turuncu-y)}
 @media (min-width:721px) and (max-width:759px){.mf-hero .mf-kap{flex-wrap:wrap}.mf-hero-metin{flex:1 1 100%}.mf-say{flex:1 1 100%;max-width:none}}
 @media (min-width:760px){.mf-hero .mf-kap{flex-wrap:nowrap;gap:28px}.mf-hero-metin{flex:1 1 0}.mf-say{flex:0 0 300px}.mf-hero h1{font-size:clamp(32px,4.6vw,52px)}.mf-hero-ozet{font-size:clamp(15px,1.9vw,18px);max-width:none}}
 @media (min-width:900px){.mf-say{flex:0 0 340px}.mf-hero .mf-kap{gap:40px}}
+/* Konu takip listesi (.yks-dizin icindeki konulara tik; veri: localStorage 'mf-takip') */
+.yks-dizin{color:var(--metin)}
+.yks-dizin .bolum{background:var(--kart)!important;border:1px solid var(--kenar)!important;border-radius:16px!important;padding:18px!important;margin:0 0 16px!important;box-shadow:none!important}
+.yks-dizin .bolum.geo{background:var(--turuncu-z)!important;border-color:#FFD2A6!important}
+html.mf-gece .yks-dizin .bolum.geo{border-color:#4A3424!important}
+.yks-dizin h3,.yks-dizin h4{margin:0 0 10px!important;line-height:1.25}
+.yks-dizin h3{color:var(--baslik)!important;font-weight:900;font-size:19px}
+.yks-dizin h4{color:var(--metin3)!important;font-size:13px;font-weight:700}
+.yks-dizin ul{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px!important;list-style:none!important;padding:0!important;margin:0 0 14px!important}
+.yks-dizin ul li{position:relative;display:block!important;margin:0!important;padding:0!important;min-width:0}
+.yks-dizin ul li::before,.yks-dizin ul li::marker{content:none!important;display:none!important}
+.yks-dizin ul li a{display:flex!important;align-items:center;box-sizing:border-box;width:100%;height:100%;min-height:44px;margin:0!important;padding:8px 12px 8px 38px!important;border-radius:14px!important;border:1px solid var(--kenar)!important;background:var(--mavi-z)!important;color:var(--link)!important;font-size:13.5px!important;font-weight:500;line-height:1.3!important;text-align:left!important;white-space:normal!important;text-decoration:none!important}
+.yks-dizin .bolum.geo ul li a{color:var(--turuncu-y)!important}
+.yks-dizin ul li a.yok{background:transparent!important;border-style:dashed!important;color:var(--metin3)!important}
+.yks-dizin ul li a.mf-bitti{background:var(--yesil-z)!important;border:1px solid var(--yesil)!important;color:var(--yesil-k)!important}
+.mf-tk-tik{position:absolute;left:12px;top:50%;transform:translateY(-50%);z-index:1;width:18px;height:18px;padding:0;border-radius:50%;border:2px solid #B8C5FF;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent;transition:background .2s,border-color .2s}
+.mf-tk-tik::after{content:"";position:absolute;inset:-12px -10px}
+.mf-tk-tik svg{width:10px;height:10px;opacity:0;transition:opacity .2s}
+.mf-tk-tik.ok{background:var(--yesil);border-color:var(--yesil)}
+.mf-tk-tik.ok svg{opacity:1}
+html.mf-gece .mf-tk-tik{border-color:#3A4BA0}
+html.mf-gece .mf-tk-tik.ok{border-color:var(--yesil)}
+.mf-tk-ilerleme{margin:0 0 12px;font-size:13px;color:var(--metin2)}
+.mf-tk-bar{height:8px;border-radius:999px;background:var(--cubuk);overflow:hidden;margin-top:5px}
+.mf-tk-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#1FA463,#45C985);border-radius:999px;transition:width .4s}
+.mf-tk-genel{background:var(--kart);border:1px solid var(--kenar);border-radius:16px;padding:16px 18px;margin:0 0 16px}
+.mf-tk-genel b{font-size:16px;font-weight:900;color:var(--baslik)}
+.mf-tk-genel .mf-tk-ilerleme{margin:8px 0 0}
+.mf-tk-not{font-size:12px;color:var(--metin3);margin-top:8px}
+.mf-tk-sifirla{float:right;min-height:32px;padding:0 14px;border-radius:999px;border:1px solid var(--kenar);background:var(--mavi-z);color:var(--metin2);font:500 12px Roboto,sans-serif;cursor:pointer}
+.mf-tk-sifirla:hover{color:var(--link)}
+/* Yazi sayfasi sozu */
+.mf-soz{max-width:820px;margin:18px auto 0;padding:0 12px;text-align:center;font-size:14px;line-height:1.55;font-style:italic;color:var(--metin3)}
+.mf-soz cite{font-style:normal;font-weight:500;margin-left:6px}
+.mf-yazar-m b a{color:inherit}
+.mf-yazar-m b a:hover{text-decoration:underline}
+.mf-alt nav a.mf-wa-link{background:none;color:inherit;display:inline;padding:0;min-height:0;border-radius:0;font-weight:inherit;font-size:inherit}
 </style></head>
 <body class="mf-ev">
 <svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><defs><linearGradient id="mf-lg-z" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2346F5"/><stop offset="1" stop-color="#0F1E8C"/></linearGradient><linearGradient id="mf-lg-u" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA53A"/><stop offset="1" stop-color="#FF7F1F"/></linearGradient><g id="mf-glif"><path d="M96 150V391M96 150L212 288L327 150V391" fill="none" stroke="currentColor" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/><polygon points="397,118 450,118 439,300 408,300" fill="url(#mf-lg-u)"/><circle cx="423.5" cy="361.5" r="31.5" fill="url(#mf-lg-u)"/></g></defs></svg>
@@ -345,7 +382,7 @@ html.mf-gece .mf-soru-i{background:var(--turuncu-z);color:var(--turuncu-y)}
 <div class="mf-ust-ic">
 <div class="mf-logo-bolum"><a class="mf-logo" href="/" aria-label="MustaFaktoriyel ana sayfa"><span class="mf-amblem" aria-hidden="true"><svg viewBox="0 0 512 512" focusable="false"><rect width="512" height="512" rx="141" fill="url(#mf-lg-z)"/><use href="#mf-glif" style="color:#fff"/></svg></span><span class="mf-ad">MustaFaktoriyel</span></a></div>
 <nav class="mf-menu" id="mf-menu" aria-label="Ana menü">
-<a class="mf-yks" href="/search/label/YKS">YKS</a>
+<a class="mf-yks" href="/p/yks.html">YKS</a>
 <a href="/search/label/Deneme">Deneme</a>
 <a href="/search/label/9.%20S%C4%B1n%C4%B1f">9. Sınıf</a>
 <a href="/search/label/10.%20S%C4%B1n%C4%B1f">10. Sınıf</a>
@@ -371,9 +408,8 @@ html.mf-gece .mf-soru-i{background:var(--turuncu-z);color:var(--turuncu-y)}
 <h1 id="mf-h1">Matematiği adım adım, <br/>planlı çalış.</h1>
 <p class="mf-hero-ozet">Konu anlatımları, denemeler, puan hesaplama ve MF Odak çalışma sayacı tek yerde.</p>
 <div class="mf-hero-dugmeler">
-<a class="mf-btn mf-btn-t" href="/search/label/YKS">Konulara başla</a>
-<!-- DOLDUR: MF Odak indirme/tanıtım adresi -->
-<a class="mf-btn mf-btn-h" href="#">MF Odak'ı indir</a>
+<a class="mf-btn mf-btn-t" href="/p/yks.html">Konulara başla</a>
+<a class="mf-btn mf-btn-h" href="https://odak.mustafaktoriyel.com/">MF Odak'ı indir</a>
 </div>
 </div>
 <div class="mf-say" role="timer" aria-label="YKS'ye kalan süre">
@@ -391,18 +427,14 @@ html.mf-gece .mf-soru-i{background:var(--turuncu-z);color:var(--turuncu-y)}
 </section>
 <main class="mf-ana" id="mf-icerik"><div class="mf-ana-ic">
 <div class="mf-kartlar">
-<!-- DOLDUR: MF Odak uygulaması kartı adresi (web sayfası veya Play Store bağlantısı) -->
-<a class="mf-k mf-k-uyg" href="#"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span><b>MF Odak uygulaması</b><span class="mf-k-a">Odak sayacı, program ve not defterleri. İnternetsiz çalışır.</span></span></a>
-<!-- DOLDUR: Puan hesaplama adresi -->
-<a class="mf-k" href="#"><span class="mf-k-ikon mf-ik-t"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg></span><b>Puan hesaplama</b><span class="mf-k-a">Netlerini gir, YKS puanını ve tercih robotu sonucunu gör.</span></a>
-<!-- DOLDUR: Konu takibin adresi. mf-takip konu takip listesi bu temada YOK, eski HTML1 kodundan taşınacak -->
-<a class="mf-k" href="#"><span class="mf-k-ikon mf-ik-y"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><b>Konu takibin</b><span class="mf-k-a">Bitirdiğin konuları işaretle, ilerlemeni gör.</span></a>
+<a class="mf-k mf-k-uyg" href="https://odak.mustafaktoriyel.com/"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span><b>MF Odak uygulaması</b><span class="mf-k-a">Odak sayacı, program ve not defterleri. İnternetsiz çalışır.</span></span></a>
+<a class="mf-k" href="/p/yks-puan-hesaplama.html"><span class="mf-k-ikon mf-ik-t"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg></span><b>Puan hesaplama</b><span class="mf-k-a">Netlerini gir, YKS puanını ve tercih robotu sonucunu gör.</span></a>
+<a class="mf-k" href="/p/yks.html"><span class="mf-k-ikon mf-ik-y"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><b>Konu takibin</b><span class="mf-k-a">Bitirdiğin konuları işaretle, ilerlemeni gör.</span></a>
 <a class="mf-k" href="/search/label/Deneme"><span class="mf-k-ikon mf-ik-m"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h9l3 3v15H6z"/><path d="M9 10h6M9 14h6M9 18h4"/></svg></span><b>Denemeler</b><span class="mf-k-a">TYT ve AYT denemeleri, çözümleriyle.</span></a>
 <a class="mf-k mf-sadece-tel" href="#mf-siniflar"><span class="mf-k-ikon mf-ik-m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg></span><b>Sınıflar</b></a>
 </div>
 <section aria-labelledby="mf-sinif-b" id="mf-siniflar">
 <div class="mf-baslik-satir"><h2 id="mf-sinif-b">Sınıfına göre konular</h2><a href="/search/label/YKS">Tümü</a></div>
-<!-- DOLDUR: "Konu anlatımları" yerine gerçek konu sayısı yazılabilir (örn. 24 konu) -->
 <div class="mf-siniflar">
 <a class="mf-sinif" href="/search/label/9.%20S%C4%B1n%C4%B1f"><span class="mf-sinif-no">9</span><span class="mf-sinif-m"><b>9. Sınıf</b><span>Konu anlatımları</span></span></a>
 <a class="mf-sinif" href="/search/label/10.%20S%C4%B1n%C4%B1f"><span class="mf-sinif-no">10</span><span class="mf-sinif-m"><b>10. Sınıf</b><span>Konu anlatımları</span></span></a>
@@ -421,11 +453,20 @@ html.mf-gece .mf-soru-i{background:var(--turuncu-z);color:var(--turuncu-y)}
 <section class="mf-yazar" aria-label="Yazar">
 <div class="mf-yazar-ust">
 <div class="mf-foto" aria-hidden="true"><svg class="mf-glif" viewBox="64 112 396 312" focusable="false" aria-hidden="true"><use href="#mf-glif"/></svg></div>
-<div class="mf-yazar-m"><b>Mustafa Gökdemir</b>
+<div class="mf-yazar-m"><b><a href="/p/mustafa-gokdemir.html">Mustafa Gökdemir</a></b>
 <span>Matematik eğitmeni. Konu anlatımları, denemeler ve MF Odak.</span></div>
 </div>
-<!-- DOLDUR: WhatsApp bağlantısı (https://wa.me/90XXXXXXXXXX) -->
 <a class="mf-wa mf-wa-link" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg> WhatsApp'tan yaz</a>
+</section>
+<!-- Onizleme: konu takip listesi ve yazi sayfasi ornegi (yalniz onizleme) -->
+<article class='mf-yazi' id='onizleme-takip' style='margin-top:24px'><h1>YKS Matematik konu dizini</h1><div class='mf-govde'><div class='yks-dizin'><p class='aciklama'>TYT ve AYT konuları. Çalıştığın konuları işaretle.</p><div class='bolum mat'><h3>Temel Kavramlar</h3><h4>Alt başlık</h4><ul><li><a href='#'>Sayılar</a></li><li><a href='#'>Bölme ve Bölünebilme</a></li><li><a href='#'>EBOB - EKOK</a></li><li><a href='#'>Rasyonel Sayılar</a></li><li><a href='#' class='yok'>Mutlak Değer</a></li></ul></div><div class='bolum geo'><h3>Geometri</h3><h4>Alt başlık</h4><ul><li><a href='#'>Açılar</a></li><li><a href='#'>Üçgenler</a></li><li><a href='#'>Çember ve Daire</a></li></ul></div></div></div></article>
+<section class='mf-soru' aria-label='Soru sor'>
+<div class='mf-soru-i'><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true' focusable='false'><path d='M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.5-4.6A8 8 0 1 1 21 12z'/><path d='M9.6 9.6a2.4 2.4 0 1 1 3.4 2.2c-.6.3-1 .8-1 1.4'/><path d='M12 16.2h.01'/></svg></div>
+<div class='mf-soru-m'><h2>Bu konuda takıldığın yer mi var?</h2><p>Sorunu yaz, birebir yardımcı olayım.</p></div>
+<div class='mf-soru-d'>
+<a class='mf-wa mf-wa-link' data-wa='soru' href='#'><svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true' focusable='false'><path d='M4 20l1.4-4A8 8 0 1 1 8 18.6z'/></svg> WhatsApp'tan sor</a>
+<a class='mf-ig' href='https://www.instagram.com/mustafaktoriyel/' target='_blank' rel='noopener'><svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true' focusable='false'><rect x='3' y='3' width='18' height='18' rx='5'/><circle cx='12' cy='12' r='4'/><circle cx='17.5' cy='6.5' r='.6' fill='currentColor'/></svg> Instagram</a>
+</div>
 </section>
 <div class="section mf-ozel" id="ozel"><div class="widget HTML" id="HTML1"><div class="widget-content"></div></div></div>
 </div></main>
@@ -435,10 +476,8 @@ html.mf-gece .mf-soru-i{background:var(--turuncu-z);color:var(--turuncu-y)}
 <span>© MustaFaktoriyel · Hazırlayan: Mustafa Gökdemir</span>
 <nav aria-label="Alt bağlantılar">
 <a href="/p/gizlilik-politikasi.html">Gizlilik politikası</a>
-<!-- DOLDUR: Veri silme sayfası adresi -->
-<a href="#">Veri silme</a>
-<!-- DOLDUR: İletişim sayfası adresi -->
-<a href="#">İletişim</a>
+<a href="https://odak.mustafaktoriyel.com/veri-silme/" rel="noopener">Veri silme</a>
+<a class="mf-wa-link" href="#" target="_blank" rel="noopener">İletişim</a>
 <a href="https://www.instagram.com/mustafaktoriyel/" target="_blank" rel="noopener">Instagram</a>
 </nav>
 </div>
@@ -449,9 +488,19 @@ html.mf-gece .mf-soru-i{background:var(--turuncu-z);color:var(--turuncu-y)}
 <button type="button" id="mf-cerez-tamam">Kabul et</button>
 </div>
 <script>(function(){
-var MF_WA = ''; // DOLDUR: https://wa.me/90XXXXXXXXXX
+var MF_WA_NUMARA = ''; // yükleme kopyasında dolu (uluslararası biçim, + ve boşluksuz)
+var MF_WA_MESAJ = 'Merhaba, siteden ulaşıyorum. Birebir ders hakkında bilgi almak istiyorum.';
 var $=function(i){return document.getElementById(i);};
-if(MF_WA){var wl=document.querySelectorAll('.mf-wa-link'),wi;for(wi=0;wi<wl.length;wi++){wl[wi].href=MF_WA;}}
+/* WhatsApp: .mf-wa-link bağlantıları wa.me/NUMARA?text=MESAJ olur. Yazı sayfasındaki "Soru sor" kartında (data-wa="soru") mesaj yazı başlığını içerir. */
+if(MF_WA_NUMARA){
+  var wl=document.querySelectorAll('.mf-wa-link'),wi,wm,wh=document.querySelector('.mf-yazi h1');
+  for(wi=0;wi<wl.length;wi++){
+    wm=MF_WA_MESAJ;
+    if(wl[wi].getAttribute('data-wa')==='soru'&&wh){wm='Merhaba, \''+wh.textContent.trim()+'\' konusunda sorum var.';}
+    wl[wi].href='https://wa.me/'+MF_WA_NUMARA+'?text='+encodeURIComponent(wm);
+    wl[wi].target='_blank';wl[wi].rel='noopener';
+  }
+}
 /* YKS geri sayım: hedef 19 Haziran 2027 10:15 (UTC+3); ilerleme çubuğu hedeften önceki 365 gün */
 var hedef=new Date('2027-06-19T10:15:00+03:00').getTime();
 function say(){
@@ -516,6 +565,87 @@ function bosKontrol(son){
 bosKontrol(false);
 window.addEventListener('load',function(){bosKontrol(false);});
 setTimeout(function(){bosKontrol(true);},3000);
-/* TODO: mf-takip konu takip listesi ve schema.org JSON-LD eski HTML1 gadget'ından taşınacak */
+var SOZLER=[
+['Dünyada her şey için, medeniyet için, hayat için, başarı için en hakiki mürşit ilimdir, fendir.','Mustafa Kemal Atatürk'],
+['İlim ilim bilmektir, ilim kendin bilmektir.','Yunus Emre'],
+['Bin millik yolculuk tek bir adımla başlar.','Lao Tzu'],
+['Nereye gideceğini bilmeyen gemiye hiçbir rüzgâr yardım etmez.','Seneca'],
+['İnsanlar öğretirken öğrenir.','Seneca'],
+['Geometride kral yolu yoktur.','Öklid’e atfedilir'],
+['Az ama olgun.','Carl Friedrich Gauss’un düsturu'],
+['Eğer daha uzağı görebildiysem, devlerin omuzlarında durduğum içindir.','Isaac Newton'],
+['Bana bir dayanak noktası verin, dünyayı yerinden oynatayım.','Arşimet’e atfedilir'],
+['Bilgi güçtür.','Francis Bacon'],
+['Deha yüzde bir ilham, yüzde doksan dokuz alın teridir.','Thomas Edison'],
+['Öğrenip de düşünmeyen boşa çalışmış olur; düşünüp de öğrenmeyen tehlikededir.','Konfüçyüs'],
+['Günü yakala.','Horatius'],
+['Geometri bilmeyen buraya girmesin.','Platon’un Akademisi’nin kapısında yazdığı rivayet edilir'],
+['Damlaya damlaya göl olur.','Atasözü'],
+['İşleyen demir ışıldar.','Atasözü'],
+['Bugünün işini yarına bırakma.','Atasözü'],
+['Emek olmadan yemek olmaz.','Atasözü'],
+['Ne ekersen onu biçersin.','Atasözü'],
+['Bilmemek ayıp değil, öğrenmemek ayıptır.','Atasözü'],
+['Sabreden derviş muradına ermiş.','Atasözü'],
+['Gülü seven dikenine katlanır.','Atasözü'],
+['Ağaç yaşken eğilir.','Atasözü'],
+['Az olsun, öz olsun.','Atasözü']
+];
+/* Atatürk sözü / alıntı satırı: yalnız yazı sayfasında, yazı kartı ile "Soru sor" kartı arasında. Anahtar: mf-soz-son */
+(function(){
+  var soru=document.querySelector('.mf-soru');
+  if(!soru||document.getElementById('mf-soz')){return;}
+  var son=-1;try{son=+localStorage.getItem('mf-soz-son');}catch(e){}
+  var i=Math.floor(Math.random()*SOZLER.length);if(i===son){i=(i+1)%SOZLER.length;}
+  try{localStorage.setItem('mf-soz-son',i);}catch(e){}
+  var p=document.createElement('p');p.id='mf-soz';p.className='mf-soz';
+  var q=document.createElement('span');q.textContent='“'+SOZLER[i][0]+'”';
+  var c=document.createElement('cite');c.textContent='— '+SOZLER[i][1];
+  p.appendChild(q);p.appendChild(document.createTextNode(' '));p.appendChild(c);
+  soru.parentNode.insertBefore(p,soru);
+})();
+/* Konu takip listesi: .yks-dizin icindeki konulara tik.
+   Veri biçimi (eski tema ile birebir): localStorage 'mf-takip' = {"<konu adi>":1,...}; konu adi = baglantinin metni (trim). */
+(function(){
+  var KEY='mf-takip',TIK='<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  function oku(){try{return JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){return {};}}
+  function yaz(v){try{localStorage.setItem(KEY,JSON.stringify(v));}catch(e){}}
+  var d=document.querySelector('.yks-dizin');if(!d||d.getAttribute('data-takip')){return;}
+  d.setAttribute('data-takip','1');
+  var veri=oku();
+  var lis=d.querySelectorAll('li');
+  for(var i=0;i<lis.length;i++){(function(li){
+    var a=li.querySelector('a');if(!a){return;}
+    var ad=a.textContent.trim();
+    var b=document.createElement('button');b.type='button';b.className='mf-tk-tik';b.innerHTML=TIK;
+    b.setAttribute('aria-label',ad+' çalıştım');
+    li.insertBefore(b,a);
+    function boya(){var ok=!!veri[ad];b.classList.toggle('ok',ok);a.classList.toggle('mf-bitti',ok);b.setAttribute('aria-pressed',ok?'true':'false');}
+    boya();
+    b.addEventListener('click',function(){veri=oku();if(veri[ad]){delete veri[ad];}else{veri[ad]=1;}yaz(veri);boya();say();});
+  })(lis[i]);}
+  var bolumler=d.querySelectorAll('.bolum');
+  for(var j=0;j<bolumler.length;j++){
+    var p=document.createElement('div');p.className='mf-tk-ilerleme';p.innerHTML='<span></span><div class="mf-tk-bar"><i></i></div>';
+    var h=bolumler[j].querySelector('h3');
+    if(h){h.parentNode.insertBefore(p,h.nextSibling);}else{bolumler[j].insertBefore(p,bolumler[j].firstChild);}
+  }
+  var g=document.createElement('div');g.className='mf-tk-genel';
+  g.innerHTML='<button type="button" class="mf-tk-sifirla">Sıfırla</button><b>Çalışma takibin</b><div class="mf-tk-ilerleme"><span></span><div class="mf-tk-bar"><i></i></div></div><div class="mf-tk-not">Çalıştığın konuların yanındaki daireye dokun. İşaretlerin bu cihazda saklanır.</div>';
+  var ac=d.querySelector('.aciklama');(ac||d.firstChild).parentNode.insertBefore(g,ac?ac.nextSibling:d.firstChild);
+  g.querySelector('.mf-tk-sifirla').addEventListener('click',function(){
+    if(!confirm('Tüm işaretler silinsin mi?')){return;}
+    yaz({});veri={};var bs=d.querySelectorAll('.mf-tk-tik');for(var k=0;k<bs.length;k++){bs[k].classList.remove('ok');bs[k].setAttribute('aria-pressed','false');bs[k].nextSibling.classList.remove('mf-bitti');}say();
+  });
+  function guncelle(kap,el){
+    var t=kap.querySelectorAll('.mf-tk-tik').length,o=kap.querySelectorAll('.mf-tk-tik.ok').length,y=t?Math.round(o*100/t):0;
+    el.querySelector('span').textContent=o+' / '+t+' konu · %'+y;el.querySelector('i').style.width=y+'%';
+  }
+  function say(){
+    var ps=d.querySelectorAll('.bolum');for(var m=0;m<ps.length;m++){guncelle(ps[m],ps[m].querySelector('.mf-tk-ilerleme'));}
+    guncelle(d,g.querySelector('.mf-tk-ilerleme'));
+  }
+  say();
+})();
 })();</script>
 </body></html>
