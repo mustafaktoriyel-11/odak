@@ -23,6 +23,7 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 - Logo: mavi geçişli yuvarlak kare içinde beyaz "M" + turuncu "!".
 - Ana sayfa sırası: lacivert üst çubuk (logo, menü: YKS turuncu hap, Deneme, 9–12. Sınıf; ara, gece modu, dil TR) → lacivertten maviye geçişli giriş alanı (başlık "Matematiği adım adım, planlı çalış." — öneri, Mustafa değiştirebilir; "Konulara başla" turuncu + "MF Odak'ı indir" düğmeleri; sağda YKS geri sayım kartı) → 4 kart (MF Odak uygulaması mavi dolu, Puan hesaplama, Konu takibin, Denemeler) → "Sınıfına göre konular" 9/10/11/12 kutuları → "Son eklenenler" yazı kartları → yazar kutusu (foto, Mustafa Gökdemir, kısa tanıtım, WhatsApp'tan yaz) → lacivert alt bilgi (Gizlilik politikası, Veri silme, İletişim, Instagram).
 - Telefonda: hamburger menü + kaydırmalı hap menü, kartlar 2 sütun, yazılar yatay liste.
+- Dil: "öğretmen" kelimesi hiçbir yerde kullanılmaz, "eğitmen" denir. Blog havası veren kelimeler (etiket, arşiv, yazı tarihi, yorum) kullanılmaz.
 - Taslakta köşeli parantezli yerler gerçek içerikle dolacak ([YAZI BAŞLIĞI], [FOTO], [Kısa tanıtım], [KONU SAYISI]).
 
 ## 4. Mevcut tema (Mustafa'nın 2 Aralık yedeği)
