@@ -238,9 +238,15 @@ public class MfKilitPlugin extends Plugin {
                 android.view.Window w = getActivity().getWindow();
                 WindowInsetsControllerCompat c = WindowCompat.getInsetsController(w, w.getDecorView());
                 if (acik) {
+                    android.view.View kk = MainActivity.kok;   // gizlemeden önce mevcut payı dondur: web görünümü yeniden boyutlanmaz
+                    if (kk != null && MainActivity.sabitPay == null) {
+                        androidx.core.view.WindowInsetsCompat wi = androidx.core.view.ViewCompat.getRootWindowInsets(kk);
+                        if (wi != null) MainActivity.sabitPay = wi.getInsets(WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout());
+                    }
                     c.setSystemBarsBehavior(WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
                     c.hide(WindowInsetsCompat.Type.systemBars());
                 } else {
+                    MainActivity.sabitPay = null;
                     c.show(WindowInsetsCompat.Type.systemBars());
                 }
             } catch (Exception e) { }

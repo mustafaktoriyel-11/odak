@@ -3162,7 +3162,7 @@ var SEKIL = (function () {
         A.gb=true;window.removeEventListener('resize',A.rzF);
         if(!kaAyni(merkez(),A.L)){if(A.mv){try{A.mv.cancel();}catch(x){}A.mv=null;}A.kit.style.transform='';kaYerles(A,merkez());}   // pencere değiştiyse ortala
         goster();
-      },300,750);   // çubuk animasyonu ~250 ms: güvenli alan oturmadan görüntüleyici kurulmaz
+      },60,300);   // v338: Android'de pencere boyu sabit (MainActivity çubuk payını dondurur); web tam ekranı için kısa bekleme
       function goster(){
       gor.classList.add('nd-gizli');
       try{gorAc(m.id);}catch(x){setTimeout(function(){throw x;},0);}
