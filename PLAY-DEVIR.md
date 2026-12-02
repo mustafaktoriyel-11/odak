@@ -1,12 +1,12 @@
-# MF Odak devir notu (son güncelleme 2 Aralık 2026, 04:10)
+# MF Odak devir notu (son güncelleme 2 Aralık 2026, 04:30)
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
-- ▶️ **Yeni oturum: KAPALI TEST HAZIRLIĞI.** Not defteri açılış sorunu v339'da çözüldü (Mustafa onayladı, §7g). Şimdi **Play Console kurulumu + kapalı test** (§3 adımları, AAB = son derleme v340). Mağaza görselleri hazır ve Mustafa'nın elinde (§3b). Kapalı test başlayınca beta sayfasını aç (`beta/index.html` → `ACIK = true`).
+- ▶️ **Yeni oturum: KAPALI TEST HAZIRLIĞI.** Not defteri açılış sorunu v339'da çözüldü (Mustafa onayladı, §7g). Şimdi **Play Console kurulumu + kapalı test** (§3 adımları, AAB = son derleme v341). Mağaza görselleri hazır ve Mustafa'nın elinde (§3b). Kapalı test başlayınca beta sayfasını aç (`beta/index.html` → `ACIK = true`).
 - Açık bekleyen: kalem-hiz deneme dalı (v334, v332 tabanlı) sonucu — Mustafa denemediyse sorma, testten sonra.
 - Not: Bu gece yeni özellik değil ama çok tasarım/animasyon cilası yapıldı (§7d). Dondurma geçerli; yalnız hata ve cila.
-- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v340**.
+- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v341**.
 - 🧊 **ÖZELLİK DONDURMA (Mustafa, 1 Aralık): kement son özellikti. Play kapalı testine kadar yeni özellik yok, önerme;** yalnız hata düzeltme + §4'teki kontroller.
 - **Uygulama özellik olarak tamam; darboğaz Play yayını.** Doğrulama geçti (1 Aralık); sıradaki iş: Play Console'da uygulamayı kurup kapalı testi başlatmak (§3).
 - AAB: her `[apk]` etiketli commit'te GitHub Actions derler → https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab (yükleme anahtarıyla imzalı; anahtar yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -27,7 +27,7 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - Doğrulama geçince sırayla:
   1. Uygulama oluştur (MF Odak, Türkçe, Uygulama, Ücretsiz).
   2. Mağaza girişi: kısa açıklama `Odaklan, süreni ölç, gelişimini gör: YKS ve LGS için çalışma arkadaşın`; uzun açıklama `play/magaza-metni.md`. Görseller Mustafa'nın telefonunda (8 ekran görüntüsü 1080×1920 + özellik grafiği 1024×500), simge `play-ikon-512.png`. İstenirse uzun açıklamaya kitap rafı, yeni kadranlar ve renk temaları eklenir — **iki renkli temalardan kulüp çağrışımıyla söz edilmez** (en fazla "iki renkli temalar").
-  3. Uygulama içeriği: gizlilik https://www.mustafaktoriyel.com/p/gizlilik-politikasi.html · reklam yok · kategori Eğitim · hedef yaş 13-15, 16-17, 18+ · veri güvenliği: cihaz kimliği (rastgele C-XXXXXX), uygulama etkinliği, isteğe bağlı koç verileri, soru hata bildirimi; satılmaz, HTTPS, silme e-postayla, hesap yok · izinler INTERNET, POST_NOTIFICATIONS, SCHEDULE_EXACT_ALARM ("zamanlayıcı bitişi"; USE_EXACT_ALARM yok), RECEIVE_BOOT_COMPLETED, WAKE_LOCK, VIBRATE.
+  3. Uygulama içeriği: gizlilik https://www.mustafaktoriyel.com/p/gizlilik-politikasi.html · reklam yok · kategori Eğitim · hedef yaş 13-15, 16-17, 18+ · veri güvenliği: cihaz kimliği (rastgele C-XXXXXX), uygulama etkinliği, isteğe bağlı koç verileri, soru hata bildirimi; satılmaz, HTTPS, silme e-postayla, hesap yok · **ML Kit (el yazısı) yüzünden: Uygulama bilgileri ve performans → Teşhis, toplanıyor, paylaşılmıyor** (Google ML Kit veri açıklaması) · izinler INTERNET, POST_NOTIFICATIONS, SCHEDULE_EXACT_ALARM ("zamanlayıcı bitişi"; USE_EXACT_ALARM yok), RECEIVE_BOOT_COMPLETED, WAKE_LOCK, VIBRATE.
   4. Kapalı test kanalı → AAB yükle (en son derleme, `android-play` sürümü) → Play App Signing: Google'ın anahtarı (varsayılan).
   5. Test kullanıcıları: Google Grubu `mf-odak-test@googlegroups.com` ("MF Odak Beta", herkes katılabilir). Kural: en az 12 testçi, 14 gün kesintisiz (hedef 15-20; 1 Aralık teyit edildi).
   5a. **Google Grubu kuruldu (2 Aralık gece, Mustafa).** Mustafa testi **herkese açık** istiyor: bu, kapalı test kanalına grubu ekleyip grubu "herkes katılabilir" yapmak demek (link alan herkes girer). Play'in ayrı "açık test" kanalı yeni kişisel hesapta **üretim erişimi alınana kadar kilitli** ve açık test 12 testçi/14 gün şartına sayılmaz — o yüzden kapalı test + açık grup. Grup ayarı: herkes katılabilir, onaysız; testçi linki beta sayfasında.
@@ -76,7 +76,7 @@ Amaç: dosya yüklemeden, doğrudan **elle not alınan** defterler. Mustafa yüz
 - Öneri aşamalar: (1) sekme + defter rafı + oluşturma + kâğıt türleri + çevirmeli sayfa + kalem + kayıt + yedek; (2) kapak tasarımları, sayfa küçük resimleri/atlama, PDF, yeniden adlandır/sil; (3) klavye metin kutusu. İş bölümü: Opus tasarım/inceleme, Sonnet uygulama, Haiku döküm.
 
 ## 7b. v312: el yazısı başlık + kement (dallar birleştirildi)
-- **El yazısı (ML Kit Digital Ink, "tr"):** yerel eklenti `android-ayar/java/MfElYazisi.java` (`durum`/`indir`/`tani`), MainActivity'de `registerPlugin`; Gradle bağımlılığı workflow'da (`digital-ink-recognition:18.1.0`). Yalnız Android uygulamasında, yalnız kalem (`pointerType==='pen'`) ile, kalem modunda başlık şeridine yazınca ~0,9 sn sonra 3 aday (`ey*` fonksiyonları, `EYH` durum). Model açılıştan 15 sn sonra **sormadan** indirilir (Mustafa: 20 MB küçük); başarısızsa şeride yazınca "Şimdi indir". Web'de değişiklik yok. Ücretsiz, cihazda; Veri güvenliği formunu etkilemez.
+- **El yazısı (ML Kit Digital Ink, "tr"):** yerel eklenti `android-ayar/java/MfElYazisi.java` (`durum`/`indir`/`tani`), MainActivity'de `registerPlugin`; Gradle bağımlılığı workflow'da (`digital-ink-recognition:18.1.0`). Yalnız Android uygulamasında, yalnız kalem (`pointerType==='pen'`) ile, kalem modunda başlık şeridine yazınca ~0,9 sn sonra 3 aday (`ey*` fonksiyonları, `EYH` durum). Model açılıştan 15 sn sonra **sormadan** indirilir (Mustafa: 20 MB küçük); başarısızsa şeride yazınca "Şimdi indir". Web'de değişiklik yok. Ücretsiz, cihazda. ML Kit Google'a teşhis verisi gönderir → gizlilik metni (v341, 5. madde) ve Veri güvenliği formu (Teşhis) buna göre.
 - **Kement "Seç" aracı** (`data-a="e"`): çevresini çiz → çerçeve + köşe tutamaçları; taşı, orantılı büyüt (0,2–5), Kopyala, Sil; her işlem tek geri al (`{tur:'sec',n,snap}`); `secTemizle()` araç/sayfa/zoom/kapatmada. `.lx-i` simgeleri artık ince hat (önceden dolu görünüyordu).
 - Telefonda bakılacak: el yazısı Türkçe isabeti (ğ ş ı), kementin PDF/resim üstünde çalışması, parmakla telefonda seçim.
 
@@ -116,6 +116,7 @@ Amaç: dosya yüklemeden, doğrudan **elle not alınan** defterler. Mustafa yüz
 - Teşhis yöntemi işe yaradı: ekran kaydı → `ffprobe` kare zamanları (boşluklar) + kare kare temas sayfası. Kayıt değişken kare hızlı; ekran durgunken 1 sn'lik "boşluklar" takılma değildir.
 
 ## 7h. Play testinden SONRA yapılacaklar
+- v341: gizlilik metni (uygulama içi) not defterleri + ML Kit el yazısı eklendi, tarih 2 Aralık. **Sitedeki Blogger sayfası Mustafa tarafından aynı metinle güncellenmeli.**
 - v340'ta yapıldı: gizli kadran 1 sn, Yolculuk animasyonları sekme kapalıyken durur (yoklama ve backdrop-filter zaten sorunsuzdu).
 - Performans (Sonnet taraması, ölçümsüz): açılışta 30 eşzamanlı betik + 354 KB CSS → Yolculuk/Salon/paylaşım kartı tembel yükleme; kütüphane listeleri artımlı çizim; kalıcı `will-change` ve büyük gölgeler. Riskli olmayan hızlılar (istenirse önce): gizli sekmede kadran 1 sn, Yolculuk `iz-hale/iz-zipla` animasyonları sekme kapalıyken durdur, arka planda 2 sn `ekranAcik` yoklaması, kapalı pencerelerde `backdrop-filter`.
 - Defter kaydı sayfa bazlı saklama (şu an tüm defter tek kayıt). kalem-hiz dalı kararı (alınırsa main'e rebase, SURUM yeniden numaralanır).
