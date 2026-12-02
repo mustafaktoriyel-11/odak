@@ -139,7 +139,7 @@ html.mf-gece .mf-gunes{display:block}
 .mf-kart h3{margin:0;font-size:19px;line-height:1.3}
 .mf-kart h3 a{color:var(--metin)}
 .mf-kart h3 a:hover{color:var(--vurgu)}
-.mf-ozet{margin:0;font-size:14px;line-height:1.5;color:var(--metin2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mf-ozet{margin:0;overflow-wrap:anywhere;min-width:0;font-size:14px;line-height:1.5;color:var(--metin2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .mf-tarih{font-size:12px;color:var(--metin3)}
 /* Yazar kutusu */
 .mf-yazar{background:var(--kart);border-radius:20px;padding:24px;display:flex;flex-wrap:wrap;align-items:center;gap:20px;border:1px solid var(--kenar)}
@@ -158,7 +158,7 @@ html.mf-gece .mf-gunes{display:block}
 .mf-etiketler{display:flex;flex-wrap:wrap;gap:6px}
 .mf-govde{font-size:17px;line-height:1.7;color:var(--metin);overflow-wrap:anywhere}
 .mf-govde h2,.mf-govde h3,.mf-govde h4{color:var(--baslik);font-weight:900;line-height:1.25;margin:1.6em 0 .6em}
-.mf-govde img{border-radius:12px}
+.mf-govde img{max-width:100%;height:auto;border-radius:12px}
 .mf-govde table{max-width:100%;display:block;overflow-x:auto;border-collapse:collapse}
 .mf-govde td,.mf-govde th{border:1px solid var(--kenar);padding:8px 10px}
 .mf-govde blockquote{margin:1.2em 0;padding:12px 18px;border-left:4px solid var(--turuncu);background:var(--mavi-z);border-radius:0 12px 12px 0}
@@ -202,6 +202,8 @@ html.mf-gece .mf-gunes{display:block}
 .mf-konu-liste{display:flex;flex-wrap:wrap;gap:8px}
 .mf-konu-liste .mf-chip{font-size:13px;padding:8px 14px}
 .widget.BlogArchive{display:none!important}
+.widget.FeaturedPost{display:none!important}
+.widget,.mf-ana-ic .widget{overflow-wrap:anywhere;min-width:0}
 .widget .profile-img{border-radius:50%;float:left;margin:0 12px 6px 0;width:60px;height:60px;object-fit:cover}
 /* Alt bilgi */
 .mf-alt{background:var(--lacivert);padding:32px 24px;color:var(--ln-alt)}
@@ -398,8 +400,8 @@ html.mf-gece .mf-gunes{display:block}
 </div>
 </section>
 <div class="section mf-reklam" id="reklam-ust"><div class="widget AdSense" id="AdSense1"><div class="widget-content"><ins class="adsbygoogle" data-ad-status="unfilled" style="display:block"></ins><script></script></div></div></div>
-<div class="section"><div class="mf-blog"><div class="mf-baslik-satir"><h2 id="mf-yazi-b">Son eklenenler</h2><a href="/search">Tümünü gör</a></div><div class="mf-izgara"><article class="mf-kart"><a class="mf-kart-g" href="#" tabindex="-1" aria-hidden="true"><span class="mf-bos"><svg class="mf-glif" viewBox="64 112 396 312" focusable="false" aria-hidden="true"><use href="#mf-glif"/></svg></span></a><div class="mf-kart-ic"><a class="mf-chip" href="#">11. Sınıf</a><h3><a href="#">Trigonometri: birim çember ve temel özdeşlikler</a></h3><p class="mf-ozet">Sinüs ve kosinüsü birim çember üzerinde adım adım anlatan konu özeti ve çözümlü örnekler.</p><time class="mf-tarih">2 Aralık 2026</time></div></article>
-<article class="mf-kart"><a class="mf-kart-g" href="#" tabindex="-1" aria-hidden="true"><span class="mf-bos"><svg class="mf-glif" viewBox="64 112 396 312" focusable="false" aria-hidden="true"><use href="#mf-glif"/></svg></span></a><div class="mf-kart-ic"><a class="mf-chip mf-chip-t" href="#">Deneme</a><h3><a href="#">TYT Matematik Deneme 7: çözümlü sorular</a></h3><p class="mf-ozet">Son TYT denemesinin tüm sorularının çözümü ve net hesabı.</p><time class="mf-tarih">28 Kasım 2026</time></div></article>
+<div class="section"><div class="mf-blog"><div class="mf-baslik-satir"><h2 id="mf-yazi-b">Son eklenenler</h2><a href="/search">Tümünü gör</a></div><div class="mf-izgara"><article class="mf-kart"><a class="mf-kart-g" href="#" tabindex="-1" aria-hidden="true"><span class="mf-bos"><svg class="mf-glif" viewBox="64 112 396 312" focusable="false" aria-hidden="true"><use href="#mf-glif"/></svg></span></a><div class="mf-kart-ic"><a class="mf-chip" href="#">11. Sınıf</a><h3><a href="#">Trigonometri: birim çember ve temel özdeşlikler</a></h3><p class="mf-ozet">Sinüs ve kosinüsü birim çember üzerinde adım adım anlatan konu özeti ve çözümlü örnekler.</p><time class="mf-tarih" datetime="2026-12-02T10:00:00+03:00">Aralık 02, 2026</time></div></article>
+<article class="mf-kart"><a class="mf-kart-g" href="#" tabindex="-1" aria-hidden="true"><span class="mf-bos"><svg class="mf-glif" viewBox="64 112 396 312" focusable="false" aria-hidden="true"><use href="#mf-glif"/></svg></span></a><div class="mf-kart-ic"><a class="mf-chip mf-chip-t" href="#">Deneme</a><h3><a href="#">TYT Matematik Deneme 7: çözümlü sorular</a></h3><p class="mf-ozet">EBOBEKOKEBOBEKOKEBOBEKOKEBOBEKOKEBOBEKOKEBOBEKOKEBOBEKOKEBOBEKOKEBOBEKOKEBOBEKOKEBOBEKOKEBOBEKOKEBOBEKOKEBOBEKOK</p><time class="mf-tarih" datetime="2026-11-28T10:00:00+03:00">Kasım 28, 2026</time></div></article>
 <article class="mf-kart"><a class="mf-kart-g" href="#" tabindex="-1" aria-hidden="true"><span class="mf-bos"><svg class="mf-glif" viewBox="64 112 396 312" focusable="false" aria-hidden="true"><use href="#mf-glif"/></svg></span></a><div class="mf-kart-ic"><a class="mf-chip" href="#">12. Sınıf</a><h3><a href="#">Türev: uygulama soruları</a></h3><p class="mf-ozet">Maksimum minimum problemleri için izlenecek yol.</p><time class="mf-tarih">21 Kasım 2026</time></div></article>
 <article class="mf-kart"><a class="mf-kart-g" href="#" tabindex="-1" aria-hidden="true"><span class="mf-bos"><svg class="mf-glif" viewBox="64 112 396 312" focusable="false" aria-hidden="true"><use href="#mf-glif"/></svg></span></a><div class="mf-kart-ic"><a class="mf-chip" href="#">10. Sınıf</a><h3><a href="#">Olasılık: koşullu durumlar</a></h3><p class="mf-ozet">Ağaç diyagramı ile koşullu olasılık.</p><time class="mf-tarih">14 Kasım 2026</time></div></article>
 <article class="mf-kart"><a class="mf-kart-g" href="#" tabindex="-1" aria-hidden="true"><span class="mf-bos"><svg class="mf-glif" viewBox="64 112 396 312" focusable="false" aria-hidden="true"><use href="#mf-glif"/></svg></span></a><div class="mf-kart-ic"><a class="mf-chip" href="#">9. Sınıf</a><h3><a href="#">Kümeler ve Venn şeması</a></h3><p class="mf-ozet">Kesişim, birleşim ve fark işlemleri.</p><time class="mf-tarih">7 Kasım 2026</time></div></article>
@@ -501,6 +503,14 @@ function bosKontrol(son){
 bosKontrol(false);
 window.addEventListener('load',function(){bosKontrol(false);});
 setTimeout(function(){bosKontrol(true);},3000);
+/* Tarih: datetime özniteliğinden tr-TR biçimi (örn. 2 Aralık 2026) */
+try{
+  var tl=document.querySelectorAll('time[datetime]'),t,m,d,bc=new Intl.DateTimeFormat('tr-TR',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+  for(t=0;t<tl.length;t++){
+    m=/^(\d{4})-(\d{2})-(\d{2})/.exec(tl[t].getAttribute('datetime')||'');
+    if(m){d=new Date(Date.UTC(+m[1],+m[2]-1,+m[3]));if(!isNaN(d.getTime())){tl[t].textContent=bc.format(d);}}
+  }
+}catch(e){}
 /* TODO: mf-takip konu takip listesi ve schema.org JSON-LD eski HTML1 gadget'ından taşınacak */
 })();</script>
 </body></html>
