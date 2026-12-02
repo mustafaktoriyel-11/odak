@@ -73,12 +73,10 @@ img{max-width:100%;height:auto}
 .mf-ek{display:contents}
 #mf-ara-ac{order:1}
 #mf-gece{order:2}
-#mf-dil{order:3}
 .mf-k.mf-sadece-tel{display:none}
 .mf-k-uyg>span{display:flex;flex-direction:column;gap:10px}
 .mf-dugme{width:44px;height:44px;border-radius:12px;border:1px solid var(--cizgi);background:transparent;color:var(--ln-ust);display:flex;align-items:center;justify-content:center;cursor:pointer;font:500 14px Roboto,sans-serif;padding:0}
 @media (hover:hover){.mf-dugme:hover{background:rgba(255,255,255,.08);color:#fff}}
-.mf-dugme.mf-dil{width:auto;padding:0 14px}
 .mf-hamburger{display:none}
 .mf-pn,.mf-perde{display:none}
 .mf-hamburger .mf-hx{display:none}
@@ -402,7 +400,6 @@ html.mf-gece .mf-pn{background:#0F1538;border-top:1px solid var(--cizgi)}
 <div class="mf-aksiyon">
 <span class="mf-ek">
 <button type="button" class="mf-dugme" id="mf-ara-ac" aria-label="Ara" aria-expanded="false" aria-controls="mf-ara"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
-<button type="button" class="mf-dugme mf-dil" id="mf-dil" aria-label="Dili İngilizceye çevir (Google Çeviri)">TR</button>
 </span>
 <button type="button" class="mf-dugme" id="mf-gece" aria-label="Gece modu" aria-pressed="false"><span class="mf-ay"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span><span class="mf-gunes"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
 </div>
@@ -431,7 +428,7 @@ html.mf-gece .mf-pn{background:#0F1538;border-top:1px solid var(--cizgi)}
 <!-- DOLDUR: Konu takibin adresi. mf-takip konu takip listesi bu temada YOK, eski HTML1 kodundan taşınacak -->
 <a href="#" data-pn="1">Konu takibin<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a>
 </nav>
-<div class="mf-pn-alt"><button type="button" class="mf-pn-hap" id="mf-pn-gece">Gece modu</button><button type="button" class="mf-pn-hap" id="mf-pn-dil">English</button></div>
+<div class="mf-pn-alt"><button type="button" class="mf-pn-hap" id="mf-pn-gece">Gece modu</button></div>
 <div class="mf-pn-kucuk"><a href="/p/gizlilik-politikasi.html" data-pn="1">Gizlilik politikası</a><!-- DOLDUR: İletişim sayfası adresi --><a href="#" data-pn="1">İletişim</a><a href="https://www.instagram.com/mustafaktoriyel/" target="_blank" rel="noopener" data-pn="1">Instagram</a></div>
 </div>
 </header>
@@ -774,14 +771,9 @@ function pnYaz(){var g=kok.className.indexOf('mf-gece')>-1;$('mf-pn-gece').textC
 pnYaz();
 $('mf-pn-gece').addEventListener('click',function(){gece.click();pnYaz();});
 gece.addEventListener('click',pnYaz);
-$('mf-pn-dil').addEventListener('click',function(){$('mf-dil').click();});
 var mqf=function(){if(!mq.matches){pnAyarla(false,false);}};
 if(mq.addEventListener){mq.addEventListener('change',mqf);}else{mq.addListener(mqf);}
 window.addEventListener('resize',mqf);
-/* Dil: Google Çeviri ile İngilizce */
-$('mf-dil').addEventListener('click',function(){
-  location.href='https://translate.google.com/translate?sl=tr&tl=en&u='+encodeURIComponent(location.href);
-});
 /* Çerez bildirimi */
 var c=$('mf-cerez');
 try{if(!localStorage.getItem('mf-cerez')){c.removeAttribute('hidden');}}catch(e){}
