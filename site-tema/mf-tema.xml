@@ -77,11 +77,6 @@ img{max-width:100%;height:auto}
 .mf-k-uyg>span{display:flex;flex-direction:column;gap:10px}
 .mf-dugme{width:44px;height:44px;border-radius:12px;border:1px solid var(--cizgi);background:transparent;color:var(--ln-ust);display:flex;align-items:center;justify-content:center;cursor:pointer;font:500 14px Roboto,sans-serif;padding:0}
 @media (hover:hover){.mf-dugme:hover{background:rgba(255,255,255,.08);color:#fff}}
-.mf-hamburger{display:none}
-.mf-pn,.mf-perde{display:none}
-.mf-hamburger .mf-hx{display:none}
-.mf-hamburger[aria-expanded="true"] .mf-hc{display:none}
-.mf-hamburger[aria-expanded="true"] .mf-hx{display:block}
 .mf-gunes{display:none}
 html.mf-gece .mf-ay{display:none}
 html.mf-gece .mf-gunes{display:block}
@@ -260,42 +255,17 @@ html.mf-gece .mf-gunes{display:block}
 @media (max-width:720px){
 .mf-ust{padding:12px 16px 14px}
 .mf-ust-ic{flex-wrap:wrap;gap:10px;min-height:0}
-.mf-hamburger{display:flex;width:44px;margin-left:-8px;border:0}
 .mf-amblem{width:34px;height:34px}
 .mf-ad{font-size:17px}
 .mf-logo-bolum{flex:1 1 auto;min-width:0}
 .mf-aksiyon{margin-right:-8px}
 .mf-aksiyon .mf-dugme{border:0}
-.mf-ek{display:none}
 .mf-menu{order:5;flex:1 1 100%;min-width:0;max-width:100%;flex-wrap:nowrap;overflow-x:auto;gap:6px;margin-top:0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.mf-menu{padding-right:32px;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}
 .mf-menu::-webkit-scrollbar{display:none}
 .mf-menu a{flex:none;background:var(--hap);padding:0 14px}
 .mf-menu a.mf-yks{background:var(--turuncu);padding:0 15px}
 .mf-ara{order:6;min-width:0;flex:1 1 100%;padding:0}
-.mf-ust{position:relative;z-index:60}
-.mf-perde{display:block;position:fixed;left:0;right:0;top:0;bottom:0;z-index:55;background:rgba(6,9,30,.6);opacity:0;visibility:hidden;transition:opacity 180ms ease,visibility 0s linear 180ms}
-.mf-pn{display:block;position:absolute;left:0;right:0;top:100%;z-index:60;background:#141B3F;border-radius:0 0 20px 20px;box-shadow:0 18px 36px rgba(4,7,28,.5);padding:16px 16px 14px;max-height:calc(100vh - 170px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;opacity:0;visibility:hidden;transform:translateY(-8px);transition:transform 180ms ease,opacity 180ms ease,visibility 0s linear 180ms}
-html.mf-pn-acik .mf-perde{opacity:1;visibility:visible;transition:opacity 180ms ease,visibility 0s}
-html.mf-pn-acik .mf-pn{opacity:1;visibility:visible;transform:none;transition:transform 180ms ease,opacity 180ms ease,visibility 0s}
-html.mf-pn-acik body{overflow:hidden}
-html.mf-gece .mf-pn{background:#0F1538;border-top:1px solid var(--cizgi)}
-.mf-pn-ara{display:flex;gap:8px;margin:0 0 6px}
-.mf-pn-ara input{flex:1 1 auto;min-width:0;height:48px;border-radius:12px;border:1px solid var(--cizgi);background:rgba(255,255,255,.08);color:#fff;font:400 16px Roboto,sans-serif;padding:0 14px}
-.mf-pn-ara input::placeholder{color:var(--ln-alt)}
-.mf-pn-ara button{height:48px;padding:0 22px;border-radius:999px;border:0;background:var(--turuncu);color:#fff;font:700 15px Roboto,sans-serif;cursor:pointer}
-.mf-pn-b{margin:18px 0 4px;font:700 12px Roboto,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--turuncu-a)}
-.mf-pn-liste a{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 6px 0 14px;border-radius:12px;color:#fff;font:500 16px Roboto,sans-serif}
-.mf-pn-liste a svg{flex:none;color:var(--ln-alt)}
-.mf-pn-liste a.mf-pn-yks{background:var(--turuncu);font-weight:700;margin-bottom:2px}
-.mf-pn-liste a.mf-pn-yks svg{color:#fff}
-.mf-pn-liste a+a:not(.mf-pn-yks){border-top:1px solid rgba(255,255,255,.07)}
-.mf-pn-liste a.mf-pn-yks+a{border-top:0}
-.mf-pn-alt{display:flex;gap:10px;margin:18px 0 6px}
-.mf-pn-hap{flex:1 1 0;min-height:48px;border-radius:999px;border:1px solid var(--cizgi);background:transparent;color:#fff;font:500 15px Roboto,sans-serif;cursor:pointer;padding:0 14px}
-.mf-pn-kucuk{display:flex;flex-wrap:wrap;gap:0 8px;margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.1)}
-.mf-pn-kucuk a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;color:var(--ln-alt);font:400 13px Roboto,sans-serif}
-@media (hover:hover){.mf-pn-liste a:hover{background:rgba(255,255,255,.08)}.mf-pn-liste a.mf-pn-yks:hover{background:#ff9a3d}.mf-pn-hap:hover{background:rgba(255,255,255,.08)}.mf-pn-ara button:hover{background:#ff9a3d}.mf-pn-kucuk a:hover{color:#fff}}
-@media (prefers-reduced-motion:reduce){.mf-pn,.mf-perde,html.mf-pn-acik .mf-pn,html.mf-pn-acik .mf-perde{transition:none;transform:none}}
 .mf-hero{background:none;padding:0}
 .mf-hero .mf-kap{display:block}
 .mf-hero-metin{background:linear-gradient(170deg,var(--lacivert) 0%,var(--mavi-k) 60%,var(--mavi) 100%);padding:28px 20px 84px}
@@ -381,7 +351,6 @@ html.mf-gece .mf-pn{background:#0F1538;border-top:1px solid var(--cizgi)}
 <a class='mf-atla' href='#mf-icerik'>İçeriğe geç</a>
 <header class="mf-ust" id="mf-ust">
 <div class="mf-ust-ic">
-<button type="button" class="mf-dugme mf-hamburger" id="mf-hamburger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mf-panel"><svg class="mf-hc" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="mf-hx" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 <b:section class="mf-logo-bolum" id="ust" maxwidgets="1" showaddelement="no">
 <b:widget id='Header1' locked='false' title='MustaFaktoriyel (Üst Bilgi)' type='Header' version='2' visible='true'>
 <b:includable id='main' var='this'>
@@ -408,31 +377,7 @@ html.mf-gece .mf-pn{background:#0F1538;border-top:1px solid var(--cizgi)}
 <button type="submit">Ara</button>
 </form>
 </div>
-<div class="mf-pn" id="mf-panel" role="dialog" aria-label="Menü">
-<form class="mf-pn-ara" action="/search" method="get" role="search"><input type="search" name="q" placeholder="Konu veya yazı ara" aria-label="Sitede ara" autocomplete="off" id="mf-pn-q"/><button type="submit">Ara</button></form>
-<p class="mf-pn-b">Konular</p>
-<nav class="mf-pn-liste" aria-label="Konular">
-<a class="mf-pn-yks" href="/search/label/YKS" data-pn="1">YKS<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a>
-<a href="/search/label/Deneme" data-pn="1">Deneme<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a>
-<a href="/search/label/9.%20S%C4%B1n%C4%B1f" data-pn="1">9. Sınıf<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a>
-<a href="/search/label/10.%20S%C4%B1n%C4%B1f" data-pn="1">10. Sınıf<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a>
-<a href="/search/label/11.%20S%C4%B1n%C4%B1f" data-pn="1">11. Sınıf<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a>
-<a href="/search/label/12.%20S%C4%B1n%C4%B1f" data-pn="1">12. Sınıf<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a>
-</nav>
-<p class="mf-pn-b">Araçlar</p>
-<nav class="mf-pn-liste" aria-label="Araçlar">
-<!-- DOLDUR: MF Odak uygulaması kartı adresi (web sayfası veya Play Store bağlantısı) -->
-<a href="#" data-pn="1">MF Odak uygulaması<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a>
-<!-- DOLDUR: Puan hesaplama adresi -->
-<a href="#" data-pn="1">Puan hesaplama<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a>
-<!-- DOLDUR: Konu takibin adresi. mf-takip konu takip listesi bu temada YOK, eski HTML1 kodundan taşınacak -->
-<a href="#" data-pn="1">Konu takibin<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a>
-</nav>
-<div class="mf-pn-alt"><button type="button" class="mf-pn-hap" id="mf-pn-gece">Gece modu</button></div>
-<div class="mf-pn-kucuk"><a href="/p/gizlilik-politikasi.html" data-pn="1">Gizlilik politikası</a><!-- DOLDUR: İletişim sayfası adresi --><a href="#" data-pn="1">İletişim</a><a href="https://www.instagram.com/mustafaktoriyel/" target="_blank" rel="noopener" data-pn="1">Instagram</a></div>
-</div>
 </header>
-<div class="mf-perde" id="mf-perde" aria-hidden="true"></div>
 <b:if cond='data:view.isHomepage'>
 <section class="mf-hero" aria-labelledby="mf-h1">
 <div class="mf-kap">
@@ -751,29 +696,6 @@ ac.addEventListener('click',function(){
   if(gizli){f.removeAttribute('hidden');f.q.focus();}else{f.setAttribute('hidden','hidden');}
   ac.setAttribute('aria-expanded',gizli?'true':'false');
 });
-/* Telefonda açılır menü paneli */
-var hb=$('mf-hamburger'),pn=$('mf-panel'),kok=document.documentElement,mq=window.matchMedia('(max-width:720px)');
-function pnAcik(){return kok.className.indexOf('mf-pn-acik')>-1;}
-function pnAyarla(a,odak){
-  if(a===pnAcik()){return;}
-  if(a){if(window.pageYOffset>0){window.scrollTo(0,0);}kok.className+=' mf-pn-acik';}
-  else{kok.className=kok.className.replace(/\s*mf-pn-acik/g,'');}
-  hb.setAttribute('aria-expanded',a?'true':'false');
-  hb.setAttribute('aria-label',a?'Menüyü kapat':'Menüyü aç');
-  if(a){$('mf-pn-q').focus();}else if(odak){hb.focus();}
-}
-hb.addEventListener('click',function(){pnAyarla(!pnAcik(),true);});
-$('mf-perde').addEventListener('click',function(){pnAyarla(false,true);});
-document.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&pnAcik()){pnAyarla(false,true);}});
-var pl=pn.querySelectorAll('a[data-pn]');
-for(var i=0;i<pl.length;i++){pl[i].addEventListener('click',function(){pnAyarla(false,false);});}
-function pnYaz(){var g=kok.className.indexOf('mf-gece')>-1;$('mf-pn-gece').textContent=g?'Gündüz modu':'Gece modu';}
-pnYaz();
-$('mf-pn-gece').addEventListener('click',function(){gece.click();pnYaz();});
-gece.addEventListener('click',pnYaz);
-var mqf=function(){if(!mq.matches){pnAyarla(false,false);}};
-if(mq.addEventListener){mq.addEventListener('change',mqf);}else{mq.addListener(mqf);}
-window.addEventListener('resize',mqf);
 /* Çerez bildirimi */
 var c=$('mf-cerez');
 try{if(!localStorage.getItem('mf-cerez')){c.removeAttribute('hidden');}}catch(e){}
