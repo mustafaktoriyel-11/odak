@@ -214,6 +214,11 @@ html.mf-gece .mf-gunes{display:block}
 .mf-yazar-bolum{min-width:0}
 .mf-ic .mf-yazar-bolum{display:none}
 .mf-yazar-m a{color:inherit;text-decoration:underline;margin-right:10px}
+.mf-baslik-blok{min-width:0}
+.mf-alt-baslik{margin:4px 0 0;font-size:14px;color:var(--metin2)}
+.mf-konu-liste{display:flex;flex-wrap:wrap;gap:8px}
+.mf-konu-liste .mf-chip{font-size:13px;padding:8px 14px}
+.widget.BlogArchive{display:none!important}
 .widget .profile-img{border-radius:50%;float:left;margin:0 12px 6px 0;width:60px;height:60px;object-fit:cover}
 /* Alt bilgi */
 .mf-alt{background:var(--lacivert);padding:32px 24px;color:var(--ln-alt)}
@@ -434,9 +439,12 @@ html.mf-gece .mf-gunes{display:block}
 <div class='mf-baslik-satir'>
 <b:if cond='data:view.isHomepage'>
 <h2 id='mf-yazi-b'>Son eklenenler</h2>
-<a href='/search'>Tüm yazılar</a>
+<a href='/search'>Tümünü gör</a>
 <b:elseif cond='data:view.isLabelSearch'/>
-<h1>Etiket: <data:blog.searchLabel/></h1>
+<div class='mf-baslik-blok'>
+<h1><data:blog.searchLabel/></h1>
+<p class='mf-alt-baslik'><b:if cond='data:blog.searchLabel == &quot;Deneme&quot;'>Denemeler ve çözümleri<b:else/>Konu anlatımları ve çözümlü sorular</b:if></p>
+</div>
 <b:elseif cond='data:view.isSearch'/>
 <h1>Arama: <data:blog.searchQuery/></h1>
 <b:else/>
@@ -453,8 +461,8 @@ html.mf-gece .mf-gunes{display:block}
 <b:else/>
 <p class='mf-yok'>
 <b:if cond='data:view.isSearch and not data:view.isLabelSearch'>Aramanızla eşleşen sonuç bulunamadı.
-<b:elseif cond='data:view.isLabelSearch'/>Bu etikette henüz yazı yok.
-<b:else/>Henüz yazı yok.</b:if>
+<b:elseif cond='data:view.isLabelSearch'/>Bu bölüme yakında içerik eklenecek.
+<b:else/>Bu bölüme yakında içerik eklenecek.</b:if>
 </p>
 </b:if>
 <b:else/>
@@ -516,12 +524,12 @@ html.mf-gece .mf-gunes{display:block}
 <b:if cond='data:newerPageUrl or data:olderPageUrl'>
 <nav class='mf-sayfalama' aria-label='Sayfalama'>
 <b:if cond='data:newerPageUrl'>
-<a rel='next' expr:href='data:newerPageUrl'>&#8592; Yeni yazılar</a>
+<a rel='next' expr:href='data:newerPageUrl'>&#8592; Önceki sayfa</a>
 <b:else/>
 <span></span>
 </b:if>
 <b:if cond='data:olderPageUrl'>
-<a rel='prev' expr:href='data:olderPageUrl'>Eski yazılar &#8594;</a>
+<a rel='prev' expr:href='data:olderPageUrl'>Sonraki sayfa &#8594;</a>
 </b:if>
 </nav>
 </b:if>
@@ -544,8 +552,8 @@ html.mf-gece .mf-gunes{display:block}
 </span></div>
 <b:else/>
 <div class='mf-foto' aria-hidden='true'>
-<b:if cond='data:photo.url'>
-<img alt='' expr:src='data:photo.url'/>
+<b:if cond='data:authorPhoto.image'>
+<img alt='' expr:src='resizeImage(data:authorPhoto.image, 160, &quot;1:1&quot;)'/>
 <b:else/>
 <svg class='mf-glif' viewBox='64 112 396 312' focusable='false' aria-hidden='true'><use href='#mf-glif'/></svg>
 </b:if>
@@ -584,7 +592,7 @@ html.mf-gece .mf-gunes{display:block}
 <b:includable id='main' var='this'>
 <b:if cond='data:posts.size gt 0'>
 <div class='mf-pop'>
-<b:if cond='data:title != &quot;&quot;'><h3 class='title'><data:title/></h3></b:if>
+<h3 class='title'>Çok okunanlar</h3>
 <ul>
 <b:loop values='data:posts' var='post'>
 <li class='mf-pop-li'><a expr:href='data:post.href'><data:post.title/></a></li>
@@ -594,8 +602,23 @@ html.mf-gece .mf-gunes{display:block}
 </b:if>
 </b:includable>
 </b:widget>
-<b:widget id='Label1' locked='false' title='Etiketler' type='Label' version='2' visible='true'/>
-<b:widget id='BlogArchive1' locked='false' title='Blog Arşivi' type='BlogArchive' version='2' visible='true'/>
+<b:widget id='Label1' locked='false' title='Konular' type='Label' version='2' visible='true'>
+<b:includable id='main' var='this'>
+<b:if cond='data:labels'>
+<div class='mf-konular'>
+<h3 class='title'>Konular</h3>
+<div class='mf-konu-liste'>
+<b:loop values='data:labels' var='label'>
+<a class='mf-chip' expr:href='data:label.url'><data:label.name/></a>
+</b:loop>
+</div>
+</div>
+</b:if>
+</b:includable>
+</b:widget>
+<b:widget id='BlogArchive1' locked='false' title='Blog Arşivi' type='BlogArchive' version='2' visible='true'>
+<b:includable id='main' var='this'></b:includable>
+</b:widget>
 </b:section>
 </div>
 </div>
