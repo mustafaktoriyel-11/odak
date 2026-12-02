@@ -615,7 +615,11 @@
   // ---------- tam ekran (kalemle yazarken alt çubuğa/dock'a değip uygulamadan çıkılmasın) ----------
   var FS_E=document.documentElement;
   function tamEkranMi(){return !!(document.fullscreenElement||document.webkitFullscreenElement);}
+  // Android uygulamasında web tam ekran API'si kullanılmaz: WebView'de requestFullscreen Capacitor'ün "özel görünüm"ünü açar,
+  // web görünümü bir an gizlenip yeniden kurulur (tablette gri ekran, raf kayması, takılma). Çubukları yerelTam (MfKilit) gizler.
+  function yerelMi(){try{var C=window.Capacitor;return !!(C&&C.isNativePlatform&&C.isNativePlatform());}catch(e){return false;}}
   function tamEkranIste(){
+    if(yerelMi())return;
     try{
       var p=FS_E.requestFullscreen?FS_E.requestFullscreen({navigationUI:'hide'}):FS_E.webkitRequestFullscreen&&FS_E.webkitRequestFullscreen();
       if(p&&p.catch)p.catch(function(){});
