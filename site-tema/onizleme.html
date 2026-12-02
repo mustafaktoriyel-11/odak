@@ -233,6 +233,8 @@ html.mf-gece .mf-soru-i{background:var(--turuncu-z);color:var(--turuncu-y)}
 .mf-alt-g .mf-sayfalar li{padding:0;font-size:14px}
 .mf-alt-g .mf-sayfalar a{color:var(--ln-ust);display:inline-flex;align-items:center;min-height:44px}
 .mf-alt-g .widget.Attribution{display:none!important}
+/* Eski temadan kalan PageList2 (Ana Sayfa / YKS) gorunmesin; yalniz PageList1 gorunur */
+.mf-alt-g .widget.PageList:not(#PageList1),#PageList2{display:none!important}
 .mf-alt-g:not(:has(.widget:not(.Attribution))){display:none}
 .mf-alt-g li{color:var(--ln-alt)}
 /* Cerez */
@@ -349,17 +351,22 @@ html.mf-gece .yks-dizin .bolum.geo{border-color:#4A3424!important}
 .yks-dizin ul{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px!important;list-style:none!important;padding:0!important;margin:0 0 14px!important}
 .yks-dizin ul li{position:relative;display:block!important;margin:0!important;padding:0!important;min-width:0}
 .yks-dizin ul li::before,.yks-dizin ul li::marker{content:none!important;display:none!important}
-.yks-dizin ul li a{display:flex!important;align-items:center;box-sizing:border-box;width:100%;height:100%;min-height:44px;margin:0!important;padding:8px 12px 8px 38px!important;border-radius:14px!important;border:1px solid var(--kenar)!important;background:var(--mavi-z)!important;color:var(--link)!important;font-size:13.5px!important;font-weight:500;line-height:1.3!important;text-align:left!important;white-space:normal!important;text-decoration:none!important}
+.yks-dizin ul li a{display:flex!important;align-items:center;box-sizing:border-box;width:100%;height:100%;min-height:44px;margin:0!important;padding:8px 12px 8px 39px!important;border-radius:14px!important;border:1px solid var(--kenar)!important;background:var(--mavi-z)!important;color:var(--link)!important;font-size:13.5px!important;font-weight:500;line-height:1.3!important;text-align:left!important;white-space:normal!important;text-decoration:none!important}
 .yks-dizin .bolum.geo ul li a{color:var(--turuncu-y)!important}
 .yks-dizin ul li a.yok{background:transparent!important;border-style:dashed!important;color:var(--metin3)!important}
 .yks-dizin ul li a.mf-bitti{background:var(--yesil-z)!important;border:1px solid var(--yesil)!important;color:var(--yesil-k)!important}
-.mf-tk-tik{position:absolute;left:12px;top:50%;transform:translateY(-50%);z-index:1;width:18px;height:18px;padding:0;border-radius:50%;border:2px solid #B8C5FF;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent;transition:background .2s,border-color .2s}
-.mf-tk-tik::after{content:"";position:absolute;inset:-12px -10px}
-.mf-tk-tik svg{width:10px;height:10px;opacity:0;transition:opacity .2s}
-.mf-tk-tik.ok{background:var(--yesil);border-color:var(--yesil)}
-.mf-tk-tik.ok svg{opacity:1}
-html.mf-gece .mf-tk-tik{border-color:#3A4BA0}
-html.mf-gece .mf-tk-tik.ok{border-color:var(--yesil)}
+/* Tik dairesi: .widget button (turuncu, 44px) kuralini ozgullukle gecer; !important gerekmez */
+.yks-dizin .mf-tk-tik{--tkc:#9FB2FF;position:absolute;left:11px;top:50%;transform:translateY(-50%);z-index:1;box-sizing:border-box;width:20px;height:20px;min-width:0;min-height:0;padding:0;margin:0;border-radius:50%;border:1.5px solid var(--tkc);background:transparent;color:inherit;font-size:0;cursor:pointer;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent;transition:background .2s,border-color .2s}
+.yks-dizin .mf-tk-tik:hover{background:transparent}
+.yks-dizin .bolum.geo .mf-tk-tik{--tkc:#FFB878}
+.yks-dizin .mf-tk-tik.yok,.yks-dizin .bolum.geo .mf-tk-tik.yok{--tkc:#C9CEDD}
+html.mf-gece .yks-dizin .mf-tk-tik{--tkc:#3A4BA0}
+html.mf-gece .yks-dizin .bolum.geo .mf-tk-tik{--tkc:#6A4A2C}
+html.mf-gece .yks-dizin .mf-tk-tik.yok,html.mf-gece .yks-dizin .bolum.geo .mf-tk-tik.yok{--tkc:#3A4258}
+.yks-dizin .mf-tk-tik::after{content:"";position:absolute;inset:-12px -10px}
+.yks-dizin .mf-tk-tik svg{width:11px;height:11px;opacity:0;transition:opacity .2s}
+.yks-dizin .mf-tk-tik.ok,.yks-dizin .mf-tk-tik.ok:hover{background:#1FA463;border-color:#1FA463}
+.yks-dizin .mf-tk-tik.ok svg{opacity:1}
 .mf-tk-ilerleme{margin:0 0 12px;font-size:13px;color:var(--metin2)}
 .mf-tk-bar{height:8px;border-radius:999px;background:var(--cubuk);overflow:hidden;margin-top:5px}
 .mf-tk-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#1FA463,#45C985);border-radius:999px;transition:width .4s}
@@ -367,14 +374,13 @@ html.mf-gece .mf-tk-tik.ok{border-color:var(--yesil)}
 .mf-tk-genel b{font-size:16px;font-weight:900;color:var(--baslik)}
 .mf-tk-genel .mf-tk-ilerleme{margin:8px 0 0}
 .mf-tk-not{font-size:12px;color:var(--metin3);margin-top:8px}
-.mf-tk-sifirla{float:right;min-height:32px;padding:0 14px;border-radius:999px;border:1px solid var(--kenar);background:var(--mavi-z);color:var(--metin2);font:500 12px Roboto,sans-serif;cursor:pointer}
-.mf-tk-sifirla:hover{color:var(--link)}
+.mf-tk-genel .mf-tk-sifirla{float:right;min-height:32px;padding:0 14px;border-radius:999px;border:1px solid var(--kenar);background:var(--mavi-z);color:var(--metin2);font:500 12px Roboto,sans-serif;cursor:pointer}
+.mf-tk-genel .mf-tk-sifirla:hover{background:var(--mavi-z);color:var(--link)}
 /* Yazi sayfasi sozu */
 .mf-soz{max-width:820px;margin:18px auto 0;padding:0 12px;text-align:center;font-size:14px;line-height:1.55;font-style:italic;color:var(--metin3)}
 .mf-soz cite{font-style:normal;font-weight:500;margin-left:6px}
 .mf-yazar-m b a{color:inherit}
 .mf-yazar-m b a:hover{text-decoration:underline}
-.mf-alt nav a.mf-wa-link{background:none;color:inherit;display:inline;padding:0;min-height:0;border-radius:0;font-weight:inherit;font-size:inherit}
 </style></head>
 <body class="mf-ev">
 <svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><defs><linearGradient id="mf-lg-z" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2346F5"/><stop offset="1" stop-color="#0F1E8C"/></linearGradient><linearGradient id="mf-lg-u" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA53A"/><stop offset="1" stop-color="#FF7F1F"/></linearGradient><g id="mf-glif"><path d="M96 150V391M96 150L212 288L327 150V391" fill="none" stroke="currentColor" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/><polygon points="397,118 450,118 439,300 408,300" fill="url(#mf-lg-u)"/><circle cx="423.5" cy="361.5" r="31.5" fill="url(#mf-lg-u)"/></g></defs></svg>
@@ -460,7 +466,7 @@ html.mf-gece .mf-tk-tik.ok{border-color:var(--yesil)}
 <a class="mf-wa mf-wa-link" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg> WhatsApp'tan yaz</a>
 </section>
 <!-- Onizleme: konu takip listesi ve yazi sayfasi ornegi (yalniz onizleme) -->
-<article class='mf-yazi' id='onizleme-takip' style='margin-top:24px'><h1>YKS Matematik konu dizini</h1><div class='mf-govde'><div class='yks-dizin'><p class='aciklama'>TYT ve AYT konuları. Çalıştığın konuları işaretle.</p><div class='bolum mat'><h3>Temel Kavramlar</h3><h4>Alt başlık</h4><ul><li><a href='#'>Sayılar</a></li><li><a href='#'>Bölme ve Bölünebilme</a></li><li><a href='#'>EBOB - EKOK</a></li><li><a href='#'>Rasyonel Sayılar</a></li><li><a href='#' class='yok'>Mutlak Değer</a></li></ul></div><div class='bolum geo'><h3>Geometri</h3><h4>Alt başlık</h4><ul><li><a href='#'>Açılar</a></li><li><a href='#'>Üçgenler</a></li><li><a href='#'>Çember ve Daire</a></li></ul></div></div></div></article>
+<article class='mf-yazi' id='onizleme-takip' style='margin-top:24px'><h1>YKS</h1><div class='mf-govde'><div class='yks-dizin'><div class='aciklama'><p>YKS matematik ve geometri konularının hepsi bu sayfada. Çalışmak istediğin konuya dokun.</p><div class='atla'><a href='#'>TYT Matematik</a> <a href='#'>AYT Matematik</a> <a href='#' class='g'>TYT Geometri</a></div><p class='kucuk'>Renkli konular hazır, gri konular yakında ekleniyor.</p></div><h2 class='ust'>Matematik</h2><div class='bolum mat'><h3>TYT Matematik</h3><h4>Temel konular</h4><ul><li><a href='#'>Temel Kavramlar</a></li><li><a href='#'>Sayı Basamakları</a></li><li><a href='#'>Bölme ve Bölünebilme</a></li><li><a href='#'>EBOB – EKOK</a></li><li><a href='#'>Rasyonel Sayılar</a></li><li><a href='#'>Mutlak Değer</a></li><li><a href='#'>Üslü Sayılar</a></li><li><a href='#'>Köklü Sayılar</a></li><li><a href='#'>Çarpanlara Ayırma</a></li><li><a href='#'>Oran – Orantı</a></li></ul><h4>Problemler</h4><ul><li><a href='#'>Sayı Problemleri</a></li><li><a href='#'>Kesir Problemleri</a></li><li><a href='#'>Yüzde – Kâr – Zarar</a></li><li><a href='#'>Hareket Problemleri</a></li><li><a href='#' class='yok'>Tümü Olmayan Problemler</a></li></ul></div><div class='bolum mat'><h3>AYT Matematik</h3><ul><li><a href='#'>Polinomlar</a></li><li><a href='#'>İkinci Dereceden Denklemler</a></li><li><a href='#'>Parabol</a></li><li><a href='#' class='yok'>Logaritma</a></li></ul></div><h2 class='ust g'>Geometri</h2><div class='bolum geo'><h3>TYT Geometri</h3><ul><li><a href='#'>Açılar</a></li><li><a href='#'>Dik Üçgen ve Pisagor</a></li><li><a href='#' class='yok'>Çember ve Daire</a></li><li><a href='#' class='yok'>Katı Cisimler</a></li></ul></div><div class='bolum geo'><h3>AYT Geometri</h3><ul><li><a href='#' class='yok'>Analitik Geometri</a></li><li><a href='#' class='yok'>Dönüşüm Geometrisi</a></li></ul></div><p class='not'>Aradığın konu henüz yüklenmediyse Instagram'dan yaz, öncelik verelim!</p></div></div><style>.yks-dizin .atla a{display:inline-block;background:#1E3BD6;color:#fff;font-weight:700;font-size:12px;padding:6px 12px;border-radius:999px;text-decoration:none}.yks-dizin .atla a.g{background:#FF8A1F}.yks-dizin h2.ust{color:#1E3BD6;border-bottom:2px solid #1E3BD6;padding-bottom:6px}.yks-dizin h2.ust.g{color:#E0700F;border-color:#FF8A1F}.yks-dizin .kucuk{font-size:12px;color:#888}.yks-dizin .not{background:#FFF3E6;border-left:3px solid #FF8A1F;padding:10px 12px;border-radius:6px;font-size:13px}</style></article>
 <section class='mf-soru' aria-label='Soru sor'>
 <div class='mf-soru-i'><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true' focusable='false'><path d='M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.5-4.6A8 8 0 1 1 21 12z'/><path d='M9.6 9.6a2.4 2.4 0 1 1 3.4 2.2c-.6.3-1 .8-1 1.4'/><path d='M12 16.2h.01'/></svg></div>
 <div class='mf-soru-m'><h2>Bu konuda takıldığın yer mi var?</h2><p>Sorunu yaz, birebir yardımcı olayım.</p></div>
@@ -618,7 +624,7 @@ var SOZLER=[
   for(var i=0;i<lis.length;i++){(function(li){
     var a=li.querySelector('a');if(!a){return;}
     var ad=a.textContent.trim();
-    var b=document.createElement('button');b.type='button';b.className='mf-tk-tik';b.innerHTML=TIK;
+    var b=document.createElement('button');b.type='button';b.className='mf-tk-tik'+(a.classList.contains('yok')?' yok':'');b.innerHTML=TIK;
     b.setAttribute('aria-label',ad+' çalıştım');
     li.insertBefore(b,a);
     function boya(){var ok=!!veri[ad];b.classList.toggle('ok',ok);a.classList.toggle('mf-bitti',ok);b.setAttribute('aria-pressed',ok?'true':'false');}
