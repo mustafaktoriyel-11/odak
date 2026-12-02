@@ -1686,7 +1686,7 @@ html.mf-gece .pm-saat.mola{--il-a:#2BC27A}
 .iz-hale{animation:izNabiz 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
 @keyframes izZipla{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 .iz-zipla{animation:izZipla 1.8s ease-in-out infinite}
-.iz-ic.hareket .iz-hale,.iz-ic.hareket .iz-zipla,.iz-ic.sakin .iz-hale,.iz-ic.sakin .iz-zipla{animation-play-state:paused}
+body:not(.s-mantik) .iz-hale,body:not(.s-mantik) .iz-zipla,.iz-ic.hareket .iz-hale,.iz-ic.hareket .iz-zipla,.iz-ic.sakin .iz-hale,.iz-ic.sakin .iz-zipla{animation-play-state:paused}
 .iz-harita-alt{display:flex;align-items:center;gap:10px;padding:10px 12px;font-size:13px;color:var(--z-3a4370)}
 .iz-harita-alt span{flex:1;text-align:right}
 .iz-yak{border:1.5px solid var(--m-c9d2f5);background:#fff;color:var(--m-1e3bd6);border-radius:99px;font:inherit;font-size:12px;font-weight:700;padding:6px 10px;cursor:pointer;white-space:nowrap}

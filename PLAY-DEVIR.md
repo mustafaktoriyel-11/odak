@@ -3,10 +3,10 @@
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
-- ▶️ **Yeni oturum: KAPALI TEST HAZIRLIĞI.** Not defteri açılış sorunu v339'da çözüldü (Mustafa onayladı, §7g). Şimdi **Play Console kurulumu + kapalı test** (§3 adımları, AAB = son derleme v339). Mağaza görselleri hazır ve Mustafa'nın elinde (§3b). Kapalı test başlayınca beta sayfasını aç (`beta/index.html` → `ACIK = true`).
+- ▶️ **Yeni oturum: KAPALI TEST HAZIRLIĞI.** Not defteri açılış sorunu v339'da çözüldü (Mustafa onayladı, §7g). Şimdi **Play Console kurulumu + kapalı test** (§3 adımları, AAB = son derleme v340). Mağaza görselleri hazır ve Mustafa'nın elinde (§3b). Kapalı test başlayınca beta sayfasını aç (`beta/index.html` → `ACIK = true`).
 - Açık bekleyen: kalem-hiz deneme dalı (v334, v332 tabanlı) sonucu — Mustafa denemediyse sorma, testten sonra.
 - Not: Bu gece yeni özellik değil ama çok tasarım/animasyon cilası yapıldı (§7d). Dondurma geçerli; yalnız hata ve cila.
-- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v339**.
+- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v340**.
 - 🧊 **ÖZELLİK DONDURMA (Mustafa, 1 Aralık): kement son özellikti. Play kapalı testine kadar yeni özellik yok, önerme;** yalnız hata düzeltme + §4'teki kontroller.
 - **Uygulama özellik olarak tamam; darboğaz Play yayını.** Doğrulama geçti (1 Aralık); sıradaki iş: Play Console'da uygulamayı kurup kapalı testi başlatmak (§3).
 - AAB: her `[apk]` etiketli commit'te GitHub Actions derler → https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab (yükleme anahtarıyla imzalı; anahtar yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -116,6 +116,7 @@ Amaç: dosya yüklemeden, doğrudan **elle not alınan** defterler. Mustafa yüz
 - Teşhis yöntemi işe yaradı: ekran kaydı → `ffprobe` kare zamanları (boşluklar) + kare kare temas sayfası. Kayıt değişken kare hızlı; ekran durgunken 1 sn'lik "boşluklar" takılma değildir.
 
 ## 7h. Play testinden SONRA yapılacaklar
+- v340'ta yapıldı: gizli kadran 1 sn, Yolculuk animasyonları sekme kapalıyken durur (yoklama ve backdrop-filter zaten sorunsuzdu).
 - Performans (Sonnet taraması, ölçümsüz): açılışta 30 eşzamanlı betik + 354 KB CSS → Yolculuk/Salon/paylaşım kartı tembel yükleme; kütüphane listeleri artımlı çizim; kalıcı `will-change` ve büyük gölgeler. Riskli olmayan hızlılar (istenirse önce): gizli sekmede kadran 1 sn, Yolculuk `iz-hale/iz-zipla` animasyonları sekme kapalıyken durdur, arka planda 2 sn `ekranAcik` yoklaması, kapalı pencerelerde `backdrop-filter`.
 - Defter kaydı sayfa bazlı saklama (şu an tüm defter tek kayıt). kalem-hiz dalı kararı (alınırsa main'e rebase, SURUM yeniden numaralanır).
 
