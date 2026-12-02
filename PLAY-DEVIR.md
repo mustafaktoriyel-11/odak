@@ -1,11 +1,12 @@
-# MF Odak devir notu (son güncelleme 2 Aralık 2026, 02:50)
+# MF Odak devir notu (son güncelleme 2 Aralık 2026, 04:10)
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
-- ▶️ **Yeni oturum önce:** Mustafa v335'i telefon + tablette kontrol edecek (§7f); kalem-hiz deneme dalı (v334) sonucu bekleniyor. Sorun varsa önce düzelt; temizse **Play Console kurulumu + kapalı test** (§3, AAB = son derleme). Kapalı test başlayınca beta sayfasını aç (`beta/index.html` → `ACIK = true`).
+- ▶️ **Yeni oturum: KAPALI TEST HAZIRLIĞI.** Not defteri açılış sorunu v339'da çözüldü (Mustafa onayladı, §7g). Şimdi **Play Console kurulumu + kapalı test** (§3 adımları, AAB = son derleme v339). Mağaza görselleri hazır ve Mustafa'nın elinde (§3b). Kapalı test başlayınca beta sayfasını aç (`beta/index.html` → `ACIK = true`).
+- Açık bekleyen: kalem-hiz deneme dalı (v334, v332 tabanlı) sonucu — Mustafa denemediyse sorma, testten sonra.
 - Not: Bu gece yeni özellik değil ama çok tasarım/animasyon cilası yapıldı (§7d). Dondurma geçerli; yalnız hata ve cila.
-- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v335**.
+- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v339**.
 - 🧊 **ÖZELLİK DONDURMA (Mustafa, 1 Aralık): kement son özellikti. Play kapalı testine kadar yeni özellik yok, önerme;** yalnız hata düzeltme + §4'teki kontroller.
 - **Uygulama özellik olarak tamam; darboğaz Play yayını.** Doğrulama geçti (1 Aralık); sıradaki iş: Play Console'da uygulamayı kurup kapalı testi başlatmak (§3).
 - AAB: her `[apk]` etiketli commit'te GitHub Actions derler → https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab (yükleme anahtarıyla imzalı; anahtar yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -29,6 +30,7 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
   3. Uygulama içeriği: gizlilik https://www.mustafaktoriyel.com/p/gizlilik-politikasi.html · reklam yok · kategori Eğitim · hedef yaş 13-15, 16-17, 18+ · veri güvenliği: cihaz kimliği (rastgele C-XXXXXX), uygulama etkinliği, isteğe bağlı koç verileri, soru hata bildirimi; satılmaz, HTTPS, silme e-postayla, hesap yok · izinler INTERNET, POST_NOTIFICATIONS, SCHEDULE_EXACT_ALARM ("zamanlayıcı bitişi"; USE_EXACT_ALARM yok), RECEIVE_BOOT_COMPLETED, WAKE_LOCK, VIBRATE.
   4. Kapalı test kanalı → AAB yükle (en son derleme, `android-play` sürümü) → Play App Signing: Google'ın anahtarı (varsayılan).
   5. Test kullanıcıları: Google Grubu `mf-odak-test@googlegroups.com` ("MF Odak Beta", herkes katılabilir). Kural: en az 12 testçi, 14 gün kesintisiz (hedef 15-20; 1 Aralık teyit edildi).
+  6a. **Mağaza görselleri hazır (2 Aralık gece, Mustafa'da):** 8 telefon 1080×1920 (Odaklan süreni ölç · Matematikten ilham alan kadranlar · Her gün 5 soru dünya turu · Gelişimini gör · Çalışmanı tek bakışta analiz et · Haftalık programın hazır · Netlerinin gidişini izle · Kütüphanen cebinde), 5 tablet 1600×2560 (Odaklan · Kalemle not al defterlerin hazır · Yolculuk · Gelişimini gör · Kütüphanen cebinde), özellik grafiği 1024×500 (bir gündüz Birim çember, bir gece Yolculuk telefonu). Stil: mavi→lacivert degrade, beyaz kalın başlık, çerçeveli cihaz. Rafların "BOŞ" etiketleri görselde "N DOSYA/SAYFA" yapıldı. Ekran görüntüleri için demo yedeği kullanıldı (12. sınıf sayısal, ~6 hafta veri); dosyalar bulut oturumunda kaldı, gerekirse Mustafa'dan iste.
   6. ⚠️ **HATIRLAT:** AAB kapalı teste yüklenip grup eklenince Mustafa'ya hatırlat ve `beta/index.html` içinde `var ACIK = false;` → `true` (commit, `[apk]` olmadan). Beta sayfası https://odak.mustafaktoriyel.com/beta/ şimdi "yakında" gösteriyor; Mustafa linki Instagram'da (mustafaktoriyel) paylaşıyor.
 
 ## 4. Telefonda/tablette bakılacaklar (Mustafa'nın geri bildirimi bekleniyor)
@@ -105,6 +107,16 @@ Amaç: dosya yüklemeden, doğrudan **elle not alınan** defterler. Mustafa yüz
 - **kalem-hiz dalı (v334, deneme):** canlı tuval `{desynchronized:true}` (`ustKur`), kalem noktaları `pointerrawupdate`'ten (rAF ile `plan`). APK: elle başlatılan dal derlemesi → `android-deneme` sürümü (workflow'a eklendi). Mustafa titreme/akıcılık sonucuna göre main'e alınır ya da atılır.
 - **v335 not defteri açılışı yeniden yazıldı** (Mustafa: "Dosyalarım'daki kitap gibi açılsın, takılma olmasın"): kitap gibi ortada ölçülü büyür (`kaAcSade` ölçeği), klips + kapak, kapak açılınca ve kaplama durağanken `gorAc` (görünmez) → oturunca çapraz geçiş → `ndTamGir` (tam ekran + FLIP). Kapanış da ortada kitap boyunda. `kaUyum` silindi.
 - Grok performans değerlendirmesi: çoğu zaten var; sayfa bazlı saklama Play testinden sonra.
+
+## 7g. v336–v339 (2 Aralık gece) — defter açılışı ÇÖZÜLDÜ
+- **Kök sebep (v339):** Android uygulamasında `tamEkranIste()` web Fullscreen API'sini çağırıyordu; WebView'de bu Capacitor'ün özel görünümünü açıp web görünümünü yeniden kuruyordu → kapak açılınca 0,2–0,7 sn gri/boş ekran, raf kayması, sıçrama. Artık `yerelMi()` ise web tam ekran çağrılmaz; çubukları yalnız `yerelTam` (MfKilit) gizler. **Bunu geri getirme.** Web (PWA) eskisi gibi.
+- v338: `MainActivity` çubuk payını kalem modunda dondurur (`sabitPay`; MfKilitPlugin `tamEkran` gizlemeden önce yazar) → çubuk gizlenince web görünümü yeniden boyutlanmaz; çubuk şeritleri lacivert kalır. Klavye payı yine uygulanır.
+- v336: açılışta tam ekran görüntüleyici kurulmadan önce (adim3), `kaTaze` takılmada animasyonu baştan oynatır. v337: kütüphane alt pencereleri aşağı çekince kapanır (`ksKapat`), Kaydet'te İndir basılı görünür ve kaydedince kapanır.
+- Teşhis yöntemi işe yaradı: ekran kaydı → `ffprobe` kare zamanları (boşluklar) + kare kare temas sayfası. Kayıt değişken kare hızlı; ekran durgunken 1 sn'lik "boşluklar" takılma değildir.
+
+## 7h. Play testinden SONRA yapılacaklar
+- Performans (Sonnet taraması, ölçümsüz): açılışta 30 eşzamanlı betik + 354 KB CSS → Yolculuk/Salon/paylaşım kartı tembel yükleme; kütüphane listeleri artımlı çizim; kalıcı `will-change` ve büyük gölgeler. Riskli olmayan hızlılar (istenirse önce): gizli sekmede kadran 1 sn, Yolculuk `iz-hale/iz-zipla` animasyonları sekme kapalıyken durdur, arka planda 2 sn `ekranAcik` yoklaması, kapalı pencerelerde `backdrop-filter`.
+- Defter kaydı sayfa bazlı saklama (şu an tüm defter tek kayıt). kalem-hiz dalı kararı (alınırsa main'e rebase, SURUM yeniden numaralanır).
 
 ## 8. Geçmiş özet
 - v264–269 sayaç büyüme/küçülme geçişi (telefon CSS+FLIP, tablet ölçüm + Web Animations); kitap rafı.
