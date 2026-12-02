@@ -11,7 +11,9 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 - ✅ Taslak tasarım onaylandı ("güzel görünüyor"): https://claude.ai/artifact/HnCg48UJJ8C9wKPSHZfVja
   (Design tuvali; iki çizim: `Main.dc.html` masaüstü ana sayfa, `Telefon.dc.html` telefon. Yalnız Mustafa görebiliyor.)
 - ✅ Gizlilik politikası Blogger sayfası v341 metniyle güncellendi (Mustafa yapıştırdı, 2 Aralık gece).
-- ⏳ Sıradaki: taslağı **Blogger tema XML'ine** dönüştürmek. Önce ana sayfa + yazı sayfası, sonra etiket/sayfa görünümleri.
+- ✅ Tema XML'i ilk sürüm: `site-tema/mf-tema.xml` (Sonnet yazdı, Opus inceledi; XML geçerli, statik önizleme `site-tema/onizleme.html`). Blogger'da henüz denenmedi. DOLDUR yorumlu yerler: uygulama/WhatsApp/Instagram/İletişim/Veri silme linkleri, yazar foto/tanıtım, JSON-LD. `mf-takip` konu takibi yazılmadı (orijinal kod gerek).
+- ✅ Mustafa deneme blogunu açtı (adresi henüz yazmadı).
+- ⏳ Sıradaki: deneme bloguna yükleme, hata çıkarsa ilk şüpheli `commentPicker` include'u; Mustafa'dan tema yedeği gelince HTML1'den mf-takip, JSON-LD, linkler taşınır.
 - Mustafa'ya sorulacak, henüz cevaplanmadı: mevcut sitedeki hangi parçalar mutlaka kalsın (aşağıdaki §4 listesi) ve **deneme blogu** açabilir mi.
 
 ## 3. Taslağın tasarım kararları

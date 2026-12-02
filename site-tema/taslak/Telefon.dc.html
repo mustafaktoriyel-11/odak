@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>MustaFaktoriyel telefon görünümü</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1E3BD6;text-decoration:none}a:hover{color:#0F1E8C}
+</style>
+</helmet>
+<div style="width: 390px; height: 1720px; overflow: hidden; box-sizing: border-box; font-family: Roboto, system-ui, sans-serif; color: #1B2147; background: #ECEFF7; position: relative">
+
+  <header style="background: #141B3F; padding: 12px 16px 14px">
+    <div style="display: flex; align-items: center; gap: 10px">
+      <button type="button" aria-label="Menüyü aç" style="width: 44px; height: 44px; border-radius: 12px; border: 0; background: transparent; color: #D6DCF2; display: flex; align-items: center; justify-content: center; margin-left: -8px">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      </button>
+      <span style="width: 34px; height: 34px; border-radius: 10px; background: linear-gradient(135deg, #2346F5, #14269A); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 16px; color: #FFFFFF">M<span style="color: #FF8A1F">!</span></span>
+      <span style="font-weight: 700; font-size: 17px; color: #FFFFFF; flex: 1 1 auto">MustaFaktoriyel</span>
+      <button type="button" aria-label="Gece modu" style="width: 44px; height: 44px; border-radius: 12px; border: 0; background: transparent; color: #D6DCF2; display: flex; align-items: center; justify-content: center; margin-right: -8px">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>
+      </button>
+    </div>
+    <nav aria-label="Ana menü" style="display: flex; gap: 6px; margin-top: 10px; overflow: hidden">
+      <a href="#" style="flex: none; background: #FF8A1F; color: #FFFFFF; font-weight: 700; font-size: 14px; padding: 9px 15px; border-radius: 999px">YKS</a>
+      <a href="#" style="flex: none; background: #1F2A5C; color: #D6DCF2; font-weight: 500; font-size: 14px; padding: 9px 14px; border-radius: 999px">Deneme</a>
+      <a href="#" style="flex: none; background: #1F2A5C; color: #D6DCF2; font-weight: 500; font-size: 14px; padding: 9px 14px; border-radius: 999px">9. Sınıf</a>
+      <a href="#" style="flex: none; background: #1F2A5C; color: #D6DCF2; font-weight: 500; font-size: 14px; padding: 9px 14px; border-radius: 999px">10. Sınıf</a>
+      <a href="#" style="flex: none; background: #1F2A5C; color: #D6DCF2; font-weight: 500; font-size: 14px; padding: 9px 14px; border-radius: 999px">11. Sınıf</a>
+    </nav>
+  </header>
+
+  <section style="background: linear-gradient(170deg, #141B3F 0%, #16207A 60%, #1E3BD6 100%); padding: 28px 20px 84px; color: #FFFFFF">
+    <p style="margin: 0 0 10px; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #FFB066">2027 YKS hazırlık</p>
+    <h1 style="margin: 0 0 12px; font-size: 32px; line-height: 1.12; font-weight: 900; letter-spacing: -0.5px">Matematiği adım adım, planlı çalış.</h1>
+    <p style="margin: 0 0 20px; font-size: 16px; line-height: 1.5; color: #D6DCF2">Konu anlatımları, denemeler, puan hesaplama ve MF Odak çalışma sayacı tek yerde.</p>
+    <a href="#" style="display: block; text-align: center; background: #FF8A1F; color: #FFFFFF; font-weight: 700; font-size: 16px; padding: 14px; border-radius: 999px">Konulara başla</a>
+  </section>
+
+  <div style="padding: 0 16px; margin-top: -60px; display: flex; flex-direction: column; gap: 14px">
+    <div style="background: #FAFBFF; border-radius: 18px; padding: 18px; box-shadow: 0 14px 30px rgba(10,16,60,0.3)">
+      <p style="margin: 0 0 2px; font-size: 12px; font-weight: 700; color: #4A5280; text-transform: uppercase; letter-spacing: 1px">YKS'ye kalan süre</p>
+      <p style="margin: 0 0 14px; font-size: 12px; color: #5A6185">TYT 19 Haziran · AYT 20 Haziran 2027</p>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+        <div style="background: #EEF1FD; border-radius: 12px; padding: 12px 6px; text-align: center"><div style="font-size: 30px; font-weight: 900; color: #1E3BD6; line-height: 1">198</div><div style="font-size: 12px; color: #4A5280; margin-top: 4px">gün</div></div>
+        <div style="background: #EEF1FD; border-radius: 12px; padding: 12px 6px; text-align: center"><div style="font-size: 30px; font-weight: 900; color: #1E3BD6; line-height: 1">12</div><div style="font-size: 12px; color: #4A5280; margin-top: 4px">saat</div></div>
+        <div style="background: #EEF1FD; border-radius: 12px; padding: 12px 6px; text-align: center"><div style="font-size: 30px; font-weight: 900; color: #1E3BD6; line-height: 1">41</div><div style="font-size: 12px; color: #4A5280; margin-top: 4px">dakika</div></div>
+      </div>
+    </div>
+
+    <a href="#" style="display: flex; align-items: center; gap: 14px; background: linear-gradient(135deg, #2346F5, #14269A); color: #FFFFFF; border-radius: 18px; padding: 18px">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"></rect><path d="M11 18h2"></path></svg>
+      <span style="display: flex; flex-direction: column; gap: 3px"><b style="font-size: 17px">MF Odak uygulaması</b><span style="font-size: 13px; color: #DCE2FF">Odak sayacı, program, not defterleri</span></span>
+    </a>
+
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+      <a href="#" style="display: flex; flex-direction: column; gap: 8px; background: #FAFBFF; border-radius: 16px; padding: 16px; box-shadow: 0 3px 12px rgba(20,27,63,0.08)">
+        <span style="width: 40px; height: 40px; border-radius: 11px; background: #FFF3E6; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C45E07" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"></path></svg></span>
+        <b style="font-size: 15px; color: #1B2147">Puan hesaplama</b>
+      </a>
+      <a href="#" style="display: flex; flex-direction: column; gap: 8px; background: #FAFBFF; border-radius: 16px; padding: 16px; box-shadow: 0 3px 12px rgba(20,27,63,0.08)">
+        <span style="width: 40px; height: 40px; border-radius: 11px; background: #E8F7EF; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#168A52" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+        <b style="font-size: 15px; color: #1B2147">Konu takibin</b>
+      </a>
+      <a href="#" style="display: flex; flex-direction: column; gap: 8px; background: #FAFBFF; border-radius: 16px; padding: 16px; box-shadow: 0 3px 12px rgba(20,27,63,0.08)">
+        <span style="width: 40px; height: 40px; border-radius: 11px; background: #E2E8FF; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E3BD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l3 3v15H6z"></path><path d="M9 10h6M9 14h6M9 18h4"></path></svg></span>
+        <b style="font-size: 15px; color: #1B2147">Denemeler</b>
+      </a>
+      <a href="#" style="display: flex; flex-direction: column; gap: 8px; background: #FAFBFF; border-radius: 16px; padding: 16px; box-shadow: 0 3px 12px rgba(20,27,63,0.08)">
+        <span style="width: 40px; height: 40px; border-radius: 11px; background: #EEF1FD; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E3BD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h7v14H4zM13 5h7v14h-7z"></path></svg></span>
+        <b style="font-size: 15px; color: #1B2147">Sınıflar</b>
+      </a>
+    </div>
+
+    <h2 style="margin: 14px 0 0; font-size: 22px; font-weight: 900; color: #141B3F">Son eklenenler</h2>
+    <article style="display: flex; gap: 12px; background: #FAFBFF; border-radius: 16px; padding: 12px; box-shadow: 0 3px 12px rgba(20,27,63,0.08)">
+      <div style="flex: none; width: 88px; height: 88px; border-radius: 12px; background: #DCE3FA; color: #4A5280; font-size: 11px; display: flex; align-items: center; justify-content: center; text-align: center">[GÖRSEL]</div>
+      <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+        <span style="align-self: flex-start; background: #EEF1FD; color: #1E3BD6; font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 999px">11. Sınıf</span>
+        <h3 style="margin: 0; font-size: 16px; line-height: 1.3; color: #1B2147">[YAZI BAŞLIĞI]</h3>
+        <span style="font-size: 12px; color: #5A6185">[Tarih]</span>
+      </div>
+    </article>
+    <article style="display: flex; gap: 12px; background: #FAFBFF; border-radius: 16px; padding: 12px; box-shadow: 0 3px 12px rgba(20,27,63,0.08)">
+      <div style="flex: none; width: 88px; height: 88px; border-radius: 12px; background: #DCE3FA; color: #4A5280; font-size: 11px; display: flex; align-items: center; justify-content: center; text-align: center">[GÖRSEL]</div>
+      <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+        <span style="align-self: flex-start; background: #FFF3E6; color: #A84F05; font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 999px">Deneme</span>
+        <h3 style="margin: 0; font-size: 16px; line-height: 1.3; color: #1B2147">[YAZI BAŞLIĞI]</h3>
+        <span style="font-size: 12px; color: #5A6185">[Tarih]</span>
+      </div>
+    </article>
+    <article style="display: flex; gap: 12px; background: #FAFBFF; border-radius: 16px; padding: 12px; box-shadow: 0 3px 12px rgba(20,27,63,0.08)">
+      <div style="flex: none; width: 88px; height: 88px; border-radius: 12px; background: #DCE3FA; color: #4A5280; font-size: 11px; display: flex; align-items: center; justify-content: center; text-align: center">[GÖRSEL]</div>
+      <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+        <span style="align-self: flex-start; background: #EEF1FD; color: #1E3BD6; font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 999px">12. Sınıf</span>
+        <h3 style="margin: 0; font-size: 16px; line-height: 1.3; color: #1B2147">[YAZI BAŞLIĞI]</h3>
+        <span style="font-size: 12px; color: #5A6185">[Tarih]</span>
+      </div>
+    </article>
+
+    <div style="background: #FAFBFF; border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 14px; border: 1px solid #DCE2FF; margin-top: 6px">
+      <div style="display: flex; align-items: center; gap: 14px">
+        <div style="flex: none; width: 56px; height: 56px; border-radius: 50%; background: #DCE3FA; color: #4A5280; font-size: 10px; display: flex; align-items: center; justify-content: center">[FOTO]</div>
+        <div><b style="display: block; font-size: 16px; color: #141B3F">Mustafa Gökdemir</b><span style="font-size: 13px; color: #4A5280">[Kısa tanıtım]</span></div>
+      </div>
+      <a href="#" style="display: block; text-align: center; background: #1FA463; color: #FFFFFF; font-weight: 700; font-size: 15px; padding: 13px; border-radius: 999px">WhatsApp'tan yaz</a>
+    </div>
+  </div>
+
+  <footer style="position: absolute; left: 0; right: 0; bottom: 0; background: #141B3F; padding: 22px 20px; color: #AEB6D3; font-size: 13px; display: flex; flex-direction: column; gap: 10px">
+    <nav aria-label="Alt bağlantılar" style="display: flex; flex-wrap: wrap; gap: 16px">
+      <a href="#" style="color: #D6DCF2">Gizlilik</a>
+      <a href="#" style="color: #D6DCF2">Veri silme</a>
+      <a href="#" style="color: #D6DCF2">İletişim</a>
+    </nav>
+    <span>© MustaFaktoriyel</span>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1720}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
