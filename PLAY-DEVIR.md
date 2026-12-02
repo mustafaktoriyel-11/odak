@@ -1,9 +1,10 @@
-# MF Odak devir notu (son güncelleme 2 Aralık 2026, 04:30)
+# MF Odak devir notu (son güncelleme 2 Aralık 2026, 06:25)
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
-- ▶️ **Yeni oturum: KAPALI TEST HAZIRLIĞI.** Not defteri açılış sorunu v339'da çözüldü (Mustafa onayladı, §7g). Şimdi **Play Console kurulumu + kapalı test** (§3 adımları, AAB = son derleme v341). Mağaza görselleri hazır ve Mustafa'nın elinde (§3b). Kapalı test başlayınca beta sayfasını aç (`beta/index.html` → `ACIK = true`).
+- ▶️ **2 Aralık 06:20: Play Console kurulumu BİTTİ** — uygulama oluşturuldu (com.mustafaktoriyel.odak), 10 içerik beyanı (veri güvenliği: cihaz kimliği, teşhis, uygulama işlemleri, kullanıcı içeriği; paylaşım yok; silme URL'si /veri-silme/), mağaza girişi + ayarları (Eğitim), kapalı test Alpha: AAB v341 (341240), yalnız Türkiye, testçi grubu mf-odak-test@googlegroups.com. 14 değişiklik incelemeye gönderiliyordu (hızlı kontroller sonrası). **Sıradaki: onay e-postası gelince `beta/index.html` ACIK=true.** 1. telefon görseli için Fibonacci alternatifi var (play/gorseller/telefon-1-odaklan-fibonacci.png, sayaç 41:17'ye rötuşlu); Mustafa hangisini kullandığını söylemedi.
+- (Eski) **KAPALI TEST HAZIRLIĞI.** Not defteri açılış sorunu v339'da çözüldü (Mustafa onayladı, §7g). Şimdi **Play Console kurulumu + kapalı test** (§3 adımları, AAB = son derleme v341). Mağaza görselleri hazır ve Mustafa'nın elinde (§3b). Kapalı test başlayınca beta sayfasını aç (`beta/index.html` → `ACIK = true`).
 - Açık bekleyen: kalem-hiz deneme dalı (v334, v332 tabanlı) sonucu — Mustafa denemediyse sorma, testten sonra.
 - Not: Bu gece yeni özellik değil ama çok tasarım/animasyon cilası yapıldı (§7d). Dondurma geçerli; yalnız hata ve cila.
 - Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v341**.
