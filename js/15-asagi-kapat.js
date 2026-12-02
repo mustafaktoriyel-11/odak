@@ -65,6 +65,9 @@ function ksKapat(sayfa, kapatFn, perde){
   if(sn)ksKapat(sn,function(){var g=document.getElementById('sn-gec');if(g)g.click();},sn);
   ['bl-p','bl-q'].forEach(function(id){var e=document.getElementById(id);if(!e)return;
     ksKapat(e,function(){e.dispatchEvent(new MouseEvent('click',{bubbles:true}));},e);}); // perdeye dokunma = kendi kapatma yolu
+  // Kütüphane alt pencereleri (kaydet, defter, menü…): kapatma yolu = perdeye dokunma
+  [].forEach.call(document.querySelectorAll('.kt-ort'),function(o){var pn=o.querySelector('.kt-panel'),pe=o.querySelector('.kt-perde');
+    if(pn&&pe)ksKapat(pn,function(){pe.click();},pe);});
   // Sayaçsız çalışma ekleme: kapatma yolu = Vazgeç düğmesi (kapat)
   var el=document.getElementById('mf-elle');
   if(el){var pn=el.querySelector('.el-panel'),pe=el.querySelector('.el-perde');

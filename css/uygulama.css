@@ -1977,7 +1977,7 @@ html.mf-gece .pm-mod button.aktif[data-m="deneme"]{background:var(--m-3d5afe)}
 .pm-saat.kd-deneme{--kd-v:#FF8A1F;--kd-v2:#FF6A00}
 /* 4) Tek tip ana düğme: düz turuncu, hafif gölge (Başlat ile aynı) */
 .mt-btn,#ses-tamam,.mt-alt .bitir,#pm-koc #pm-koc-katil{background:var(--v-ff8a1f);color:var(--v-yazi);box-shadow:0 3px 10px rgba(var(--v-ff8a1f-rgb),.28)}
-.mt-btn:active,#ses-tamam:active{transform:scale(.98)}
+.mt-btn:active,#ses-tamam:active,.mt-btn2:active{transform:scale(.97)}.mt-btn2:active{filter:brightness(.93)}.mt-btn2:disabled{opacity:.6}
 #pm-ses-p #ses-tamam{padding:15px;font-size:17px;font-weight:800;border-radius:14px}
 /* 5) Tüm aç-kapa işaretleri aynı ok (⌄, açılınca ⌃) */
 details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}

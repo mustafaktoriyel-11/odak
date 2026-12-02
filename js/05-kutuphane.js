@@ -2809,16 +2809,18 @@ var SEKIL = (function () {
     catch(e){if(!(e&&e.name==='AbortError'))bildir('Paylaşılamadı; İndir ile kaydedebilirsin.',true);}
   });
   $('kt-ds-indir').addEventListener('click',async function(){
-    var d=DS;if(!d||!d.dosya)return;
+    var d=DS,bt=this;if(!d||!d.dosya||bt.disabled)return;
+    bt.disabled=true;var y=bt.textContent;bt.textContent='Kaydediliyor…';   // basıldığı görünsün, iki kez kaydetmesin
     try{
-      if(window.Capacitor&&window.MF_DOSYA_KAYDET){await window.MF_DOSYA_KAYDET(d.dosya,d.dosya.name);bildir('Belgeler › MF Odak klasörüne kaydedildi.');}
+      if(window.Capacitor&&window.MF_DOSYA_KAYDET){await window.MF_DOSYA_KAYDET(d.dosya,d.dosya.name);bildir('Belgeler › MF Odak klasörüne kaydedildi.');dsKapat();}
       else{
         var u=URL.createObjectURL(d.dosya),a=document.createElement('a');
         a.href=u;a.download=d.dosya.name;a.style.display='none';document.body.appendChild(a);a.click();
         setTimeout(function(){try{document.body.removeChild(a);}catch(_){}URL.revokeObjectURL(u);},30000);
-        bildir('İndirilenler klasörüne kaydedildi.');
+        bildir('İndirilenler klasörüne kaydedildi.');dsKapat();
       }
     }catch(e){bildir('Kaydedilemedi.',true);}
+    finally{bt.disabled=false;bt.textContent=y;}
   });
 
   // ---------- yedek kancası ----------
