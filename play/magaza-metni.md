@@ -1,10 +1,10 @@
-# MF Odak — Play mağaza metinleri (30 Kasım 2026)
+# MF Odak — Play mağaza metinleri (2 Aralık 2026)
 
 ## Kısa açıklama (70/80)
 
 Odaklan, süreni ölç, gelişimini gör: YKS ve LGS için çalışma arkadaşın
 
-## Uzun açıklama (~2.170/4.000)
+## Uzun açıklama (~2667/4.000)
 
 MF Odak, YKS ve LGS'ye hazırlanan öğrenciler için bir çalışma uygulaması. Süreni ölçer, ne kadar çalıştığını gösterir ve her gün matematikle küçük bir yolculuğa çıkarır. Hesap açman gerekmez, verilerin cihazında kalır.
 
@@ -12,7 +12,7 @@ ODAKLAN, SÜRENİ ÖLÇ
 • 25 ya da 40 dakikalık odak turları, kısa ve uzun molalar
 • Süreyi kendin ayarla ya da sınırsız kronometreyle çalış
 • Sıkı mod: uygulamadan 10 saniyeden uzun çıkarsan tur sayılmaz
-• Dijital, birim çember ve kum saati kadranları
+• Matematikten ilham alan kadranlar: dijital, zaman diski, birim çember, kum saati, Fibonacci ve ay evreleri
 • Yağmur, beyaz ve kahverengi gürültü, Debussy gibi arka plan sesleri
 • Uzun serbest çalışmalarda mola hatırlatması
 
@@ -33,10 +33,17 @@ YKS VE LGS PUANINI HESAPLA
 • Puanlar bir önceki yılın sonuçlarından hesaplanan yaklaşık değerlerdir
 
 KÜTÜPHANEN CEBİNDE, KALEMLE ÇÖZ
+• Dosyaların ve kitapların şık bir kitap rafında
 • PDF'lerini ekle, etiketle, ara
 • Kalem, fosforlu kalem, altını çizme, şekil, damga ve silgiyle sayfanın üzerinde çöz
 • Yapamadığın soruların fotoğrafını çek, derse göre ayır, sonra tekrar et
 • Verilerini yedekle, yeni telefona taşı
+
+NOT DEFTERLERİN HAZIR
+• Her dersin için hazır bir defter; istersen kendi defterini oluştur
+• Kareli, çizgili ya da düz kâğıt; 80 sayfa, sayfa çevirerek kullan
+• Kalemle doğrudan yaz; sayfalara başlık ver, içindekilerden bul
+• Seçip taşı, büyüt, kopyala; defterini PDF olarak kaydet
 
 MATEMATİĞİN İZİNDE: 22 DURAKTA BÜYÜK MATEMATİKÇİLER
 • Her gün 5 soruyla İskenderiye'den başlayan bir dünya turu
@@ -51,7 +58,7 @@ KOÇUN ÇALIŞMANI GÖRSÜN
 AYRICA
 • Reklam yok, hesap yok
 • İnternet olmadan da çalışır
-• Gece modu
+• Gece modu ve renk temaları, iki renkli temalar dahil
 • Ortaokul, lise ve mezun öğrenciler için
 
-Sorun bildirmek ya da öneri iletmek için uygulamadaki soru bildirme düğmesini kullanabilir veya bize e-posta gönderebilirsin.
+Sorun bildirmek ya da öneri iletmek için mustafaktoriyel@outlook.com adresine e-posta gönderebilirsin. Yolculuk'taki hatalı bir soruyu uygulamadaki "Hata bildir" düğmesiyle de iletebilirsin.
