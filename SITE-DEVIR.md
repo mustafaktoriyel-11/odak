@@ -55,6 +55,6 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 - Alt ajana her seferinde bu dosyanın ilgili bölümünü ve net bir çıktı tarifi ver; sonuç Mustafa'ya gitmeden Opus kontrol eder.
 
 ## 7. Sonraki iş: sitede PDF okuyucu (tema bitince)
-- Mustafa'nın PDF'leri şu an Drive'da (37 dosya, 200–950 KB, toplam ~20 MB; uzun vadede ~100 MB). Drive yerine kendi okuyucumuz: uygulamadaki pdf.js okuyucusu (`js/05-kutuphane.js`, `pdfjs.min.mjs`) uyarlanıp Blogger yazısına gömülecek.
+- Mustafa'nın PDF'leri şu an Drive'da (37 dosya, 200–950 KB, toplam ~20 MB; uzun vadede ~100 MB). Drive yerine kendi okuyucumuz: uygulamadaki PDF okuma + indirme modülü (`js/05-kutuphane.js`, `pdfjs.min.mjs`) kopyalanıp siteye uyarlanacak ve Blogger yazısına gömülecek.
 - PDF'ler `odak` deposuna KONMAYACAK (Android paketi bu depodan derleniyor). `site-veri` ya da yeni bir `pdf` deposu + GitHub Pages; istenirse `pdf.mustafaktoriyel.com`.
 - Dosyaları Mustafa sohbete ek olarak gönderir, depoya Claude ekler. İlk deneme tek PDF ile (ör. `TYT_Mutlak_Deger_Konu_Ozeti.pdf`).
