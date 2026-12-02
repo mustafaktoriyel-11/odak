@@ -166,6 +166,16 @@ html.mf-gece .mf-gunes{display:block}
 .mf-yazar-m span{display:block;font-size:14px;color:var(--metin2);margin-top:4px}
 .mf-wa{display:inline-flex;align-items:center;gap:8px;min-height:48px;background:var(--yesil);color:#fff;font-weight:700;font-size:15px;padding:0 20px;border-radius:999px}
 .mf-wa:hover{background:#18915a;color:#fff}
+.mf-soru{max-width:820px;margin:20px auto 0;width:100%;box-sizing:border-box;background:var(--kart);border:1px solid var(--kenar);border-radius:20px;padding:24px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 20px}
+.mf-soru-i{flex:none;width:48px;height:48px;border-radius:50%;background:#FFF3E6;color:#C45E07;display:flex;align-items:center;justify-content:center}
+html.mf-gece .mf-soru-i{background:var(--turuncu-z);color:var(--turuncu-y)}
+.mf-soru-m{flex:1 1 240px;min-width:0}
+.mf-soru-m h2{margin:0;font-size:20px;line-height:1.3;font-weight:900;color:var(--baslik)}
+.mf-soru-m p{margin:4px 0 0;font-size:15px;color:var(--metin2)}
+.mf-soru-d{display:flex;flex-wrap:wrap;gap:10px;flex:none}
+.mf-soru-d a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;font-weight:700;font-size:15px}
+.mf-ig{border:1.5px solid var(--kenar);color:var(--metin);background:transparent}
+.mf-ig:hover{border-color:var(--vurgu);color:var(--vurgu)}
 /* Yazi sayfasi */
 .mf-yazi{background:var(--kart);border-radius:20px;padding:32px;box-shadow:var(--golge);max-width:820px;margin:0 auto;width:100%}
 .mf-yazi h1{margin:0 0 12px;font-size:36px;line-height:1.15;font-weight:900;color:var(--baslik);letter-spacing:-.4px}
@@ -182,8 +192,8 @@ html.mf-gece .mf-gunes{display:block}
 .mf-sayfalama{display:flex;justify-content:space-between;gap:12px;margin:28px auto 0;max-width:1120px;width:100%}
 .mf-sayfalama a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--kart);border:1px solid var(--kenar);font-weight:700;font-size:15px}
 .mf-sayfalama a:hover{border-color:var(--vurgu)}
-.mf-yorumlar{max-width:820px;margin:28px auto 0;background:var(--kart);border-radius:20px;padding:24px;border:1px solid var(--kenar)}
-.mf-yorumlar:empty{display:none}
+/* Blogger yorum ögesi enjekte ederse gizle */
+.comments,#comments,.comment-form,.mf-yorumlar{display:none!important}
 /* Ek gadgetlar */
 .mf-ek-gadget{background:var(--mavi-z);padding:40px 24px}
 .mf-ek-gadget .section{margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;align-items:start}
@@ -320,6 +330,10 @@ html.mf-gece .mf-gunes{display:block}
 .mf-yazar-m b{font-size:16px}
 .mf-yazar-m span{font-size:13px;margin-top:0}
 .mf-wa{justify-content:center;min-height:48px}
+.mf-soru{padding:18px;border-radius:18px;flex-direction:column;align-items:stretch}
+.mf-soru-m{flex:none}
+.mf-soru-d{flex-direction:column;width:100%}
+.mf-soru-d a{width:100%;box-sizing:border-box}
 .mf-yazi{padding:20px 18px;border-radius:16px}
 .mf-yazi h1{font-size:26px}
 .mf-govde{font-size:16px}
@@ -512,9 +526,15 @@ html.mf-gece .mf-gunes{display:block}
 <div class='mf-govde'><data:post.body/></div>
 </article>
 <b:if cond='data:view.isPost'>
-<div class='mf-yorumlar'>
-<b:include data='post' name='commentPicker'/>
+<section class='mf-soru' aria-label='Soru sor'>
+<div class='mf-soru-i'><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true' focusable='false'><path d='M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.5-4.6A8 8 0 1 1 21 12z'/><path d='M9.6 9.6a2.4 2.4 0 1 1 3.4 2.2c-.6.3-1 .8-1 1.4'/><path d='M12 16.2h.01'/></svg></div>
+<div class='mf-soru-m'><h2>Bu konuda takıldığın yer mi var?</h2><p>Sorunu yaz, birebir yardımcı olayım.</p></div>
+<div class='mf-soru-d'>
+<!-- DOLDUR: WhatsApp bağlantısı (https://wa.me/90XXXXXXXXXX) -->
+<a class='mf-wa mf-wa-link' href='#'><svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true' focusable='false'><path d='M4 20l1.4-4A8 8 0 1 1 8 18.6z'/></svg> WhatsApp'tan sor</a>
+<a class='mf-ig' href='https://www.instagram.com/mustafaktoriyel/' target='_blank' rel='noopener'><svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true' focusable='false'><rect x='3' y='3' width='18' height='18' rx='5'/><circle cx='12' cy='12' r='4'/><circle cx='17.5' cy='6.5' r='.6' fill='currentColor'/></svg> Instagram</a>
 </div>
+</section>
 </b:if>
 </b:includable>
 
@@ -572,7 +592,7 @@ html.mf-gece .mf-gunes{display:block}
 </b:if>
 </div>
 <!-- DOLDUR: WhatsApp bağlantısı (https://wa.me/90XXXXXXXXXX) -->
-<a class='mf-wa' href='#'><svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true' focusable='false'><path d='M4 20l1.4-4A8 8 0 1 1 8 18.6z'/></svg> WhatsApp'tan yaz</a>
+<a class='mf-wa mf-wa-link' href='#'><svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true' focusable='false'><path d='M4 20l1.4-4A8 8 0 1 1 8 18.6z'/></svg> WhatsApp'tan yaz</a>
 </section>
 </b:if>
 </b:includable>
@@ -664,7 +684,9 @@ html.mf-gece .mf-gunes{display:block}
 <script type='text/javascript'>
 //<![CDATA[
 (function(){
+var MF_WA = ''; // DOLDUR: https://wa.me/90XXXXXXXXXX
 var $=function(i){return document.getElementById(i);};
+if(MF_WA){var wl=document.querySelectorAll('.mf-wa-link'),wi;for(wi=0;wi<wl.length;wi++){wl[wi].href=MF_WA;}}
 /* YKS geri sayım: hedef 19 Haziran 2027 10:15 (UTC+3); ilerleme çubuğu hedeften önceki 365 gün */
 var hedef=new Date('2027-06-19T10:15:00+03:00').getTime();
 function say(){
