@@ -1,13 +1,16 @@
-# MF Odak devir notu (son güncelleme 2 Aralık 2026, 06:25)
+# MF Odak devir notu (son güncelleme 3 Aralık 2026, 00:20)
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
+- ▶️ **3 Aralık 00:15: v342 kapalı teste (Alpha) gönderildi, inceleme bekliyor** (versionCode 342246, Play'de sürüm adı "V.01"). Düzeltme: telefonda Başlat'a basınca kadranlar (dijital hariç; dijital açılıştaki ilk seferde) sert açılıyordu. Sebep v340 DEĞİL: 1 Aralık 529d3c8/845dbad'de eklenen ResizeObserver (`js/14-sayac-katla.js`, `yenidenSigdir`). Geçişin ~100–160. ms'sinde kadran kutusu boyu değişiyor (412→438), observer `oe-olc` (geçişsiz) ile yeniden sığdırıp kadranı tek karede son boyuta sıçratıyordu. Çözüm: geçiş sürerken (`gecisSon`) yalnız `olc()` (hedef ölçek yenilenir, CSS geçişi sürer). Playwright Pixel 7 taklidinde 6 kadranda sıçrama yok, 620 ms yumuşak; gerçek cihazda denenmedi → onaydan sonra Mustafa telefonda kontrol edecek. Tablet (≥760 px) ayrı yol (`tabAc`), etkilenmez.
+- Testçi durumu (2 Aralık 23:53): **3 kayıtlı**; 12+ olunca 14 gün başlar (hedef 15–20).
+- Play ipucu: aynı versionCode ikinci kez yüklenemez ("sürüm kodu daha önce kullanıldı") → yeni sürümde **Kitaplıktan ekle**. Tablette sürüm notları alanına dokununca sayfa geri atıyor; notlar kapalı testte zorunlu değil.
 - ▶️ **2 Aralık 06:20: Play Console kurulumu BİTTİ** — uygulama oluşturuldu (com.mustafaktoriyel.odak), 10 içerik beyanı (veri güvenliği: cihaz kimliği, teşhis, uygulama işlemleri, kullanıcı içeriği; paylaşım yok; silme URL'si /veri-silme/), mağaza girişi + ayarları (Eğitim), kapalı test Alpha: AAB v341 (341240), yalnız Türkiye, testçi grubu mf-odak-test@googlegroups.com. 14 değişiklik 06:29'da gönderildi, **11:24'te YAYINLANDI** (kapalı test canlı); (1) ACIK=true yapıldı. **Onay e-postası gelince sırayla:** (1) `beta/index.html` ACIK=true (commit, [apk] yok); (2) Mustafa telefonundaki test APK'sını kaldırıp Play'den kurar; (3) GitHub `android-test` sürümünü sil ve `.github/workflows/android.yml`'deki test APK üretimini kapat (farklı imza, Play sürümüyle çakışır; APK linki site/uygulamada hiçbir yerde yok); (4) bundan sonra denemeler Play **dahili test** kanalıyla. 1. telefon görseli için Fibonacci alternatifi var (play/gorseller/telefon-1-odaklan-fibonacci.png, sayaç 41:17'ye rötuşlu); Mustafa hangisini kullandığını söylemedi.
 - (Eski) **KAPALI TEST HAZIRLIĞI.** Not defteri açılış sorunu v339'da çözüldü (Mustafa onayladı, §7g). Şimdi **Play Console kurulumu + kapalı test** (§3 adımları, AAB = son derleme v341). Mağaza görselleri hazır ve Mustafa'nın elinde (§3b). Kapalı test başlayınca beta sayfasını aç (`beta/index.html` → `ACIK = true`).
 - Açık bekleyen: kalem-hiz deneme dalı (v334, v332 tabanlı) sonucu — Mustafa denemediyse sorma, testten sonra.
 - Not: Bu gece yeni özellik değil ama çok tasarım/animasyon cilası yapıldı (§7d). Dondurma geçerli; yalnız hata ve cila.
-- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v341**.
+- Uygulama **MF Odak** · paket `com.mustafaktoriyel.odak` · Capacitor (Android) + PWA (odak.mustafaktoriyel.com). Son sürüm **v342**.
 - 🧊 **ÖZELLİK DONDURMA (Mustafa, 1 Aralık): kement son özellikti. Play kapalı testine kadar yeni özellik yok, önerme;** yalnız hata düzeltme + §4'teki kontroller.
 - **Uygulama özellik olarak tamam; darboğaz Play yayını.** Doğrulama geçti (1 Aralık); sıradaki iş: Play Console'da uygulamayı kurup kapalı testi başlatmak (§3).
 - AAB: her `[apk]` etiketli commit'te GitHub Actions derler → https://github.com/mustafaktoriyel-11/odak/releases/download/android-play/mf-odak.aab (yükleme anahtarıyla imzalı; anahtar yalnız Mustafa'da ve GitHub Secrets'ta).
@@ -15,6 +18,7 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 
 ## 2. Çalışma kuralları
 - Yeni sürüm: `sw.js` içinde `SURUM 'mf-odak-vNNN'` +1; commit mesajında `[apk]` → derleme. `versionCode = SURUM*1000 + run_number%1000`.
+- **Mustafa "dur" derse hemen dur**, onay gelmeden devam etme.
 - **Push'u Mustafa onaylar ("Gönder").** Commit sonuna `Co-Authored-By: Claude …` satırı.
 - Emoji ikon yok (SVG ikon seti). "Pomodoro" değil "tur / odak turu". Menüye sormadan düğme eklenmez.
 - **İş bölümü (Mustafa'nın tercihi, kota için):** Opus plan + ton/tasarım kararı + inceleme; Sonnet mekanik dönüşüm ve görsel denetim; Haiku dökümler/envanter.
