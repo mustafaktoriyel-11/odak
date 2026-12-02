@@ -41,8 +41,8 @@ html.mf-gece{
 --yesil-z:#16382B;--yesil-k:#4CD08A;--yesil-cubuk:#1F4A39;--golge:0 4px 16px rgba(0,0,0,.35);
 }
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--zemin);color:var(--metin);font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5;min-height:100vh}
+html{-webkit-text-size-adjust:100%;background:var(--lacivert)}
+body{margin:0;background:var(--zemin);color:var(--metin);font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
 a{color:var(--link);text-decoration:none}a:hover{color:var(--link-h)}
 img{max-width:100%;height:auto}
 :focus-visible{outline:3px solid var(--turuncu);outline-offset:2px;border-radius:6px}
