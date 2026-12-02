@@ -195,6 +195,7 @@
     if(uz&&innerWidth>=760&&saat.animate&&sy.querySelector('.pm-dugmeler')){
       if(on){tabAc(hl);clearTimeout(ortalaT);ortalaT=setTimeout(ortala,sure()+120);window.scrollTo({top:0,behavior:az.matches?'auto':'smooth'});}else tabKap(hl);
       return;}
+    gecisSon=uz?performance.now()+sure()+120:0;
     if(on){olc();if(uz)sonOlc(hl);}
     if(fl)r0=saat.getBoundingClientRect();
     // Kapanırken: önce son (dinlenme) yerleşiminde, geçişsiz ve TÜM hedefler açıkken ölç (FLIP); geçiş sürerken ölçmek 0fr sütununda şişmiş yükseklik veriyordu
@@ -236,7 +237,10 @@
   new MutationObserver(function(ms){if(!acik)return;ms.forEach(function(m){[].forEach.call(m.addedNodes,function(n){if(n.nodeType===1&&n!==mk&&n.parentNode===sy&&n!==sy.querySelector('section.kart'))katla(n,true,true);});});}).observe(sy,{childList:true});
   // Kadran kutusu sonradan ölçü değiştirir (yeni kadran yüklenince 230 → 340 px): odak ölçeği yanlış ölçüyle hesaplanıp taşacak kadar büyük kalmasın; ölçü değişince geçişsiz yeniden sığdır
   function goster(){if(!saat._gizIlk)return;saat._gizIlk=0;saat.style.visibility='';}
-  function yenidenSigdir(){if(!acik){goster();return;}var B=document.body;B.classList.add('oe-olc');olc();if(innerWidth>=760){clearTimeout(ortalaT);ortala();}void B.offsetWidth;B.classList.remove('oe-olc');if(window.MF_KD_ORAN&&saat.querySelector('svg.kd'))goster();}
+  // Odak geçişi sürerken (Başlat'a basınca kadran büyürken) kutu ölçüsü değişirse geçiş kesilmez: yalnız hedef ölçek yenilenir, CSS geçişi oradan yumuşakça devam eder.
+  // (Geçişsiz oe-olc burada kadranı tek karede son boyutuna sıçratıyordu: telefonda 'sert açılma'.)
+  var gecisSon=0;
+  function yenidenSigdir(){if(!acik){goster();return;}if(performance.now()<gecisSon){olc();return;}var B=document.body;B.classList.add('oe-olc');olc();if(innerWidth>=760){clearTimeout(ortalaT);ortala();}void B.offsetWidth;B.classList.remove('oe-olc');if(window.MF_KD_ORAN&&saat.querySelector('svg.kd'))goster();}
   window.MF_ODAK_SIGDIR=yenidenSigdir;
   try{var roW=saat.offsetWidth,roH=saat.offsetHeight;new ResizeObserver(function(){var w=saat.offsetWidth,h=saat.offsetHeight;if(w===roW&&h===roH)return;roW=w;roH=h;yenidenSigdir();}).observe(saat);}catch(_){}
   (function(){var B=document.body;B.classList.add('oe-olc');guncelle(true);void B.offsetWidth;B.classList.remove('oe-olc');})();
