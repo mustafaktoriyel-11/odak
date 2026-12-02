@@ -53,20 +53,23 @@ img{max-width:100%;height:auto}
 .mf-ic-sadece-tel{display:none}
 /* Ust cubuk */
 .mf-ust{background:var(--lacivert);padding:0 24px}
-.mf-ust-ic{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;min-height:72px}
+.mf-ust-ic{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;min-height:72px;padding:8px 0}
 .mf-logo,.mf-logo-bolum .widget{display:flex;align-items:center;gap:12px;color:#fff;margin:0}
 .mf-logo-bolum,.mf-logo-bolum .section{margin:0;padding:0}
+.mf-logo-bolum{flex:0 0 auto}
+.mf-logo{white-space:nowrap}
 .mf-logo:hover{color:#fff}
 .mf-amblem{width:40px;height:40px;flex:none;display:block;line-height:0}
 .mf-glif{width:100%;height:100%;display:block}
 .mf-amblem svg{width:100%;height:100%;display:block}
 .mf-ad{font-weight:700;font-size:19px;letter-spacing:.2px}
-.mf-menu{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 auto}
-.mf-menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;color:var(--ln-ust);font-weight:500;font-size:14px}
+.mf-menu{display:flex;flex-wrap:nowrap;gap:6px;flex:1 1 0;min-width:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;align-items:center}
+.mf-menu::-webkit-scrollbar{display:none}
+.mf-menu a{flex:none;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;color:var(--ln-ust);font-weight:500;font-size:14px}
 .mf-menu a:hover{background:rgba(255,255,255,.08);color:#fff}
 .mf-menu a.mf-yks{background:var(--turuncu);color:#fff;font-weight:700;padding:0 16px}
 .mf-menu a.mf-yks:hover{background:#ff9a3d}
-.mf-aksiyon{display:flex;gap:8px}
+.mf-aksiyon{display:flex;gap:8px;flex:0 0 auto;margin-left:auto;align-items:center}
 .mf-ek{display:contents}
 #mf-ara-ac{order:1}
 #mf-gece{order:2}
@@ -80,7 +83,7 @@ img{max-width:100%;height:auto}
 .mf-gunes{display:none}
 html.mf-gece .mf-ay{display:none}
 html.mf-gece .mf-gunes{display:block}
-.mf-ara{display:flex;gap:8px;padding:0 0 14px}
+.mf-ara{display:flex;gap:8px;padding:0 0 6px;flex:1 1 100%;order:6}
 .mf-ara[hidden]{display:none}
 .mf-ara input{flex:1 1 auto;min-width:0;height:44px;border-radius:12px;border:1px solid var(--cizgi);background:rgba(255,255,255,.08);color:#fff;font:400 16px Roboto,sans-serif;padding:0 14px}
 .mf-ara input::placeholder{color:var(--ln-alt)}
@@ -193,6 +196,24 @@ html.mf-gece .mf-gunes{display:block}
 .widget li a{display:inline-block;min-height:24px}
 .widget .post-title,.widget .item-title{font-weight:700}
 .widget .item-thumbnail img{border-radius:10px}
+.mf-ek-gadget .widget:not(:has(*)){display:none}
+.mf-ek-gadget .widget.PopularPosts:not(:has(.mf-pop-li)){display:none}
+.BlogSearch,.widget.BlogSearch{display:none!important}
+.mf-ek-gadget .widget h2,.mf-ek-gadget .widget h3,.mf-ozel .widget h2,.mf-ozel .widget h3{margin:0 0 12px;font-size:17px;font-weight:900;color:var(--baslik);line-height:1.3}
+.widget input[type=text],.widget input[type=search],.widget input[type=email],.widget input:not([type]),.widget select,.widget textarea{max-width:100%;min-height:44px;border-radius:999px;border:1px solid var(--kenar);background:var(--kart);color:var(--metin);font:400 16px Roboto,sans-serif;padding:0 16px}
+.widget textarea{border-radius:14px;padding:10px 16px}
+.widget input[type=submit],.widget input[type=button],.widget button{min-height:44px;padding:0 20px;border-radius:999px;border:0;background:var(--turuncu);color:#fff;font:700 15px Roboto,sans-serif;cursor:pointer}
+.widget input[type=submit]:hover,.widget input[type=button]:hover,.widget button:hover{background:#ff9a3d}
+.mf-pop{display:flex;flex-direction:column}
+.mf-pop ul{display:flex;flex-direction:column;gap:2px}
+.mf-pop-li{padding:8px 0;border-top:1px solid var(--kenar)}
+.mf-pop-li:first-child{border-top:0}
+.mf-pop-li a{font-weight:700;font-size:14px;line-height:1.4;color:var(--metin)}
+.mf-pop-li a:hover{color:var(--vurgu)}
+.mf-yok{background:var(--kart);border:1px dashed var(--kenar);border-radius:16px;padding:32px 20px;text-align:center;color:var(--metin2);font-size:16px;margin:0}
+.mf-yazar-bolum{min-width:0}
+.mf-ic .mf-yazar-bolum{display:none}
+.mf-yazar-m a{color:inherit;text-decoration:underline;margin-right:10px}
 .widget .profile-img{border-radius:50%;float:left;margin:0 12px 6px 0;width:60px;height:60px;object-fit:cover}
 /* Alt bilgi */
 .mf-alt{background:var(--lacivert);padding:32px 24px;color:var(--ln-alt)}
@@ -200,10 +221,19 @@ html.mf-gece .mf-gunes{display:block}
 .mf-alt nav{display:flex;flex-wrap:wrap;gap:4px 20px}
 .mf-alt nav a,.mf-alt a{color:var(--ln-ust);display:inline-flex;align-items:center;min-height:44px}
 .mf-alt a:hover{color:#fff}
-.mf-alt-g{max-width:1120px;margin:0 auto;font-size:13px;color:var(--ln-alt)}
+.mf-alt-g{max-width:1120px;margin:8px auto 0;font-size:13px;color:var(--ln-alt)}
 .mf-alt-g .section,.mf-alt-g .widget{margin:0;padding:0}
 .mf-alt-g .widget{display:inline-block;margin-right:16px}
-.mf-alt-g h3{display:none}
+.mf-alt-g .section{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px}
+.mf-alt-g h2,.mf-alt-g h3{display:none}
+.mf-alt-g svg,.mf-alt-g img{width:16px;height:16px;max-width:16px}
+.mf-alt-g .widget:not(:has(*)){display:none}
+.mf-alt-g .mf-sayfalar ul{display:flex;flex-wrap:wrap;gap:0 20px}
+.mf-alt-g .mf-sayfalar li{padding:0;font-size:14px}
+.mf-alt-g .mf-sayfalar a{color:var(--ln-ust);display:inline-flex;align-items:center;min-height:44px}
+.mf-alt-g .Attribution{font-size:13px;color:var(--ln-alt)}
+.mf-alt-g .Attribution a{color:var(--ln-alt);text-decoration:underline;min-height:44px}
+.mf-alt-g .Attribution a:hover{color:#fff}
 .mf-alt-g li{color:var(--ln-alt)}
 /* Cerez */
 .mf-cerez{position:fixed;left:16px;right:16px;bottom:16px;max-width:560px;margin:0 auto;background:var(--lacivert);color:#D6DCF2;border:1px solid var(--cizgi);border-radius:16px;padding:16px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-size:14px;box-shadow:0 12px 32px rgba(0,0,0,.35);z-index:50}
@@ -294,6 +324,17 @@ html.mf-gece .mf-gunes{display:block}
 .mf-alt-ic{flex-direction:column;gap:6px}
 }
 @media (min-width:721px){.mf-yazar-ust{display:contents}}
+@media (min-width:721px) and (max-width:1100px){
+.mf-ad{font-size:17px}
+.mf-amblem{width:36px;height:36px}
+.mf-ust-ic{gap:8px 14px}
+.mf-menu a{padding:0 11px;font-size:13px}
+.mf-menu a.mf-yks{padding:0 13px}
+}
+@media (min-width:721px) and (max-width:1000px){.mf-kartlar,.mf-siniflar{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1001px){.mf-kartlar,.mf-siniflar{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:721px) and (max-width:899px){.mf-hero .mf-kap{flex-wrap:wrap}.mf-hero-metin{flex:1 1 100%}.mf-say{flex:1 1 100%;max-width:520px}}
+@media (min-width:900px){.mf-hero .mf-kap{flex-wrap:nowrap}.mf-hero-metin{flex:1 1 0}.mf-say{flex:0 0 340px}}
 
 ]]></b:skin>
 </head>
@@ -402,12 +443,20 @@ html.mf-gece .mf-gunes{display:block}
 <h1><data:blog.pageName/></h1>
 </b:if>
 </div>
+<b:if cond='data:posts.size gt 0'>
 <div class='mf-izgara'>
 <b:loop values='data:posts' var='post'>
 <b:include data='post' name='kart'/>
 </b:loop>
 </div>
 <b:include name='nextprev'/>
+<b:else/>
+<p class='mf-yok'>
+<b:if cond='data:view.isSearch and not data:view.isLabelSearch'>Aramanızla eşleşen sonuç bulunamadı.
+<b:elseif cond='data:view.isLabelSearch'/>Bu etikette henüz yazı yok.
+<b:else/>Henüz yazı yok.</b:if>
+</p>
+</b:if>
 <b:else/>
 <b:loop values='data:posts' var='post'>
 <b:include data='post' name='yazi'/>
@@ -479,19 +528,39 @@ html.mf-gece .mf-gunes{display:block}
 </b:includable>
 </b:widget>
 </b:section>
+<b:section class='mf-yazar-bolum' id='yazar' maxwidgets='1' showaddelement='no'>
+<b:widget id='Profile1' locked='false' title='Yazar Hakkında' type='Profile' version='2' visible='true'>
+<b:includable id='main' var='this'>
 <b:if cond='data:view.isHomepage'>
-<section class="mf-yazar" aria-label="Yazar">
-<div class="mf-yazar-ust">
-<!-- DOLDUR: Yazar fotoğrafı. Profile1 widget'ı tema altında gösteriliyor; buraya foto adresi (img) eklenebilir -->
-<div class="mf-foto" aria-hidden="true"><svg class="mf-glif" viewBox="64 112 396 312" focusable="false" aria-hidden="true"><use href="#mf-glif"/></svg></div>
-<div class="mf-yazar-m"><b>Mustafa Gökdemir</b>
-<!-- DOLDUR: Kısa tanıtım (branş, deneyim, bir cümle) -->
-<span>Matematik öğretmeni. Konu anlatımları, denemeler ve MF Odak.</span></div>
+<section class='mf-yazar' aria-label='Yazar'>
+<div class='mf-yazar-ust'>
+<b:if cond='data:team == &quot;true&quot;'>
+<div class='mf-foto' aria-hidden='true'><svg class='mf-glif' viewBox='64 112 396 312' focusable='false' aria-hidden='true'><use href='#mf-glif'/></svg></div>
+<div class='mf-yazar-m'><b><data:title/></b>
+<span>
+<b:loop values='data:authors' var='yazar'>
+<a expr:href='data:yazar.userUrl'><data:yazar.display-name/></a>
+</b:loop>
+</span></div>
+<b:else/>
+<div class='mf-foto' aria-hidden='true'>
+<b:if cond='data:photo.url'>
+<img alt='' expr:src='data:photo.url'/>
+<b:else/>
+<svg class='mf-glif' viewBox='64 112 396 312' focusable='false' aria-hidden='true'><use href='#mf-glif'/></svg>
+</b:if>
+</div>
+<div class='mf-yazar-m'><b><data:displayname/></b>
+<b:if cond='data:aboutme'><span><data:aboutme/></span></b:if></div>
+</b:if>
 </div>
 <!-- DOLDUR: WhatsApp bağlantısı (https://wa.me/90XXXXXXXXXX) -->
-<a class="mf-wa" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg> WhatsApp'tan yaz</a>
+<a class='mf-wa' href='#'><svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true' focusable='false'><path d='M4 20l1.4-4A8 8 0 1 1 8 18.6z'/></svg> WhatsApp'tan yaz</a>
 </section>
 </b:if>
+</b:includable>
+</b:widget>
+</b:section>
 <!-- Eski HTML1 gadget'i bu bolume tasinabilir (Tema > Duzen > Ozel alan) -->
 <b:section class='mf-ozel' id='ozel' showaddelement='yes'>
 <b:widget id='HTML1' locked='false' title='' type='HTML' version='2' visible='true'>
@@ -510,10 +579,23 @@ html.mf-gece .mf-gunes{display:block}
 <div class='mf-kap'>
 <b:section class='mf-ek-bolum' id='ek-gadget' showaddelement='yes'>
 <b:widget id='AdSense2' locked='false' title='' type='AdSense' version='1' visible='true'/>
-<b:widget id='PopularPosts1' locked='false' title='Popüler Yazılar' type='PopularPosts' version='2' visible='true'/>
+<b:widget id='BlogSearch1' locked='false' title='Bu Blogda Ara' type='BlogSearch' version='2' visible='true'/>
+<b:widget id='PopularPosts1' locked='false' title='Popüler Yazılar' type='PopularPosts' version='2' visible='true'>
+<b:includable id='main' var='this'>
+<b:if cond='data:posts.size gt 0'>
+<div class='mf-pop'>
+<b:if cond='data:title != &quot;&quot;'><h3 class='title'><data:title/></h3></b:if>
+<ul>
+<b:loop values='data:posts' var='post'>
+<li class='mf-pop-li'><a expr:href='data:post.href'><data:post.title/></a></li>
+</b:loop>
+</ul>
+</div>
+</b:if>
+</b:includable>
+</b:widget>
 <b:widget id='Label1' locked='false' title='Etiketler' type='Label' version='2' visible='true'/>
 <b:widget id='BlogArchive1' locked='false' title='Blog Arşivi' type='BlogArchive' version='2' visible='true'/>
-<b:widget id='Profile1' locked='false' title='Yazar Hakkında' type='Profile' version='2' visible='true'/>
 </b:section>
 </div>
 </div>
@@ -526,14 +608,29 @@ html.mf-gece .mf-gunes{display:block}
 <a href="#">Veri silme</a>
 <!-- DOLDUR: İletişim sayfası adresi -->
 <a href="#">İletişim</a>
-<!-- DOLDUR: Instagram profil adresi -->
-<a href="#">Instagram</a>
+<a href="https://www.instagram.com/mustafaktoriyel/" target="_blank" rel="noopener">Instagram</a>
 </nav>
 </div>
 <div class='mf-alt-g'>
 <b:section class='mf-alt-bolum' id='alt-gadget' showaddelement='yes'>
-<b:widget id='PageList1' locked='false' title='Sayfalar' type='PageList' version='2' visible='true'/>
-<b:widget id='Attribution1' locked='true' title='' type='Attribution' version='2' visible='true'/>
+<b:widget id='PageList1' locked='false' title='Sayfalar' type='PageList' version='2' visible='true'>
+<b:includable id='main' var='this'>
+<nav class='mf-sayfalar' aria-label='Sayfalar'>
+<ul>
+<b:loop values='data:links' var='link'>
+<b:if cond='data:link.href != data:blog.homepageUrl'>
+<li><a expr:href='data:link.href'><data:link.title/></a></li>
+</b:if>
+</b:loop>
+</ul>
+</nav>
+</b:includable>
+</b:widget>
+<b:widget id='Attribution1' locked='true' title='' type='Attribution' version='2' visible='true'>
+<b:includable id='main' var='this'>
+<a href='https://www.blogger.com' rel='noopener' target='_blank'>Blogger tarafından desteklenmektedir</a>
+</b:includable>
+</b:widget>
 <b:widget id='ReportAbuse1' locked='true' title='' type='ReportAbuse' version='2' visible='true'/>
 </b:section>
 </div>
