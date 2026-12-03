@@ -60,3 +60,4 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 - gom.js: İndir fetch+blob ile doğrudan indirir; yazılardaki eski Drive bağlantıları liste.json `drive` kimliğiyle eşleşirse otomatik karta döner. Eski id'ler `takma`.
 - Drive eşleşmesi tamam (3 Aralık): blog yedeğindeki (Takeout) 38 yazıda 99 Drive bağlantısı → 99 PDF, her kayıtta `drive` ve `yazi` (yazı yolu). Gerçek yazı içerikleriyle test edildi: 99 kart, eski bağlantı kalmadı. Ortama Drive/site ağ izni önerildi, Mustafa reddetti; site buradan açılamıyor, kontrol Mustafa'nın ekran görüntüsüyle.
 - Sıradaki: bir yazıda gömme denemesi (`<div class="mf-pdf" data-pdf="mutlak-deger-konu-ozeti"></div>`), ana sayfaya "Konu PDF'leri" kartı, yeni PDF'ler.
+- Arama motoru (3 Aralık): her PDF için `k/<id>/` tanıtım sayfası, `sitemap.xml`, `robots.txt` (`/g/` kapalı). Search Console'a `pdf.mustafaktoriyel.com` eklenip sitemap gönderilecek (Mustafa).
