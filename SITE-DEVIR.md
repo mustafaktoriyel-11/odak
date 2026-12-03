@@ -130,3 +130,8 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 - **Sonnet:** blogger.py yazma komutları + workflow; her yazının metni (taslak HTML, 5'erli parti).
 - **Opus:** plan, Mustafa'yla konuşma, her örnek sorunun cevabını bağımsız doğrulama, HTML'in korunacak parçaları silmediğini kontrol (diff), yayın onayı. Kodu ve metni kendisi yazmaz.
 - Ders (§8): özet örnekleri PDF testinin birebir çözümü olmasın; matematik doğruluğu kritik.
+
+## 11. Sonra: taban puanı sayfaları (Mustafa sordu, 4 Aralık; §10'dan sonra)
+- **Ne:** `site-veri/tercih-veri-2026.json` (ÖSYM 2026 Tablo 3-4: `u` 228 üniversite, `f` fakülte, `p` 2682 program adı, `d` 21.493 satır `[kod, …, puan, sıra, …]`; alanların anlamını Haiku dökümle çıkarsın) → Blogger API ile otomatik yazılar: her **bölüm** için "<Bölüm> Taban Puanları ve Başarı Sıralamaları 2026" (ör. Tıp, Hukuk, Bilgisayar Müh.; tablo: üniversite, şehir, puan, sıra, kontenjan) ve büyük **üniversiteler** için ayrı sayfa. Her yazıda tercih robotuna (`/p/2027-yks-tercih-robotu.html`) bağlantı, kısa açıklama metni (ince içerik olmasın), etiket "Taban Puanları".
+- **Ne zaman:** Ocak–Mart üret (önce en çok aranan ~30 bölüm, sonra üniversiteler), Nisan'a kadar dizine girsin; arama zirvesi Haziran–Ağustos. Temmuz 2027'de ÖSYM 2027 tabloları gelince aynı betikle yazılar güncellenir (adresler değişmez).
+- **Görev:** Haiku veri dökümü/doğrulama, Sonnet üretici betik + HTML, Opus örnek kontrol + Mustafa onayı; önce 1 pilot yazı taslak olarak.
