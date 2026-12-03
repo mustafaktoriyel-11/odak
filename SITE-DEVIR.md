@@ -99,7 +99,7 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 - Yayından sonra: her PDF için Blogger yazısı (Mustafa yazar; ona `<div class="mf-pdf" data-pdf="ID"></div>` satırlarını ver) ve Search Console'da "Dizine eklenmesini iste" için `k/<id>/` adres listesi.
 
 ## 9. Sonra (sırasıyla öneri)
-- Ana sayfaya "Konu PDF'leri" kartı (tema değişikliği; Mustafa'dan güncel tema yedeği iste).
-- Yazıların altına "Tüm TYT/AYT PDF'leri" bağlantısı; gom.js kart başlığını `k/<id>/` sayfasına bağlamak (iç bağlantı).
+- ✅ (pdf main 6c1e491) gom.js: kart başlığı `k/<id>/` sayfasına bağlı; yazı gövdesindeki son kartın altına tek "Tüm TYT/AYT PDF'leri →" (`?s=TYT|AYT`) ya da "Tüm yazılıya hazırlık PDF'leri →" (`?s=Yazılı`) bağlantısı. Etiket ve ana sayfa kutularında çıkmaz.
+- ✅ Ana sayfa kartı yerine "Yeni PDF'ler" bölümü yapıldı (§8).
 - Telefonda görüntüleyicide yakınlaştırma düğmeleri gizli; parmakla büyütme Mustafa'nın telefonunda denenmeli.
 - Mustafa'nın kontrolü bekleniyor: birkaç yazıda TIKLA → kart dönüşümü (Trigonometri 5, Türev 6 kart; Mutlak Değer 2 kart).
