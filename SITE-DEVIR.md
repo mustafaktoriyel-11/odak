@@ -141,5 +141,5 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 
 ## 11. PDF görüntüleyici (4 Aralık gece, Mustafa'nın önerileri)
 - Zaten vardı: tam ekran, ±/sığdır, indir, paylaş, sayfa sayısı, kartlarda kapak.
-- Yapılıyor (1–3): kapaklı yükleme ekranı + % çubuğu; okuma ilerleme şeridi + "Sayfa n / N"; mobilde sığdırma, pinch-zoom, "⋯" menüsü. Çalışma pdf deposu `main` üzerinde (worktree); yayın = `main` ve `claude/site-devir-pdf-module-l4q1p8`'e push, Mustafa onayından sonra.
+- ✅ Yayında (pdf main 11910f7, Mustafa onayladı): kapaklı yükleme ekranı + % çubuğu; okuma ilerleme şeridi + "Sayfa n / N"; mobilde (≤600px) sığdırma, yerel pinch-zoom, "⋯" menüsü, aşağı kaydırınca "Bu PDF'te"/"…geç" şeritleri gizlenir; "Sayfaları koyulaştır" (CSS invert filtresi, varsayılan kapalı, `localStorage mf-pdf-koyu`, `&koyu=1`, gömmede düğme yok, indirme/yazdırma etkilenmez). Mustafa telefonda kontrol etmeli: yükleme yüzdesi kademeli mi, pinch-zoom rahat mı.
 - **4. İstatistik — ERTELENDİ (Mustafa "not et, sonra bakalım"):** PDF açılma/indirme/okuma derinliği ölçümü. Seçenekler: GA4 (sitedeki mülke pdf. alt alan adı; çerez bildirimi gerekir) ya da Cloudflare Web Analytics (çerezsiz, yalnız sayfa görüntüleme; indirme için ek iş). Her iki durumda gizlilik politikasına (Play'e kayıtlı sayfa) PDF sitesi cümlesi eklenmeli.
