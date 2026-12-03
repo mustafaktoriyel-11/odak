@@ -78,13 +78,18 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
   - **Örnekli konu özeti en fazla 5 sayfa**, **test 30 soru**.
   - Sayfa tasarımı için Mustafa ayrıca örnek PDF gönderecek (konu özeti ve test). Tasarıma o gelince başlanır.
   - İş §6'daki gibi Sonnet ve Haiku alt ajanlarıyla ortak yürütülecek. Plan: Haiku MEB PDF'lerinden konu/kazanım dökümü çıkarır; Sonnet HTML şablonu ve içeriği yazar, PDF basar; Opus her sorunun cevabını bağımsız doğrular ve son kontrolü yapar.
-- **Durum (3 Aralık gece):**
+- **Durum (3 Aralık gece, son):**
   - ✅ 9 ve 10. sınıf yayında (Mustafa onayladı): `9-` ve `10-sinif-matematik-1-donem-2-yazili-konu-ozeti` / `-hazirlik-testi`; katalog 103 PDF. pdf deposu `main` = `claude/site-devir-pdf-module-l4q1p8` = `daeefb0`.
   - Kaynaklar pdf deposunda `kaynak/`: şablon (`sablon.css`, `bas.py` → Node Playwright `bas.js`), her sınıf `kaynak/<N>-sinif-2-yazili/` (HTML, PDF, `dogrula.py` 30/30, `ozet_kontrol.py`). `ekle.py` dönem/yazılı numarasını başlıktan okuyor (1. yazılı id'leri değişmedi).
   - Ders: özet örnekleri testin birebir çözümü olmamalı (ilk taslakta öyleydi, düzeltildi); grafik eksen etiketleri ("−1 0" → "−10" gibi okunuyordu) düzeltildi.
   - ✅ 9 kapsam düzeltmesi yayında (ters V mutlak değer, üçgende iç/dış açı eklendi).
   - ✅ 11 Matematik yayında: geometri 1–16, istatistik 17–22, trigonometri 23–30 (birim çember, sin/cos/tan/cot, k·f(mx±r)±s, denklemler ve kökler). 12 yayında (2018 programı: üstel-log, diziler + indirgeme/Fibonacci, trigonometri + genel çözüm, dönüşümler + bileşke). Katalog 107 PDF.
-  - ⏳ 11 Temel Matematik: konuları Mustafa verecek. Açık sorular: eski 99 PDF'e `etiketle.py --hepsi`; 10'un 2. yazılısına 1. yazılı geometrisi giriyor mu.
+  - ⏳ **Onay bekleyen taslaklar (pdf deposu çalışma dalı `claude/site-devir-section-8-212x41`, Opus kontrol etti, cevaplar doğru):**
+    - 10 güncellemesi (`kaynak/10-sinif-2-yazili/`): Mustafa "sinüs-kosinüs ve sinüslü alan ucundan giriyor, hızlı geç" dedi. Özete "9. Sinüs–Kosinüs ve Sinüslü Alan" kutusu, teste S22 sinüs t., S23 kosinüs t., S24 ½·b·c·sin A; çıkan: eski 2, 21, 25. Anahtar CEBDBACEDACBDEACBDECBAEADBACDE. Özet 4, test 6 sayfa (test s.5 yarı boş). 10'un bolumler'ine "Sinüs ve kosinüs teoremi, sinüslü alan" eklenmeli.
+    - 11 Temel Matematik (`kaynak/11-temel-2-yazili/`): Mustafa'nın gönderdiği konu listesi 11 Matematik'inkiydi; TYMM'ye göre Temel Mat ayrı (2 saat): 1. tema doğru/ters orantı, f(x)=ax, g(x)=b/x, denklem-eşitsizlik; 2. tema dörtgenler (okulda işlenmediyse atlanır notu var). "Yaz" dedi. Özet 2 sayfa, test 10 soru 25 dk, anahtar CAEBDACEBD. Yeni id: `11-sinif-temel-matematik-1-donem-2-yazili-konu-ozeti` / `-hazirlik-testi` (ekle.py "Temel" ve dönem/yazılıyı başlıktan okur; çıktıdan id'yi teyit et).
+    - Yayın adımları: PDF'leri depo köküne kopyala → `python3 araclar/ekle.py` → liste.json'da bolumler ekle (indent=1 ile yaz!) → `python3 araclar/etiketle.py ID...` → `python3 araclar/sayfalar.py` → commit → `git push origin claude/site-devir-section-8-212x41 claude/site-devir-section-8-212x41:claude/site-devir-pdf-module-l4q1p8 claude/site-devir-section-8-212x41:main` → Mustafa'ya Blogger div satırları + `https://pdf.mustafaktoriyel.com/k/<id>/` linkleri.
+  - Açık soru: eski 99 PDF'e `python3 araclar/etiketle.py --hepsi` (PDF başlık/konu meta verisi) yapılsın mı?
+  - Dersler: kapsamı Mustafa'nın verdiği listeyle sınırlama, TYMM öğrenme çıktılarıyla karşılaştır (11'de trig kökler/tan-cot, 9'da ters V, 12'de indirgeme/genel çözüm eksik kalmıştı). MEB siteleri bu ortamdan açılmıyor (ENOTFOUND), Mustafa ağ iznini iki kez reddetti; yeniden önerme, WebSearch kullan. Ajan çıktılarında görsel kontrolü Opus kendisi yapar (pdftoppm -r 70).
 - Yayından sonra: her PDF için Blogger yazısı (Mustafa yazar; ona `<div class="mf-pdf" data-pdf="ID"></div>` satırlarını ver) ve Search Console'da "Dizine eklenmesini iste" için `k/<id>/` adres listesi.
 
 ## 9. Sonra (sırasıyla öneri)
