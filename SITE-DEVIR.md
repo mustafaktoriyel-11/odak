@@ -130,3 +130,8 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 - **Sonnet:** blogger.py yazma komutları + workflow; her yazının metni (taslak HTML, 5'erli parti).
 - **Opus:** plan, Mustafa'yla konuşma, her örnek sorunun cevabını bağımsız doğrulama, HTML'in korunacak parçaları silmediğini kontrol (diff), yayın onayı. Kodu ve metni kendisi yazmaz.
 - Ders (§8): özet örnekleri PDF testinin birebir çözümü olmasın; matematik doğruluğu kritik.
+
+**Durum (§10, 4 Aralık gece):** pdf deposu çalışma dalı `claude/site-devir-section-10-oto50i`.
+- ✅ `blogger.py`: `yedek`, `getir`, `goster <yol>` (yayındaki yazının id+HTML'ini günlüğe basar), `guncelle` (önce yedek + koruma kontrolü: mf-pdf div, Drive href, img src), `ekle` (yalnız taslak), `is`. Workflow `blogger-is.yml`: bu dalda `blogger/is.json` değişince yedek alır + işleri çalıştırır; yedek artifact olarak (90 gün). Artifact indirme bu ortamdan kapalı (blob.core.windows.net 403); içerik `goster` ile günlükten okunur.
+- ✅ Envanter: 31 yazının hepsi liste.json `yazi` yoluyla eşleşti (TYT 19, AYT 12).
+- ✅ Pilot yayında: Mutlak Değer (post 5827069272560757892), metin `blogger/yazilar/tyt-mutlak-deger.html` (eski gövde en üstte birebir + ~960 sözcük). Mustafa "gönder" dedi; canlı içerik dosyayla aynı. Sıradaki: Mustafa canlıda bakar → kalan 30 yazı 5'erli parti (her parti önizleme + onay).
