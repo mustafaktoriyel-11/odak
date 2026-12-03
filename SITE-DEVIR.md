@@ -58,5 +58,5 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 - Geçmiş temizlendi (3 Aralık, Mustafa onayıyla tek commit'e indirildi); depo herkese açılabilir.
 - Yayında: depo herkese açık, Pages + Cloudflare CNAME tamam (3 Aralık). Sitedeki yeni MF temasına `gom.js` (</body> öncesi, defer) ve menüye "PDF'ler" bağlantısı eklendi; Mustafa geri yükledi (3 Aralık).
 - gom.js: İndir fetch+blob ile doğrudan indirir; yazılardaki eski Drive bağlantıları liste.json `drive` kimliğiyle eşleşirse otomatik karta döner. Eski id'ler `takma`.
-- BEKLEYEN: Drive kimlikleri girilmedi; Mustafa'dan blog yedeği (Blogger → Ayarlar → Yönet → İçeriği yedekle) istendi. Ortama Drive/site ağ izni önerildi, Mustafa reddetti.
+- Drive eşleşmesi tamam (3 Aralık): blog yedeğindeki (Takeout) 38 yazıda 99 Drive bağlantısı → 99 PDF, her kayıtta `drive` ve `yazi` (yazı yolu). Gerçek yazı içerikleriyle test edildi: 99 kart, eski bağlantı kalmadı. Ortama Drive/site ağ izni önerildi, Mustafa reddetti; site buradan açılamıyor, kontrol Mustafa'nın ekran görüntüsüyle.
 - Sıradaki: bir yazıda gömme denemesi (`<div class="mf-pdf" data-pdf="mutlak-deger-konu-ozeti"></div>`), ana sayfaya "Konu PDF'leri" kartı, yeni PDF'ler.
