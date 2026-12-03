@@ -134,4 +134,12 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 **Durum (§10, 4 Aralık gece):** pdf deposu çalışma dalı `claude/site-devir-section-10-oto50i`.
 - ✅ `blogger.py`: `yedek`, `getir`, `goster <yol>` (yayındaki yazının id+HTML'ini günlüğe basar), `guncelle` (önce yedek + koruma kontrolü: mf-pdf div, Drive href, img src), `ekle` (yalnız taslak), `is`. Workflow `blogger-is.yml`: bu dalda `blogger/is.json` değişince yedek alır + işleri çalıştırır; yedek artifact olarak (90 gün). Artifact indirme bu ortamdan kapalı (blob.core.windows.net 403); içerik `goster` ile günlükten okunur.
 - ✅ Envanter: 31 yazının hepsi liste.json `yazi` yoluyla eşleşti (TYT 19, AYT 12).
-- ✅ Pilot yayında: Mutlak Değer (post 5827069272560757892), metin `blogger/yazilar/tyt-mutlak-deger.html` (eski gövde en üstte birebir + ~960 sözcük). Mustafa "gönder" dedi; canlı içerik dosyayla aynı. Sıradaki: Mustafa canlıda bakar → kalan 30 yazı 5'erli parti (her parti önizleme + onay).
+- ✅ Pilot yayında: Mutlak Değer (post 5827069272560757892), metin `blogger/yazilar/tyt-mutlak-deger.html` (eski gövde en üstte birebir + ~960 sözcük). Mustafa "gönder" dedi; canlı içerik dosyayla aynı. 
+- ✅ **31 TYT/AYT yazısının hepsi zenginleştirildi ve yayında (4 Aralık gece, 6 parti, her parti Mustafa onayıyla).** Metinler pdf deposu `blogger/yazilar/<tyt|ayt>-<konu>.html` (eski gövde en üstte birebir + 760–1500 sözcük; her örneğin cevabı Opus tarafından bağımsız hesaplandı). Her güncellemeden sonra canlı içerik dosyayla karşılaştırıldı (hepsi aynı). Her iş öncesi tam yedek artifact olarak alındı.
+- **Bekleyen: Search Console "Dizine eklenmesini iste"** (günlük kota ~10; Mutlak Değer dizinde). Kalan 30 adres = §10 envanterindeki yazılar (`python3 araclar/blogger.py liste` ile de alınır). Gerekmezse Google site haritasından kendisi tarar.
+- Sonra (isteğe bağlı): 2. yazılı yazıları ve 1. yazılı konu özeti yazıları aynı yöntemle gözden geçirilebilir (zaten 690–1000 sözcük).
+
+## 11. PDF görüntüleyici (4 Aralık gece, Mustafa'nın önerileri)
+- Zaten vardı: tam ekran, ±/sığdır, indir, paylaş, sayfa sayısı, kartlarda kapak.
+- Yapılıyor (1–3): kapaklı yükleme ekranı + % çubuğu; okuma ilerleme şeridi + "Sayfa n / N"; mobilde sığdırma, pinch-zoom, "⋯" menüsü. Çalışma pdf deposu `main` üzerinde (worktree); yayın = `main` ve `claude/site-devir-pdf-module-l4q1p8`'e push, Mustafa onayından sonra.
+- **4. İstatistik — ERTELENDİ (Mustafa "not et, sonra bakalım"):** PDF açılma/indirme/okuma derinliği ölçümü. Seçenekler: GA4 (sitedeki mülke pdf. alt alan adı; çerez bildirimi gerekir) ya da Cloudflare Web Analytics (çerezsiz, yalnız sayfa görüntüleme; indirme için ek iş). Her iki durumda gizlilik politikasına (Play'e kayıtlı sayfa) PDF sitesi cümlesi eklenmeli.
