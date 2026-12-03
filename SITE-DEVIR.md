@@ -54,5 +54,6 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 ## 7. PDF modülü (3 Aralık başladı)
 - Ayrı depo `mustafaktoriyel-11/pdf` → `pdf.mustafaktoriyel.com` (Cloudflare CNAME `pdf` → `mustafaktoriyel-11.github.io`, DNS only). Depo gizli açıldı; Pages için Mustafa herkese açık yapıp Pages'i (main, kök) açmalı.
 - İçerik: `liste.json` (katalog), `dosya/<sınıf>/*.pdf`, `kapak/*.webp`, katalog `index.html`, görüntüleyici `g/?d=<id>` (pdf.js 3.49, `&gom=1` gömme modu, `&gece=1`), `gom.js` (Blogger: `<div class="mf-pdf" data-pdf="ID"></div>`). Ekleme adımları depo README'sinde.
-- İlk PDF: Türevin Geometrik Yorumu (12. sınıf, 9 sayfa). PDF'lerdeki QR kodların nereye gittiği henüz bilinmiyor.
+- Katalog şu an BOŞ. Deneme için gelen "Türevin Geometrik Yorumu" PDF'i Mustafa'nın değil: kaldırıldı, başkasına ait PDF depoya konmaz. Yalnız Mustafa'nın kendi hazırladığı PDF'ler eklenir.
+- İlk commit'te o PDF git geçmişinde duruyor (depo gizli). Depo herkese açılmadan önce geçmiş temizlenmeli (Mustafa onayıyla force-push ya da depoyu silip yeniden açmak).
 - Sıradaki: yeni tema XML'ine `gom.js` ve ana sayfaya "Konu PDF'leri" kartı; diğer PDF'ler.
