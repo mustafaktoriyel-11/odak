@@ -54,7 +54,9 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 ## 7. PDF modülü (3 Aralık başladı)
 - Ayrı depo `mustafaktoriyel-11/pdf` → `pdf.mustafaktoriyel.com` (Cloudflare CNAME `pdf` → `mustafaktoriyel-11.github.io`, DNS only). Depo gizli açıldı; Pages için Mustafa herkese açık yapıp Pages'i (main, kök) açmalı.
 - İçerik: `liste.json` (katalog), `dosya/<sınıf>/*.pdf`, `kapak/*.webp`, katalog `index.html`, görüntüleyici `g/?d=<id>` (pdf.js 3.49, `&gom=1` gömme modu, `&gece=1`), `gom.js` (Blogger: `<div class="mf-pdf" data-pdf="ID"></div>`). Ekleme adımları depo README'sinde.
-- Katalogda: TYT Mutlak Değer konu özeti + yeni nesil test (Mustafa'nın, 9. sınıf). Deneme için gelen "Türevin Geometrik Yorumu" PDF'i Mustafa'nın değil: kaldırıldı, başkasına ait PDF depoya konmaz. Yalnız Mustafa'nın kendi hazırladığı PDF'ler eklenir.
+- Katalogda 99 PDF (3 Aralık): TYT 46, AYT 45, yazılıya hazırlık 8 (9/10/11). Hepsi Mustafa'nın (Drive'daki kendi klasörü, aynı şablon). Ekleme: köke yükle → `python3 araclar/ekle.py` (README). Mustafa: "orta vadede çoğu değişecek". Deneme için gelen "Türevin Geometrik Yorumu" PDF'i Mustafa'nın değil: kaldırıldı, başkasına ait PDF depoya konmaz. Yalnız Mustafa'nın kendi hazırladığı PDF'ler eklenir.
 - Geçmiş temizlendi (3 Aralık, Mustafa onayıyla tek commit'e indirildi); depo herkese açılabilir.
 - Yayında: depo herkese açık, Pages + Cloudflare CNAME tamam (3 Aralık). Sitedeki yeni MF temasına `gom.js` (</body> öncesi, defer) ve menüye "PDF'ler" bağlantısı eklendi; Mustafa geri yükledi (3 Aralık).
+- gom.js: İndir fetch+blob ile doğrudan indirir; yazılardaki eski Drive bağlantıları liste.json `drive` kimliğiyle eşleşirse otomatik karta döner. Eski id'ler `takma`.
+- BEKLEYEN: Drive kimlikleri girilmedi; Mustafa'dan blog yedeği (Blogger → Ayarlar → Yönet → İçeriği yedekle) istendi. Ortama Drive/site ağ izni önerildi, Mustafa reddetti.
 - Sıradaki: bir yazıda gömme denemesi (`<div class="mf-pdf" data-pdf="mutlak-deger-konu-ozeti"></div>`), ana sayfaya "Konu PDF'leri" kartı, yeni PDF'ler.
