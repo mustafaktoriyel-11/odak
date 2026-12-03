@@ -82,7 +82,9 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
   - ✅ 9 ve 10. sınıf yayında (Mustafa onayladı): `9-` ve `10-sinif-matematik-1-donem-2-yazili-konu-ozeti` / `-hazirlik-testi`; katalog 103 PDF. pdf deposu `main` = `claude/site-devir-pdf-module-l4q1p8` = `daeefb0`.
   - Kaynaklar pdf deposunda `kaynak/`: şablon (`sablon.css`, `bas.py` → Node Playwright `bas.js`), her sınıf `kaynak/<N>-sinif-2-yazili/` (HTML, PDF, `dogrula.py` 30/30, `ozet_kontrol.py`). `ekle.py` dönem/yazılı numarasını başlıktan okuyor (1. yazılı id'leri değişmedi).
   - Ders: özet örnekleri testin birebir çözümü olmamalı (ilk taslakta öyleydi, düzeltildi); grafik eksen etiketleri ("−1 0" → "−10" gibi okunuyordu) düzeltildi.
-  - ⏳ 11 Matematik (geometrik şekiller 1–18, istatistik 19–24, trigonometri 25–30; MEB sitesi bu ortamdan kapalı, Mustafa ağ iznini yine reddetti; kapsam Mustafa'nın verdiği + ikincil kaynaklar) ve 12 (2018 programı: üstel-log 1–11, diziler 12–19, trigonometri 20–27, dönüşümler 28–30) Sonnet'te hazırlanıyor. 11 Temel Matematik konularını Mustafa bulacak.
+  - ✅ 9 kapsam düzeltmesi yayında (ters V mutlak değer, üçgende iç/dış açı eklendi).
+  - ✅ 11 Matematik yayında: geometri 1–16, istatistik 17–22, trigonometri 23–30 (birim çember, sin/cos/tan/cot, k·f(mx±r)±s, denklemler ve kökler). 12 yayında (2018 programı: üstel-log, diziler + indirgeme/Fibonacci, trigonometri + genel çözüm, dönüşümler + bileşke). Katalog 107 PDF.
+  - ⏳ 11 Temel Matematik: konuları Mustafa verecek. Açık sorular: eski 99 PDF'e `etiketle.py --hepsi`; 10'un 2. yazılısına 1. yazılı geometrisi giriyor mu.
 - Yayından sonra: her PDF için Blogger yazısı (Mustafa yazar; ona `<div class="mf-pdf" data-pdf="ID"></div>` satırlarını ver) ve Search Console'da "Dizine eklenmesini iste" için `k/<id>/` adres listesi.
 
 ## 9. Sonra (sırasıyla öneri)
