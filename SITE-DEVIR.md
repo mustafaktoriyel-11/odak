@@ -1,4 +1,4 @@
-# MustaFaktoriyel sitesi: yeni tema devir notu (son güncelleme 3 Aralık 2026)
+# MustaFaktoriyel sitesi: yeni tema devir notu (son güncelleme 3 Aralık 2026, öğleden sonra)
 
 Yeni bir Claude oturumu bu işe buradan devam eder. Uygulama (MF Odak) tarafı için `PLAY-DEVIR.md`'ye bak; çalışma kuralları (§2) burada da geçerli.
 Mustafa her şeyi **tabletten/telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. **"Dur" derse hemen dur.** Depo herkese açık: şifre, anahtar, kişisel bilgi bu dosyaya yazılmaz.
@@ -11,7 +11,7 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 - ✅ Taslak tasarım onaylandı ("güzel görünüyor"): https://claude.ai/artifact/HnCg48UJJ8C9wKPSHZfVja
   (Design tuvali; iki çizim: `Main.dc.html` masaüstü ana sayfa, `Telefon.dc.html` telefon. Yalnız Mustafa görebiliyor.)
 - ✅ Gizlilik politikası Blogger sayfası v341 metniyle güncellendi (Mustafa yapıştırdı, 2 Aralık gece).
-- ⏳ Sıradaki: taslağı **Blogger tema XML'ine** dönüştürmek. Önce ana sayfa + yazı sayfası, sonra etiket/sayfa görünümleri.
+- ✅ Yeni MF teması asıl sitede yayında (3 Aralık; deneme blogu "MF Deneme" de var). Son tema dosyası: Mustafa'nın gönderdiği `theme-7343143244444272498_3.xml` = bizim `tema-pdf.xml` (PDF betiği + menüde "PDF'ler"). Tema dosyası depoda YOK; değişiklik gerekirse Mustafa'dan güncel yedeği iste, üstüne değiştir, geri yüklesin.
 - Mustafa'ya sorulacak, henüz cevaplanmadı: mevcut sitedeki hangi parçalar mutlaka kalsın (aşağıdaki §4 listesi) ve **deneme blogu** açabilir mi.
 
 ## 3. Taslağın tasarım kararları
@@ -51,13 +51,31 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 - **Haiku (alt ajan, `model: "haiku"`):** dökümler ve envanterler — tema yedeğinden widget/ID/localStorage anahtarı listesi çıkarmak, bağlantı listesi, renk/sınıf taraması, basit karşılaştırmalar.
 - Alt ajana her seferinde bu dosyanın ilgili bölümünü ve net bir çıktı tarifi ver; sonuç Mustafa'ya gitmeden Opus kontrol eder.
 
-## 7. PDF modülü (3 Aralık başladı)
-- Ayrı depo `mustafaktoriyel-11/pdf` → `pdf.mustafaktoriyel.com` (Cloudflare CNAME `pdf` → `mustafaktoriyel-11.github.io`, DNS only). Depo gizli açıldı; Pages için Mustafa herkese açık yapıp Pages'i (main, kök) açmalı.
-- İçerik: `liste.json` (katalog), `dosya/<sınıf>/*.pdf`, `kapak/*.webp`, katalog `index.html`, görüntüleyici `g/?d=<id>` (pdf.js 3.49, `&gom=1` gömme modu, `&gece=1`), `gom.js` (Blogger: `<div class="mf-pdf" data-pdf="ID"></div>`). Ekleme adımları depo README'sinde.
-- Katalogda 99 PDF (3 Aralık): TYT 46, AYT 45, yazılıya hazırlık 8 (9/10/11). Hepsi Mustafa'nın (Drive'daki kendi klasörü, aynı şablon). Ekleme: köke yükle → `python3 araclar/ekle.py` (README). Mustafa: "orta vadede çoğu değişecek". Deneme için gelen "Türevin Geometrik Yorumu" PDF'i Mustafa'nın değil: kaldırıldı, başkasına ait PDF depoya konmaz. Yalnız Mustafa'nın kendi hazırladığı PDF'ler eklenir.
-- Geçmiş temizlendi (3 Aralık, Mustafa onayıyla tek commit'e indirildi); depo herkese açılabilir.
-- Yayında: depo herkese açık, Pages + Cloudflare CNAME tamam (3 Aralık). Sitedeki yeni MF temasına `gom.js` (</body> öncesi, defer) ve menüye "PDF'ler" bağlantısı eklendi; Mustafa geri yükledi (3 Aralık).
-- gom.js: İndir fetch+blob ile doğrudan indirir; yazılardaki eski Drive bağlantıları liste.json `drive` kimliğiyle eşleşirse otomatik karta döner. Eski id'ler `takma`.
-- Drive eşleşmesi tamam (3 Aralık): blog yedeğindeki (Takeout) 38 yazıda 99 Drive bağlantısı → 99 PDF, her kayıtta `drive` ve `yazi` (yazı yolu). Gerçek yazı içerikleriyle test edildi: 99 kart, eski bağlantı kalmadı. Ortama Drive/site ağ izni önerildi, Mustafa reddetti; site buradan açılamıyor, kontrol Mustafa'nın ekran görüntüsüyle.
-- Sıradaki: bir yazıda gömme denemesi (`<div class="mf-pdf" data-pdf="mutlak-deger-konu-ozeti"></div>`), ana sayfaya "Konu PDF'leri" kartı, yeni PDF'ler.
-- Arama motoru (3 Aralık): her PDF için `k/<id>/` tanıtım sayfası, `sitemap.xml`, `robots.txt` (`/g/` kapalı). Search Console'a `pdf.mustafaktoriyel.com` eklenip sitemap gönderilecek (Mustafa).
+## 7. PDF modülü (3 Aralık; yayında)
+**Depo ve adres:** `mustafaktoriyel-11/pdf` (herkese açık, varsayılan dal `claude/site-devir-pdf-module-l4q1p8`; GitHub Pages `main`'den yayınlar → ikisine de push: `git push origin <dal> <dal>:main`). Adres `pdf.mustafaktoriyel.com` (Cloudflare CNAME `pdf` → `mustafaktoriyel-11.github.io`, DNS only, HTTPS açık).
+
+**Kural:** depoya yalnız Mustafa'nın kendi hazırladığı PDF'ler girer. (Başkasına ait bir PDF yanlışlıkla girdi; kaldırıldı ve git geçmişi Mustafa onayıyla temizlendi.)
+
+**Yapı:**
+- `liste.json`: katalog, sıra müfredat sırası. Alanlar: `id, baslik, tur (Konu özeti|Test|Yazılı testi), sinav (TYT|AYT|Yazılı), sinif (yalnız yazılı), ders, unite, bolumler[], soru, sure_dk, sayfa, boyut_kb, dosya, kapak, ilgili (özet↔test), drive[] (eski Drive kimliği), yazi (blog yazısı yolu), takma[] (eski id), eklenme, guncelleme`.
+- `dosya/{tyt,ayt,9,10,11}/<id>.pdf`, `kapak/<id>.webp`.
+- `index.html` + `js/katalog.js`: katalog (TYT/AYT/Yazılıya hazırlık filtreleri, arama; `?s=TYT`, `?q=...`).
+- `g/?d=<id>`: pdf.js 3.49 görüntüleyici (`&gom=1` gömme, `&gece=1`), "Testine geç / Konu özetine geç". robots.txt ile taranmaya kapalı.
+- `k/<id>/`: her PDF'in arama motoru tanıtım sayfası (schema.org LearningResource), `sitemap.xml`, `robots.txt` → `araclar/sayfalar.py` üretir.
+- `gom.js`: Blogger temasında yüklü. `<div class="mf-pdf" data-pdf="ID"></div>` → kart (Göz at = iframe, İndir = fetch+blob ile doğrudan indirme). Ayrıca yazılardaki eski Drive "TIKLA" bağlantılarını `drive` kimliğinden tanıyıp otomatik karta çevirir (99/99 eşleşti, blog yedeğiyle test edildi). Yazıların kendisi değişmedi.
+- **PDF ekleme/güncelleme:** Mustafa PDF'leri GitHub'da depo köküne yükler (Add file → Upload files) → `python3 araclar/ekle.py` (ilk sayfadaki başlıktan sınav/ders/konu okur; dosya adında `Test` varsa test; aynı konu gelirse üzerine yazar, adres değişmez, drive/yazi/takma korunur; sonunda sayfalar.py'yi çalıştırır) → commit → iki dala push.
+- Durum: 99 PDF (TYT 46, AYT 45, yazılıya hazırlık 8: 9, 10, 11 Matematik, 11 Temel Matematik; hepsi 1. dönem 1. yazılı). Search Console: `mustafaktoriyel.com` alan adı mülkü (pdf. dahil), sitemap gönderildi (3 Aralık, ilk durum "Getirilemedi" = yeni gönderim, 1–2 gün beklenecek).
+- Bu ortamın ağı drive.google.com ve *.mustafaktoriyel.com'a kapalı; Mustafa ağ izni önerisini reddetti. Canlı kontrol Mustafa'nın ekran görüntüsüyle yapılır.
+
+## 8. SIRADAKİ İŞ: 1. dönem 2. yazılıya hazırlık PDF'leri (acil, aralık sonu–ocak yazılıları)
+- Mustafa konuları (2. yazılının kapsadığı temalar/kazanımlar) verecek. Biz **mevcut PDF tasarımında** her sınıf için **konu özeti + yazılı hazırlık testi** hazırlayacağız. Sınıflar: 9, 10, 11 Matematik, 11 Temel Matematik (12 sorulacak).
+- **Tasarım kaynağı:** PDF'ler Chromium'da HTML'den basılmış; HTML kaynağı bizde YOK. Önce Mustafa'ya sor: kaynak HTML/şablon var mı, hangi araçla üretti? Yoksa mevcut PDF'lerden birebir yeniden kur. Örnekler: `dosya/9/9-sinif-matematik-1-yazili-konu-ozeti.pdf` (3 sayfa), `dosya/9/9-sinif-matematik-1-yazili-hazirlik-testi.pdf` (6 sayfa, 30 soru, 60 dk); TYT/AYT örnekleri: `dosya/tyt/tyt-mutlak-deger-konu-ozeti.pdf`, `...-yeni-nesil-test.pdf`. Ortak öğeler: A4; sol üstte küçük logo (mavi kare "M!" + "mustafaktoriyel"), sağ üstte "<Sınıf> Matematik • …"; başlık kutusu (logo + büyük başlık + • ile ayrılmış alt konular); turuncu sol kenarlı açıklama şeridi; lacivert bölüm çubuğu; numaralı mavi başlıklı kutular (sağ üstte ilgili soru numaraları "S. 1, 2"); testte "Adı Soyadı / Sınıf / No / Süre" satırı, numaralı sorular, A)–E) şıkları, altta sayfa numarası. Renkler §3. Önce `pdftoppm` ile sayfaları görüntüye çevirip incele.
+- Çıktı adları: `9_Sinif_Matematik_1Donem_2Yazili_Konu_Ozeti.pdf`, `..._2Yazili_Hazirlik_Testi.pdf` gibi. **ekle.py'yi düzelt:** şu an yazılılara sabit `unite='1. Dönem 1. Yazılı'` ve id `...-1-yazili-...` veriyor; ilk sayfadaki başlıktan dönem/yazılı numarasını okusun (2. yazılı ayrı id: `9-sinif-matematik-1-donem-2-yazili-konu-ozeti` gibi; 1. yazılı id'leri DEĞİŞMESİN).
+- Matematik doğruluğu kritik: her sorunun cevabını hesapla/doğrula, cevap anahtarı ekle (mevcut testlerde var mı bak), Mustafa'ya göstermeden önce kontrol et.
+- Yayından sonra: her PDF için Blogger yazısı (Mustafa yazar; ona `<div class="mf-pdf" data-pdf="ID"></div>` satırlarını ver) ve Search Console'da "Dizine eklenmesini iste" için `k/<id>/` adres listesi.
+
+## 9. Sonra (sırasıyla öneri)
+- Ana sayfaya "Konu PDF'leri" kartı (tema değişikliği; Mustafa'dan güncel tema yedeği iste).
+- Yazıların altına "Tüm TYT/AYT PDF'leri" bağlantısı; gom.js kart başlığını `k/<id>/` sayfasına bağlamak (iç bağlantı).
+- Telefonda görüntüleyicide yakınlaştırma düğmeleri gizli; parmakla büyütme Mustafa'nın telefonunda denenmeli.
+- Mustafa'nın kontrolü bekleniyor: birkaç yazıda TIKLA → kart dönüşümü (Trigonometri 5, Türev 6 kart; Mutlak Değer 2 kart).
