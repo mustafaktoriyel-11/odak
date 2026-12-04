@@ -1,4 +1,4 @@
-# MustaFaktoriyel sitesi: yeni tema devir notu (son güncelleme 4 Aralık 2026, gece)
+# MustaFaktoriyel sitesi: yeni tema devir notu (son güncelleme 4 Aralık 2026; §12 bitti, sıradaki iş §13)
 
 Yeni bir Claude oturumu bu işe buradan devam eder. Uygulama (MF Odak) tarafı için `PLAY-DEVIR.md`'ye bak; çalışma kuralları (§2) burada da geçerli.
 Mustafa her şeyi **tabletten/telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. **"Dur" derse hemen dur.** Depo herkese açık: şifre, anahtar, kişisel bilgi bu dosyaya yazılmaz.
@@ -165,3 +165,22 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 - ✅ **Yazdır düğmesi (pdf main cc3a9a5, 5 Aralık):** blog PDF kartlarında (gom.js `yazdir()`: fetch → blob → gizli iframe → print) ve görüntüleyicide (`#yazdir`, aynı kökenli PDF iframe'i). Yalnız `(pointer:fine)` cihazlarda; telefon/tablette gizli (Android Chrome PDF'i gösteremiyor, indiriyor). 8 sn sonra düğme kendini sıfırlar. Mustafa bilgisayarda kontrol edecek.
 - ✅ **Tek gece düğmesi (pdf main e3874bf):** görüntüleyicideki "Sayfaları koyulaştır" (#koyu) kaldırıldı; ay/güneş düğmesi (html.mf-gece) artık PDF sayfalarını da koyulaştırır (yalnız ekranda CSS filtresi; indirme/yazdırma beyaz). Blog gömmesinde blogun gece moduna uyar.
 - ✅ **Ders renkleri (pdf main 27f4d29):** kapak şablonunda konular.json `"tema"`: yok = mavi (matematik), `"turuncu"` = geometri, `"yesil"` = problemler. Açılar turuncu, etiketi "TYT Geometri". Kapaklar konu PDF'iyle birlikte yapılır, önceden değil (Mustafa ile karar). Ana sayfa "Çok okunanlar" → "En çok çalışılan konular", bağlantı `data:post.url` (theme-cok-calisilanlar.xml verildi).
+
+## 13. SIRADAKİ İŞ: konu özetlerini anlaşılır hâle getirme (Mustafa, 4 Aralık)
+§12 ve öncesi bitti, hepsi yayında (yukarıdaki ✅ satırları). Yeni oturum buradan başlar.
+
+**Mustafa'nın isteği:** mevcut TYT/AYT konu özetleri konuyu bilmeyen biri için anlaşılması zor; anlatım yetersiz (özellikle **Türev** ve **İntegral**). Sıfırdan yazılmayacak, ama konuyu bilmeyen birinin anlayacağı kurallarla ilerleyecek biçimde **revize** edilecek.
+- **Kapsam:** 45 TYT/AYT konu özeti (TYT 24 = Matematik 22 + Geometri 2, AYT 21), şimdi hepsi 2 sayfa (Trigonometri-2 1 sayfa). Liste: `liste.json`'da `tur == "Konu özeti"` ve `sinav != "Yazılı"`. Yazılı özetleri kapsam dışı (yeni ve kaynağı bizde).
+- **Testlere dokunulmaz.** Özet yeniden yazılırken testlere bakmak gerekmez; amaç mevcut anlatımı anlaşılır kılmak. (Kutulardaki "S. 1, 2…" test soru numaraları ve "Bu özet … testindeki 30 sorunun çözümü için…" cümlesi ne olacak? Pilotta Mustafa'ya sor; öneri: kaldır, çünkü kutular değişince numaralar tutmaz.)
+- **Tasarım aynı:** mevcut sayfa tasarımı korunur (başlık kutusu, şerit, iki sütun kutular, formül/ipucu/uyarı). Kaynak şablon: pdf deposu `kaynak/` (`sablon.css`, `konu-ozeti.html`, `bas.py`, README); 2. yazılı özetleri bu şablonla eski tasarımın birebir aynısı olarak üretildi.
+- **Eski özetlerin HTML kaynağı YOK:** her özet PDF'ten (metin `pdftotext -layout`, şekiller sayfa görüntüsünden) şablona yeniden kurulur, `kaynak/<id>/konu-ozeti.html`. Şekiller satır içi SVG olarak yeniden çizilir.
+- **Anlatım kuralı (pilotta Mustafa'yla netleşecek):** her kutuda kısa tanım/kural → neden öyle (bir cümle) → 1 çözümlü mini örnek → sık hata/ipucu. Sade Türkçe, "sen" dili. Sayfa sayısı artabilir (2 → 3–4 normal).
+- **QR:** yenilenen özetlerin alt bilgisine QR + "Sınıfta çoğaltıp dağıtabilirsiniz" (`<meta name="qr" content="https://pdf.mustafaktoriyel.com/k/<id>/">`, bkz. §12 QR; `bas.py`/`bas.js` hazır).
+- **Yayın:** aynı `id` ve dosya adı (`dosya/{tyt,ayt}/<id>.pdf`) → bağlantılar değişmez. Sonra `etiketle.py <id>`, `liste.json` `sayfa`/`boyut_kb` (indent=1, sondaki satır sonu korunur), `kapak/<id>.webp` yeniden üret, `araclar/sayfalar.py`. Blogger'a dokunmak gerekmez (yazılardaki Drive "TIKLA" bağlantılarını gom.js karta çeviriyor). Drive'daki eski kopyalar eski kalır; Mustafa isterse Drive'da "Sürümleri yönet" ile yenisini yükler (bağlantı aynı kalır).
+- **Çalışma biçimi (Mustafa: "Sonnet ve Haiku'yla çalışmazsak kota yetmez", §6):**
+  1. Pilot: **AYT Türev-1** (Opus plan + kontrol, Sonnet yazar). Önce/sonra görüntüsü Mustafa'ya; "sorun yok" derse aynı konseptle devam.
+  2. Partiler hâlinde (3–5 özet): Haiku mevcut PDF'in envanterini çıkarır (kutular, kurallar, formüller, şekiller → JSON/MD); Sonnet HTML'i yazar ve basar; Opus matematik doğruluğu + görsel kontrol yapar, partiden 1 sayfa örneği Mustafa'ya gösterir.
+  3. Öncelik: Türev 1–3 → İntegral 1–3 → Limit/Süreklilik → kalan AYT → TYT.
+  4. Her parti: önce dalda commit, Mustafa "gönder" deyince main.
+- Durum: henüz başlanmadı.
+
