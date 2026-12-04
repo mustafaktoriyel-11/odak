@@ -182,10 +182,11 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
   2. Partiler hâlinde (3–5 özet): Haiku mevcut PDF'in envanterini çıkarır (kutular, kurallar, formüller, şekiller → JSON/MD); Sonnet HTML'i yazar ve basar; Opus matematik doğruluğu + görsel kontrol yapar, partiden 1 sayfa örneği Mustafa'ya gösterir.
   3. Öncelik: Türev 1–3 → İntegral 1–3 → Limit/Süreklilik → kalan AYT → TYT.
   4. Her parti: önce dalda commit, Mustafa "gönder" deyince main.
-- **Durum (§13, 4 Aralık; pdf deposu çalışma dalı `claude/bolum-13-baslat-oku0w5`, main'e HENÜZ gönderilmedi):**
+- **Durum (§13, 4 Aralık; pdf deposu çalışma dalı `claude/bolum-13-baslat-oku0w5`, yayınlananlar main'de):**
   - ✅ Pilot Türev 1 Mustafa onaylı ("sorun yok"). Kaynaklar `kaynak/<id>/konu-ozeti.html`; 3–4 sayfa, sayfada 2 kutu.
   - ✅ Parti 1 (Türev 2–3, İntegral 1–2) ve parti 2 (İntegral 3, Limit, Süreklilik, Fonksiyonlar 1–2) Mustafa onaylı. Toplam 10 özet hazır.
-  - ⏳ Parti 3: İkinci Dereceden Denklemler, Eşitsizlikler, Parabol, Polinomlar, Trigonometri 1.
+  - ✅ Parti 3 (İkinci Dereceden Denklemler, Eşitsizlikler, Parabol, Polinomlar, Trigonometri 1).
+  - ✅ **15 özet YAYINDA (pdf main 2afbf03, 4 Aralık):** Mustafa'nın isteğiyle eskilerin yerine basıldı (aynı adres), kapak, liste.json sayfa/boyut_kb/guncelleme, k/ sayfaları, sitemap. Betik mantığı: kaynak/<id> → bas.py → dosya/ayt/<id>.pdf, ekle.kapak, etiketle.main, sayfalar.py. Drive'daki kopyalar eski (Mustafa isterse 'Sürümleri yönet').
   - Sırada: Trigonometri 2–3, Üstel-Log 1–2, Aritmetik/Geometrik dizi, Sayma-Olasılık (AYT), sonra 23 TYT özeti.
   - **Mustafa'nın kesin kuralları:** (1) Şekillerde hiçbir yazı/sayı/etiket bir çizgiye, eğriye, eksene, kesikli kılavuza, gölgeye ya da başka yazıya değmez/binmez; şekil kenarda kesilmez. (2) Kutular numara sırasıyla okunur (1|2, 3|4 …), geri dönüş yok. Alt ajan "çakışma yok" dese de Opus 200 dpi kırpıp bakmalı: çoğu partide yine çakışma çıktı.
   - Alt ajan talimatı (bulut oturumu scratchpad'inde, kalıcı değil): kural → Neden? → çözümlü örnek(ler) → Sık hata/İpucu; "S." no ve "30 soru" yok; emoji yok (SVG); QR meta; her örnek python ile doğrulanır, Opus ayrıca çözer.
