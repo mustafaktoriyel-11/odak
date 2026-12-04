@@ -1,4 +1,4 @@
-# MustaFaktoriyel sitesi: yeni tema devir notu (son güncelleme 4 Aralık 2026; §13 bitti)
+# MustaFaktoriyel sitesi: yeni tema devir notu (son güncelleme 4 Aralık 2026; §13 bitti, sıradaki iş §14: geometri)
 
 Yeni bir Claude oturumu bu işe buradan devam eder. Uygulama (MF Odak) tarafı için `PLAY-DEVIR.md`'ye bak; çalışma kuralları (§2) burada da geçerli.
 Mustafa her şeyi **tabletten/telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. **"Dur" derse hemen dur.** Depo herkese açık: şifre, anahtar, kişisel bilgi bu dosyaya yazılmaz.
@@ -193,4 +193,25 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
   - **Mustafa'nın kesin kuralları:** (1) Şekillerde hiçbir yazı/sayı/etiket bir çizgiye, eğriye, eksene, kesikli kılavuza, gölgeye ya da başka yazıya değmez/binmez; şekil kenarda kesilmez. (2) Kutular numara sırasıyla okunur (1|2, 3|4 …), geri dönüş yok. Alt ajan "çakışma yok" dese de Opus 200 dpi kırpıp bakmalı: çoğu partide yine çakışma çıktı.
   - **Alt ajan talimatı artık pdf deposunda: `kaynak/ozet-talimat.md`** (pdf dalı `claude/bolum-13-baslat-oku0w5`; `<scratchpad>` yerine oturumun scratchpad yolunu yaz). Yayın: `python3 araclar/ozet-yayinla.py <id...>` sonra commit + main'e push. Her alt ajana: talimatı oku + ID + onaylı örnek klasörleri. Özet: kural → Neden? → çözümlü örnek(ler) → Sık hata/İpucu; "S." no ve "30 soru" yok; emoji yok (SVG); QR meta; her örnek python ile doğrulanır, Opus ayrıca çözer.
   - Yayın ("Gönder" gelince): `bas.py` ile `dosya/{ayt,tyt}/<id>.pdf` üzerine bas, `etiketle.py <id>`, `liste.json` sayfa/boyut_kb, `kapak/<id>.webp`, `araclar/sayfalar.py`; Blogger'a dokunulmaz.
+
+## 14. SIRADAKİ İŞ: geometri konu özetleri + yeni nesil testler (Mustafa, 4 Aralık)
+§13 bitti (45 özet yayında). Yeni oturum buradan başlar. **Sonnet ve Haiku'yla ortak çalışılır (kota dostu)**; Opus yalnız plan, karar, şüpheli yerlere bakma ve yayın.
+
+**İstek:** sitedeki geometri konuları için, mevcut TYT/AYT PDF'leriyle **aynı formatta** yeni **konu özeti + yeni nesil test** çiftleri. Konular **sırayla**, her konu tamamlanıp yayınlanınca sıradakine geçilir.
+- Şu an sitede geometri olarak yalnız **Doğruda Açılar** ve **Üçgende Açılar** var (özet §13'te yenilendi, testleri eski ama aynı formatta). Bunlar tamam sayılır; sıra 3. konudan başlar.
+- **İlk iş (Haiku):** sitedeki geometri konu listesini çıkar: pdf deposunda `python3 araclar/blogger.py liste` (dal `claude/blogger-api-setup-d3k05p`, §10) + Blogger'daki YKS sayfası (`/p/yks.html`) ve menü. Liste Mustafa'ya kısaca gösterilir, onaylanan sıra buraya yazılır. Sitede liste yoksa varsayılan TYT geometri sırası (Mustafa onaylasın): Dik Üçgen ve Pisagor → İkizkenar ve Eşkenar Üçgen → Üçgende Açıortay → Üçgende Kenarortay → Üçgende Eşlik ve Benzerlik → Açı–Kenar Bağıntıları → Üçgende Alan → Çokgenler → Dörtgenler (Yamuk, Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Deltoid; gerekirse 2–3 PDF) → Çember ve Daire → Noktanın ve Doğrunun Analitiği → Katı Cisimler. AYT ek: Çemberin Analitiği, Dönüşümler.
+- **Format (birebir mevcut gibi):**
+  - Konu özeti: §13 tarzı (onaylı örnekler `kaynak/tyt-dogruda-acilar-konu-ozeti/`, `kaynak/tyt-ucgende-acilar-konu-ozeti/`; talimat `kaynak/ozet-talimat.md`). Üst yazı `TYT Geometri • <Konu>`, QR meta, kutu: kural → Neden? → çözümlü örnek → Sık hata/İpucu.
+  - Test: mevcut `dosya/tyt/tyt-dogruda-acilar-yeni-nesil-test.pdf` gibi: başlık kutusu (TYT Geometri / `<Konu> – Yeni Nesil Test` / bölüm listesi), Ad-Sınıf-No-Süre 50 dk satırı, "30 YENİ NESİL soru" bilgi kutusu, iki sütun `.sorular > .soru` (`.no`, `.yn`), 5 şık A–E, şekiller satır içi SVG, son sayfa **Cevap Anahtarı ve Kısa Çözümler**. Şablon `kaynak/test.html` + `kaynak/README.md`; tam örnek kaynak `kaynak/12-sinif-2-yazili/test.html` ve onun `dogrula.py`'si (her soruyu python'la çözer, tek doğru şık + anahtar uyumu, 30/30). Test PDF'lerine de QR meta konur (yeni PDF).
+  - Yeni nesil = gerçek hayat bağlamı (makas, yelpaze, harita, kat planı…) + şekil; emoji YOK (eski testte ✂️ vardı, yenilerde SVG simge).
+- **Kimlik ve katalog:** `id` = `tyt-<konu-slug>-konu-ozeti` / `tyt-<konu-slug>-yeni-nesil-test`, dosya `dosya/tyt/<id>.pdf`, `ders: "Geometri"`, `ilgili` birbirini gösterir, `soru: 30`, `sure_dk: 50`. Ekleme: PDF'leri depo köküne koyup `python3 araclar/ekle.py` (önce `araclar/ekle.py` içindeki `SIRA['TYT']` listesine konuyu doğru yere ekle). Sonra `etiketle.py <id>`, `araclar/sayfalar.py`. Kapakta geometri turuncu (§12 ders renkleri); blog yazısı görseli için `kaynak/gorsel/konular.json`'a `"tema": "turuncu"`.
+- **Blog yazısı:** her konu için Blogger yazısı gerekir (mevcutlar gibi: özet + test kartı, zengin metin, kapak görseli). §10–§12 araçlarıyla (`blogger.py`, `blogger/is.json`, workflow) yeni yazı oluşturma eklenmesi gerekebilir; yeni yazı yayınlamadan önce Mustafa'ya sor.
+- **İş akışı (her konu = 1 parti):**
+  1. Haiku: konunun MEB/YKS kazanım listesi + kutu planı (8–10 kutu) ve test için 30 soru konusu dağılımı (kolaydan zora) → kısa MD.
+  2. Sonnet (yazar-1): konu özeti `kaynak/<ozet-id>/konu-ozeti.html` (talimat `kaynak/ozet-talimat.md`).
+  3. Sonnet (yazar-2, paralel): test `kaynak/<test-id>/test.html` + `dogrula.py` (30/30, her soru python'la; geometri sorularında koordinatlı kurulum ile ölç).
+  4. Sonnet (kontrolcü): scratchpad'deki kontrol talimatı mantığıyla (matematiği bağımsız çöz, her SVG'yi 3x PNG'ye alıp bak — Playwright ile sayfadaki her `<svg>`'yi deviceScaleFactor 3'te ayrı PNG yap, çakışma/kesilme/çizim–değer uyumu, kutu sırası, şıklarda tek doğru). Talimat pdf deposunda `kaynak/kontrol-talimat.md`, araç `kaynak/svgler.js` (main'de). Test için kontrolcüye ayrıca: her soruda tek doğru şık, anahtar = `dogrula.py`.
+  5. Opus: raporları okur, şüpheli şekle bakar, ilk konuda (pilot) özet + testten birer sayfayı Mustafa'ya gösterir. Onaydan sonra Mustafa'nın §13 kuralı geçerli: "göstermene gerek yok, bitince gönder, devam et".
+- **Mustafa'nın kesin kuralları (geçerli):** şekillerde hiçbir yazı çizgiye/yaya/eksene/kesikli çizgiye/dolguya/başka yazıya değmez, şekil kesilmez; açı yayı ve etiketi doğru açının içinde, çizim yazılan dereceye/uzunluğa uygun; kutular ve sorular numara sırasıyla okunur, geri dönüş yok.
+- Not: Sonnet 5 saatlik kotaya takılırsa ajanı SendMessage ile kaldığı yerden sürdür. Paralel en çok ~6 ajan.
 
