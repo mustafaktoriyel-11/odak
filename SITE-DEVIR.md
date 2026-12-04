@@ -1,4 +1,4 @@
-# MustaFaktoriyel sitesi: yeni tema devir notu (son güncelleme 4 Aralık 2026; §14 geometri sürüyor: Dik Üçgen ve Pisagor)
+# MustaFaktoriyel sitesi: yeni tema devir notu (son güncelleme 4 Aralık 2026; §14 geometri: Dik Üçgen yayında; sıradaki Özel Üçgenler, önce Mustafa'yla konuş)
 
 Yeni bir Claude oturumu bu işe buradan devam eder. Uygulama (MF Odak) tarafı için `PLAY-DEVIR.md`'ye bak; çalışma kuralları (§2) burada da geçerli.
 Mustafa her şeyi **tabletten/telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. **"Dur" derse hemen dur.** Depo herkese açık: şifre, anahtar, kişisel bilgi bu dosyaya yazılmaz.
@@ -219,5 +219,9 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
 - ✅ **Onaylı sıra (Mustafa, sitedeki `/p/yks.html` ile aynı):** Açılar (hazır) → Dik Üçgen ve Pisagor → Özel Üçgenler → Açıortay → Kenarortay → Üçgende Alan → Benzerlik → Açı–Kenar Bağıntıları → Çokgenler → Dörtgenler → Çember ve Daire → Katı Cisimler; AYT: Analitik Geometri → Dönüşüm Geometrisi → Çemberin Analitiği (sayfada ayrıca Üçgenler/Dörtgenler/Çember/Katı Cisimler (AYT) var; sırası gelince Mustafa'ya sor).
 - `blogger.py` yeni salt-okuma komutu `sayfa_goster` (iş listesinde `{"komut":"sayfa_goster","yol":"/p/yks.html"}`); workflow `blogger-is.yml` yeni dalda da çalışır.
 - Ortak brif şablonu: konu başına scratchpad'de `brief-<konu>.md` (id'ler, üst yazı, bölüm listesi, düzeltmeler). Testlerin HTML kaynağı yeni konularda `kaynak/<test-id>/test.html` + `dogrula.py`.
-- Sürüyor: Dik Üçgen ve Pisagor (pilot) — özet + test yazılıyor.
+- ✅ **Dik Üçgen ve Pisagor YAYINDA (pdf main 705b572, katalog 111).** Özet 3 s./10 kutu (mavi, §13 tarzı), test 6 s./30 YN soru, anahtar CADBEBACEDBACEDBACEDADCEBACDEC, `dogrula.py` 30/30. Mustafa pilot sayfaları görüp "yayınla" dedi. Blog yazısı YOK (sorulacak).
+- Karar: geometri **testleri turuncu tema** (yayındaki geometri testleri gibi): test.html head'inde `:root{--lacivert:#b85a1c;--mavi:#d2752f}`. Özetler mavi kalır (onaylı §13 özetleri gibi).
+- `ekle.py` bölüm listesini ilk sayfadan eksik okuyabilir (uzun liste): yayından sonra liste.json `bolumler`'i kontrol et.
+- Not: varsayılan dal `claude/site-devir-pdf-module-l4q1p8` main'in gerisinde ve ayrışmış (§13'ten beri); Pages main'den yayınlar, yalnız main'e push yeterli.
+- **Mustafa "devamı öncesi dur, konuşalım" dedi (4 Aralık gece):** Özel Üçgenler'e geçmeden önce Mustafa'yla konuş.
 
