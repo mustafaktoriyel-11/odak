@@ -1,4 +1,4 @@
-# MustaFaktoriyel sitesi: yeni tema devir notu (son güncelleme 4 Aralık 2026; §13 bitti, sıradaki iş §14: geometri)
+# MustaFaktoriyel sitesi: yeni tema devir notu (son güncelleme 4 Aralık 2026; §14 geometri sürüyor: Dik Üçgen ve Pisagor)
 
 Yeni bir Claude oturumu bu işe buradan devam eder. Uygulama (MF Odak) tarafı için `PLAY-DEVIR.md`'ye bak; çalışma kuralları (§2) burada da geçerli.
 Mustafa her şeyi **tabletten/telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. **"Dur" derse hemen dur.** Depo herkese açık: şifre, anahtar, kişisel bilgi bu dosyaya yazılmaz.
@@ -214,4 +214,10 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
   5. Opus: raporları okur, şüpheli şekle bakar, ilk konuda (pilot) özet + testten birer sayfayı Mustafa'ya gösterir. Onaydan sonra Mustafa'nın §13 kuralı geçerli: "göstermene gerek yok, bitince gönder, devam et".
 - **Mustafa'nın kesin kuralları (geçerli):** şekillerde hiçbir yazı çizgiye/yaya/eksene/kesikli çizgiye/dolguya/başka yazıya değmez, şekil kesilmez; açı yayı ve etiketi doğru açının içinde, çizim yazılan dereceye/uzunluğa uygun; kutular ve sorular numara sırasıyla okunur, geri dönüş yok.
 - Not: Sonnet 5 saatlik kotaya takılırsa ajanı SendMessage ile kaldığı yerden sürdür. Paralel en çok ~6 ajan.
+
+**Durum (§14, 4 Aralık akşam; pdf çalışma dalı `claude/site-devir-14-geometri`, main'den açıldı):**
+- ✅ **Onaylı sıra (Mustafa, sitedeki `/p/yks.html` ile aynı):** Açılar (hazır) → Dik Üçgen ve Pisagor → Özel Üçgenler → Açıortay → Kenarortay → Üçgende Alan → Benzerlik → Açı–Kenar Bağıntıları → Çokgenler → Dörtgenler → Çember ve Daire → Katı Cisimler; AYT: Analitik Geometri → Dönüşüm Geometrisi → Çemberin Analitiği (sayfada ayrıca Üçgenler/Dörtgenler/Çember/Katı Cisimler (AYT) var; sırası gelince Mustafa'ya sor).
+- `blogger.py` yeni salt-okuma komutu `sayfa_goster` (iş listesinde `{"komut":"sayfa_goster","yol":"/p/yks.html"}`); workflow `blogger-is.yml` yeni dalda da çalışır.
+- Ortak brif şablonu: konu başına scratchpad'de `brief-<konu>.md` (id'ler, üst yazı, bölüm listesi, düzeltmeler). Testlerin HTML kaynağı yeni konularda `kaynak/<test-id>/test.html` + `dogrula.py`.
+- Sürüyor: Dik Üçgen ve Pisagor (pilot) — özet + test yazılıyor.
 
