@@ -3,6 +3,7 @@
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
+- 🔑 **Yükleme anahtarı yedeği yok (9 Ara, Mustafa "dursun ama not et"):** Mustafa MF Odak yükleme anahtarı dosyasını/şifresini kaybetti; anahtar yalnız odak deposunun GitHub Secrets'ında, derlemeler çalışıyor. Play App Signing açık → gerekirse yeni anahtar üretilip Play Console › Uygulama bütünlüğü › Uygulama imzalama'dan 'yükleme anahtarını sıfırla' istenir (Lex Odak'ta 9 Ara'da yapıldığı gibi: anahtar Claude oturumunda üretildi, Mustafa Drive'a yedekledi, gizli değerleri telefondan GitHub'a ekledi — proxy Secrets API'sine izin vermiyor). Şimdilik yapılmayacak.
 - 🧹 **Sayaç tablosu otomatik temizlik (Apps Script) — Mustafa istedi, ileride yapılacak (8 Ara).** Gizlilik metni ve `/veri-silme/` "sayaç kayıtları en fazla 12 ay tutulur" diyor. Şimdilik Mustafa yılda en az bir kez tabloyu toplu silecek. Yapılacak: sayaç tablosunun Apps Script projesine zaman tetikleyicili (ayda bir) fonksiyon; zaman damgası sütunu 12 aydan eski satırları siler. Lex Odak için de aynısı (lexodak deposu ANDROID-YAYIN-DEVIR.md). Mustafa telefonda yapıştıracak, adım adım anlat.
 - ⚡ **Performans denetimi (8 Aralık, Lex Odak'tan taşınacak): ayrı not `PERFORMANS-DEVIR.md`.**
 - 🌐 **Site (Blogger) yeni tema işi ayrı notta: `SITE-DEVIR.md`** (taslak onaylandı, sırada tema XML'i).
