@@ -13,13 +13,31 @@
   function acikMi(){return !!document.querySelector(KAPLAMA);}
   function kilitMi(){return acikMi()||!!document.querySelector(TAM);}
   function denetle(){
-    bekle=0;var k=kilitMi();if(k===kilitli)return;
+    bekle=0;var _t=performance.now();
+    try{var k=kilitMi();if(k===kilitli)return;
     kilitli=k;
     if(k){sx=window.pageXOffset;sy=window.pageYOffset;}
-    kok.classList.toggle('mf-kilit',k);
+    kok.classList.toggle('mf-kilit',k);}
+    finally{if(window.MF_OLC_IS)MF_OLC_IS('kilit denetimi',_t);}
   }
   function planla(){if(!bekle)bekle=requestAnimationFrame(denetle);}
-  new MutationObserver(planla).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['class','hidden']});
+  // Yalnız kaplama olabilecek öğelerle ilgili değişiklikler denetimi tetikler (durum sınıfları .acik / :not([hidden]) dışarıda bırakılmış "olası kaplama" seçicisi).
+  // Her KAPLAMA/TAM seçicisi yalnız öğenin kendi id/sınıf/hidden durumuna bakar, o yüzden başka öğelerin (ör. sayaç yazıları) değişimi sonucu etkilemez.
+  var OLASI='.pm-sheet,#alarm,#sik-sor,#pm-curu,#koc-onay,#pm-not,#pm-dnm,#sil-p,#alm-izn,#bil-izn,#sik-izn,#ders-sec,#gzl,.kt-ort,.el-ort,.iz-pencere,.iz-sahne,.sl-ekran,.sl-od,#kt-gor,#kt-soru-gor';
+  var ESKI=/(?:^|\s)(?:acik|pm-sheet|kt-ort|el-ort|iz-pencere|iz-sahne|sl-ekran|sl-od)(?:\s|$)/;   // sınıf kaybedilerek kaplama olmaktan çıkan öğe: eski değerden yakalanır
+  function olasi(n){return n.nodeType===1&&(n.matches(OLASI)||!!n.querySelector(OLASI));}
+  new MutationObserver(function(kayit){
+    if(bekle)return;
+    for(var i=0;i<kayit.length;i++){var r=kayit[i];
+      if(r.type==='attributes'){
+        if(r.target.matches(OLASI)||(r.attributeName==='class'&&r.oldValue&&ESKI.test(r.oldValue))){planla();return;}
+      }else{
+        var a=r.addedNodes,b=r.removedNodes,j;
+        for(j=0;j<a.length;j++)if(olasi(a[j])){planla();return;}
+        for(j=0;j<b.length;j++)if(olasi(b[j])){planla();return;}
+      }
+    }
+  }).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeOldValue:true,attributeFilter:['class','hidden']});
   denetle();
 
   // Bu yönde gerçekten kayabilen, kaplamanın içindeki en yakın kaydırılabilir öğe var mı?

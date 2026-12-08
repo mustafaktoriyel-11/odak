@@ -23,7 +23,14 @@
     kcYerlestir();if(mq2.addEventListener)mq2.addEventListener('change',kcYerlestir);else if(mq2.addListener)mq2.addListener(kcYerlestir);}
   // tablet panosu: Yolculuk kutucuğu + sayfa yüksekliği (ekrana tam otursun, kaydırma gerekmesin)
   var yol=document.createElement('section');yol.className='kart tb-yol';yol.id='tb-yol';yan.insertBefore(yol,hk);
-  function yolYaz(){var o=null;try{o=window.MF_IZ_OZET&&window.MF_IZ_OZET();}catch(e){}
+  var yolImza='',mqTel=window.matchMedia('(max-width:759px)'),yolTel=mqTel.matches;   /* .matches / innerWidth okuması bekleyen stil/yerleşimi zorlar: değer önbellekte (change olayı + resize ile güncel) */
+  if(mqTel.addEventListener)mqTel.addEventListener('change',function(){yolTel=mqTel.matches;});else if(mqTel.addListener)mqTel.addListener(function(){yolTel=mqTel.matches;});
+  function yolYaz(){var _t=performance.now();try{yolYaz0();}finally{if(window.MF_OLC_IS)MF_OLC_IS('çalışma haritası',_t);}}
+  function yolYaz0(){var o=null;try{o=window.MF_IZ_OZET&&window.MF_IZ_OZET();}catch(e){}
+    // girdi imzası (özet + genişlik + yön) değişmediyse ve harita zaten yerleşmişse (telefonda kutucuk gizli) yeniden kurma: <img> her sekme geçişinde yeniden yaratılmasın; boyut değişimini ResizeObserver yakalar
+    var imza=JSON.stringify(o)+'|'+yolW+'|'+document.documentElement.classList.contains('tb-yatay'),im0=yol.querySelector('.tb-yol-harita img');
+    if(imza===yolImza&&yol.firstChild&&(yolTel||(!o||!o.sinif||o.x==null)||(im0&&im0.style.width)))return;
+    yolImza=imza;
     var ust='<div class="tb-yol-ust"><svg class="ic" aria-hidden="true"><use href="#i-pusula"/></svg><b>Matematiğin İzinde</b></div>',alt;
     if(!o||!o.sinif)alt='<p>Her gün 5 soru, dünya turunda bir adım.</p><button type="button" class="tb-yol-git">Yolculuğa başla ›</button>';
     else if(o.bugunTamam)alt='<p><b>Bugünün seti tamam</b>'+(o.seri>0?' · Seri '+o.seri+' gün':'')+(o.sonraki?'<br>Sıradaki durak: '+o.sonraki:'')+'</p><button type="button" class="tb-yol-git ikincil">Haritaya git ›</button>';

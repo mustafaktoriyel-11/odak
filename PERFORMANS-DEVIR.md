@@ -54,3 +54,15 @@ MF'deki `14-sayac-katla.js` (katla, `LV_FARK`/`LV_ONZ`) ve `02-mantik.js` (`oniz
 - Bulut oturumunda `python3 -m http.server` + Playwright (python) + `/usr/bin/google-chrome --no-sandbox` çalışıyor (`PLAY-DEVIR.md`'deki file:// harness da var).
 - CPU yavaşlatma: CDP `Emulation.setCPUThrottlingRate {rate:6}`.
 - Deneme modu ve veri: `localStorage` ile tohumla (boş profil maliyeti gizler; Lex'te 400 günlük kayıt, plan ve geçmiş tohumlandı).
+
+## 5) Durum (8 Aralık 2026, v343–v344)
+- **v343:** ölçüm aracı `js/32-olcum.js` (Lex 28-olcum'un MF uyarlaması; anahtar `mf-olcum`, globaller `MF_OLC_*`). Ayarlar'da sürüm yazısına **5 dokunuş Yolculuk önizlemesiyle birlikte ölçümü de açar/kapatır** (Mustafa'nın kararı); rapor düğmesi `#ay-rapor`. Ölçüm Chrome'da siteden yapılıyor (yedek geri yüklenerek; önbellek sorunu olursa gizli sekme). Play sürümü kurulu olduğu için Play dışı APK kullanılmıyor; uygulama içi doğrulama gerekirse Play **dahili test**.
+- **J8 ilk raporu (v343):** Kütüphane başlık sığdırma 191–534 ms + raf çizimi 235–618; Başlat/Duraklat'ta sayaç katlama 108–250, sayaç çizimi 15–76; Takip→Yolculuk en uzun kare 869 ms (ölçülmeyen: gözlemciler + stil hesabı).
+- **v344 düzeltmeleri** (hepsi 6x yavaşlatmada önce/sonra ölçüldü, 116 ekran görüntüsü çifti + ~340 DOM metni karşılaştırması fark vermedi):
+  - `05-kutuphane.js`: kbSigdir sonuçları `mf-kb-olcu` localStorage önbelleği (yazı tipi parmak izi + DPR + sürüm), tek geçiş ölç-yaz, `KB_SON` hızlı çıkış; `rafCiz` HTML aynıysa yeniden kurmaz. 2.+ giriş sığdırma ≈0 ms.
+  - `14-sayac-katla.js`: yükseklik önbelleği, `katla1`+`toplu`, `olc()` pencere/kadran anahtarı değişmedikçe ölçmez, `--omS` gidip gelmesi bitti, `oe-olc` iki kare sonra. Katlama Başlat 235→~90, Duraklat 160–275→25–40 ms.
+  - `01-sayac.js ciz0` + `19-kadranlar.js`: değişmeyeni yazma (`yT/yA/yS`), `MF_KADRAN` yalnız durum değişince, `bugunDk` yalnız metin değişince. Sayaç çalışırken DOM değişikliği 81→7/sn.
+  - `31-kilit.js`: MutationObserver kayıtları süzülüyor; denetim geçiş başına 7–11→0 kez. ⚠️ **Yeni bir tam ekran katman eklenirse `KAPLAMA`/`TAM` yanında `OLASI` ve `ESKI` listelerine de eklenmeli**, yoksa kilit o katmanda tetiklenmez.
+  - `08-tablet.js`: `yolYaz` girdi imzası aynıysa harita yeniden kurulmaz (100–197→3–14 ms). `18-izinde.js`: html sınıf MO SVG değişmediyse yazmaz.
+  - Yeni ölçüm etiketleri: kilit denetimi, çalışma haritası, yolculuk haritası, yolculuk girişi.
+- **Sıradakiler (ölçümle doğrula):** (1) **tablette sayaç katlama hâlâ yüksek** (Başlat 344, Duraklat→Devam ~190 ms; ≥760 px FLIP yolu dokunulmadı); (2) Yolculuk ilk girişi ~380 ms (`18-izinde.js` cizGiris/haritaKur/kamSinir zorunlu yerleşim, KaTeX); (3) Kütüphane oturumdaki ilk giriş 150–300 ms (soğuk ölçüm); (4) Başlat ilk basışta ses hazırlığı (`waHazir/zilHazir`) ~15–20 ms; (5) `ciSoru`/`ciNot` her girişte yeniden kurulum 10–25 ms (kapak animasyonu kalıntısı riski).

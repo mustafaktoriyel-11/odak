@@ -8,6 +8,11 @@
   var secim='dj';try{secim=localStorage.getItem(K)||'dj';}catch(e){}
   if(!SECIM.some(function(x){return x[0]===secim;}))secim='dj';
   function f(n){return n.toFixed(2);}
+  // Kadran saniyede 4 kez çiziliyor: aynı değeri yeniden yazmak sayfadaki tüm MutationObserver'ları (21-secim, 14-sayac-katla, 08-tablet, 31-kilit) boşuna uyandırır; yalnız değişince yaz
+  function yT(e,v){if(e.textContent!==v)e.textContent=v;}
+  function yA(e,a,v){v=String(v);if(e.getAttribute(a)!==v)e.setAttribute(a,v);}
+  function yS(e,a,v){if(e.style[a]!==v)e.style[a]=v;}
+  function yH(e,v){if(e._h!==v){e._h=v;e.innerHTML=v;}}
   function iki(n){return (n<10?'0':'')+n;}
   // ---------- MF rakamları (60x100 kutu) ----------
   var GLIF={
@@ -41,6 +46,7 @@
   function zamanSvg(p,boy,y,renk){var kc=p[1]!=null,m=zOlc(p,boy,renk),A=m[0],B=m[1],x0=150-m[2]/2;
     return '<g transform="translate('+f(x0)+' '+y+')">'+A[0]+'</g>'+(kc?'<g transform="translate('+f(x0+A[1]+6)+' '+y+')">'+B[0]+'</g>':'');}
   function zYaz(k,bR,yR,bF,yF,renk,mR,mF){var p=parcalar(k),el=$('kd-z');if(!el)return;
+    var kz=p[0]+'|'+p[1]+'|'+bR+','+yR+','+bF+','+yF+','+renk+','+mR+','+mF;if(el._k===kz)return;el._k=kz;   // aynı girdi: çizim ve stil yazımı yok
     var bf=zBoy(p,bF,mF),br=zBoy(p,bR,mR),h=zamanSvg(p,bf,yF,renk);
     if(el._h!==h){el._h=h;el.innerHTML=h;} // değişmediyse DOM'a dokunma (bc/ks her karede çiziliyor)
     el.style.setProperty('--kzk',(br/bf).toFixed(4));el.style.setProperty('--kzy',(yR-yF).toFixed(1));el.style.transformOrigin='150px '+yF+'px';}
@@ -213,35 +219,36 @@
     $('dj-link-alan').addEventListener('click',programAc);$('dj-pnl').addEventListener('click',function(e){e.stopPropagation();});
     $('dj-ust-g').addEventListener('click',function(e){e.stopPropagation();if(S.serbest)return;djGecen=!djGecen;try{localStorage.setItem('mf-kadran-gecen',djGecen?'1':'0');}catch(x){}ciz(0);});}
   function saatYaz(t){var d=new Date(t);return iki(d.getHours())+':'+iki(d.getMinutes());}
-  function bugunDk(){try{var k=JSON.parse(localStorage.getItem('pm-kayit')||'{}'),d=new Date(),g=k[d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()];return g&&g.dk||0;}catch(e){return 0;}}
+  var bdR=null,bdG='',bdV=0;   // bugünkü dakika: kayıt metni (yüzlerce günlük) ancak değişince yeniden ayrıştırılır
+  function bugunDk(){try{var r=localStorage.getItem('pm-kayit')||'{}',d=new Date(),gk=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();if(r===bdR&&gk===bdG)return bdV;var k=JSON.parse(r),g=k[gk];bdR=r;bdG=gk;bdV=g&&g.dk||0;return bdV;}catch(e){return 0;}}
   function mini(id,dk,renk){var y=+$(id).getAttribute('data-y'),x=224,o='',h2=Math.floor(dk/60),m=Math.round(dk%60),par=[];
     if(m===60){h2++;m=0;}if(h2)par.push([h2+'','sa']);if(m||!h2)par.push([m+'','dk']);
     for(var i=par.length-1;i>=0;i--){x-=13;o+='<text x="'+f(x)+'" y="'+y+'" class="dj-birim">'+par[i][1]+'</text>';x-=3.5;
       var g=rakamlar(par[i][0],16,renk);x-=g[1];o+='<g transform="translate('+f(x)+' '+y+')">'+g[0]+'</g>';x-=9;}
-    $(id).innerHTML=o;}
+    yH($(id),o);}
   // Takip sekmesinin düğmesi son açılana göre 'program' ya da 'istat' olur; bu yüzden düğmeye değil doğrudan sayfa geçişine git
   function programAc(e){e.stopPropagation();if(e.preventDefault)e.preventDefault();
     if(window.MF_SAYFA){window.MF_SAYFA('program');try{window.scrollTo(0,0);}catch(x){}}
     else{var b=document.querySelector('#alt-nav [data-takip]');if(b){b.dataset.s='program';b.click();}}}
-  function yaziYaz(id,t,cls){$(id).innerHTML='<text x="224" y="'+(+$(id).getAttribute('data-y')-1)+'" class="dj-yazi '+(cls||'')+'">'+t+'</text>';}
+  function yaziYaz(id,t,cls){yH($(id),'<text x="224" y="'+(+$(id).getAttribute('data-y')-1)+'" class="dj-yazi '+(cls||'')+'">'+t+'</text>');}
   function cizDj(k){
     var dur=!S.calisiyor&&k!==S.toplam&&(S.serbest||k>0),son5=!S.serbest&&S.mod!=='kisa'&&S.mod!=='uzun'&&S.toplam>=900000&&k>0&&k<=300000;
     zYaz(k,80,110,80,110,son5?'var(--kd-v)':null,206,282);
-    $('kd-z').style.opacity=1; // duraklatılınca da canlı (diğer kadranlarla aynı); durum üstteki DURAKLATILDI yazısıyla belli
+    yS($('kd-z'),'opacity','1'); // duraklatılınca da canlı (diğer kadranlarla aynı); durum üstteki DURAKLATILDI yazısıyla belli
     var u=S.serbest?'':(S.mod==='deneme'?'DENEME':(S.mola?'MOLA':'ODAK'))+' · '+(djGecen?'GEÇEN ⇄':'KALAN ⇄');if(dur)u='DURAKLATILDI';
     var basladi=S.calisiyor||k!==S.toplam;if(!basladi)u='';
     h.classList.toggle('kd-bas',!!basladi);
     if(!h._bmK){var bo=h.classList.contains('kd-bm');if(bo!==!!basladi){h._bmO=bo;h._bmT=performance.now();h.classList.toggle('kd-bm',!!basladi);}} // kenar boşluğu sınıfı (tablet geçişi kilitleyebilir)
-    var t=$('dj-ust');t.textContent=u;t.classList.toggle('dur',dur);$('dj-ust-g').style.display=u?'':'none';
-    var w=Math.max(70,u.length*7.6+22);$('dj-ust-r').setAttribute('x',f(150-w/2));$('dj-ust-r').setAttribute('width',f(w));
-    $('dj-bitis').innerHTML=!basladi?'':S.serbest?(k!==S.toplam?'Başlangıç <tspan class="dj-bs">'+saatYaz(Date.now()-(S.toplam-k))+'</tspan>':''):(k>0?'Bitiş <tspan class="dj-bs">'+saatYaz(Date.now()+k)+'</tspan>':'Süre doldu');
+    var t=$('dj-ust');yT(t,u);t.classList.toggle('dur',dur);yS($('dj-ust-g'),'display',u?'':'none');
+    var w=Math.max(70,u.length*7.6+22);yA($('dj-ust-r'),'x',f(150-w/2));yA($('dj-ust-r'),'width',f(w));
+    yH($('dj-bitis'),!basladi?'':S.serbest?(k!==S.toplam?'Başlangıç <tspan class="dj-bs">'+saatYaz(Date.now()-(S.toplam-k))+'</tspan>':''):(k>0?'Bitiş <tspan class="dj-bs">'+saatYaz(Date.now()+k)+'</tspan>':'Süre doldu'));
     var pl=window.MF_PR_GUN?window.MF_PR_GUN():null,canli=(S.mod==='odak'&&!S.mola)?(S.toplam-k)/60000:0;
     // BUGÜN: bugün çalışılan (süren oturum dahil) · KALAN: programa göre kalan
-    $('dj-pnl').style.display=S.mod==='deneme'?'none':'';
-    var bg=bugunDk()+canli;$('dj-e1').textContent='BUGÜN';$('dj-e2').textContent='KALAN';mini('dj-v1',bg,'var(--kd-yazi)');
+    yS($('dj-pnl'),'display',S.mod==='deneme'?'none':'');
+    var bg=bugunDk()+canli;yT($('dj-e1'),'BUGÜN');yT($('dj-e2'),'KALAN');mini('dj-v1',bg,'var(--kd-yazi)');
     if(pl&&pl.hed){var kl=Math.max(0,pl.hed-bg);if(kl>0.5)mini('dj-v2',kl,'var(--kd-v)');else yaziYaz('dj-v2','tamam ✓','dj-tamam');}
     else{yaziYaz('dj-v2','Program yap ›','dj-link');}
-    $('dj-link-alan').style.display=(pl&&pl.hed)?'none':'';
+    yS($('dj-link-alan'),'display',(pl&&pl.hed)?'none':'');
   }
   // ---------- yönetim ----------
   var son=0,raf=0,sonCiz=0;
@@ -259,6 +266,7 @@
   // odak ekranı yerleşimi için (14-sayac-katla.js): odak hâlindeki en-boy oranı, etiket yüksekliği, maskot olur mu
   window.MF_KD_ORAN=function(){var y=h.querySelector('.pm-yazi'),e=(y?y.offsetHeight:20)+6;
     if(secim==='dj')return {ra:(222-(S&&S.mod==='deneme'?66:0))/300,e:e,maskot:false};return {ra:(secim==='fb'?304:398)/300,e:e,maskot:false};};
+  window.MF_KD_ANAHTAR=function(){return secim+(S&&S.mod==='deneme'?'d':'');};   // 14-sayac-katla.js ölçü önbelleği için: yerleşimi etkileyen kadran durumu (yerleşim okumadan)
   window.MF_KADRAN=function(s){S=s;h.classList.toggle('kd-mola',!!s.mola);h.classList.toggle('kd-deneme',s.mod==='deneme'&&!s.mola);h.classList.toggle('kd-dn',s.mod==='deneme');ciz(0);uyan();};
   document.addEventListener('visibilitychange',function(){if(!document.hidden)uyan();});
   new MutationObserver(function(){if(S){ciz(0);uyan();}}).observe(document.body,{attributes:true,attributeFilter:['class']});

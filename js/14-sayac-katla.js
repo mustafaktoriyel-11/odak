@@ -8,28 +8,48 @@
   function sure(){return az.matches?0:620;}
   window.MF_HAFIF=function(){return false;};
   // yüksekliği ölçerek yumuşak katla / aç
-  function katla(e,k,aninda){
+  // iki aşamalı: katla1 yazar ve (animasyonlu ise) 2. aşamayı döndürür; katla tek öğe için ikisini arka arkaya çalıştırır
+  function katla1(e,k,aninda,hm){
     if(!e)return;var tok=(e._oeTok||0)+1;e._oeTok=tok;
-    var bitir=function(){if(e._oeTok!==tok)return;if(k){e.style.height='0px';}else{e.classList.remove('oe-kt');e.style.height='';e.style.overflow='';e.style.boxSizing='';}};
+    var bitir=function(){if(e._oeTok!==tok)return;if(k){e.style.height='0px';}else{e.classList.remove('oe-kt');e.style.height='';e.style.overflow='';e.style.boxSizing='';}mo.takeRecords();};   // kendi yazımımız önbelleği düşürmesin
     if(k){
       if(e._oeK)return;e._oeK=1;e.inert=true;e.setAttribute('aria-hidden','true');
       e.classList.remove('seans-gizli');
-      var h=e.getBoundingClientRect().height;
+      var h=aninda?0:(hm!=null?hm:e.getBoundingClientRect().height);   // anında kapanışta yükseklik kullanılmaz: ölçüp yerleşim zorlama
       e.style.boxSizing='border-box';e.style.overflow='hidden';
       if(aninda||!sure()||!h){e.classList.add('oe-kt','oe-kapan');e.style.height='0px';return;}
-      e.classList.remove('oe-kt');e.style.height=h+'px';void e.offsetHeight;
-      e.classList.add('oe-kt','oe-kapan');e.style.height='0px';
-      setTimeout(bitir,sure()+60);
+      e.classList.remove('oe-kt');e.style.height=h+'px';
+      return function(){e.classList.add('oe-kt','oe-kapan');e.style.height='0px';setTimeout(bitir,sure()+60);};
     }else{
       if(!e._oeK)return;e._oeK=0;e.inert=false;e.removeAttribute('aria-hidden');e.classList.remove('seans-gizli');
-      var ec=e.classList.contains('oe-kt');e.classList.remove('oe-kt','oe-kapan');e.style.height='auto';
-      var h2=e._oeH2!=null?e._oeH2:e.getBoundingClientRect().height;e._oeH2=null;
-      if(aninda||!sure()||!h2){e.style.height='';e.style.overflow='';e.style.boxSizing='';
-        return;}
-      e.classList.add('oe-kapan');e.style.height='0px';void e.offsetHeight;
-      e.classList.add('oe-kt');e.classList.remove('oe-kapan');e.style.height=h2+'px';
-      setTimeout(bitir,sure()+60);
+      e.classList.remove('oe-kt','oe-kapan');e.style.height='auto';
+      var h2=aninda?0:(e._oeH2!=null?e._oeH2:e.getBoundingClientRect().height);e._oeH2=null;
+      if(aninda||!sure()||!h2){e.style.height='';e.style.overflow='';e.style.boxSizing='';return;}
+      e.classList.add('oe-kapan');e.style.height='0px';
+      return function(){e.classList.add('oe-kt');e.classList.remove('oe-kapan');e.style.height=h2+'px';setTimeout(bitir,sure()+60);};
     }
+  }
+  function katla(e,k,aninda){var f=katla1(e,k,aninda,(k&&!aninda&&gec(e))?e._oeC:null);if(f){void e.offsetHeight;f();}}
+  /* Açık yükseklik önbelleği: katlanan kök öğelerin (hedefler + maskot) açık yüksekliği boştayken (dinlenme yerleşiminde) bir kez ölçülür, basışta yeniden ölçülmez.
+     cg: geçerlilik sayacı; boyut/yazı tipi/tema olayı ve kök içindeki her içerik değişimi artırır (mo). */
+  var cg=1,pT=0,tSon=0,mo=new MutationObserver(function(r){if(r.some(ilg)){cg++;planla(700);}});
+  function ilg(m){var t=m.target;t=t.nodeType===1?t:t.parentNode;return !(t&&t.closest&&t.closest(GW<760?'.tb-sayfa,#tb-yol':'.tb-sayfa'));}   // üst bantta sayfa başlığı (tarih) değişimi yüksekliği etkilemez; yol kartı (08-tablet) yalnız tablette görünür, telefonda gizli kartın her yeniden çizimi önbelleği düşürmesin
+  function gec(e){return !!e&&e._oeR&&e._oeG===cg&&e._oeC!=null;}
+  function sakla(e,h){if(e&&e._oeR){e._oeC=h;e._oeG=cg;}}
+  // çok öğe: önce hepsini ölç (tek yerleşim; önbellek geçerliyse hiç ölçmez), sonra yaz, tek stil akışı zorlayıp animasyonu başlat
+  // mE/mK: aynı toplu işte ters yönde katlanan tek ek öğe (maskot)
+  function toplu(l,k,aninda,mE,mK){
+    var L=mE?l.concat([mE]):l,n=l.length,h=[],f=[],o=[],i,e,ki;
+    if(!aninda&&sure()){
+      for(i=0;i<L.length;i++){e=L[i];ki=i<n?k:mK;if(e&&ki&&!e._oeK){if(e.classList.contains('seans-gizli'))e.classList.remove('seans-gizli');if(gec(e))h[i]=e._oeC;else o.push(i);}}
+      for(i=0;i<o.length;i++){e=L[o[i]];h[o[i]]=e.getBoundingClientRect().height;sakla(e,h[o[i]]);}
+      var ac=[];   // açılacaklar: önce hepsi 'auto' yapılır, sonra hepsi okunur (öğe başına yaz-oku yerleşimi yok)
+      for(i=0;i<L.length;i++){e=L[i];if(e&&!(i<n?k:mK)&&e._oeK&&e._oeH2==null){e.classList.remove('seans-gizli','oe-kt','oe-kapan');e.style.height='auto';ac.push(e);}}
+      for(i=0;i<ac.length;i++)ac[i]._oeH2=ac[i].getBoundingClientRect().height;
+    }
+    for(i=0;i<L.length;i++)f[i]=katla1(L[i],i<n?k:mK,aninda,h[i]);
+    var v=false;for(i=0;i<f.length;i++)if(f[i])v=true;
+    if(v){void getComputedStyle(document.body).opacity;for(i=0;i<f.length;i++)if(f[i])f[i]();}   // yalnız stil akışı yeter (başlangıç değeri işlensin); yerleşim hesabı gerekmez
   }
   window.LV_KATLA=katla;
   function hedefler(){
@@ -39,22 +59,34 @@
     [].forEach.call(sy.children,function(c){if(c!==ilk&&c!==mk)l.push(c);});
     // ilk kartta pm-kutu dışındakiler (ör. masaüstü klavye kısayolu ipucu .tb-kisa) da katlanır
     if(ilk)[].forEach.call(ilk.children,function(c){if(!c.classList.contains('pm-kutu'))l.push(c);});
-    return l.filter(Boolean);
+    l=l.filter(Boolean);
+    l.forEach(function(e){if(!e._oeR){e._oeR=1;mo.observe(e,{childList:true,characterData:true,attributes:true,subtree:true});}});
+    return l;
   }
-  var mk=document.createElement('div');mk.className='oe-maskot';mk.id='oe-maskot';mk.setAttribute('aria-hidden','true');
+  var mk=document.createElement('div');mk.className='oe-maskot';mk.id='oe-maskot';mk.setAttribute('aria-hidden','true');mk._oeR=1;
   var dg=document.querySelector('#pg-sayac .pm-dugmeler');if(dg&&dg.parentNode)dg.parentNode.insertBefore(mk,dg.nextSibling);
-  function maskot(){var as=!!($('pm-siki')&&$('pm-siki').checked);
+  var mkS=null;
+  function maskot(){var as=!!($('pm-siki')&&$('pm-siki').checked);if(mkS===as&&mk.firstChild)return;mkS=as;
     mk.innerHTML='<div class="om-i"><svg viewBox="0 0 120 120"><use href="#'+(as?'mf-aslan':'mf-kedi')+'"/></svg></div>';}
+  // pencere genişliği: innerWidth okuması yerleşim zorlar; yalnız boyut olaylarında yenilenir
+  var GW=innerWidth;function genis(){return GW>=760;}
   function gvh(){var v=innerHeight;try{if(window.visualViewport&&visualViewport.height)v=Math.min(v,Math.round(visualViewport.height));}catch(_){}return v;}
-  function olc(){
-    var B=Math.max(saat.offsetWidth,saat.offsetHeight)||230,kdUzun=!saat.classList.contains('kd-dj'),gen=innerWidth>=760,nav=$('alt-nav');
+  var olK=0,olKa='';   // olK: ölçü geçerli; pencere boyutu/yazı tipi/kadran değişmedikçe yeniden ölçülmez (resize, orientationchange, viewport, fonts, html sınıfı, kadran anahtarı, saat kutusu ölçüsü sıfırlar)
+  function sifirla(){GW=innerWidth;olK=0;cg++;planla(700);}
+  addEventListener('resize',sifirla);addEventListener('orientationchange',sifirla);try{visualViewport.addEventListener('resize',sifirla);}catch(_){}try{document.fonts.addEventListener('loadingdone',sifirla);}catch(_){}
+  try{new MutationObserver(function(){olK=0;cg++;planla(700);}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});}catch(_){}
+  // değişmeyen değeri yazma (özel özellik yazımı tüm alt ağacın stilini bozar); sess: ilk gerçek yazımdan önce geçişsiz sınıfı ekle. Değer değiştiyse true döner
+  function olc(sess){
+    var ka=window.MF_KD_ANAHTAR?MF_KD_ANAHTAR():'';
+    if(olK&&olKa===ka)return false;
+    var B=Math.max(saat.offsetWidth,saat.offsetHeight)||230,kdUzun=!saat.classList.contains('kd-dj'),gen=innerWidth>=760,nav=$('alt-nav');GW=innerWidth;
     var nr=nav?nav.getBoundingClientRect():null;
     // alttaki menü şeridi (mobil/dikey tablet) yer kaplar; yatay tablette menü solda dikey, yer kaplamaz
     var navH=(nr&&nr.left<5&&nr.width>=innerWidth*.9)?Math.max(0,innerHeight-nr.top):0;
     var avW=gen?(sy.clientWidth-60):(innerWidth-20);
-    var H=gvh()-navH,EK=OE_EK+(gen?28:0),Wt=Math.min(avW,680),M;
+    var H=gvh()-navH,EK=OE_EK+(gen?28:0),Wt=Math.min(avW,680),M,om,ust,S,I,LM;
     if(!kdUzun&&H-EK-64-10>=Wt){M=Math.round(Math.min(112,H-EK-10-Wt));}else{M=0;}
-    maskotsuz=!M;document.body.style.setProperty('--omS',(M||64)+'px');
+    maskotsuz=!M;om=(M||64)+'px';
     var kd=window.MF_KD_ORAN&&window.MF_KD_ORAN();
     if(kd){ // yeni kadranlar kare değil: ölçek, en-boy oranına (+ etiket) göre ekrana sığacak şekilde; animasyon yine transform (scale) ile akıcı
       var pw=(saat.parentNode&&saat.parentNode.clientWidth)||avW;
@@ -62,17 +94,24 @@
       if(gen){var kt=sy.querySelector('section.kart');if(kt&&saat.parentNode){var pay=kt.offsetWidth-saat.parentNode.clientWidth;pw=Math.max(pw,sy.clientWidth-pay);}}
       if(!gen)pw=innerWidth-12; // telefonda kadran kart kenarına takılmasın: ekran genişliğine yakın büyüsün
       var Wm=Math.min(pw,gen?760:560),Bw=saat.offsetWidth||300,Bh=Bw*kd.ra+kd.e;
-      maskotsuz=true;M=0;document.body.style.setProperty('--omS','64px');
+      maskotsuz=true;M=0;om='64px';
       var Sk=Math.max(1,Math.min(Wm/Bw,(H-EK-12)/Bh));
-      saat.style.setProperty('--lvS',Sk.toFixed(4));saat.style.setProperty('--lvI',(1/Sk).toFixed(4));saat.style.setProperty('--lvM',(Bh*(Sk-1)/2).toFixed(1)+'px');
-      document.body.style.setProperty('--oeUst',Math.max(8,Math.round((H-(Bh*Sk+EK))/2))+'px');return;}
-    var W=Math.max(B,Math.min(Wt,H-EK-(M?M+10:0))),S=W/B;
-    var bos=H-(W+EK+(M?M+10:0));document.body.style.setProperty('--oeUst',Math.max(8,Math.round(bos/2))+'px');
-    saat.style.setProperty('--lvS',S.toFixed(4));saat.style.setProperty('--lvI',(1/S).toFixed(4));saat.style.setProperty('--lvM',((W-B)/2).toFixed(1)+'px');
+      S=Sk;LM=(Bh*(Sk-1)/2).toFixed(1)+'px';ust=Math.max(8,Math.round((H-(Bh*Sk+EK))/2));
+    }else{
+      var W=Math.max(B,Math.min(Wt,H-EK-(M?M+10:0)));S=W/B;
+      var bos=H-(W+EK+(M?M+10:0));ust=Math.max(8,Math.round(bos/2));LM=((W-B)/2).toFixed(1)+'px';
+    }
+    I=1/S;
+    var ch=false,bd=document.body;
+    function w(el,n,v){if(el.style.getPropertyValue(n)!==v){if(sess&&!ch)bd.classList.add('oe-olc');ch=true;el.style.setProperty(n,v);}}
+    w(bd,'--omS',om);w(bd,'--oeUst',ust+'px');
+    w(saat,'--lvS',S.toFixed(4));w(saat,'--lvI',I.toFixed(4));w(saat,'--lvM',LM);
+    if(saat.offsetWidth){olK=1;olKa=ka;}
+    return ch;
   }
   var acik=null,maskotsuz=false,OE_EK=115;
   var ortalaT=null;
-  function ortala(){if(!acik||innerWidth<760)return;var dg=sy.querySelector('.pm-dugmeler');if(!dg)return;
+  function ortala(){if(!acik||GW<760)return;var dg=sy.querySelector('.pm-dugmeler');if(!dg)return;
     var nav=$('alt-nav'),nr=nav?nav.getBoundingClientRect():null,navH=(nr&&nr.left<5&&nr.width>=innerWidth*.9)?Math.max(0,innerHeight-nr.top):0;
     var ust=saat.getBoundingClientRect().top,alt=dg.getBoundingClientRect().bottom,blok=alt-ust,H=gvh()-navH;
     var simdi=parseFloat(getComputedStyle(document.body).getPropertyValue('--oeUst'))||14,hedef=Math.max(8,Math.round(simdi+((H-blok)/2-ust)));
@@ -80,7 +119,7 @@
   addEventListener('resize',function(){if(acik){clearTimeout(ortalaT);ortalaT=setTimeout(ortala,300);}});
   // Tablette son (odak) yerleşimini geçişsiz, görünmeden ölçüp --oeUst'u baştan doğru ayarlar: geçiş bitince ikinci bir ortalama kayması olmasın
   function sonOlc(hl){
-    if(innerWidth<760)return;var B=document.body,had=B.classList.contains('lv-odak');
+    if(GW<760)return;var B=document.body,had=B.classList.contains('lv-odak');
     var sv=hl.map(function(e){return[e,e.getAttribute('class'),e.getAttribute('style')];});
     B.classList.add('oe-olc','lv-odak');
     hl.forEach(function(e){e.classList.remove('seans-gizli');e.classList.add('oe-kapan');e.style.boxSizing='border-box';e.style.overflow='hidden';e.style.height='0px';});
@@ -176,7 +215,7 @@
   };
   // Tablette son dikey ortalama (ortala) kaydırma bitince uygulanırdı: önizleme konumlandıktan sonra bir kez burada uygula, ty/üst konumu yeniden hesapla
   window.MF_ODAK_ONIZLE_SON=function(){
-    try{if(!onz||innerWidth<760)return null;var B=document.body,m=$('pm'),h=document.querySelector('header.ust'),a0=acik;
+    try{if(!onz||GW<760)return null;var B=document.body,m=$('pm'),h=document.querySelector('header.ust'),a0=acik;
       B.classList.add('oe-olc');acik=true;try{ortala();}finally{acik=a0;}
       var tr=m.style.transform;m.style.transform='';   // ölçüm kaydırma dönüşümü olmadan
       var t1=m.getBoundingClientRect().top,tf=t1;if(h){katla(h,true,true);tf=m.getBoundingClientRect().top;katla(h,false,true);}
@@ -191,26 +230,34 @@
   function guncelle(){var _t=performance.now();try{return guncelle0.apply(this,arguments);}finally{if(window.MF_OLC_IS)MF_OLC_IS('sayaç katlama',_t);}}
   function guncelle0(aninda){
     var on=/Duraklat/.test(bb.textContent)&&sayacSayfasi();
-    if(on===acik)return;var ilk=acik===null;acik=on;bitirGecis();
-    var hl=hedefler(),B=document.body,uz=!aninda&&!ilk&&sure(),fl=on&&uz,r0=null;
-    if(uz&&innerWidth>=760&&saat.animate&&sy.querySelector('.pm-dugmeler')){
+    if(on===acik)return;var ilk=acik===null;acik=on;tSon=Date.now();bitirGecis();
+    var hl=hedefler(),B=document.body,uz=!aninda&&!ilk&&sure(),fl=on&&uz&&genis(),r0=null;   // FLIP yalnız tablet düzeninde (>=760 px) gerekir: dar ekranda kadran yeri değişmez
+    if(mo.takeRecords().some(ilg))cg++;   // bu görevde başkasının yaptığı içerik değişimi önbelleği düşürsün; aşağıdaki kendi yazımlarımız sayılmaz
+    if(uz&&genis()&&saat.animate&&sy.querySelector('.pm-dugmeler')){
       if(on){tabAc(hl);clearTimeout(ortalaT);ortalaT=setTimeout(ortala,sure()+120);window.scrollTo({top:0,behavior:az.matches?'auto':'smooth'});}else tabKap(hl);
+      mo.takeRecords();planla(on?1500:900);
       return;}
     gecisSon=uz?performance.now()+sure()+120:0;
-    if(on){olc();if(uz)sonOlc(hl);}
+    if(on){olc();if(uz)sonOlc(hl);}   // olc: önbellek geçerliyse ölçmez
     if(fl)r0=saat.getBoundingClientRect();
-    // Kapanırken: önce son (dinlenme) yerleşiminde, geçişsiz ve TÜM hedefler açıkken ölç (FLIP); geçiş sürerken ölçmek 0fr sütununda şişmiş yükseklik veriyordu
+    // Kapanırken: önce son (dinlenme) yerleşiminde, geçişsiz ve TÜM hedefler açıkken ölç (FLIP); geçiş sürerken ölçmek 0fr sütununda şişmiş yükseklik veriyordu.
+    // Önbellek geçerliyse (boşta, dinlenme yerleşiminde ölçülmüştü) bu ölçü bloğu (tam stil + yerleşim x3) atlanır.
     if(!on&&uz){
-      var sv=hl.filter(function(e){return e._oeK;}).map(function(e){return[e,e.className,e.style.height];});
-      B.classList.add('oe-olc');B.classList.remove('lv-odak');
-      sv.forEach(function(a){a[0].classList.remove('oe-kt','oe-kapan');a[0].style.height='auto';});
-      sv.forEach(function(a){a[0]._oeH2=a[0].getBoundingClientRect().height;});
-      sv.forEach(function(a){a[0].className=a[1];a[0].style.height=a[2];});
-      B.classList.add('lv-odak');void B.offsetWidth;B.classList.remove('oe-olc');void B.offsetWidth;
+      var sv=hl.filter(function(e){return e._oeK;});
+      if(sv.every(gec))sv.forEach(function(e){e._oeH2=e._oeC;});
+      else{
+        sv=sv.map(function(e){return[e,e.className,e.style.height];});
+        B.classList.add('oe-olc');B.classList.remove('lv-odak');
+        sv.forEach(function(a){a[0].classList.remove('oe-kt','oe-kapan');a[0].style.height='auto';});
+        sv.forEach(function(a){a[0]._oeH2=a[0].getBoundingClientRect().height;sakla(a[0],a[0]._oeH2);});
+        sv.forEach(function(a){a[0].className=a[1];a[0].style.height=a[2];});
+        B.classList.add('lv-odak');void B.offsetWidth;B.classList.remove('oe-olc');void B.offsetWidth;
+      }
     }
     if(!on)B.classList.remove('lv-odak');
-    hl.forEach(function(e){katla(e,on,aninda||ilk);});
-    if(on)maskot();katla(mk,!on||maskotsuz,aninda||ilk);
+    if(on)maskot();
+    mk._oeH2=(on&&mk._oeK&&gec(mk))?mk._oeC:null;   // maskot açılırken yüksekliği önbellekten
+    toplu(hl,on,aninda||ilk,mk,!on||maskotsuz);
     if(on)B.classList.add('lv-odak');
     // Açılış FLIP: tablette sınıf değişince dinlenme yerleşimi anında kalkar; fark kadar ters öteleyip 0'a oynat (Web Animations: stil yeniden hesaplatmadan)
     if(fl){var r1=saat.getBoundingClientRect(),dx=r0.left+r0.width/2-(r1.left+r1.width/2),dy=r0.top+r0.height/2-(r1.top+r1.height/2);
@@ -220,15 +267,32 @@
     // geniş ekranda: geçiş bitince görünen bloğun (kadran → düğmeler) gerçek yüksekliğini ölçüp dikeyde tam ortala
     if(on){clearTimeout(ortalaT);ortalaT=setTimeout(ortala,(aninda||ilk)?60:sure()+120);}
     if(on&&!ilk&&!aninda)window.scrollTo({top:0,behavior:az.matches?'auto':'smooth'});
+    mo.takeRecords();planla(on?1500:900);
+  }
+  /* boşta, dinlenme yerleşiminde açık yükseklikleri bir kez ölç: basışta ölçüm/yerleşim zorlaması olmasın */
+  function planla(ms){clearTimeout(pT);pT=setTimeout(function(){(window.requestIdleCallback||setTimeout)(prime);},ms);}
+  function prime(){
+    pT=0;if(acik!==false||document.hidden||!sayacSayfasi()||onz)return;
+    if(Date.now()-tSon<1200){planla(600);return;}   // geçiş animasyonu sürerken dokunma
+    if(!sy.offsetWidth)return;
+    var hl=hedefler(),i,yaz=[];
+    for(i=0;i<hl.length;i++){if(hl[i]._oeK||/oe-kt/.test(hl[i].className)){planla(600);return;}if(!gec(hl[i]))yaz.push(hl[i]);}
+    olc();
+    if(!yaz.length&&(maskotsuz||gec(mk)))return;
+    yaz.forEach(function(e){sakla(e,e.getBoundingClientRect().height);});
+    if(!maskotsuz&&!gec(mk)){maskot();var sc=mk.className,sh=mk.style.height;mk.classList.remove('oe-kt','oe-kapan');mk.style.height='auto';var h=mk.getBoundingClientRect().height;mk.className=sc;mk.style.height=sh;sakla(mk,h);}
+    mo.takeRecords();
   }
   new MutationObserver(function(){guncelle(false);}).observe(bb,{childList:true,characterData:true,subtree:true});
   // Sekme değişimi (s-* sınıfları) sırasında odak yerleşimi geçişsiz, tek seferde değişir: yoksa gelen sekme dikey kayar, dönüşte kadran yeniden ölçeklenir
   var sonSekme='';
+  // geçişsiz sınıfı stil hesaplandıktan SONRAKİ karede kaldır: eşzamanlı yerleşim zorlamaz (görünüm aynı: o iki karede de geçiş yok)
+  var olT=0;function olBirak(){cancelAnimationFrame(olT);olT=requestAnimationFrame(function(){olT=requestAnimationFrame(function(){olT=0;document.body.classList.remove('oe-olc');});});}
   function sekmeOf(){var m=/(?:^|\s)(s-(?:program|istat|mantik|mevzuat|kutuphane))(?:\s|$)/.exec(document.body.className);return m?m[1]:'';}
   sonSekme=sekmeOf();
   new MutationObserver(function(){
     var yeni=sekmeOf(),B=document.body;
-    if(yeni!==sonSekme){sonSekme=yeni;B.classList.add('oe-olc');bitirGecis();guncelle(true);if(acik){clearTimeout(ortalaT);ortala();}void B.offsetWidth;B.classList.remove('oe-olc');return;}
+    if(yeni!==sonSekme){sonSekme=yeni;B.classList.add('oe-olc');bitirGecis();guncelle(true);if(acik){clearTimeout(ortalaT);ortala();}olBirak();return;}
     guncelle(true);
   }).observe(document.body,{attributes:true,attributeFilter:['class']});
   addEventListener('resize',function(){if(acik)olc();});
@@ -241,7 +305,13 @@
   // Odak geçişi sürerken (Başlat'a basınca kadran büyürken) kutu ölçüsü değişirse geçiş kesilmez: yalnız hedef ölçek yenilenir, CSS geçişi oradan yumuşakça devam eder.
   // (Geçişsiz oe-olc burada kadranı tek karede son boyutuna sıçratıyordu: telefonda 'sert açılma'.)
   var gecisSon=0;
-  function yenidenSigdir(){if(!acik){goster();return;}if(performance.now()<gecisSon){olc();return;}var B=document.body;B.classList.add('oe-olc');olc();if(innerWidth>=760){clearTimeout(ortalaT);ortala();}void B.offsetWidth;B.classList.remove('oe-olc');if(window.MF_KD_ORAN&&saat.querySelector('svg.kd'))goster();}
+  function yenidenSigdir(){if(!acik){goster();return;}olK=0;if(performance.now()<gecisSon){olc();return;}
+    var B=document.body,tb=genis();
+    // telefonda geçişsiz sınıf ve zorlanan yerleşim yalnız ölçü gerçekten değiştiyse gerekir (olc değişmeyen değeri yazmaz)
+    if(tb)B.classList.add('oe-olc');var ch=olc(!tb);
+    if(tb){clearTimeout(ortalaT);ortala();}
+    if(tb||ch){void B.offsetWidth;B.classList.remove('oe-olc');}
+    if(window.MF_KD_ORAN&&saat.querySelector('svg.kd'))goster();}
   window.MF_ODAK_SIGDIR=yenidenSigdir;
   try{var roW=saat.offsetWidth,roH=saat.offsetHeight;new ResizeObserver(function(){var w=saat.offsetWidth,h=saat.offsetHeight;if(w===roW&&h===roH)return;roW=w;roH=h;yenidenSigdir();}).observe(saat);}catch(_){}
   (function(){var B=document.body;B.classList.add('oe-olc');guncelle(true);void B.offsetWidth;B.classList.remove('oe-olc');})();

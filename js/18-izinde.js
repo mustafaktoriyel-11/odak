@@ -297,10 +297,11 @@
       if(u<1)kamAnim=requestAnimationFrame(adim);else if(bitti)bitti();})(t0);
   }
   var yumusak=function(u){return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;},hizlanan=function(u){return u*u*u;};
+  var svgEl=null,svgSon='';function svgYaz(el,s){el.innerHTML=s;svgEl=el;svgSon=s;}
   function haritaKur(st){
     var kap=$('iz-harita');if(!kap)return;kamSt=st;
     var w=kap.clientWidth||360;kap.style.height=Math.round(Math.min(w*.82,520))+'px';
-    $('iz-svg').innerHTML=haritaSvg(st);
+    svgYaz($('iz-svg'),haritaSvg(st));
     var b=kamSinir(),mp=maskotYer(st);
     if(yakin){var h=kamMerkez(mp.x,mp.y,Math.max(b.min,w/900));kam.s=h.s;kam.x=h.x;kam.y=h.y;}else{kam.s=b.min;kam.x=0;kam.y=0;}
     kamUygula();
@@ -367,7 +368,8 @@
       var b=$('iz-yeniden');if(b)b.onclick=giris;});
   }
   var sonGiris='',sonGirisW=0;
-  function cizGiris(s){
+  function cizGiris(s){var _t=performance.now();try{return cizGiris0(s);}finally{if(window.MF_OLC_IS)MF_OLC_IS('yolculuk girişi',_t);}}
+  function cizGiris0(s){
     var st=durum(),D=V.rota.duraklar,cur=D[st.konum],dr=V.dur[cur.id]||{},bg=bugun(),r=st.v.g[bg],o='';
     o+='<div class="iz-hero"><div class="iz-ust-satir"><span class="iz-ust">Her gün 5 soru · dünya turu</span><button type="button" class="iz-sinif" id="iz-sinif">'+esc(sinifAd(s))+' ›</button></div>'+
       '<h2><svg class="ic" aria-hidden="true"><use href="#i-pusula"/></svg>Matematiğin İzinde</h2><p class="iz-yer"><svg class="ic" aria-hidden="true"><use href="#i-konum"/></svg>'+esc(cur.yer)+(dr.matematikci?' · '+esc(dr.matematikci.ad):'')+'</p></div>';
@@ -668,7 +670,8 @@
   document.addEventListener('visibilitychange',function(){if(!document.hidden)rozet();});
   window.addEventListener('mf-sinif-degisti',function(){if(document.body.classList.contains('s-mantik')&&!aktif)giris();rozet();});
   window.addEventListener('resize',function(){if(!aktif&&V.rota&&$('iz-harita')&&!$('mt-giris').hidden)haritaKur(durum());});
-  try{new MutationObserver(function(){if(!aktif&&V.rota&&$('iz-svg')&&!$('mt-giris').hidden)$('iz-svg').innerHTML=haritaSvg(durum());}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});}catch(e){}
+  // html sınıfı her değiştiğinde (kilit, gece, tablet yönü...) haritayı yeniden kurma: girdi (durum + gece + salon/bilgi işaretleri) aynıysa üretilen SVG aynıdır, atla
+  try{new MutationObserver(function(){var _t=performance.now();try{var e=$('iz-svg');if(!aktif&&V.rota&&e&&!$('mt-giris').hidden){var s=haritaSvg(durum());if(e!==svgEl||s!==svgSon||!e.firstChild)svgYaz(e,s);}}finally{if(window.MF_OLC_IS)MF_OLC_IS('yolculuk haritası',_t);}}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});}catch(e){}
   // Uygulama açıldıktan sonra sekmeye ilk girişte "perde": harita arkada kurulurken önünde iki kanatlı bir kapak durur,
   // harita hazır olunca kanatlar ortadan ayrılarak açılır. Uygulama kapanana kadar bir daha gösterilmez (harita da kurulu kalır).
   var perdeGoruldu=false;try{perdeGoruldu=sessionStorage.getItem('mf-iz-perde')==='1';}catch(e){}
