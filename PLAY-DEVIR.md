@@ -3,6 +3,7 @@
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
 ## 1. Kısa durum
+- ⚡ **Performans denetimi (8 Aralık, Lex Odak'tan taşınacak): ayrı not `PERFORMANS-DEVIR.md`.**
 - 🌐 **Site (Blogger) yeni tema işi ayrı notta: `SITE-DEVIR.md`** (taslak onaylandı, sırada tema XML'i).
 - ▶️ **3 Aralık 00:15: v342 kapalı teste (Alpha) gönderildi, inceleme bekliyor** (versionCode 342246, Play'de sürüm adı "V.01"). Düzeltme: telefonda Başlat'a basınca kadranlar (dijital hariç; dijital açılıştaki ilk seferde) sert açılıyordu. Sebep v340 DEĞİL: 1 Aralık 529d3c8/845dbad'de eklenen ResizeObserver (`js/14-sayac-katla.js`, `yenidenSigdir`). Geçişin ~100–160. ms'sinde kadran kutusu boyu değişiyor (412→438), observer `oe-olc` (geçişsiz) ile yeniden sığdırıp kadranı tek karede son boyuta sıçratıyordu. Çözüm: geçiş sürerken (`gecisSon`) yalnız `olc()` (hedef ölçek yenilenir, CSS geçişi sürer). Playwright Pixel 7 taklidinde 6 kadranda sıçrama yok, 620 ms yumuşak; gerçek cihazda denenmedi → onaydan sonra Mustafa telefonda kontrol edecek. Tablet (≥760 px) ayrı yol (`tabAc`), etkilenmez.
 - Testçi durumu (2 Aralık 23:53): **3 kayıtlı**; 12+ olunca 14 gün başlar (hedef 15–20).
