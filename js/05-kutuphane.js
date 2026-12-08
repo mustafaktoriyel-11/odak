@@ -162,6 +162,8 @@
     KB_SON=hep?sig:'';
     if(KB_KIR&&!KB_ST)KB_ST=setTimeout(function(){(window.requestIdleCallback||setTimeout)(kbSakla);},2000);   /* yazma boşta, girişi geciktirmesin */
   }
+  /* document.fonts.status başka yazı tiplerinin (KaTeX, pdf.js) yüklemesi yüzünden 'loading' kalabilir; başlığın kendi yazı tipi için check() yeter (J8'de önbellek bu yüzden hiç tutmuyordu) */
+  function kbYaziHazir(el){var f=document.fonts;if(!f||f.status==='loaded')return true;try{var c=getComputedStyle(el);return !!f.check(c.fontWeight+' '+c.fontSize+' '+c.fontFamily);}catch(e){return false;}}
   function kbTek(el,ek,w0){
     var ad=el.getAttribute('data-ad');
     if(ad==null){ad=el.textContent;el.setAttribute('data-ad',ad);}
@@ -175,7 +177,7 @@
     el.style.cssText='';kur(false);
     var cs=getComputedStyle(el),ilk=parseFloat(cs.fontSize)||14,W=el.clientWidth;
     if(!W)return;
-    var bitti=function(sh){if(!document.fonts||document.fonts.status==='loaded'){if(!KB_OLCU[key]){KB_SIRA.push(key);if(KB_SIRA.length>KB_MAX)delete KB_OLCU[KB_SIRA.shift()];}KB_OLCU[key]={fs:parseFloat(el.style.fontSize)||ilk,sh:sh};el._kb=key;KB_KIR=true;}};
+    var bitti=function(sh){if(kbYaziHazir(el)){if(!KB_OLCU[key]){KB_SIRA.push(key);if(KB_SIRA.length>KB_MAX)delete KB_OLCU[KB_SIRA.shift()];}KB_OLCU[key]={fs:parseFloat(el.style.fontSize)||ilk,sh:sh};el._kb=key;KB_KIR=true;}};
     el.style.overflowWrap='normal';el.style.wordBreak='normal';el.style.webkitHyphens='manual';el.style.hyphens='manual';
     var sp=el.querySelectorAll('.kw'),fs=ilk,taban=Math.floor(ilk*.6);
     function genisSigdi(){for(var i=0;i<sp.length;i++)if(sp[i].getBoundingClientRect().width>W+.5)return false;return true;}
