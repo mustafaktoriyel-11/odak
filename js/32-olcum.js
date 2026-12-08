@@ -16,6 +16,12 @@
     var g=function(){if(!acik())return f.apply(this,arguments);var t0=performance.now();try{return f.apply(this,arguments);}finally{ekle(ad,t0);}};
     g.__olc=1;window[ad]=g;}
   window.MF_OLC_IS=function(ad,t0){if(acik())ekle(ad,t0);};
+  /* Teşhis notları: son 20 not; aynı anahtardan art arda gelen aynı metin sayaçla birleşir. Mod kapalıyken hiçbir şey yapmaz (çağıranlar metni de yalnız MF_OLC_ON() iken üretir) */
+  var N=[],ns=0;
+  window.MF_OLC_ON=acik;
+  window.MF_OLC_NOT=function(k,m){if(!acik())return;var t=performance.now(),i,e;ns++;
+    for(i=N.length-1;i>=0;i--)if(N[i].k===k){if(N[i].m===m){e=N[i];e.n++;e.t=t;return;}break;}
+    N.push({k:k,m:m,n:1,t:t,s:ns});if(N.length>20)N.shift();};
   ['LEX_KUT','MF_MT','MF_IST'].forEach(sar);
   document.addEventListener('touchmove',function(){sonKay=performance.now();},{passive:true,capture:true});
   function ozet(g){
@@ -45,9 +51,11 @@
     K.filter(function(g){return g.ilk!==undefined;}).forEach(function(g,i){
       o.push((i+1)+'. '+g.tip+' '+g.on+'→'+g.son+' | '+g.ilk+' | '+g.enUzun+' | '+g.k34+' / '+g.k50+' | '+g.lt+' ('+g.ltT+' / '+g.ltM+')'+(g.ol?' | '+g.ol:''));});
     if(!K.length)o.push('Henüz geçiş kaydı yok.');
+    if(N.length){o.push('','Teşhis: (sıra, saniye = sayfa açılışından beri; ×n = art arda aynı not)');
+      N.forEach(function(e){o.push('#'+e.s+' '+(e.t/1000).toFixed(1)+'s '+e.m+(e.n>1?' ×'+e.n:''));});}
     return o.join('\n');
   }
-  window.MF_OLCUM={rapor:rapor,sayi:function(){return K.filter(function(g){return g.ilk!==undefined;}).length;},temizle:function(){K=[];F=[];L=[];O=[];}};
+  window.MF_OLCUM={rapor:rapor,sayi:function(){return K.filter(function(g){return g.ilk!==undefined;}).length;},temizle:function(){K=[];F=[];L=[];O=[];N=[];}};
   window.addEventListener('mf-olcum-degisti',function(){if(acik()){K=[];baslat();}});
   /* Ayarlar'daki rapor düğmesi: yalnız mod açıkken görünür (display ile) */
   var rb=document.getElementById('ay-rapor');

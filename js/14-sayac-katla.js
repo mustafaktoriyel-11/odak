@@ -32,7 +32,23 @@
   function katla(e,k,aninda){var f=katla1(e,k,aninda,(k&&!aninda&&gec(e))?e._oeC:null);if(f){void e.offsetHeight;f();}}
   /* Açık yükseklik önbelleği: katlanan kök öğelerin (hedefler + maskot) açık yüksekliği boştayken (dinlenme yerleşiminde) bir kez ölçülür, basışta yeniden ölçülmez.
      cg: geçerlilik sayacı; boyut/yazı tipi/tema olayı ve kök içindeki her içerik değişimi artırır (mo). */
-  var cg=1,pT=0,tSon=0,mo=new MutationObserver(function(r){if(r.some(ilg)){cg++;planla(700);}});
+  var cg=1,pT=0,tSon=0,mo=new MutationObserver(function(r){if(r.some(ilg)){cgA('içerik');planla(700);}});
+  /* Teşhis (yalnız ölçüm modu, js/32-olcum.js): dAc modu, cgR önbellek düşme nedenleri (cg değerine göre halka), olR olc sıfırlama nedeni, TD bu basışın kaydı */
+  var dAc=false,cgR=[],olR='',olPen='-',TD=null,TL=0;
+  try{dAc=localStorage.getItem('mf-olcum')==='1';}catch(_){}
+  addEventListener('mf-olcum-degisti',function(){try{dAc=localStorage.getItem('mf-olcum')==='1';}catch(_){dAc=false;}});
+  function cgA(ne){cg++;if(dAc)cgR[cg&63]=ne;}
+  function olS(ne){olK=0;if(dAc)olR=ne;}
+  function lap(a){if(!TD)return;var t=performance.now();if(TD.ad[a]===undefined)TD.sr.push(a);TD.ad[a]=(TD.ad[a]||0)+(t-TL);TL=t;}
+  function neden(e){if(!e._oeR)return 'izlenmiyor';if(e._oeC==null)return 'ölçülmemiş';var g=e._oeG,r={},i,k=[];if(cg-g>63)return 'eski';
+    for(i=g+1;i<=cg;i++)r[cgR[i&63]||'?']=1;for(i in r)k.push(i);return k.join('+');}
+  function tdOnb(hl,on){var L=hl.concat([mk]),i,e,tp={},ok=0,top=0,r,k=[];
+    var mK=!on||maskotsuz;for(i=0;i<L.length;i++){e=L[i];if(!e||!((i<hl.length?on:mK)?!e._oeK:!!e._oeK))continue;top++;if(gec(e))ok++;else{r=neden(e);tp[r]=(tp[r]||0)+1;}}
+    for(r in tp)k.push(r+':'+tp[r]);
+    TD.onb=!top?'ilgili öğe yok':ok===top?'geçerli '+ok+'/'+top:'geçersiz('+k.join(',')+') '+ok+'/'+top+' geçerli';}
+  function katNot(d){if(!window.MF_OLC_NOT)return;var ad=d.sr.map(function(a){return a+' '+Math.round(d.ad[a]);}).join('/');
+    window.MF_OLC_NOT('katlama','katlama: odak='+(d.on?'aç(Başlat)':'kapat(Duraklat)')+' kip='+d.kip+' yol='+d.yol+' önbellek='+d.onb+' olc='+(d.olc.length?d.olc.join('+'):'çağrılmadı')+
+      ' flip='+d.flip+' ölçülen='+(d.top+d.ac+d.kap)+'(toplu '+d.top+', açılan '+d.ac+', kapanış '+d.kap+') adımlar '+ad);}
   function ilg(m){var t=m.target;t=t.nodeType===1?t:t.parentNode;return !(t&&t.closest&&t.closest(GW<760?'.tb-sayfa,#tb-yol':'.tb-sayfa'));}   // üst bantta sayfa başlığı (tarih) değişimi yüksekliği etkilemez; yol kartı (08-tablet) yalnız tablette görünür, telefonda gizli kartın her yeniden çizimi önbelleği düşürmesin
   function gec(e){return !!e&&e._oeR&&e._oeG===cg&&e._oeC!=null;}
   function sakla(e,h){if(e&&e._oeR){e._oeC=h;e._oeG=cg;}}
@@ -40,16 +56,21 @@
   // mE/mK: aynı toplu işte ters yönde katlanan tek ek öğe (maskot)
   function toplu(l,k,aninda,mE,mK){
     var L=mE?l.concat([mE]):l,n=l.length,h=[],f=[],o=[],i,e,ki;
+    lap('diğer');
     if(!aninda&&sure()){
       for(i=0;i<L.length;i++){e=L[i];ki=i<n?k:mK;if(e&&ki&&!e._oeK){if(e.classList.contains('seans-gizli'))e.classList.remove('seans-gizli');if(gec(e))h[i]=e._oeC;else o.push(i);}}
       for(i=0;i<o.length;i++){e=L[o[i]];h[o[i]]=e.getBoundingClientRect().height;sakla(e,h[o[i]]);}
       var ac=[];   // açılacaklar: önce hepsi 'auto' yapılır, sonra hepsi okunur (öğe başına yaz-oku yerleşimi yok)
       for(i=0;i<L.length;i++){e=L[i];if(e&&!(i<n?k:mK)&&e._oeK&&e._oeH2==null){e.classList.remove('seans-gizli','oe-kt','oe-kapan');e.style.height='auto';ac.push(e);}}
       for(i=0;i<ac.length;i++)ac[i]._oeH2=ac[i].getBoundingClientRect().height;
+      if(TD){TD.top=o.length;TD.ac=ac.length;}
     }
+    lap('ölç');
     for(i=0;i<L.length;i++)f[i]=katla1(L[i],i<n?k:mK,aninda,h[i]);
+    lap('yaz');
     var v=false;for(i=0;i<f.length;i++)if(f[i])v=true;
-    if(v){void getComputedStyle(document.body).opacity;for(i=0;i<f.length;i++)if(f[i])f[i]();}   // yalnız stil akışı yeter (başlangıç değeri işlensin); yerleşim hesabı gerekmez
+    if(v){void getComputedStyle(document.body).opacity;for(i=0;i<f.length;i++)if(f[i])f[i]();}
+    lap('stil');   // yalnız stil akışı yeter (başlangıç değeri işlensin); yerleşim hesabı gerekmez
   }
   window.LV_KATLA=katla;
   function hedefler(){
@@ -72,13 +93,14 @@
   var GW=innerWidth;function genis(){return GW>=760;}
   function gvh(){var v=innerHeight;try{if(window.visualViewport&&visualViewport.height)v=Math.min(v,Math.round(visualViewport.height));}catch(_){}return v;}
   var olK=0,olKa='';   // olK: ölçü geçerli; pencere boyutu/yazı tipi/kadran değişmedikçe yeniden ölçülmez (resize, orientationchange, viewport, fonts, html sınıfı, kadran anahtarı, saat kutusu ölçüsü sıfırlar)
-  function sifirla(){GW=innerWidth;olK=0;cg++;planla(700);}
-  addEventListener('resize',sifirla);addEventListener('orientationchange',sifirla);try{visualViewport.addEventListener('resize',sifirla);}catch(_){}try{document.fonts.addEventListener('loadingdone',sifirla);}catch(_){}
-  try{new MutationObserver(function(){olK=0;cg++;planla(700);}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});}catch(_){}
+  function sifirla(ne){GW=innerWidth;olS(ne);cgA(ne);planla(700);}
+  addEventListener('resize',function(){sifirla('resize');});addEventListener('orientationchange',function(){sifirla('resize');});try{visualViewport.addEventListener('resize',function(){sifirla('resize');});}catch(_){}try{document.fonts.addEventListener('loadingdone',function(){sifirla('font');});}catch(_){}
+  try{new MutationObserver(function(){olS('tema');cgA('tema');planla(700);}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});}catch(_){}
   // değişmeyen değeri yazma (özel özellik yazımı tüm alt ağacın stilini bozar); sess: ilk gerçek yazımdan önce geçişsiz sınıfı ekle. Değer değiştiyse true döner
   function olc(sess){
     var ka=window.MF_KD_ANAHTAR?MF_KD_ANAHTAR():'';
-    if(olK&&olKa===ka)return false;
+    if(olK&&olKa===ka){if(TD)TD.olc.push('hayır(önbellek)');return false;}
+    if(TD){var pn=innerWidth+'x'+gvh(),df=[];if(pn!==olPen)df.push('pencere '+olPen+'→'+pn);if(olKa!==ka)df.push('kadran '+olKa+'→'+ka);if(!df.length)df.push('olK=0:'+olR);TD.olc.push('evet('+df.join(' ')+')');olPen=pn;}
     var B=Math.max(saat.offsetWidth,saat.offsetHeight)||230,kdUzun=!saat.classList.contains('kd-dj'),gen=innerWidth>=760,nav=$('alt-nav');GW=innerWidth;
     var nr=nav?nav.getBoundingClientRect():null;
     // alttaki menü şeridi (mobil/dikey tablet) yer kaplar; yatay tablette menü solda dikey, yer kaplamaz
@@ -227,18 +249,23 @@
     var B=document.body;B.classList.add('oe-olc');B.classList.remove('lv-odak');
     o.hl.forEach(function(e){katla(e,false,true);});katla(mk,true,true);void B.offsetWidth;B.classList.remove('oe-olc');
   };
-  function guncelle(){var _t=performance.now();try{return guncelle0.apply(this,arguments);}finally{if(window.MF_OLC_IS)MF_OLC_IS('sayaç katlama',_t);}}
+  function guncelle(){var _t=performance.now();try{return guncelle0.apply(this,arguments);}finally{if(window.MF_OLC_IS)MF_OLC_IS('sayaç katlama',_t);if(TD){var d=TD;TD=null;try{katNot(d);}catch(_){}}}}
   function guncelle0(aninda){
     var on=/Duraklat/.test(bb.textContent)&&sayacSayfasi();
-    if(on===acik)return;var ilk=acik===null;acik=on;tSon=Date.now();bitirGecis();
+    if(on===acik)return;var ilk=acik===null;acik=on;tSon=Date.now();
+    if(dAc){TD={on:on,kip:'',yol:'',onb:'',olc:[],flip:'hayır',top:0,ac:0,kap:0,ad:{},sr:[]};TL=performance.now();}
+    bitirGecis();
     var hl=hedefler(),B=document.body,uz=!aninda&&!ilk&&sure(),fl=on&&uz&&genis(),r0=null;   // FLIP yalnız tablet düzeninde (>=760 px) gerekir: dar ekranda kadran yeri değişmez
-    if(mo.takeRecords().some(ilg))cg++;   // bu görevde başkasının yaptığı içerik değişimi önbelleği düşürsün; aşağıdaki kendi yazımlarımız sayılmaz
+    if(mo.takeRecords().some(ilg))cgA('içerik');   // bu görevde başkasının yaptığı içerik değişimi önbelleği düşürsün; aşağıdaki kendi yazımlarımız sayılmaz
+    if(TD){TD.kip=aninda?'anında':ilk?'ilk':uz?'animasyonlu':'animasyonsuz';TD.yol=genis()?'tablet':'telefon';tdOnb(hl,on);lap('hedef');}
     if(uz&&genis()&&saat.animate&&sy.querySelector('.pm-dugmeler')){
+      if(TD){TD.yol='tablet '+(on?'aç':'kapat')+'(FLIP)';TD.flip='evet';}
       if(on){tabAc(hl);clearTimeout(ortalaT);ortalaT=setTimeout(ortala,sure()+120);window.scrollTo({top:0,behavior:az.matches?'auto':'smooth'});}else tabKap(hl);
-      mo.takeRecords();planla(on?1500:900);
+      lap('tablet');mo.takeRecords();planla(on?1500:900);
       return;}
     gecisSon=uz?performance.now()+sure()+120:0;
     if(on){olc();if(uz)sonOlc(hl);}   // olc: önbellek geçerliyse ölçmez
+    lap('olc');
     if(fl)r0=saat.getBoundingClientRect();
     // Kapanırken: önce son (dinlenme) yerleşiminde, geçişsiz ve TÜM hedefler açıkken ölç (FLIP); geçiş sürerken ölçmek 0fr sütununda şişmiş yükseklik veriyordu.
     // Önbellek geçerliyse (boşta, dinlenme yerleşiminde ölçülmüştü) bu ölçü bloğu (tam stil + yerleşim x3) atlanır.
@@ -246,6 +273,7 @@
       var sv=hl.filter(function(e){return e._oeK;});
       if(sv.every(gec))sv.forEach(function(e){e._oeH2=e._oeC;});
       else{
+        if(TD)TD.kap=sv.length;
         sv=sv.map(function(e){return[e,e.className,e.style.height];});
         B.classList.add('oe-olc');B.classList.remove('lv-odak');
         sv.forEach(function(a){a[0].classList.remove('oe-kt','oe-kapan');a[0].style.height='auto';});
@@ -254,6 +282,7 @@
         B.classList.add('lv-odak');void B.offsetWidth;B.classList.remove('oe-olc');void B.offsetWidth;
       }
     }
+    lap('kapölç');
     if(!on)B.classList.remove('lv-odak');
     if(on)maskot();
     mk._oeH2=(on&&mk._oeK&&gec(mk))?mk._oeC:null;   // maskot açılırken yüksekliği önbellekten
@@ -263,11 +292,11 @@
     if(fl){var r1=saat.getBoundingClientRect(),dx=r0.left+r0.width/2-(r1.left+r1.width/2),dy=r0.top+r0.height/2-(r1.top+r1.height/2);
       if((Math.abs(dx)>.5||Math.abs(dy)>.5)&&saat.animate){
         try{if(saat._flA)saat._flA.cancel();var cs=getComputedStyle(document.documentElement);
-          saat._flA=saat.animate([{translate:dx.toFixed(1)+'px '+dy.toFixed(1)+'px'},{translate:'0px 0px'}],{duration:sure(),easing:(cs.getPropertyValue('--oeE')||'ease').trim()||'ease'});}catch(_){}}}
+          if(TD)TD.flip='evet';saat._flA=saat.animate([{translate:dx.toFixed(1)+'px '+dy.toFixed(1)+'px'},{translate:'0px 0px'}],{duration:sure(),easing:(cs.getPropertyValue('--oeE')||'ease').trim()||'ease'});}catch(_){}}}
     // geniş ekranda: geçiş bitince görünen bloğun (kadran → düğmeler) gerçek yüksekliğini ölçüp dikeyde tam ortala
     if(on){clearTimeout(ortalaT);ortalaT=setTimeout(ortala,(aninda||ilk)?60:sure()+120);}
     if(on&&!ilk&&!aninda)window.scrollTo({top:0,behavior:az.matches?'auto':'smooth'});
-    mo.takeRecords();planla(on?1500:900);
+    mo.takeRecords();planla(on?1500:900);lap('son');
   }
   /* boşta, dinlenme yerleşiminde açık yükseklikleri bir kez ölç: basışta ölçüm/yerleşim zorlaması olmasın */
   function planla(ms){clearTimeout(pT);pT=setTimeout(function(){(window.requestIdleCallback||setTimeout)(prime);},ms);}
@@ -305,7 +334,7 @@
   // Odak geçişi sürerken (Başlat'a basınca kadran büyürken) kutu ölçüsü değişirse geçiş kesilmez: yalnız hedef ölçek yenilenir, CSS geçişi oradan yumuşakça devam eder.
   // (Geçişsiz oe-olc burada kadranı tek karede son boyutuna sıçratıyordu: telefonda 'sert açılma'.)
   var gecisSon=0;
-  function yenidenSigdir(){if(!acik){goster();return;}olK=0;if(performance.now()<gecisSon){olc();return;}
+  function yenidenSigdir(){if(!acik){goster();return;}olS('saat ölçüsü');if(performance.now()<gecisSon){olc();return;}
     var B=document.body,tb=genis();
     // telefonda geçişsiz sınıf ve zorlanan yerleşim yalnız ölçü gerçekten değiştiyse gerekir (olc değişmeyen değeri yazmaz)
     if(tb)B.classList.add('oe-olc');var ch=olc(!tb);

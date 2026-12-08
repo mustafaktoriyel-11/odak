@@ -130,7 +130,7 @@
     p.push(w.slice(b));
     return p.length>1&&p[p.length-1].length<2?p.slice(0,-2).concat([p[p.length-2]+p[p.length-1]]):p;
   }
-  var KB_OLCU={},KB_SIRA=[],KB_YUK=false,KB_FP='',KB_KIR=false,KB_ST=0,KB_LS='mf-kb-olcu',KB_MAX=300,KB_SON='';
+  var KB_OLCU={},KB_SIRA=[],KB_YUK=false,KB_FP='',KB_KIR=false,KB_ST=0,KB_LS='mf-kb-olcu',KB_MAX=300,KB_SON='',KB_D=null,KB_RAF='-',KB_LSN=null;   /* KB_D/KB_RAF/KB_LSN: yalnız ölçüm modunda teşhis notu için (js/32-olcum.js) */
   /* Ölçüler yeniden açılışta da geçerli kalsın (ilk Kütüphane girişinde uzun ölçüm yerine saklıdan okunur).
      Geçerlilik: başlık yazı biçimi + ekran yoğunluğu parmak izi (CSS değişirse değişir) ve biliniyorsa sürüm no (Ayarlar'daki yazıdan).
      Yalnız yazı tipleri yüklendikten sonra hesaplananlar saklanır (bitti kuralı); en eski girdiler atılır (300) */
@@ -140,30 +140,53 @@
     if(!el.closest('#kt-kitaplar'))return;KB_YUK=true;   /* parmak izi yalnız raf başlığından (her oturumda aynı öğe türü) */
     try{var cs=getComputedStyle(el);KB_FP=[cs.fontFamily,cs.fontSize,cs.fontWeight,cs.lineHeight,cs.letterSpacing,window.devicePixelRatio||1].join('/');
       var o=JSON.parse(localStorage.getItem(KB_LS)||'null'),sv=kbSurum();
+      KB_LSN=o?{f:o.fp,s:o.sv,v:sv,n:o.d?Object.keys(o.d).length:0}:0;   /* teşhis için (yalnız ölçüm modunda okunur) */
       if(o&&o.fp===KB_FP&&o.d&&(!sv||!o.sv||o.sv===sv)){KB_OLCU=o.d;KB_SIRA=Object.keys(o.d);}
       else if(o)localStorage.removeItem(KB_LS);}catch(e){}
   }
+  /* teşhis: iki parmak izinin ilk farklı alanı */
+  function kbFark(a,b){var x=String(a).split('/'),y=String(b).split('/'),ad=['aile','boyut','kalınlık','satır','harf','dpr'],i;for(i=0;i<y.length;i++)if(x[i]!==y[i])return ad[i]||i;return '?';}
   function kbSakla(){
     KB_ST=0;if(!KB_KIR||!KB_FP)return;KB_KIR=false;
     try{localStorage.setItem(KB_LS,JSON.stringify({fp:KB_FP,sv:kbSurum(),d:KB_OLCU}));}catch(e){}
   }
   /* zorla: boyut gözlemcisi (raf genişliği değişti) atlama kuralını aşar */
-  function kbSigdir(zorla){var _t=performance.now();try{return kbSigdir0(zorla);}finally{if(window.MF_OLC_IS)MF_OLC_IS('başlık sığdırma',_t);}}
+  function kbSigdir(zorla,kim){
+    var _t=performance.now(),d=(window.MF_OLC_ON&&MF_OLC_ON())?(KB_D={kim:kim||'diğer',son:KB_SON,ye:0,ol:0,dok:0,sak:0,yc:0,yh:'-',ys:'-',on:0,bos:0,hz:false}):null;
+    try{return kbSigdir0(zorla);}finally{if(window.MF_OLC_IS)MF_OLC_IS('başlık sığdırma',_t);if(d){KB_D=null;try{kbNot(d,zorla);}catch(x){}}}
+  }
+  /* teşhis notu (yalnız ölçüm modu): tek satır; süre ölçümü bittikten sonra yazılır */
+  function kbNot(d,zorla){
+    var f=document.fonts,raf=$('kt-raf'),l=document.querySelector('#kt-raf .kb-ad'),a,b,i,fark=[],ad=['genişlik','tema','sayı'];
+    if(!d.yc&&l){KB_D=d;kbYaziHazir(l);KB_D=null;d.ys+='(sonda)';}
+    a=String(d.son).split('|');b=String(d.sig).split('|');
+    if(d.son!==d.sig){if(!d.son)fark.push('KB_SON boş');else for(i=1;i<4;i++)if(a[i]!==b[i])fark.push(ad[i-1]+' '+a[i]+'→'+b[i]);}
+    window.MF_OLC_NOT('sığdırma','sığdırma: '+d.kim+' imza '+d.sig.slice(1)+'→'+(d.son===d.sig?'aynı':'fark('+fark.join(', ')+')')+' pencere='+innerWidth+' rafW='+(raf?raf.clientWidth:'?')+
+      ' hızlı='+(d.hz?'evet':'hayır('+[zorla?'zorla':'',!d.n?'raf boş':d.bos?'hep=hayır işaretsiz='+d.bos:'',d.son!==d.sig&&!d.bos&&d.n?'imza farklı':''].filter(Boolean).join(' ')+')')+
+      ' fonts='+(f?f.status:'?')+' yaziHazir='+(d.yc?(d.yh?'evet':'hayır'):'-')+'('+d.ys+')'+
+      ' KB_OLCU='+Object.keys(KB_OLCU).length+' önbellek '+d.on+'/'+d.n+' ölçülen='+d.ol+' dokunulmadı='+d.dok+' saklanan='+d.sak+
+      ' ls='+(KB_LSN===null?'yüklenmedi':!KB_LSN?'yok':'fp='+(KB_LSN.f===KB_FP?'eşleşti':'fark('+kbFark(KB_LSN.f,KB_FP)+')')+' sv='+(!KB_LSN.v||!KB_LSN.s||KB_LSN.s===KB_LSN.v?'eşleşti':'fark('+KB_LSN.s+'→'+KB_LSN.v+')')+' d='+KB_LSN.n)+' raf='+KB_RAF);
+    KB_RAF='-';
+  }
   function kbSigdir0(zorla){
     var l=document.querySelectorAll('#kt-raf .kb-ad'),i,n=l.length,ek='|'+innerWidth+'|'+kbTema(),sig=ek+'|'+n,hep=n>0,W=[],P=[],e,ad;
     for(i=0;i<n&&hep;i++)if(!l[i]._kb)hep=false;
-    if(hep&&!zorla&&KB_SON===sig)return;   /* hepsi o pencerede/temada sığdırılmış: yerleşim okumadan çık */
+    if(KB_D){KB_D.sig=sig;KB_D.n=n;if(!hep)for(i=0;i<n;i++)if(!l[i]._kb)KB_D.bos++;}
+    if(hep&&!zorla&&KB_SON===sig){if(KB_D)KB_D.hz=true;return;}   /* hepsi o pencerede/temada sığdırılmış: yerleşim okumadan çık */
     for(i=0;i<n&&!KB_YUK;i++)kbYukle(l[i]);
     /* önce hepsinin genişliği tek yerleşimle okunur; önbellekte olanlar sonra yalnız yazılır (öğe başına yaz-oku → N yerleşim idi) */
     for(i=0;i<n;i++)W[i]=l[i].clientWidth;
-    for(i=0;i<n;i++){e=l[i];ad=e.getAttribute('data-ad');if(ad==null)ad=e.textContent;P[i]=W[i]&&KB_OLCU[ad+'|'+W[i]+ek]?W[i]:null;}
+    for(i=0;i<n;i++){e=l[i];ad=e.getAttribute('data-ad');if(ad==null)ad=e.textContent;P[i]=W[i]&&KB_OLCU[ad+'|'+W[i]+ek]?W[i]:null;if(KB_D&&P[i]!==null)KB_D.on++;}
     for(i=0;i<n;i++)try{kbTek(l[i],ek,P[i]);}catch(x){}
     hep=n>0;for(i=0;i<n&&hep;i++)if(!l[i]._kb)hep=false;
     KB_SON=hep?sig:'';
     if(KB_KIR&&!KB_ST)KB_ST=setTimeout(function(){(window.requestIdleCallback||setTimeout)(kbSakla);},2000);   /* yazma boşta, girişi geciktirmesin */
   }
   /* document.fonts.status başka yazı tiplerinin (KaTeX, pdf.js) yüklemesi yüzünden 'loading' kalabilir; başlığın kendi yazı tipi için check() yeter (J8'de önbellek bu yüzden hiç tutmuyordu) */
-  function kbYaziHazir(el){var f=document.fonts;if(!f||f.status==='loaded')return true;try{var c=getComputedStyle(el);return !!f.check(c.fontWeight+' '+c.fontSize+' '+c.fontFamily);}catch(e){return false;}}
+  function kbYaziHazir(el){var f=document.fonts,r;
+    if(KB_D){KB_D.yc++;try{var c0=getComputedStyle(el);KB_D.ys=c0.fontWeight+' '+c0.fontSize+' '+c0.fontFamily;}catch(e){}}
+    if(!f||f.status==='loaded')r=true;else try{var c=getComputedStyle(el);r=!!f.check(c.fontWeight+' '+c.fontSize+' '+c.fontFamily);}catch(e){r=false;}
+    if(KB_D)KB_D.yh=r;return r;}
   function kbTek(el,ek,w0){
     var ad=el.getAttribute('data-ad');
     if(ad==null){ad=el.textContent;el.setAttribute('data-ad',ad);}
@@ -172,12 +195,13 @@
     /* aynı ad + aynı genişlik + aynı pencere/tema için sonuç saklanır; öğe zaten o sonuçla duruyorsa hiç dokunulmaz */
     var W0=w0!=null?w0:el.clientWidth;if(!W0)return; // gizli: görünür olunca yeniden denenir
     var key=ad+'|'+W0+(ek!=null?ek:'|'+innerWidth+'|'+kbTema()),hz=KB_OLCU[key];
-    if(hz){if(el._kb===key)return;
+    if(hz){if(el._kb===key){if(KB_D)KB_D.dok++;return;}
       el.style.cssText='';kur(hz.sh);el.style.overflowWrap='normal';el.style.wordBreak='normal';el.style.webkitHyphens='manual';el.style.hyphens='manual';el.style.fontSize=hz.fs+'px';el._kb=key;return;}
+    if(KB_D)KB_D.ol++;
     el.style.cssText='';kur(false);
     var cs=getComputedStyle(el),ilk=parseFloat(cs.fontSize)||14,W=el.clientWidth;
     if(!W)return;
-    var bitti=function(sh){if(kbYaziHazir(el)){if(!KB_OLCU[key]){KB_SIRA.push(key);if(KB_SIRA.length>KB_MAX)delete KB_OLCU[KB_SIRA.shift()];}KB_OLCU[key]={fs:parseFloat(el.style.fontSize)||ilk,sh:sh};el._kb=key;KB_KIR=true;}};
+    var bitti=function(sh){if(kbYaziHazir(el)){if(!KB_OLCU[key]){KB_SIRA.push(key);if(KB_SIRA.length>KB_MAX)delete KB_OLCU[KB_SIRA.shift()];}KB_OLCU[key]={fs:parseFloat(el.style.fontSize)||ilk,sh:sh};el._kb=key;KB_KIR=true;if(KB_D)KB_D.sak++;}};
     el.style.overflowWrap='normal';el.style.wordBreak='normal';el.style.webkitHyphens='manual';el.style.hyphens='manual';
     var sp=el.querySelectorAll('.kw'),fs=ilk,taban=Math.floor(ilk*.6);
     function genisSigdi(){for(var i=0;i<sp.length;i++)if(sp[i].getBoundingClientRect().width>W+.5)return false;return true;}
@@ -342,8 +366,8 @@
     var rs=rafSira(),el=$('kt-kitaplar');IKS={};rs.forEach(function(k,i){IKS[k.d]=i;});
     /* içerik (ders sırası, dosya sayıları, renkler/tema) değişmediyse raf yeniden kurulmaz; başlıklar yeniden ölçülmez */
     var h=rs.map(function(k,i){return kitapHtml(k.d,k.n,i);}).join('');
-    if(h===el._rafH&&el.firstChild)return false;
-    el.innerHTML=h;el._rafH=h;return true;
+    if(h===el._rafH&&el.firstChild){if(window.MF_OLC_ON&&MF_OLC_ON())KB_RAF='aynı';return false;}
+    el.innerHTML=h;el._rafH=h;if(window.MF_OLC_ON&&MF_OLC_ON())KB_RAF='yeniden';return true;
   }
   // v273: kitap içinde, dosyaların altında öteki kitaplar rafa dikine dizili sırtlar olarak durur; sırta dokununca o kitaba geçilir
   function sirtHtml(d,n,sira){
@@ -360,7 +384,7 @@
     $('kt-sirt-raf').innerHTML=l.map(function(k,i){return sirtHtml(k.d,k.n,i);}).join('');
   }
   var rafGen=0,rafT=0;
-  function rafDuzen(zorla){dolgu();kbSigdir(zorla===true);}
+  function rafDuzen(zorla){dolgu();kbSigdir(zorla===true,zorla===true?'ResizeObserver zorla':'rafDuzen');}
   try{
     if(window.ResizeObserver)new ResizeObserver(function(){var w=$('kt-raf').clientWidth;if(w&&w!==rafGen){rafGen=w;clearTimeout(rafT);rafT=setTimeout(function(){rafDuzen(true);},60);}}).observe($('kt-raf'));
     else window.addEventListener('resize',function(){clearTimeout(rafT);rafT=setTimeout(rafDuzen,100);});
@@ -425,7 +449,7 @@
     }else{
       raf.hidden=false;arac.hidden=!tum.length;bn.hidden=!!tum.length;
       listeEl.innerHTML='';
-      if(rafCiz())rafDuzen();else kbSigdir();   /* raf aynıysa yalnız (gerekirse) başlık denetimi */
+      if(rafCiz())rafDuzen();else kbSigdir(false,'diğer(raf aynı)');   /* raf aynıysa yalnız (gerekirse) başlık denetimi */
     }
     depoYaz();
   }
