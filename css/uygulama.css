@@ -2776,3 +2776,5 @@ html.mf-renk-sk :is(#sq-defterler,.nd-ani-ctx) .df-lo,html.mf-renk-sl :is(#sq-de
 .nd-df.bos .nd-sayfa{width:4px;right:-2px}
 :is(#sq-defterler,.nd-ani-ctx) .sq-df.bos .df-sayfa{box-shadow:1px 1px 0 #E6E0D4,2px 2px 0 #FFFEFA,3px 4px 6px -1px rgba(var(--z-141b3f-rgb),.3),2px 10px 12px -8px rgba(var(--z-141b3f-rgb),.38)}
 html.mf-gece :is(#sq-defterler,.nd-ani-ctx) .sq-df.bos .df-sayfa{box-shadow:1px 1px 0 #CFCBD9,2px 2px 0 #EFEDF6,3px 4px 6px -1px rgba(0,0,0,.55),2px 10px 12px -8px rgba(0,0,0,.65)}
+/* v343: performans raporu düğmesi (yalnız ölçüm modunda görünür; js/32-olcum.js) */
+#ay-p .ay-rapor{display:block;margin:6px auto 0;padding:8px 14px;border:1px dashed var(--z-7a8099);border-radius:10px;background:none;font:600 12.5px/1.2 inherit;color:var(--z-7a8099);cursor:pointer}

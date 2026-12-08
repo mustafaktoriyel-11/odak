@@ -11,7 +11,8 @@
   function oku(){try{return JSON.parse(localStorage.getItem('pm-durum')||'null');}catch(e){return null;}}
   function bicU(ms){var s=Math.floor(ms/1000),dk=Math.floor(s/60),sa=Math.floor(dk/60);s%=60;return (sa?sa+':'+(dk%60<10?'0':'')+(dk%60):(dk<10?'0':'')+dk)+':'+(s<10?'0':'')+s;}
   function bic(ms){var s=Math.ceil(ms/1000),dk=Math.floor(s/60);s%=60;return (dk<10?'0':'')+dk+':'+(s<10?'0':'')+s;}
-  function guncelle(){
+  function guncelle(){var _t=performance.now();try{return guncelle0.apply(this,arguments);}finally{if(window.MF_OLC_IS)MF_OLC_IS('mini sayaç',_t);}}
+  function guncelle0(){
     var d=oku(),g=document.getElementById('kt-gor');
     m.classList.toggle('gor-acik',!!(g&&!g.hidden));
     if(!d||(!d.calisiyor&&!(d.basla&&d.kalan>0&&d.kalan<d.toplam))){m.hidden=true;return;}

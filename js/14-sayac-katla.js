@@ -188,7 +188,8 @@
     var B=document.body;B.classList.add('oe-olc');B.classList.remove('lv-odak');
     o.hl.forEach(function(e){katla(e,false,true);});katla(mk,true,true);void B.offsetWidth;B.classList.remove('oe-olc');
   };
-  function guncelle(aninda){
+  function guncelle(){var _t=performance.now();try{return guncelle0.apply(this,arguments);}finally{if(window.MF_OLC_IS)MF_OLC_IS('sayaç katlama',_t);}}
+  function guncelle0(aninda){
     var on=/Duraklat/.test(bb.textContent)&&sayacSayfasi();
     if(on===acik)return;var ilk=acik===null;acik=on;bitirGecis();
     var hl=hedefler(),B=document.body,uz=!aninda&&!ilk&&sure(),fl=on&&uz,r0=null;

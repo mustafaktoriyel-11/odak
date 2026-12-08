@@ -106,7 +106,8 @@
     dosyalar().forEach(function(m){s[m.ders]=(s[m.ders]||0)+1;});
     return s;
   }
-  function ciz(){ciDosya();ciSoru();ciNot();}
+  function ciz(){var _t=performance.now();try{return ciz0.apply(this,arguments);}finally{if(window.MF_OLC_IS)MF_OLC_IS('raf çizimi',_t);}}
+  function ciz0(){ciDosya();ciSoru();ciNot();}
   var DIG='Diğer';
   function dersOf(m){return m.ders||DIG;}
   var IK_UYARI='<svg class="ic" aria-hidden="true"><use href="#i-uyari"/></svg>';
@@ -129,7 +130,8 @@
     p.push(w.slice(b));
     return p.length>1&&p[p.length-1].length<2?p.slice(0,-2).concat([p[p.length-2]+p[p.length-1]]):p;
   }
-  function kbSigdir(){
+  function kbSigdir(){var _t=performance.now();try{return kbSigdir0.apply(this,arguments);}finally{if(window.MF_OLC_IS)MF_OLC_IS('başlık sığdırma',_t);}}
+  function kbSigdir0(){
     var l=document.querySelectorAll('#kt-raf .kb-ad'),i;
     for(i=0;i<l.length;i++)try{kbTek(l[i]);}catch(e){}
   }

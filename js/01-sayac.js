@@ -48,7 +48,8 @@
   var CEVRE=2*Math.PI*52;$('pm-halka').style.strokeDasharray=CEVRE;
   function kalanMs(){return d.calisiyor?Math.max(0,d.bitis-Date.now()):d.kalan;}
   function bicim(ms){var s=Math.ceil(ms/1000),m=Math.floor(s/60);s=s%60;if(m>=60){var h=Math.floor(m/60);m=m%60;return h+':'+(m<10?'0':'')+m+':'+(s<10?'0':'')+s;}return (m<10?'0':'')+m+':'+(s<10?'0':'')+s;}
-  function ciz(){
+  function ciz(){var _t=performance.now();try{return ciz0.apply(this,arguments);}finally{if(window.MF_OLC_IS)MF_OLC_IS('sayaç çizimi',_t);}}
+  function ciz0(){
     var k=kalanMs(),ara=araMi(),mola=!calismaMi(d.mod)||ara;
     $('pm-sure').textContent=bicim(k);$('pm-sure').style.fontSize=k>=3600000?'36px':'';
     $('pm-halka').style.strokeDashoffset=CEVRE*(1-k/d.toplam);
@@ -819,7 +820,7 @@
     // sekmeler ilk açıldığında içerik sonradan yüklenip zıplamasın: boşta bir kez önceden hazırla
     (function(){var f=function(){try{hazirla('kutuphane');hazirla('program');}catch(e){}};if(window.requestIdleCallback)requestIdleCallback(f,{timeout:3000});else setTimeout(f,1500);})();
     function sayfa(s){document.body.classList.toggle('s-kutuphane',s==='kutuphane');var tkb=document.querySelector('#alt-nav button[data-takip]');if(tkb&&(s==='program'||s==='istat')){tkb.dataset.s=s;try{localStorage.setItem('mf-takip',s);}catch(e){}}document.body.classList.toggle('s-program',s==='program');document.body.classList.toggle('s-istat',s==='istat');document.body.classList.toggle('s-mantik',s==='mantik');
-      try{history.replaceState(history.state,'',s==='mantik'?'#mantik':location.pathname+location.search);}catch(e){}hazirla(s);try{sessionStorage.setItem('mf-sekme',s);}catch(e){}
+      try{history.replaceState(history.state,'',s==='mantik'?'#mantik':location.pathname+location.search);}catch(e){}var _t=performance.now();hazirla(s);if(window.MF_OLC_IS)MF_OLC_IS('hazirla',_t);try{sessionStorage.setItem('mf-sekme',s);}catch(e){}
       [].forEach.call(document.querySelectorAll('#alt-nav button'),function(b){var on=b.dataset.s===s;b.classList.toggle('on',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
       if(s==='program'){secGun=bugunI();ciz2();}window.scrollTo(0,0);}
     [].forEach.call(document.querySelectorAll('#alt-nav button'),function(b){b.addEventListener('click',function(){sayfa(b.dataset.s);});});
