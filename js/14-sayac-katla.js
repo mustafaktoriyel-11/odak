@@ -32,7 +32,7 @@
   function katla(e,k,aninda){var f=katla1(e,k,aninda,(k&&!aninda&&gec(e))?e._oeC:null);if(f){void e.offsetHeight;f();}}
   /* Açık yükseklik önbelleği: katlanan kök öğelerin (hedefler + maskot) açık yüksekliği boştayken (dinlenme yerleşiminde) bir kez ölçülür, basışta yeniden ölçülmez.
      cg: geçerlilik sayacı; boyut/yazı tipi/tema olayı ve kök içindeki her içerik değişimi artırır (mo). */
-  var cg=1,pT=0,tSon=0,mo=new MutationObserver(function(r){if(r.some(ilg)){cgA('içerik');planla(700);}});
+  var cg=1,pT=0,tSon=0,mo=new MutationObserver(function(r){var m=etki(r);if(m){cgA('içerik'+(dAc?'('+ad(m.target)+')':''));planla(700);}});
   /* Teşhis (yalnız ölçüm modu, js/32-olcum.js): dAc modu, cgR önbellek düşme nedenleri (cg değerine göre halka), olR olc sıfırlama nedeni, TD bu basışın kaydı */
   var dAc=false,cgR=[],olR='',olPen='-',TD=null,TL=0;
   try{dAc=localStorage.getItem('mf-olcum')==='1';}catch(_){}
@@ -50,6 +50,17 @@
     window.MF_OLC_NOT('katlama','katlama: odak='+(d.on?'aç(Başlat)':'kapat(Duraklat)')+' kip='+d.kip+' yol='+d.yol+' önbellek='+d.onb+' olc='+(d.olc.length?d.olc.join('+'):'çağrılmadı')+
       ' flip='+d.flip+' ölçülen='+(d.top+d.ac+d.kap)+'(toplu '+d.top+', açılan '+d.ac+', kapanış '+d.kap+') adımlar '+ad);}
   function ilg(m){var t=m.target;t=t.nodeType===1?t:t.parentNode;return !(t&&t.closest&&t.closest(GW<760?'.tb-sayfa,#tb-yol':'.tb-sayfa'));}   // üst bantta sayfa başlığı (tarih) değişimi yüksekliği etkilemez; yol kartı (08-tablet) yalnız tablette görünür, telefonda gizli kartın her yeniden çizimi önbelleği düşürmesin
+  /* Yüksekliği değiştirebilecek ilk kayıt (yoksa null). Değeri aynı kalan yazımlar (aynı içeriğin yeniden yazılması: 08-tablet ciz() 30 sn'de, 07-sinif-sinav kartGuncelle 60 sn'de, 13-koc-mesaj ciz),
+     aynı değere atanan öznitelik/metin ve erişilebilirlik öznitelikleri önbelleği düşürmez; düşen önbellek boşta (sayaç görünürken) prime ile yeniden ölçülür */
+  var NG=/^(aria-|title$|tabindex$|role$)/;
+  function ayni(a,b){var n=a.length,i;if(n!==b.length)return false;for(i=0;i<n;i++)if(!a[i].isEqualNode(b[i]))return false;return true;}
+  function etki(r){var i,m;for(i=0;i<r.length;i++){m=r[i];if(!ilg(m))continue;
+      if(m.type==='attributes'){if(NG.test(m.attributeName)||m.oldValue===m.target.getAttribute(m.attributeName))continue;}
+      else if(m.type==='characterData'){if(m.oldValue===m.target.data)continue;}
+      else if(ayni(m.removedNodes,m.addedNodes))continue;
+      return m;}
+    return null;}
+  function ad(n){var s='',i=0,x;n=n&&n.nodeType===1?n:n&&n.parentNode;while(n&&n.nodeType===1&&i<3){x=n.id?'#'+n.id:n.tagName.toLowerCase()+(typeof n.className==='string'&&n.className?'.'+n.className.split(' ')[0]:'');s=s?s+'<'+x:x;if(n.id)break;n=n.parentNode;i++;}return s||'?';}
   function gec(e){return !!e&&e._oeR&&e._oeG===cg&&e._oeC!=null;}
   function sakla(e,h){if(e&&e._oeR){e._oeC=h;e._oeG=cg;}}
   // çok öğe: önce hepsini ölç (tek yerleşim; önbellek geçerliyse hiç ölçmez), sonra yaz, tek stil akışı zorlayıp animasyonu başlat
@@ -81,7 +92,7 @@
     // ilk kartta pm-kutu dışındakiler (ör. masaüstü klavye kısayolu ipucu .tb-kisa) da katlanır
     if(ilk)[].forEach.call(ilk.children,function(c){if(!c.classList.contains('pm-kutu'))l.push(c);});
     l=l.filter(Boolean);
-    l.forEach(function(e){if(!e._oeR){e._oeR=1;mo.observe(e,{childList:true,characterData:true,attributes:true,subtree:true});}});
+    l.forEach(function(e){if(!e._oeR){e._oeR=1;mo.observe(e,{childList:true,characterData:true,attributes:true,subtree:true,attributeOldValue:true,characterDataOldValue:true});}});
     return l;
   }
   var mk=document.createElement('div');mk.className='oe-maskot';mk.id='oe-maskot';mk.setAttribute('aria-hidden','true');mk._oeR=1;
@@ -93,7 +104,8 @@
   var GW=innerWidth;function genis(){return GW>=760;}
   function gvh(){var v=innerHeight;try{if(window.visualViewport&&visualViewport.height)v=Math.min(v,Math.round(visualViewport.height));}catch(_){}return v;}
   var olK=0,olKa='';   // olK: ölçü geçerli; pencere boyutu/yazı tipi/kadran değişmedikçe yeniden ölçülmez (resize, orientationchange, viewport, fonts, html sınıfı, kadran anahtarı, saat kutusu ölçüsü sıfırlar)
-  function sifirla(ne){GW=innerWidth;olS(ne);cgA(ne);planla(700);}
+  var cgW=innerWidth;   // önbelleğin son düşürüldüğü pencere genişliği: kaydırma/adres çubuğu/klavye gibi yalnız yükseklik değişen resize'lar telefonda öğe yüksekliklerini etkilemez
+  function sifirla(ne){var w=innerWidth,ayn=ne==='resize'&&w===cgW&&w<760;GW=w;cgW=w;olS(ne);if(!ayn)cgA(ne);planla(700);}
   addEventListener('resize',function(){sifirla('resize');});addEventListener('orientationchange',function(){sifirla('resize');});try{visualViewport.addEventListener('resize',function(){sifirla('resize');});}catch(_){}try{document.fonts.addEventListener('loadingdone',function(){sifirla('font');});}catch(_){}
   try{new MutationObserver(function(){olS('tema');cgA('tema');planla(700);}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});}catch(_){}
   // değişmeyen değeri yazma (özel özellik yazımı tüm alt ağacın stilini bozar); sess: ilk gerçek yazımdan önce geçişsiz sınıfı ekle. Değer değiştiyse true döner
@@ -256,7 +268,7 @@
     if(dAc){TD={on:on,kip:'',yol:'',onb:'',olc:[],flip:'hayır',top:0,ac:0,kap:0,ad:{},sr:[]};TL=performance.now();}
     bitirGecis();
     var hl=hedefler(),B=document.body,uz=!aninda&&!ilk&&sure(),fl=on&&uz&&genis(),r0=null;   // FLIP yalnız tablet düzeninde (>=760 px) gerekir: dar ekranda kadran yeri değişmez
-    if(mo.takeRecords().some(ilg))cgA('içerik');   // bu görevde başkasının yaptığı içerik değişimi önbelleği düşürsün; aşağıdaki kendi yazımlarımız sayılmaz
+    var tm=etki(mo.takeRecords());if(tm)cgA('içerik'+(dAc?'('+ad(tm.target)+')':''));   // bu görevde başkasının yaptığı içerik değişimi önbelleği düşürsün; aşağıdaki kendi yazımlarımız sayılmaz
     if(TD){TD.kip=aninda?'anında':ilk?'ilk':uz?'animasyonlu':'animasyonsuz';TD.yol=genis()?'tablet':'telefon';tdOnb(hl,on);lap('hedef');}
     if(uz&&genis()&&saat.animate&&sy.querySelector('.pm-dugmeler')){
       if(TD){TD.yol='tablet '+(on?'aç':'kapat')+'(FLIP)';TD.flip='evet';}
@@ -321,14 +333,15 @@
   sonSekme=sekmeOf();
   new MutationObserver(function(){
     var yeni=sekmeOf(),B=document.body;
-    if(yeni!==sonSekme){sonSekme=yeni;B.classList.add('oe-olc');bitirGecis();guncelle(true);if(acik){clearTimeout(ortalaT);ortala();}olBirak();return;}
+    if(yeni!==sonSekme){sonSekme=yeni;B.classList.add('oe-olc');bitirGecis();guncelle(true);if(acik){clearTimeout(ortalaT);ortala();}olBirak();if(!yeni)planla(700);return;}
     guncelle(true);
   }).observe(document.body,{attributes:true,attributeFilter:['class']});
   addEventListener('resize',function(){if(acik)olc();});
   // seansGizle, LV_KATLA'dan önce çalıştıysa seans-gizli ile gizlenmiş öğeleri katla durumuna al
   ['pm-ders-k','pm-odak-k','pm-ozel-k'].forEach(function(i){var e=$(i);if(e&&e.classList.contains('seans-gizli'))katla(e,true,true);});
   // odak açıkken sayfaya sonradan eklenen kartlar da katlansın
-  new MutationObserver(function(ms){if(!acik)return;ms.forEach(function(m){[].forEach.call(m.addedNodes,function(n){if(n.nodeType===1&&n!==mk&&n.parentNode===sy&&n!==sy.querySelector('section.kart'))katla(n,true,true);});});}).observe(sy,{childList:true});
+  // (boştayken eklenen kart de önbelleğe alınsın: önbellek düşmeyince kimse yeniden ölçmezdi)
+  new MutationObserver(function(ms){var yeni=false;ms.forEach(function(m){if(m.addedNodes.length)yeni=true;});if(yeni)planla(700);if(!acik)return;ms.forEach(function(m){[].forEach.call(m.addedNodes,function(n){if(n.nodeType===1&&n!==mk&&n.parentNode===sy&&n!==sy.querySelector('section.kart'))katla(n,true,true);});});}).observe(sy,{childList:true});
   // Kadran kutusu sonradan ölçü değiştirir (yeni kadran yüklenince 230 → 340 px): odak ölçeği yanlış ölçüyle hesaplanıp taşacak kadar büyük kalmasın; ölçü değişince geçişsiz yeniden sığdır
   function goster(){if(!saat._gizIlk)return;saat._gizIlk=0;saat.style.visibility='';}
   // Odak geçişi sürerken (Başlat'a basınca kadran büyürken) kutu ölçüsü değişirse geçiş kesilmez: yalnız hedef ölçek yenilenir, CSS geçişi oradan yumuşakça devam eder.

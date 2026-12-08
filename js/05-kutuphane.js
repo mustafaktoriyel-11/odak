@@ -134,6 +134,11 @@
   /* Ölçüler yeniden açılışta da geçerli kalsın (ilk Kütüphane girişinde uzun ölçüm yerine saklıdan okunur).
      Geçerlilik: başlık yazı biçimi + ekran yoğunluğu parmak izi (CSS değişirse değişir) ve biliniyorsa sürüm no (Ayarlar'daki yazıdan).
      Yalnız yazı tipleri yüklendikten sonra hesaplananlar saklanır (bitti kuralı); en eski girdiler atılır (300) */
+  /* Pencere genişliği: window.innerWidth okumak bekleyen tüm stil+yerleşimi zorla yaptırır (Kütüphane yeni görünürken 100+ ms, hızlı çıkış yolunda bile).
+     Bu yüzden yalnız ölçüm yolunda (zaten yerleşim okunuyor) okunur ve saklanır; pencere boyutu değişince (resize) sıfırlanır, bir sonraki geçişte yeniden okunur.
+     0 iken (henüz okunmadı / boyut değişti) hızlı çıkış yoktur. Önbellek anahtarı biçimi eskisiyle aynı. */
+  var KB_VW=0;
+  try{window.addEventListener('resize',function(){KB_VW=0;});}catch(e){}
   function kbSurum(){var e=document.getElementById('ay-surum'),m=e&&/\d+/.exec(e.textContent||'');return m?m[0]:'';}
   function kbTema(){var c=document.documentElement.className||'',m=/(?:^|\s)mf-renk-\S+/.exec(c);return (/(?:^|\s)mf-gece(?:\s|$)/.test(c)?1:0)+(m?m[0].replace(/^\s/,''):'');}
   function kbYukle(el){
@@ -158,10 +163,10 @@
   /* teşhis notu (yalnız ölçüm modu): tek satır; süre ölçümü bittikten sonra yazılır */
   function kbNot(d,zorla){
     var f=document.fonts,raf=$('kt-raf'),l=document.querySelector('#kt-raf .kb-ad'),a,b,i,fark=[],ad=['genişlik','tema','sayı'];
-    if(!d.yc&&l){KB_D=d;kbYaziHazir(l);KB_D=null;d.ys+='(sonda)';}
+    if(!d.yc&&l&&!d.hz){KB_D=d;kbYaziHazir(l);KB_D=null;d.ys+='(sonda)';}
     a=String(d.son).split('|');b=String(d.sig).split('|');
     if(d.son!==d.sig){if(!d.son)fark.push('KB_SON boş');else for(i=1;i<4;i++)if(a[i]!==b[i])fark.push(ad[i-1]+' '+a[i]+'→'+b[i]);}
-    window.MF_OLC_NOT('sığdırma','sığdırma: '+d.kim+' imza '+d.sig.slice(1)+'→'+(d.son===d.sig?'aynı':'fark('+fark.join(', ')+')')+' pencere='+innerWidth+' rafW='+(raf?raf.clientWidth:'?')+
+    window.MF_OLC_NOT('sığdırma','sığdırma: '+d.kim+' imza '+d.sig.slice(1)+'→'+(d.son===d.sig?'aynı':'fark('+fark.join(', ')+')')+' pencere='+(KB_VW||'?')+' rafW='+(rafGen||'?')+
       ' hızlı='+(d.hz?'evet':'hayır('+[zorla?'zorla':'',!d.n?'raf boş':d.bos?'hep=hayır işaretsiz='+d.bos:'',d.son!==d.sig&&!d.bos&&d.n?'imza farklı':''].filter(Boolean).join(' ')+')')+
       ' fonts='+(f?f.status:'?')+' yaziHazir='+(d.yc?(d.yh?'evet':'hayır'):'-')+'('+d.ys+')'+
       ' KB_OLCU='+Object.keys(KB_OLCU).length+' önbellek '+d.on+'/'+d.n+' ölçülen='+d.ol+' dokunulmadı='+d.dok+' saklanan='+d.sak+
@@ -169,10 +174,11 @@
     KB_RAF='-';
   }
   function kbSigdir0(zorla){
-    var l=document.querySelectorAll('#kt-raf .kb-ad'),i,n=l.length,ek='|'+innerWidth+'|'+kbTema(),sig=ek+'|'+n,hep=n>0,W=[],P=[],e,ad;
+    var l=document.querySelectorAll('#kt-raf .kb-ad'),i,n=l.length,ek='|'+KB_VW+'|'+kbTema(),sig=ek+'|'+n,hep=n>0&&KB_VW>0,W=[],P=[],e,ad;
     for(i=0;i<n&&hep;i++)if(!l[i]._kb)hep=false;
     if(KB_D){KB_D.sig=sig;KB_D.n=n;if(!hep)for(i=0;i<n;i++)if(!l[i]._kb)KB_D.bos++;}
     if(hep&&!zorla&&KB_SON===sig){if(KB_D)KB_D.hz=true;return;}   /* hepsi o pencerede/temada sığdırılmış: yerleşim okumadan çık */
+    if(!KB_VW){KB_VW=innerWidth;ek='|'+KB_VW+'|'+kbTema();sig=ek+'|'+n;if(KB_D)KB_D.sig=sig;}   /* yerleşim zaten okunacak: genişlik burada, bir kez */
     for(i=0;i<n&&!KB_YUK;i++)kbYukle(l[i]);
     /* önce hepsinin genişliği tek yerleşimle okunur; önbellekte olanlar sonra yalnız yazılır (öğe başına yaz-oku → N yerleşim idi) */
     for(i=0;i<n;i++)W[i]=l[i].clientWidth;
@@ -194,7 +200,7 @@
     function kur(sh){ws=ws||ad.split(/\s+/).filter(Boolean);el.innerHTML=ws.map(function(w){return '<span class="kw">'+esc(sh?hece(w).join('­'):w)+'</span>';}).join(' ');}
     /* aynı ad + aynı genişlik + aynı pencere/tema için sonuç saklanır; öğe zaten o sonuçla duruyorsa hiç dokunulmaz */
     var W0=w0!=null?w0:el.clientWidth;if(!W0)return; // gizli: görünür olunca yeniden denenir
-    var key=ad+'|'+W0+(ek!=null?ek:'|'+innerWidth+'|'+kbTema()),hz=KB_OLCU[key];
+    var key=ad+'|'+W0+(ek!=null?ek:'|'+(KB_VW||innerWidth)+'|'+kbTema()),hz=KB_OLCU[key];
     if(hz){if(el._kb===key){if(KB_D)KB_D.dok++;return;}
       el.style.cssText='';kur(hz.sh);el.style.overflowWrap='normal';el.style.wordBreak='normal';el.style.webkitHyphens='manual';el.style.hyphens='manual';el.style.fontSize=hz.fs+'px';el._kb=key;return;}
     if(KB_D)KB_D.ol++;
