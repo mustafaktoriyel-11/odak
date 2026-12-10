@@ -233,3 +233,10 @@ Mustafa'nın isteği: **MF Odak uygulamasıyla aynı tasarım dili, profesyonel 
   4. Sonra §14 sırasıyla Özel Üçgenler (aynı iş akışı; turuncu tema).
 - Not: pdf'te main'e push için oturumdaki izin denetimi Mustafa'nın açık onayını istiyor; yayından önce "yayına alayım mı" diye sor.
 
+
+## 15. Dizin sorunu teşhisi (10 Aralık)
+- Sebep: Google www `sitemap.xml`'i en son 19 Kasım'da okumuştu (38 sayfa); Aralık yazıları (2. yazılılar, geometri) URL Denetimi'nde "URL Google tarafından bilinmiyor". İçerik sorunu değil, bulunma sorunu.
+- Yapılanlar: `sitemap.xml` ve `sitemap-pages.xml` Mustafa tarafından yeniden gönderildi (10 Ara okundu, 45 + 7 sayfa). YKS sayfasında (`/p/yks.html`) yazısı olan 36 konu düğmesi blogspot `/search/label/` yerine doğrudan www yazı adresine bağlandı (pdf dalı `claude/sharp-darwin-iq7tf5`, `blogger.py sayfa_baglanti` + `blogger/sayfalar/yks-baglantilar.json`; düğme metinleri = `mf-takip` anahtarı korunur). Yeni konu yazısı açılınca json'a ekleyip aynı komutu çalıştır. 5 geometri + 5 2. yazılı yazısı için "Dizine eklenmesini iste" gönderildi.
+- Tema: canlı tema `theme-aciklama-son.xml` (arama açıklaması v6). Blogger head'de yazı gövdesini vermiyor (`data:widgets.Blog.first.posts` boş); yazılarda `data:blog.metaDescription` boş, `data:view.description` = blogun genel açıklaması. Meta açıklama sayfa sonundaki betikle ilk paragraftan gelir. Dizine eklenmeyi etkilemez; üstünde daha durma.
+- `k/` tanıtım sayfaları 7 Aralık'tan beri bilerek blog yazısına kanonik (dizine girmemeleri normal).
+- Sıradaki: 2–3 gün sonra 9. sınıf 2. yazılı yazısını URL Denetimi'nde tekrar kontrol et.
