@@ -248,7 +248,7 @@
     for(var i=0;i<n;i++){var y=Math.round(out[i]*32767);pcm[i]=y>32767?32767:(y<-32768?-32768:y);}
     return URL.createObjectURL(new Blob([buf],{type:'audio/wav'}));
   }
-  var tutA=null,zilA=null,tutBiz=false,tutDis=false,wac=null,wosc=null;
+  var tutA=null,zilA=null,zilBuf=null,zilWa=null,tutBiz=false,tutDis=false,wac=null,wosc=null;
   // YouTube vb. dış müzik açıldıysa (bu oturumda), uyanık tutucu HTML sesi kullanmaz: Android ses odağını alıp müziği durdurmasın
   function disMuzik(){try{return sessionStorage.getItem('mf-dis-muzik')==='1';}catch(e){return false;}}
   if(disMuzik())tutDis=true;
@@ -287,6 +287,10 @@
     zilA.muted=true;var p=zilA.play();
     if(p&&p.then)p.then(function(){if(zilA.muted){zilA.pause();zilA.currentTime=0;zilA.muted=false;}}).catch(function(){zilA.muted=false;});
     else zilA.muted=false;
+    // Arka planda (başka uygulama açık, ekran kilitli) Audio.play() reddedilir; yedek yol Web Audio ile AYNI alarmı (π Çanı) çalsın diye dosya belleğe çözülür
+    try{var C=window.AudioContext||window.webkitAudioContext;if(C&&window.fetch){var dc=new C();
+      fetch('ses/alarm/pi-cani.m4a').then(function(r){return r.arrayBuffer();}).then(function(b){return new Promise(function(ok,no){var p=dc.decodeAudioData(b,ok,no);if(p&&p.then)p.then(ok,no);});})
+        .then(function(buf){zilBuf=buf;}).catch(function(){}).then(function(){acKapat(dc)});}}catch(e){}
   }
   function bildir(B,M){
     try{if(document.hidden&&!window.Capacitor&&'Notification' in window&&Notification.permission==='granted'&&navigator.serviceWorker){
@@ -321,7 +325,7 @@
   function alarmDurdur(yeniden){
     clearInterval(alarmT);clearInterval(alarmN);alarmT=alarmN=null;
     if(navigator.vibrate)navigator.vibrate(0);if(window.MF_TITRET_DUR)window.MF_TITRET_DUR();
-    if(zilA&&!zilA.muted){try{zilA.pause();}catch(e){}}
+    if(zilA&&!zilA.muted){try{zilA.pause();}catch(e){}}zilWaDur();
     var a=$('alarm');if(a)a.classList.remove('acik','sakin');
     try{if(navigator.serviceWorker&&!window.Capacitor)navigator.serviceWorker.ready.then(function(r){r.getNotifications({tag:'mf-odak'}).then(function(ns){ns.forEach(function(n){n.close();});});});}catch(e){}
     if(yeniden!==true)tutGuncelle();
@@ -330,7 +334,15 @@
   function zil(){
     try{zilHazir();zilA.muted=false;zilA.currentTime=0;var p=zilA.play();if(p&&p.catch)p.catch(zilEski);}catch(e){zilEski();}
   }
+  function acKapat(c){try{if(c&&c.state!=='closed'){var p=c.close();if(p&&p.catch)p.catch(function(){});}}catch(e){}}
+  function zilWaDur(){var w=zilWa;zilWa=null;if(!w)return;try{w.s.stop();}catch(e){}acKapat(w.ac)}
   function zilEski(){
+    if(zilBuf){try{var C0=window.AudioContext||window.webkitAudioContext,ac0=new C0(),src=ac0.createBufferSource();
+      src.buffer=zilBuf;src.connect(ac0.destination);
+      var ow=zilWa;zilWa={ac:ac0,s:src};src.onended=function(){if(zilWa&&zilWa.s===src)zilWa=null;acKapat(ac0)};src.start();
+      if(ow)setTimeout(function(){acKapat(ow.ac)},700);   // önceki tekrarın kuyruğu kısa süre üst üste binsin
+      return;}catch(e){}}
+    // son çare: sentezlenmiş üç notalık zil (dosya çözülemediyse)
     try{var C=window.AudioContext||window.webkitAudioContext,ac=new C(),t=ac.currentTime;
       [0,0.35,0.7].forEach(function(dt,i){var o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=[880,1047,1319][i];
         g.gain.setValueAtTime(0.0001,t+dt);g.gain.exponentialRampToValueAtTime(0.35,t+dt+0.02);g.gain.exponentialRampToValueAtTime(0.0001,t+dt+0.9);

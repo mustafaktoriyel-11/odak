@@ -30,7 +30,7 @@ html.mf-gece.mf-renk-bm{--m-e6eafa:#F6E7E7;--m-d3d9ee:#E8D5D5;--m-e3e7fa:#F5E4E4
 
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
-html{background:var(--m-eceff7);color-scheme:light;min-height:100%}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--m-eceff7);color-scheme:light;min-height:100%}
 body{font-family:Roboto,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--m-eceff7);color:var(--z-27325e);-webkit-tap-highlight-color:transparent}
 .ust{background:linear-gradient(135deg,var(--m-2346f5),var(--m-0f1e8c));color:#fff;padding:calc(14px + env(safe-area-inset-top)) 16px 64px;position:relative}
 .ust-ic{max-width:640px;margin:0 auto;display:flex;align-items:center;gap:12px}
