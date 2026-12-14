@@ -3338,6 +3338,12 @@ var SEKIL = (function () {
     function ac(){
       if(A.bitti||A.a2)return;A.a2=true;clearTimeout(A.zt2);
       if(o.sesAc)o.sesAc();
+      if(tur==='kb'){   // v350: Lex Odak'taki gibi kapak yalnız yarıya kadar aralanır (arkası görünmez, kapak kaybolmaz)
+        var kk=A.kapak.querySelector('.kb-kap');
+        if(kk)kaAn(A,kk,[{boxShadow:getComputedStyle(kk).boxShadow},{boxShadow:'-6px 6px 14px rgba(20,27,63,.35)'}],{duration:480,easing:'cubic-bezier(.5,.1,.3,1)'});
+        var k=kaAn(A,A.kapak,[{transform:'rotateY(0deg)'},{transform:'rotateY(-72deg)'}],{duration:480,easing:'cubic-bezier(.5,.1,.3,1)'},1);
+        k.onfinish=bit;A.zt2=setTimeout(bit,1200);return;
+      }
       var kf=tur==='df'?[{transform:'rotateX(0deg)'},{transform:'rotateX(100deg)'}]:[{transform:'rotateY(0deg)'},{transform:'rotateY(-112deg)'}];
       var k=kaAn(A,A.kapak,kf,{duration:450,easing:'cubic-bezier(.4,.05,.3,1)'},1);
       k.onfinish=bit;A.zt2=setTimeout(bit,1200);
