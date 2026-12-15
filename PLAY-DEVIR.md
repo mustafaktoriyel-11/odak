@@ -1,6 +1,19 @@
-# MF Odak devir notu (son güncelleme 15 Aralık 2026, 00:55)
+# MF Odak devir notu (son güncelleme 15 Aralık 2026, 18:57)
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
+
+## 0. 🔴 ÖNCELİKLİ: üretim başvurusu (15 Aralık akşam)
+- **Durum:** 12 testçi kesintisiz **9 gündür** kayıtlı; 14 gün ~**20 Aralık**'ta dolar. İstatistikte 4–13 Aralık arası günlük değer 3–7 (13 Ara: 4 TR, 1 HK). Metrik adı ekran görüntüsünde görünmüyordu.
+- **Testers Community yanıtladı (13 Ara):** 15 testçinin uygulamayı yüklediğini ve her gün açtığını söylüyor (kanıt yok), istatistiğin geç/eksik gelebildiğini belirtiyor. Üretim başvurusu reddedilirse **tam iade yazılı olarak teyitli**; e-posta saklanacak.
+1. [ ] **İlk iş, ülke ayarını kontrol et:** Play Console › Kapalı test (Alpha) › Ülkeler/bölgeler. Kanal 2 Aralık'ta **yalnız Türkiye** açılmıştı (§1); hâlâ öyleyse yurt dışındaki testçiler kaydolsa da Play'den yükleyemeyebilir. Öyleyse testçilerin ülkeleri sorulup kapalı teste eklenecek (üretimin ülke listesi ayrı seçilir).
+2. [ ] **Testçi listesine/Google Grubu'na dokunma**, kimseyi çıkarma; kayıtlı sayı 12'nin altına düşmesin. Kapalı teste güncelleme göndermek sayacı sıfırlamaz.
+3. [ ] İstatistikler › Günlük etkin kullanıcı: Türkiye dışından kullanım var mı bak.
+4. [ ] Yazı boyutu düzeltmesi (v349) telefonda doğrulansın: Ayarlar › Yazı boyutu en büyükte arayüz taşmıyor mu.
+5. [ ] Uygulamayı indiren tanıdıklara sor: yazılar düzgün mü, anlaşılmayan yer var mı, neyi değiştirirdin? Yanıtları sakla.
+6. [ ] 14 gün dolunca formu birlikte doldur. Kullanım hâlâ çok düşükse başvurudan önce testi biraz uzatmayı değerlendir.
+- **Formda kullanılacak gerçek geri bildirim:** tanıdıkların telefonlarında yazılar büyüyordu → v349'da düzeltildi. Başka sözlü geri bildirim gelmedi; gelmiş gibi yazılmayacak.
+- **Testers Community'nin hazır cevapları olduğu gibi yapıştırılmayacak:** 4 (anket), 8 (yapılmamış 4 değişiklik), 9 ve 10 ("this time"; ilk başvuruysa geçersiz) gerçeğe uymuyor. 13 Aralık'ta yazılan cevaplar ve kararlar (§1) geçerli.
+- **Dayanak:** sürüm geçmişi ve notları, tanıdıkların mesajları, test raporu, yazışmalar. Bilindiği kadarıyla form belge istemiyor; cevaplar Play verileriyle çelişmemeli.
 
 ## 1. Kısa durum
 - 🆕 **15 Aralık gece: v350 gönderildi (`[apk]`), Play'e yükleme Mustafa'da.** (1) **Dosyalarım kitap açılışı:** `kaAcSade` içinde `kb` için kapak −112° yerine Lex Odak gibi **−72°** aralanır (kaybolmaz), ortaya büyüme korunur; soru/not defteri açılışı aynı (`js/05-kutuphane.js`). (2) **Raf lakesi kaldırıldı:** `.kt-raf`/`.kt-sirt-raf` lake zemini, tahta, gölge, yaldızlı kenar ve `--rl/--rd/--rb` silindi; yalnız kitaplar (`css/uygulama.css` sonu). (3) **Lex v337 taşındı:** telefonda sayaç durunca "Bugün" kartının 12 px sıçraması — `.tb-yan{display:flow-root}`, boşluklar sarmalayıcıda (Playwright 412×915 ile ölçüldü: sıçrama yok). (4) **Bildirim ikonu:** `android-ayar/res/drawable/mf_bildirim.xml` kronometre yerine **M!** logosu (glyph.png'den ölçülmüş vektör; durum çubuğu tek renk). **Telefonda denenecek:** kitap açılışı, raf görünümü (gündüz/gece/iki renkli tema), sayaç durdurma, bildirim ikonu + v349'un denenmemiş maddeleri.
