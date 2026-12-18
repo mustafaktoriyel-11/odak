@@ -3793,7 +3793,7 @@ var SEKIL = (function () {
   // ---------- dışa açılan ----------
   window.LEX_KUT=function(){
     if(G)return;
-    yenile();
+    return yenile();
   };
   sekme=sekmeOku();bolUygula();
   if(window.indexedDB)yenile();else ciz();
