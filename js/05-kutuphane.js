@@ -3071,7 +3071,7 @@ var SEKIL = (function () {
     var kl=b.cloneNode(true);A.kl=kl;
     ['data-nd','data-defter','data-ders','aria-label','id'].forEach(function(a){kl.removeAttribute(a);});
     kl.setAttribute('aria-hidden','true');kl.tabIndex=-1;kl.classList.remove('ac','yak','cek');
-    kl.style.cssText+=';position:absolute;left:0;top:0;width:100%;height:100%;max-width:none;margin:0;padding:0;aspect-ratio:auto;visibility:visible;pointer-events:none;transition:none'+(tur==='df'?'':';perspective:'+(r.w*(tur==='nd'?3.2:4))+'px;perspective-origin:50% 50%');
+    kl.style.cssText+=';position:absolute;left:0;top:0;width:100%;height:100%;max-width:none;margin:0;padding:0;aspect-ratio:auto;visibility:visible;pointer-events:none;transition:none'+(tur==='df'?'':';perspective:'+(tur==='kb'?900:r.w*3.2)+'px;perspective-origin:50% 50%');
     zw.appendChild(kl);
     var kap=kl.querySelector(tur==='nd'?'.nd-kap':tur==='df'?'.df-kap':'.kb-kap');
     if(kap){   // kapak: sarmalayıcı döner; ön yüz kapağın kendisi, arka (iç) yüz krem kâğıt

@@ -2653,3 +2653,5 @@ html.mf-gece :is(#sq-defterler,.nd-ani-ctx) .sq-df.bos .df-sayfa{box-shadow:1px 
 .kt-hucre::before,.kt-hucre::after,.kt-sirt-raf::after{display:none}
 /* v350 (Lex Odak v337'den): sayaç durunca "Bugün" kartı sıçramasın. katla1 katlanırken .tb-yan'a overflow:hidden veriyor → kartın kenar boşlukları içeri giriyor; bitince dışarı taşıp ~12 px sıçrıyordu. Telefonda .tb-yan hep BFC, boşluklar sarmalayıcıda */
 @media (max-width:759px){.tb-yan{display:flow-root;margin-top:12px;margin-bottom:16px}.tb-bugun{margin-top:0;margin-bottom:0}}
+/* büyütülen kitap: rafın "taşanı kes" kuralı (kt-raf) burada geçmez; dönen kapağın öne gelen kenarı alttan üstten taşar (v352) */
+.nd-ani-zw.kt-raf{overflow:visible;border-radius:0}
