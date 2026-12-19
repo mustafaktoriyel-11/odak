@@ -1200,18 +1200,7 @@ html.mf-gece .sq-mn-b{color:var(--z-e8e9f2);border-top-color:var(--z-2f3350)}
 html.mf-gece .sq-mn-b.sq-sil{color:#FF8A80}
 html.mf-gece .sq-alt{background:var(--z-0b0e1f)}
 
-#mf-acilis{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;background:#141B3F;touch-action:none;user-select:none;-webkit-user-select:none}
-#mf-acilis .ma-k{position:relative;width:min(300px,78vw);aspect-ratio:1}
-#mf-acilis svg{display:block;width:100%;height:100%;overflow:visible;fill:none}
-#mf-acilis .ma-lg{position:absolute;left:50%;top:50%;width:32%;height:auto;transform:translate(-50%,-50%)}
-#mf-acilis .ma-ek{stroke:rgba(255,255,255,.1);stroke-width:1.5}
-#mf-acilis .ma-iz{stroke:rgba(255,255,255,.16);stroke-width:5}
-#mf-acilis .ma-ct{stroke:rgba(255,255,255,.6);stroke-width:2}
-#mf-acilis .ma-yay{stroke:#FF8A1F;stroke-width:7;stroke-dasharray:100 100;stroke-dashoffset:100;transition:stroke-dashoffset .28s ease-out}
-#mf-acilis .ma-uc{transform-origin:0 0;transition:transform .28s ease-out}
-#mf-acilis .ma-uc circle{fill:#fff}
-#mf-acilis text{fill:rgba(255,255,255,.75);font:600 17px Poppins,system-ui,sans-serif;text-anchor:middle}
-#mf-acilis.ma-bit{opacity:0;transition:opacity .25s ease-out;pointer-events:none}
+/* yükleme ekranının (#mf-acilis) stilleri index.html içinde: güncellemeden sonraki ilk açılışta önbellekteki eski stil dosyasıyla bozulmasın */
 .sb-buyuk{display:flex;align-items:center;gap:12px;width:100%;box-sizing:border-box;min-height:64px;margin:0 0 12px;padding:14px 16px;border:0;border-radius:16px;background:linear-gradient(135deg,var(--m-1e3bd6),var(--m-3a54e0));color:#fff;font:inherit;text-align:left;cursor:pointer;box-shadow:0 6px 18px rgba(var(--m-1e3bd6-rgb),.35)}
 .sb-buyuk[hidden],.sb-ince[hidden]{display:none}
 .sb-b-ik{font-size:30px;line-height:1}
