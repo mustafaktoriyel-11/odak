@@ -1,8 +1,14 @@
-# MF Odak devir notu (son güncelleme 19 Aralık 2026, 16:10)
+# MF Odak devir notu (son güncelleme 20 Aralık 2026, 00:10)
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
-## 0. 🔴 ÖNCELİKLİ: üretim başvurusu (15 Aralık akşam)
+## 0. 🟡 ÜRETİM BAŞVURUSU GÖNDERİLDİ (20 Aralık 00:06) — sonuç bekleniyor
+- **20 Ara 00:06: "Üretime erişim için başvuru" gönderildi.** Play: "Başvurunuzu aldık, genellikle 7 gün veya daha kısa"; sonuç hesap sahibine e-postayla gelir.
+- Form **Türkçe**, her metin kutusu **en fazla 300 karakter**. Verilen cevaplar (özet): testçi bulma = Instagram + site beta sayfası + açık Google Grubu + tanıdıklar + Testers Community · zorluk **Zor** · etkileşim/geri bildirim = gerçek testçi geri bildirimi yalnız büyük yazı boyutu taşması (v349'da düzeltildi), Testers Community raporunda çökme yok; kadran sıçraması, eski telefonda yavaşlık, arka planda alarm Mustafa'nın kendi testlerinden (2 telefon + tablet) · hedef kitle = Türkiye'de YKS/LGS öğrencileri + öğretmen/koçlar · değişiklikler = yazı boyutu, dikey kilit, kadran, performans, alarm, yükleme ekranı; ilk açılış rehberi yayından sonra · hazır olma = son sürüm 1.0.357 iki telefon + tablette denendi. Çıkış onayı/paylaş düğmesi forma yazılmadı (yapılmadı).
+- Kapalı test tüm ülkelere açık (testçi bulmak için); sorun değil. **Onay gelince üretimde yalnız Türkiye seçilecek**; kapalı test ülke ayarı kalabilir.
+- **Beklerken:** testçi listesine/Google Grubu'na dokunma. **Onay gelirse:** üretim sürümü (Türkiye) + ilk üretim güncellemesinde "Uygulamayı paylaş" (§1 13 Ara kararları) + `SORU-DEVIR.md` Adım 0 kod düzeltmesi. **Ret gelirse:** gerekçeyi incele; Testers Community tam iade sözü yazılı (e-posta saklı).
+
+### (Eski) Başvuru hazırlığı (15 Aralık akşam)
 - **Durum:** 12 testçi kesintisiz **9 gündür** kayıtlı; 14 gün ~**20 Aralık**'ta dolar. İstatistikte 4–13 Aralık arası günlük değer 3–7 (13 Ara: 4 TR, 1 HK). Metrik adı ekran görüntüsünde görünmüyordu.
 - **Testers Community yanıtladı (13 Ara):** 15 testçinin uygulamayı yüklediğini ve her gün açtığını söylüyor (kanıt yok), istatistiğin geç/eksik gelebildiğini belirtiyor. Üretim başvurusu reddedilirse **tam iade yazılı olarak teyitli**; e-posta saklanacak.
 1. [ ] **İlk iş, ülke ayarını kontrol et:** Play Console › Kapalı test (Alpha) › Ülkeler/bölgeler. Kanal 2 Aralık'ta **yalnız Türkiye** açılmıştı (§1); hâlâ öyleyse yurt dışındaki testçiler kaydolsa da Play'den yükleyemeyebilir. Öyleyse testçilerin ülkeleri sorulup kapalı teste eklenecek (üretimin ülke listesi ayrı seçilir).
