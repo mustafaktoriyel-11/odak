@@ -313,7 +313,7 @@
       navigator.serviceWorker.ready.then(function(r){r.showNotification(B,{body:M,icon:'icon-192.png',badge:'icon-192.png',tag:'mf-odak',renotify:true,requireInteraction:true,vibrate:[400,100,400,100,400,100,400]});});
     }}catch(e){}
   }
-  var alarmT=null,alarmN=null,alarmBit=0;
+  var alarmT=null,alarmN=null,alarmBit=0,zilSon=0;   // zilSon: zilin gerçekten çaldığı son an
   function alarmBaslat(odakti,uzun,ozelB,ozelM){
     alarmDurdur(true);$('alarm').classList.remove('sakin');
     var B=ozelB||(odakti?T.bitOdak:T.bitMola),M=ozelM||(odakti?(uzun?T.bitOdakU:T.bitOdakM):T.bitMolaM);
@@ -327,8 +327,9 @@
       else if(navigator.vibrate)navigator.vibrate([300,150,300,150,300,150,300,150,300,150,300,150,300]);
     }
     if(!document.hidden&&window.MF_SURE_GORULDU)window.MF_SURE_GORULDU();
-    tur();alarmT=setInterval(tur,3000);tutGuncelle();
-    bildir(B,M);alarmN=setInterval(function(){if(document.hidden)bildir(B,M);},2000);
+    zilSon=0;tur();alarmT=setInterval(tur,3000);tutGuncelle();
+    // bildirim bir kez gelir; yalnız zil duyulamıyorsa (tarayıcı arka planda sesi engellediyse) 2 sn'de bir yinelenir: iki alarm üst üste çalmasın
+    bildir(B,M);alarmN=setInterval(function(){if(document.hidden&&Date.now()-zilSon>4500)bildir(B,M);},2000);
   }
   function prKutu(o){var k=$('alarm-pr');if(!o){k.hidden=true;return;}k.hidden=false;k.classList.toggle('tamam',o.yz>=100);$('alarm-pr-y').textContent=o.yz>=100?'✓ Tamam':'%'+o.yz;$('alarm-pr-bar').style.width=o.yz+'%';$('alarm-pr-t').textContent=o.ayr;}
   // erken bitirince: sessiz bilgi penceresi (zil ve titresim yok)
@@ -348,14 +349,14 @@
   }
   $('alarm-tamam').addEventListener('click',function(){alarmDurdur();setTimeout(function(){try{if(window.MF_IZIN&&!sikiAktif())window.MF_IZIN.sor();}catch(e){}},700);});   // sakin an: bitiş ekranı kapanınca izin kartı (3 tur sonra)
   function zil(){
-    try{zilHazir();zilA.muted=false;zilA.currentTime=0;var p=zilA.play();if(p&&p.catch)p.catch(zilEski);}catch(e){zilEski();}
+    try{zilHazir();zilA.muted=false;zilA.currentTime=0;var p=zilA.play();if(p&&p.then)p.then(function(){zilSon=Date.now();},zilEski);}catch(e){zilEski();}
   }
   function acKapat(c){try{if(c&&c.state!=='closed'){var p=c.close();if(p&&p.catch)p.catch(function(){});}}catch(e){}}
   function zilWaDur(){var w=zilWa;zilWa=null;if(!w)return;try{w.s.stop();}catch(e){}acKapat(w.ac)}
   function zilEski(){
     if(zilBuf){try{var C0=window.AudioContext||window.webkitAudioContext,ac0=new C0(),src=ac0.createBufferSource();
       src.buffer=zilBuf;src.connect(ac0.destination);
-      var ow=zilWa;zilWa={ac:ac0,s:src};src.onended=function(){if(zilWa&&zilWa.s===src)zilWa=null;acKapat(ac0)};src.start();
+      var ow=zilWa;zilWa={ac:ac0,s:src};src.onended=function(){if(zilWa&&zilWa.s===src)zilWa=null;acKapat(ac0)};src.start();if(ac0.state==='running')zilSon=Date.now();else ac0.onstatechange=function(){if(ac0.state==='running')zilSon=Date.now();};
       if(ow)setTimeout(function(){acKapat(ow.ac)},700);   // önceki tekrarın kuyruğu kısa süre üst üste binsin
       return;}catch(e){}}
     // son çare: sentezlenmiş üç notalık zil (dosya çözülemediyse)
@@ -396,7 +397,22 @@
     else{var r=Math.round(Math.sqrt(b));if(r*r===b)m='Bugünün '+b+'. odak turu: '+r+'² = '+b;}
     if(m)$('alarm-p').textContent=$('alarm-p').textContent+'\n'+m;
   }
+  // Aynı sayaç iki sekmede açıksa bitişi yalnız biri işler: yoksa iki alarm çalar, süre iki kez kaydedilir
+  function baskaIsledi(){
+    try{var b=String(d.bitis);if(!d.bitis)return false;
+      if(localStorage.getItem('mf-bitti')===b){durumAl(oku(DURUM_K,null));return true;}
+      localStorage.setItem('mf-bitti',b);}catch(e){}
+    return false;
+  }
+  function durumAl(y){
+    if(!y||!y.mod||(y.calisiyor&&y.bitis===d.bitis))return;
+    for(var k in d)if(!(k in y))delete d[k];for(k in y)d[k]=y[k];sesGuncelle();ciz();
+  }
+  var esT=null;
+  // öteki sekmede duraklatılan/biten sayaç burada da güncellensin
+  window.addEventListener('storage',function(e){if(e.key!==DURUM_K||!e.newValue||(!d.calisiyor&&!esT))return;clearTimeout(esT);esT=setTimeout(function(){esT=null;durumAl(oku(DURUM_K,null));},150);});   // 150 ms: art arda yazılan ara durumlar değil son hali alınsın
   function bitti(){
+    if(baskaIsledi())return;
     var eski=d.mod;
     if(eski==='deneme'){
       var sv=SINAV[sinavKod()];

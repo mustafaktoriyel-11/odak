@@ -256,7 +256,12 @@
   // ---------- harita kamerası: tek parmak kaydır, iki parmak yakınlaştır, dokun = durak ----------
   var kam={s:1,x:0,y:0},kamSt=null,kamAnim=0;
   function kamSinir(){var k=$('iz-harita');var w=k.clientWidth,h=k.clientHeight;return {w:w,h:h,min:Math.max(w/W,h/H),max:Math.max(w/W,h/H)*24};}
+  // Sekme gizliyken haritanın genişliği 0 okunur: ölçek 0'a düşer (boş harita), yazı ve durak boyutları sıfırlanır (donuk harita).
+  // Gizliyken hiçbir şey hesaplanmaz; iş sekmeye dönüşe bırakılır (cizGiris0 › kamBekle).
+  var kamBekle=false;
+  function kamGizli(){var k=$('iz-harita');if(k&&k.clientWidth)return false;kamBekle=true;return true;}
   function kamUygula(){
+    if(kamGizli())return;
     var b=kamSinir();kam.s=Math.min(b.max,Math.max(b.min,kam.s));
     kam.x=Math.min(0,Math.max(b.w-W*kam.s,kam.x));kam.y=Math.min(0,Math.max(b.h-H*kam.s,kam.y));
     var kk=$('iz-harita');if(kk)kk.classList.toggle('iz-kam-z',kam.s>b.min*1.05);   // yakınken tüm hareketler haritanın; uzakken dikey kaydırma sayfanın
@@ -275,7 +280,7 @@
     dondur:function(v){kamDondur=!!v;}
   };
   function kamDur(){
-    var ic=$('iz-ic');if(!ic)return;if(kamParmak>0){kamUygula.t=setTimeout(kamDur,260);return;}
+    var ic=$('iz-ic');if(!ic)return;if(kamGizli()){kamParmak=0;return;}if(kamParmak>0){kamUygula.t=setTimeout(kamDur,260);return;}
     var b=kamSinir(),z=kam.s/b.min,zk=z<1.9?'1':(z<3.4?'2':'3');if(ic.getAttribute('data-z')!==zk)ic.setAttribute('data-z',zk);
     // yakınlaştıkça adlar büyümesin: belirdikleri boyutta kalsın (deniz adları 2,2×, dağ/nehir adları 3,6× yakınlıktan sonra küçülerek sabitlenir)
     // işaretler (rozet, şehir noktası, rota, maskot, "i") yakınlaştıkça ekranda yavaş büyür: kd; rozet z≥3,2'de şehrin üstüne oturur: ro
@@ -300,7 +305,9 @@
   var svgEl=null,svgSon='';function svgYaz(el,s){el.innerHTML=s;svgEl=el;svgSon=s;}
   function haritaKur(st){
     var kap=$('iz-harita');if(!kap)return;kamSt=st;
-    var w=kap.clientWidth||360;kap.style.height=Math.round(Math.min(w*.82,520))+'px';
+    if(!kap.clientWidth){sonGirisW=0;kamBekle=true;return;}   // gizli: sekmeye dönünce baştan kurulur
+    kamBekle=false;
+    var w=kap.clientWidth;kap.style.height=Math.round(Math.min(w*.82,520))+'px';
     svgYaz($('iz-svg'),haritaSvg(st));
     var b=kamSinir(),mp=maskotYer(st);
     if(yakin){var h=kamMerkez(mp.x,mp.y,Math.max(b.min,w/900));kam.s=h.s;kam.x=h.x;kam.y=h.y;}else{kam.s=b.min;kam.x=0;kam.y=0;}
@@ -399,7 +406,7 @@
     o+='<div class="mt-kart"><p class="mt-bas">Önceki günler</p><div class="iz-gecmis">'+gec+'</div></div>';
     // aynı içerik zaten çiziliyse (aynı gün, aynı ilerleme) haritayı yeniden kurma: sekmeye her girişte sıfırdan yükleme olmasın
     var hz=$('iz-harita'),ic=$('iz-ic');
-    if(o===sonGiris&&hz&&ic&&hz.isConnected&&hz.clientWidth===sonGirisW){goster('mt-giris');nefes();haritaMuzik();rozet();try{window.dispatchEvent(new Event('mf-iz-hazir'));}catch(e){}return;}
+    if(o===sonGiris&&hz&&ic&&hz.isConnected&&hz.clientWidth===sonGirisW){goster('mt-giris');if(kamBekle&&sonGirisW){kamBekle=false;kamUygula();}nefes();haritaMuzik();rozet();try{window.dispatchEvent(new Event('mf-iz-hazir'));}catch(e){}return;}
     sonGiris=o;$('mt-giris').innerHTML=o;goster('mt-giris');
     haritaKur(st);sonGirisW=($('iz-harita')||{}).clientWidth||0;nefes();
     
@@ -669,7 +676,9 @@
     e.textContent=t;e.classList.add('gor');clearTimeout(tT);tT=setTimeout(function(){e.classList.remove('gor');},2600);}
   document.addEventListener('visibilitychange',function(){if(!document.hidden)rozet();});
   window.addEventListener('mf-sinif-degisti',function(){if(document.body.classList.contains('s-mantik')&&!aktif)giris();rozet();});
-  window.addEventListener('resize',function(){if(!aktif&&V.rota&&$('iz-harita')&&!$('mt-giris').hidden)haritaKur(durum());});
+  window.addEventListener('resize',function(){if(!aktif&&V.rota&&$('iz-harita')&&!$('mt-giris').hidden){
+    var gw=$('iz-harita').clientWidth;if(!gw||gw===sonGirisW)return;   // gizli: sekmeye dönünce cizGiris0 genişliğe bakıp karar verir; yalnız yükseklik değişti (adres çubuğu, klavye): harita boyu genişliğe bağlı, yeniden kurma ve yakınlığı bozma
+    haritaKur(durum());sonGirisW=gw;}});
   // html sınıfı her değiştiğinde (kilit, gece, tablet yönü...) haritayı yeniden kurma: girdi (durum + gece + salon/bilgi işaretleri) aynıysa üretilen SVG aynıdır, atla
   try{new MutationObserver(function(){var _t=performance.now();try{var e=$('iz-svg');if(!aktif&&V.rota&&e&&!$('mt-giris').hidden){var s=haritaSvg(durum());if(e!==svgEl||s!==svgSon||!e.firstChild)svgYaz(e,s);}}finally{if(window.MF_OLC_IS)MF_OLC_IS('yolculuk haritası',_t);}}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});}catch(e){}
   // Uygulama açıldıktan sonra sekmeye ilk girişte "perde": harita arkada kurulurken önünde iki kanatlı bir kapak durur,
