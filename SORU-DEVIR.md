@@ -5,7 +5,8 @@ Yeni oturum buradan başlar. Mustafa'nın istediği: yıl sonuna kadar her sın�
 ## 1. Kararlar
 - Günlük set 5 soru: **4 yeni + 1 genel tekrar** (Mustafa onayladı, 19 Aralık). Kod henüz 5'i de yeni seçiyor.
 - 9 sınıf: 5, 6, 7, 8, 9, 10, 11, 12, Mezun. Bitiş 25 Haziran 2027.
-- Ana dala gönderme yalnız Mustafa "gönder" deyince. Soruları önce o görür.
+- Ana dala gönderme yalnız Mustafa "gönder" deyince.
+- **Mustafa (19 Aralık 17:12): "Her defasında soruları kontrol etmek istemiyorum."** Partiler ona onaya sunulmaz, inceleme sayfası yapılmaz. Ana model her soruyu kendisi okur, kuşkulu soruyu düzeltir ya da atar; yalnız onun karar vermesi gereken bir konu varsa tek soruyla sorar.
 - Lisede Anadolu lisesi planı esas; fen lisesi planı biraz farklı (11 aynı), kullanılmıyor.
 - Yapılacak küçük düzeltme: `mufredat.json` 8.11.1 adındaki "dönme" çıkarılır (planda yok). Mevcut sorularda da plan dışı içerik taranır.
 - Soru dili, zorluk ve yanlış şıklar için Mustafa'nın pilotta işaretledikleri bu dosyaya örnek olarak yazılır.
@@ -57,7 +58,7 @@ Konu dağılımı: o günlerde AÇIK konulara yaz (açılış = `hafta` + 14 gü
 - Grafikleri ajan çizmez, veri verir; `grafik.py` SVG üretir.
 - Betiklerdeki yollar pilot oturumununkidir (`/home/claude/pilot/`, `/home/claude/mustafaktoriyel-11/odak/`); yeni oturumda değiştir. Sıra: `kontrol.py` → `hazirla.py` → `hesap.py` (sorulara özel) → kör çözüm → `dogrula.py` → `sayfa.js`.
 
-## 4c. 8. sınıf 2. parti (19 Aralık 2026, 84 soru) — Mustafa'nın onayı BEKLENİYOR
+## 4c. 8. sınıf 2. parti (19 Aralık 2026, 84 soru) — denetimi ana model yaptı, Mustafa tek tek bakmayacak
 - `izinde-arac/parti8-2/sorular.json` (8-0159 … 8-0242). Pilotla birlikte 8. sınıfın 112'si tamam. `sorular-8.json`'a EKLENMEDİ (önce Adım 0).
 - Dağılım: 8.1.1 10, 8.2.1 10, 8.3.1 12, 8.4.1 12, 8.5.1 18, 8.6.1 22; zorluk 28/40/16; doğru şık 21'er. 38 sorunun `ilk` tarihi 4 Ocak – 1 Şubat 2027; `ilk` desteklenmeden uygulamaya girerse İŞLENMEMİŞ konu sorulur.
 - Denetim: kör çözüm 84/84; kod 77, elle 7; `dogrula.py` temiz (kör çözüm 1 satır kırma ve 1 çözüm metni düzeltmesinden önce yapıldı; cevaplar değişmedi).
