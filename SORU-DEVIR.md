@@ -22,6 +22,18 @@ Yeni oturum buradan başlar. Mustafa'nın istediği: yıl sonuna kadar her sın�
 4. Deneme: yukarıdaki ekleme senaryosunda daha önce çıkmış soru yalnız bilerek konan tekrar olmalı.
 Eski uygulama sürümleri `ilk` alanını yok sayar; onlarda bir miktar tekrar görülür.
 
+## 3b. ADIM 1 — hafta hafta müfredat (soru yazmadan önce)
+- `veri/izinde/mufredat.json` 5-12. sınıf konu BAŞLANGIÇ haftaları MEB 2026-2027 taslak yıllık planlarından (Mustafa 21 Kasım'da yükledi; `izinde-arac/plan_uygula.py`). `tasarim/mufredat-kaynaklar.md` daha eski: oradaki "haftalar tahmin" notu 5-12 için geçersiz. Mezun'un haftası yok; TYT/AYT kapsamı 2027 ÖSYM kılavuzuyla doğrulanmadı.
+- **Eksik:** uzun konuların İÇ haftaları yok. Konu başladıktan 14 gün sonra bütün soruları açılıyor; oysa konu 4-6 hafta sürüyorsa son haftaların kazanımı henüz işlenmemiş olur.
+- **9-12 yapıldı (19 Aralık):** Mustafa'nın yüklediği MEB zip'inden `izinde-arac/haftalar-lise.json` çıkarıldı ve `mufredat.json` ile karşılaştırıldı; 68 konunun 68'inin de başlangıç haftası resmî planla aynı. 11. sınıfta resmî kod 11.3.3-11.3.8 bizde 11.4.1-11.5.2'dir; 9.5.3 bizde 9.5.2 içindedir. Kimlikler DEĞİŞTİRİLMEZ.
+- **Plan neyi vermez:** 12. sınıfta alt kazanımların haftaları var. 9-11'de (Maarif) bir öğrenme çıktısı haftalarca aynı satırla yinelenir; iç sıra süreç bileşenlerinden ve MEB ders kitabından çıkarılır, tahmin olarak işaretlenir ve Mustafa'ya onaylatılır.
+- **5-8 yapıldı (19 Aralık):** `izinde-arac/haftalar-ortaokul.json`. 93 konunun 88'i resmî planla aynı haftada. 5.4.1 ve 5.5.2 bizde 1 hafta GEÇ (plan 21 Aralık ve 26 Nisan); 6.3.3, 6.2.3, 6.2.4 bir öğrenme çıktısının iç bölümü olduğu için bilerek geç. Hepsi geç yönünde: işlenmemiş konu sorulmaz. Resmî kodlar 6, 7 ve 8'de bizim kimliklerden farklıdır, `konu` alanı eşler.
+- 8. sınıfta plan kazanımı haftasına kadar verir. Sınırlar: 8.11.1 yalnız öteleme ve yansıma (konu adında "dönme" geçse de planda dönme YOK, dönme sorusu yazma); 8.12.1'de silindirin yüzey alanı ve hacmi var, piramit ve koni yalnız tanıma ve açınım.
+- 6.6.4 köşegen özelliklerine ek olarak 1 Mart haftasındaki açı problemlerini (resmî 6.3.4), 6.7.2 ise 17 Mayıs'taki alan problemlerini (resmî 6.4.3) de kapsar.
+- Her soruya yazılırken ait olduğu hafta belirlenir; `ilk` = o hafta + 14 gün (ya da gönderim + 3 gün, hangisi geçse). Böylece işlenmemiş kazanımdan soru gelmez.
+- 4 hafta ve daha uzun süren konular (öncelikle bunlar bölünür): 5.1.2 (4 hf), 5.1.4 (4 hf), 5.5.1 (4 hf), 6.4.1 (4 hf), 8.3.1 (5 hf), 8.7.1 (6 hf), 8.9.1 (4 hf), 8.12.1 (4 hf), 9.5.1 (4 hf), 9.6.1 (6 hf), 9.7.2 (4 hf), 11.2.1 (5 hf), 11.3.1 (7 hf), 11.5.1 (4 hf), 11.5.2 (4 hf), 12.6.2 (4 hf), 12.7.1 (5 hf).
+- Mevcut 1.378 sorunun aynı sorunu taşıyıp taşımadığı da bu tabloyla bir kez taranır.
+
 ## 4. Üretim sırası
 1. **Pilot:** 8. sınıf, 28 soru (1 hafta). Mustafa okur; kaliteyi ve harcanan kotayı ölç, bu dosyaya yaz.
 2. **İlk 4 hafta:** sınıf başına 112, toplam 1.008.

@@ -1,0 +1,2445 @@
+{
+ "kaynak": "MEB 2026-2027 ortaokul 5-8. sınıf matematik taslak çerçeve yıllık planı (ortaokul-matematik-dersi-yillik-planlar_20260903_120014_364.zip)",
+ "not": "konu = mufredat.json kimlikleri (resmî kodlarla AYNI DEĞİL, kod alanına bak). saat: aynı haftada birden çok çıktı varsa plandaki yazımla (ör. 2+3).",
+ "siniflar": {
+  "5": [
+   {
+    "kod": "5.3.1",
+    "konu": [
+     "5.3.1"
+    ],
+    "ad": "Temel Geometrik Çizimler ve İnşalar",
+    "cikti": "Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme",
+    "surec": "a) Nokta, doğru, doğru parçası, ışın, açı, çember ve dikme çiziminde gerekli araç ve teknolojileri tanır. b) Nokta, doğru, doğru parçası, ışın, açı, çember ve dikmeyi oluşturmak için uygun olan araç ve teknolojileri belirler. c) Nokta, doğru, doğru parçası, ışın, açı, çember ve dikmeyi oluşturmak için uygun araç ve teknolojileri kullanır.",
+    "haftalar": [
+     {
+      "no": 1,
+      "pazartesi": "2026-09-14",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "5.3.2",
+    "konu": [
+     "5.3.2"
+    ],
+    "ad": "Temel Geometrik Çizimler ve İnşalar",
+    "cikti": "Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+    "surec": "a)Temel geometrik çizimlere dayalı deneyimlerini gözden geçirir. b)Temel geometrik çizimlerin özelliklerine yönelik çıkarım yapar. c)Çıkarımını farklı örnekler üzerinden değerlendirir.",
+    "haftalar": [
+     {
+      "no": 2,
+      "pazartesi": "2026-09-21",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "5.3.3",
+    "konu": [
+     "5.3.3"
+    ],
+    "ad": "Açı Ölçme",
+    "cikti": "Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
+    "surec": "a)Açı ölçmek için gerekli araç ve teknolojiyi tanır. b)Açı ölçmek için uygun araç ve teknolojiyi belirler. c)Açı ölçmek için uygun araç ve teknolojiyi kullanır.",
+    "haftalar": [
+     {
+      "no": 3,
+      "pazartesi": "2026-09-28",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "5.3.4",
+    "konu": [
+     "5.3.4"
+    ],
+    "ad": "Açı Ölçme",
+    "cikti": "Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
+    "surec": "a) Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair varsayımlarda bulunur. b) Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşan açıları belirleyerek listeler. c) Belirlediği açıları varsayımlarıyla karşılaştırır. ç) Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşan açılara dair önerme sunar. d) Sunduğu önermelerin, doğruların oluşturduğu açıların incelenmesine yönelik katkısına dair gerekçe sunar.",
+    "haftalar": [
+     {
+      "no": 4,
+      "pazartesi": "2026-10-05",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "5.3.5",
+    "konu": [
+     "5.3.5"
+    ],
+    "ad": "Çokgenler ve Çember",
+    "cikti": "Çokgenleri düzlemde ardışık olarak kesişen doğruların oluşturduğu kapalı şekiller olarak yorumlayabilme",
+    "surec": "a) Düzlemde en az üç doğrunun -son doğru ilk doğruyla kesişecek biçimde- ardışık kesişerek oluşturdukları durumları inceler. b) Düzlemde en az üç doğrunun - son doğru ilk doğruyla kesişecek biçimde - ardışık kesişimleri ile çeşitli çokgenler oluşturur. c) Çokgenlerin düzlemde en az üç doğrunun -son doğru ilk doğruyla kesişecek biçimde ardışık kesişimleri ile meydana geldiğini ifade eder.",
+    "haftalar": [
+     {
+      "no": 5,
+      "pazartesi": "2026-10-12",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "5.3.6",
+    "konu": [
+     "5.3.6"
+    ],
+    "ad": "Çokgenler ve Çember",
+    "cikti": "Çokgenlerin özellikleri ile ilgili edindiği deneyimleri yansıtabilme",
+    "surec": "a) Çokgenlerin özellikleri ile ilgili edindiği deneyimleri gözden geçirir. b) Çokgenlerin kenar ve açı özelliklerine dair çıkarım yapar. c) Çıkarımını farklı örnekler üzerinden değerlendirir.",
+    "haftalar": [
+     {
+      "no": 6,
+      "pazartesi": "2026-10-19",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "5.3.7",
+    "konu": [
+     "5.3.7"
+    ],
+    "ad": "Çokgenler ve Çember",
+    "cikti": "Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
+    "surec": "a) İki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilebilecek üçgenlerin kenar özelliklerine yönelik varsayımlarda bulunur. b) Örnek çizimler üzerinden, kesişen iki çemberin merkezleri ve kesişim noktalarından biri ile inşa edilen çeşitkenar, ikizkenar ve eşkenar üçgenleri belirler. c) Belirlediği üçgenlerin özelliklerini varsayımları ile karşılaştırır. ç)Varsayımlarını, inşa ettiği üçgenler ile karşılaştırarak doğrulayabileceği önermeler şeklinde ifade eder. d) Sunduğu önermelerin katkısını değerlendirir.",
+    "haftalar": [
+     {
+      "no": 7,
+      "pazartesi": "2026-10-26",
+      "saat": "3+(2)*"
+     },
+     {
+      "no": 8,
+      "pazartesi": "2026-11-02",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "5.1.1",
+    "konu": [
+     "5.1.1"
+    ],
+    "ad": "Çok Basamaklı Sayıları Okuma ve Yazma",
+    "cikti": "Altı basamaklı sayıları okuma ve yazmayı çok basamaklı sayılara genelleyebilme",
+    "surec": "a) Günlük hayattaki farklı bağlamlardan yola çıkarak altıdan çok basamaklı sayılar hakkında bilgi toplar. b) Sayıların bölükleri ile okunuşları arasındaki ortak özellikleri belirler. c) Sayıların bölükleri ile okunuşları arasındaki farklılıkları belirler. ç) Sayıların bölükleri ile okunuşları arasındaki örüntüler üzerinden basamak. sayısı altıdan çok olan sayıların okunuş ve yazılışları hakkında önermelerde bulunur.",
+    "haftalar": [
+     {
+      "no": 9,
+      "pazartesi": "2026-11-09",
+      "saat": "5"
+     },
+     {
+      "no": 10,
+      "pazartesi": "2026-11-23",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "5.1.2",
+    "konu": [
+     "5.1.2"
+    ],
+    "ad": "Doğal Sayılarla Dört İşlem İçeren Problem Çözme",
+    "cikti": "Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+    "surec": "a) Problemin içerdiği sayı ve işlem bileşenlerini belirler. b) Problemde verilenler ile istenenlerin gerektirdiği işlemler arasındaki ilişkiyi belirler. c) Problem bağlamıyla ilişkili verilenleri uygun matematiksel temsillere dönüştürür. ç) Problemi matematiksel temsiller kullanarak kendi ifadeleri ile açıklar. d) Problemin sonucuna ilişkin tahminde bulunur ve işlemleri gerçekleştirmek için stratejiler geliştirir. e) Belirlenen strateji veya stratejileri çözüm için uygular. f) Çözüm yollarını kontrol eder ve çözüme ulaştırmayan stratejiyi değiştirir. g) Problemin çözümü için kullandığı veya geliştirdiği stratejileri gözden geçirerek kısa yolları değerlendirir. ğ)Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir.",
+    "haftalar": [
+     {
+      "no": 11,
+      "pazartesi": "2026-11-30",
+      "saat": "5"
+     },
+     {
+      "no": 12,
+      "pazartesi": "2026-12-07",
+      "saat": "5"
+     },
+     {
+      "no": 13,
+      "pazartesi": "2026-12-14",
+      "saat": "5"
+     },
+     {
+      "no": 14,
+      "pazartesi": "2026-12-21",
+      "saat": "3+2"
+     }
+    ]
+   },
+   {
+    "kod": "5.4.1",
+    "konu": [
+     "5.4.1"
+    ],
+    "ad": "Doğal Sayılarla Dört İşlem İçeren Problem Çözme Dikdörtgenin Çevre Uzunluğu ve Alanı",
+    "cikti": "Kenar uzunlukları doğal sayı olan bir dikdörtgenin çevre uzunluğu verildiğinde kenar uzunluklarını yorumlayabilme",
+    "surec": "MAT.5.1.2 a) Problemin içerdiği sayı ve işlem bileşenlerini belirler. b) Problemde verilenler ile istenenlerin gerektirdiği işlemler arasındaki ilişkiyi belirler. c) Problem bağlamıyla ilişkili verilenleri uygun matematiksel temsillere dönüştürür. ç) Problemi matematiksel temsiller kullanarak kendi ifadeleri ile açıklar. d) Problemin sonucuna ilişkin tahminde bulunur ve işlemleri gerçekleştirmek için stratejiler geliştirir. e) Belirlenen strateji veya stratejileri çözüm için uygular. f) Çözüm yollarını kontrol eder ve çözüme ulaştırmayan stratejiyi değiştirir. g) Problemin çözümü için kullandığı veya geliştirdiği stratejileri gözden geçirerek kısa yolları değerlendirir. ğ) Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir. MAT.5.4.1. a) Kenar uzunlukları doğal sayı olan bir dikdörtgenin çevre uzunluğu verildiğinde olası kenar uzunluklarını inceler. b) Verilen çevre uzunluğuna sahip ve kenar uzunlukları doğal sayı olan dikdörtgen oluşturur. c) Kenar uzunlukları doğal sayı olan farklı dikdörtgenlerin aynı çevre uzunluğuna sahip olabileceğini açıklar.",
+    "haftalar": [
+     {
+      "no": 14,
+      "pazartesi": "2026-12-21",
+      "saat": "3+2"
+     },
+     {
+      "no": 15,
+      "pazartesi": "2026-12-28",
+      "saat": "1+2+(2)*"
+     }
+    ]
+   },
+   {
+    "kod": "5.4.2",
+    "konu": [
+     "5.4.2"
+    ],
+    "ad": "Dikdörtgenin Çevre Uzunluğu ve Alanı",
+    "cikti": "Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+    "surec": "MAT.5.4.1. a) Kenar uzunlukları doğal sayı olan bir dikdörtgenin çevre uzunluğu verildiğinde olası kenar uzunluklarını inceler. b) Verilen çevre uzunluğuna sahip ve kenar uzunlukları doğal sayı olan dikdörtgen oluşturur. c) Kenar uzunlukları doğal sayı olan farklı dikdörtgenlerin aynı çevre uzunluğuna sahip olabileceğini açıklar. MAT.5.4.2. a) Dikdörtgenin alanını ölçmede, seçtiği birim kareleri ölçüt olarak belirler. b) Dikdörtgenin alanını seçilen birim karelerle ölçer. c) Birim kare sayısının dikdörtgenin iki ardışık kenar uzunluğu ile ilişkisini inceler. ç) Dikdörtgenin alan bağıntısına (iki ardışık kenarın uzunlukları çarpımı) ilişkin yargıda bulunur.",
+    "haftalar": [
+     {
+      "no": 15,
+      "pazartesi": "2026-12-28",
+      "saat": "1+2+(2)*"
+     },
+     {
+      "no": 16,
+      "pazartesi": "2027-01-04",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "5.4.3",
+    "konu": [
+     "5.4.3"
+    ],
+    "ad": "Dikdörtgenin Çevre Uzunluğu ve Alanı",
+    "cikti": "Kenar uzunlukları doğal sayı olan bir dikdörtgenin alanının ölçüsü verildiğinde çevre uzunluğunu, çevre uzunluğu verildiğinde alanını yorumlayabilme",
+    "surec": "MAT.5.4.2. a) Dikdörtgenin alanını ölçmede, seçtiği birim kareleri ölçüt olarak belirler. b) Dikdörtgenin alanını seçilen birim karelerle ölçer. c) Birim kare sayısının dikdörtgenin iki ardışık kenar uzunluğu ile ilişkisini inceler. ç) Dikdörtgenin alan bağıntısına (iki ardışık kenarın uzunlukları çarpımı) ilişkin yargıda bulunur. MAT.5.4.3. a) Alanının ölçüsü verilen bir dikdörtgenin çevre uzunluğunu, çevre uzunluğu verilen bir dikdörtgenin alanını inceler. b) Aynı alana sahip farklı dikdörtgenlerin çevre uzunluklarını ve aynı çevre uzunluğuna sahip farklı dikdörtgenlerin alanlarını belirler. c) Aynı çevre uzunluğuna sahip dikdörtgenlerin farklı alanlara ve aynı alana sahip dikdörtgenlerin farklı çevre uzunluklarına sahip olabileceğini ifade eder.",
+    "haftalar": [
+     {
+      "no": 16,
+      "pazartesi": "2027-01-04",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "5.4.4",
+    "konu": [
+     "5.4.4"
+    ],
+    "ad": "Dikdörtgenin Çevre Uzunluğu ve Alanı",
+    "cikti": "Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
+    "surec": "a) Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemlerde ilgili matematiksel bileşenleri (şekil, uzunluk, alan ölçüleri gibi) belirler. b) Matematiksel bileşenler arasındaki ilişkileri belirler. c) Problem bağlamındaki temsilleri farklı temsillere dönüştürür. ç) Matematiksel temsillere dönüştürdüğü problemi kendi ifadeleri ile açıklar. d) Problemin sonucuna ilişkin tahminde bulunur ve işlemleri gerçekleştirmek için stratejiler geliştirir. e) Belirlediği stratejileri çözüm için uygular. f) Çözüm yollarını kontrol eder ve çözüme ulaştırmayan stratejiyi değiştirir. g) Problemin çözümü için kullandığı veya geliştirdiği stratejileri gözden geçirerek alternatif çözüm yollarını değerlendirir. ğ) Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir.",
+    "haftalar": [
+     {
+      "no": 17,
+      "pazartesi": "2027-01-11",
+      "saat": "5"
+     },
+     {
+      "no": 18,
+      "pazartesi": "2027-01-18",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "5.1.3",
+    "konu": [
+     "5.1.3"
+    ],
+    "ad": "Kesirlerin Farklı Gösterimleri",
+    "cikti": "Gerçek yaşam durumlarına karşılık gelen kesirleri farklı biçimlerde temsil edebilme",
+    "surec": "a) Kesirlerin farklı gösterimlerinin (bileşik, tam sayılı, ondalık, yüzde) gerçek yaşam durumu içerisindeki kullanımını anlar. b) Gerçek yaşam durumlarında karşılaşılan kesirlerin farklı gösterimlerini ilişkilendirmek için farklı modelleri (yüzlük kart, somut modeller, sayı doğrusu gibi) seçer. c) Seçilen modelleri kullanır. ç)Kullanılan modelleri kesirlerin farklı gösterimleri ile yorumlar. d) Benzer durumlarda kullanılabilecek farklı modelleri kullanışlılık açısından karşılaştırır. e) Karşılaştırdığı modellerin kullanışlılığına ilişkin karar verir.",
+    "haftalar": [
+     {
+      "no": 19,
+      "pazartesi": "2027-02-08",
+      "saat": "5"
+     },
+     {
+      "no": 20,
+      "pazartesi": "2027-02-15",
+      "saat": "5"
+     },
+     {
+      "no": 21,
+      "pazartesi": "2027-02-22",
+      "saat": "5"
+     },
+     {
+      "no": 22,
+      "pazartesi": "2027-03-01",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "5.1.4",
+    "konu": [
+     "5.1.4"
+    ],
+    "ad": "Kesirlerin Farklı Gösterimleri Kesirlerin Karşılaştırılması",
+    "cikti": "Farklı gösterimlerle ifade edilen kesirlerin karşılaştırılmasına yönelik çıkarım yapabilme",
+    "surec": "MAT.5.1.3. a) Kesirlerin farklı gösterimlerinin (bileşik, tam sayılı, ondalık, yüzde) gerçek yaşam durumu içerisindeki kullanımını anlar. b) Gerçek yaşam durumlarında karşılaşılan kesirlerin farklı gösterimlerini ilişkilendirmek için farklı modelleri (yüzlük kart, somut modeller, sayı doğrusu gibi) seçer. c) Seçilen modelleri kullanır. ç)Kullanılan modelleri kesirlerin farklı gösterimleri ile yorumlar. d) Benzer durumlarda kullanılabilecek farklı modelleri kullanışlılık açısından karşılaştırır. e) Karşılaştırdığı modellerin kullanışlılığına ilişkin karar verir. MAT.5.1.4 a) Farklı gösterimlerle ifade edilen kesirlerin karşılaştırılmasına yönelik varsayımda bulunur. b)Varsayımındaki ilişkileri inceleyerek kesirlerin karşılaştırılmasına yönelik genellemeleri belirler. c)Elde ettiği genellemelerin varsayımını karşılayıp karşılamadığını sayı doğrusu, şekil gibi temsiller üzerinde gösterir. ç)Varsayımı ile ilgili ulaştığı sonuca yönelik matematiksel önermeleri sözel ya da sembolik temsil ile sunar. d) Sunduğu önermelerin tahmin etme becerisine katkısını gerekçelerle açıklar.",
+    "haftalar": [
+     {
+      "no": 22,
+      "pazartesi": "2027-03-01",
+      "saat": "2+3"
+     },
+     {
+      "no": 23,
+      "pazartesi": "2027-03-15",
+      "saat": "5"
+     },
+     {
+      "no": 24,
+      "pazartesi": "2027-03-22",
+      "saat": "5"
+     },
+     {
+      "no": 25,
+      "pazartesi": "2027-03-29",
+      "saat": "3+(2)*"
+     }
+    ]
+   },
+   {
+    "kod": "5.5.1",
+    "konu": [
+     "5.5.1"
+    ],
+    "ad": "Kategorik Veri Dağılımları",
+    "cikti": "Kategorik veri ile çalışabilme ve veriye dayalı karar verebilme",
+    "surec": "a) Kategorik veriye dayanan istatistiksel araştırma gerektiren durumları fark eder. b) Kategorik veriye dayanan betimleme veya karşılaştırma gerektirebilecek araştırma soruları oluşturur. c) Kategorik veriye ulaşmak için plan yapar. ç) Araştırma sorusuna uygun hazırlanan anket sorularını kullanarak veri toplar veya hazır veriye ulaşır. d) Veri görselleştirme aracını (sıklık tablosu, sütun grafiği, daire grafiği, nokta grafiği gibi) seçme gerekçelerini belirtir. e) Toplanan veriyi uygun araçlar ile analiz eder. f) Araştırmada ulaştığı sonuçlara yönelik gerekçeler sunar. g) Araştırma sonuçlarının araştırma sorusuna ne düzeyde cevap verdiğini değerlendirerek araştırma sürecine uygun olmayan adımları yeniden planlar.",
+    "haftalar": [
+     {
+      "no": 26,
+      "pazartesi": "2027-04-05",
+      "saat": "5"
+     },
+     {
+      "no": 27,
+      "pazartesi": "2027-04-12",
+      "saat": "5"
+     },
+     {
+      "no": 28,
+      "pazartesi": "2027-04-19",
+      "saat": "5"
+     },
+     {
+      "no": 29,
+      "pazartesi": "2027-04-26",
+      "saat": "3+2"
+     }
+    ]
+   },
+   {
+    "kod": "5.5.2",
+    "konu": [
+     "5.5.2"
+    ],
+    "ad": "Kategorik Veri Dağılımları",
+    "cikti": "Başkaları tarafından oluşturulan kategorik veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+    "surec": "MAT.5.5.1. a) Kategorik veriye dayanan istatistiksel araştırma gerektiren durumları fark eder. b) Kategorik veriye dayanan betimleme veya karşılaştırma gerektirebilecek araştırma soruları oluşturur. c) Kategorik veriye ulaşmak için plan yapar. ç) Araştırma sorusuna uygun hazırlanan anket sorularını kullanarak veri toplar veya hazır veriye ulaşır. d) Veri görselleştirme aracını (sıklık tablosu, sütun grafiği, daire grafiği, nokta grafiği gibi) seçme gerekçelerini belirtir. e) Toplanan veriyi uygun araçlar ile analiz eder. f) Araştırmada ulaştığı sonuçlara yönelik gerekçeler sunar. g) Araştırma sonuçlarının araştırma sorusuna ne düzeyde cevap verdiğini değerlendirerek araştırma sürecine uygun olmayan adımları yeniden planlar. MAT.5.5.2. a) Başkaları tarafından oluşturulan kategorik veriye dayalı istatistiksel sonuç veya yorumlara yönelik istatistiksel temellendirme yapar. b) Başkaları tarafından oluşturulan kategorik veriye dayalı istatistiksel sonuç veya yorumlara yönelik hataları ya da yanlılıkları tespit eder. c) Başkaları tarafından oluşturulan kategorik veriye dayalı sonuç veya yorumları çürütür ya da kabul eder.",
+    "haftalar": [
+     {
+      "no": 29,
+      "pazartesi": "2027-04-26",
+      "saat": "3+2"
+     },
+     {
+      "no": 30,
+      "pazartesi": "2027-05-03",
+      "saat": "4+1"
+     }
+    ]
+   },
+   {
+    "kod": "5.2.1",
+    "konu": [
+     "5.2.1"
+    ],
+    "ad": "Kategorik Veri Dağılımları Eşitliğin Korunumu",
+    "cikti": "Eşitliğin korunumuna ve işlem özelliklerine yönelik çıkarım yapabilme",
+    "surec": "MAT.5.5.2. a) Başkaları tarafından oluşturulan kategorik veriye dayalı istatistiksel sonuç veya yorumlara yönelik istatistiksel temellendirme yapar. b) Başkaları tarafından oluşturulan kategorik veriye dayalı istatistiksel sonuç veya yorumlara yönelik hataları ya da yanlılıkları tespit eder. c) Başkaları tarafından oluşturulan kategorik veriye dayalı sonuç veya yorumları çürütür ya da kabul eder. MAT.5.2.1. a) Eşitliğin korunumuna, doğal sayılarla toplama ve çarpma işlemlerinin değişme, birleşme; çarpmanın toplama ve çıkarma işlemleri üzerine dağılma özelliklerine yönelik varsayımlarda bulunur. b) İncelediği örnekler üzerinden varsayımına yönelik genellemeleri belirler. c) Elde ettiği genellemelerin varsayımını karşılayıp karşılamadığını çeşitli örnekler üzerinden sınar. ç)Varsayımı ile ilgili ulaştığı sonuca yönelik doğrulayabileceği matematiksel bir önermeyi sözel ve sembolik temsil ile sunar. d) Sunduğu önermenin katkısına yönelik gerekçe sunar.",
+    "haftalar": [
+     {
+      "no": 30,
+      "pazartesi": "2027-05-03",
+      "saat": "4+1"
+     },
+     {
+      "no": 31,
+      "pazartesi": "2027-05-10",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "5.2.2",
+    "konu": [
+     "5.2.2"
+    ],
+    "ad": "İşlem Önceliği Örüntüler",
+    "cikti": "Karşılaştığı günlük hayat ya da matematiksel durumlarda işlem önceliğini yorumlayabilme",
+    "surec": "MAT.5.2.2. a) Doğal sayılarla dört işlem içeren problemlerde ve sayı cümlelerinde işlem önceliğini inceler. b) Karşılaştığı doğal sayılarla dört işlem içeren problemlerde ve sayı cümlelerinde işlem önceliğini uygular. c) Karşılaştığı durumlarda işlem önceliğini açıklar. MAT.5.2.3. a) Örüntülerdeki ilişkilere yönelik varsayımda bulunur. b) Varsayıma yönelik örüntüdeki terimleri inceleyerek örüntünün kuralına ilişkin genellemeleri belirler. c) Genellediği ilişkilerin varsayımını karşılayıp karşılamadığını sınar. ç)Varsayımı ile ilgili ulaştığı sonuca yönelik doğrulayabileceği önermeyi sözel ve sembolik temsiller kullanarak sunar. d) Sunduğu önermenin kullanışlılığına yönelik gerekçeler sunar. e) Sunduğu önermenin geçerliliğini destekleyen kapsayıcı örnekler verir. f) İşe koştuğu doğrulamanın benzer önermelere uygulanıp uygulanamayacağını değerlendirir.",
+    "haftalar": [
+     {
+      "no": 32,
+      "pazartesi": "2027-05-17",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "5.2.3",
+    "konu": [
+     "5.2.3"
+    ],
+    "ad": "İşlem Önceliği Örüntüler",
+    "cikti": "Sayı ve şekil örüntülerinin kuralına ilişkin muhakeme yapabilme",
+    "surec": "MAT.5.2.2. a) Doğal sayılarla dört işlem içeren problemlerde ve sayı cümlelerinde işlem önceliğini inceler. b) Karşılaştığı doğal sayılarla dört işlem içeren problemlerde ve sayı cümlelerinde işlem önceliğini uygular. c) Karşılaştığı durumlarda işlem önceliğini açıklar. MAT.5.2.3. a) Örüntülerdeki ilişkilere yönelik varsayımda bulunur. b) Varsayıma yönelik örüntüdeki terimleri inceleyerek örüntünün kuralına ilişkin genellemeleri belirler. c) Genellediği ilişkilerin varsayımını karşılayıp karşılamadığını sınar. ç)Varsayımı ile ilgili ulaştığı sonuca yönelik doğrulayabileceği önermeyi sözel ve sembolik temsiller kullanarak sunar. d) Sunduğu önermenin kullanışlılığına yönelik gerekçeler sunar. e) Sunduğu önermenin geçerliliğini destekleyen kapsayıcı örnekler verir. f) İşe koştuğu doğrulamanın benzer önermelere uygulanıp uygulanamayacağını değerlendirir.",
+    "haftalar": [
+     {
+      "no": 32,
+      "pazartesi": "2027-05-17",
+      "saat": "5"
+     },
+     {
+      "no": 33,
+      "pazartesi": "2027-05-24",
+      "saat": "4+1"
+     }
+    ]
+   },
+   {
+    "kod": "5.2.4",
+    "konu": [
+     "5.2.4"
+    ],
+    "ad": "Temel Aritmetik İşlemler ve Algoritma",
+    "cikti": "Temel aritmetik işlem içeren durumlardaki algoritmaları yorumlayabilme",
+    "surec": "MAT.5.2.4. a) Temel aritmetik işlem içeren durumlardaki algoritmik yapıyı inceler. b) İncelediği durumlardaki algoritmik yapıyı tablo temsiline veya aritmetik işlemlere dönüştürür. c) Dönüştürdüğü algoritmik yapının içerdiği matematiksel ilişkileri sözlü olarak ifade eder.",
+    "haftalar": [
+     {
+      "no": 34,
+      "pazartesi": "2027-05-31",
+      "saat": "3+(2)*"
+     },
+     {
+      "no": 35,
+      "pazartesi": "2027-06-07",
+      "saat": "1+4"
+     }
+    ]
+   },
+   {
+    "kod": "5.6.1",
+    "konu": [
+     "5.6.1"
+    ],
+    "ad": "Temel Aritmetik İşlemler ve Algoritma Öznel Olasılık",
+    "cikti": "Herhangi bir olayın olasılığının 0 (imkânsız) ile 1 (kesin) arasında (0 ve 1 dâhil) olduğunu (olasılık spektrumu) yorumlayabilme",
+    "surec": "MAT.5.2.4. a) Temel aritmetik işlem içeren durumlardaki algoritmik yapıyı inceler. b) İncelediği durumlardaki algoritmik yapıyı tablo temsiline veya aritmetik işlemlere dönüştürür. c) Dönüştürdüğü algoritmik yapının içerdiği matematiksel ilişkileri sözlü olarak ifade eder. MAT.5.6.1 a) Olayları ve olası durumları inceler. b) Bir olayın olasılığına dair tahminlerini farklı sayı temsillerine dönüştürür. c) Kendi ifadeleriyle tahminde bulunduğu bir olayın olasılığının 0 ile 1 arasında (0 ve 1 dâhil) olduğunu ifade eder.",
+    "haftalar": [
+     {
+      "no": 35,
+      "pazartesi": "2027-06-07",
+      "saat": "1+4"
+     }
+    ]
+   },
+   {
+    "kod": "5.6.2",
+    "konu": [
+     "5.6.2"
+    ],
+    "ad": "Öznel Olasılık",
+    "cikti": "Olayları az ya da çok olasılıklı şeklinde yapılandırabilme",
+    "surec": "a) Olayların olasılıklarına ilişkin nedensel veya mantıksal ilişkiler ortaya koyar. b) Kendi öz bilgisi ile elde ettiği ilişkilere dayanarak olayların olasılıklarını az veya çok olasılıklı şeklinde ortaya koyar.",
+    "haftalar": [
+     {
+      "no": 36,
+      "pazartesi": "2027-06-14",
+      "saat": "5"
+     }
+    ]
+   }
+  ],
+  "6": [
+   {
+    "kod": "6.1.1",
+    "konu": [
+     "6.1.1"
+    ],
+    "ad": "Bir Doğal Sayının Çarpanları ve Katları",
+    "cikti": "Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
+    "surec": "a) Karşılaştığı durumlarda bir doğal sayının çarpan ve katlarına yönelik varsayımlarda bulunur. b) Varsayımına yönelik örnek durumların içerdiği ilişkileri inceleyerek bir doğal sayının çarpan ve katlarına ilişkin genellemeleri belirler. c) Elde ettiği genellemelerin varsayımını karşılayıp karşılamadığını çeşitli modellerle gösterir. ç) Varsayımı ile ilgili ulaştığı sonuca yönelik doğrulayabileceği matematiksel bir önermeyi sözel ya da sembolik temsil ile sunar. d) Farklı problemlerin pratik yoldan çözümüne yönelik oluşturduğu önermenin gerekçelerini sunar. e) Önermenin geçerliliğini destekleyen kapsayıcı örnekler verir. f) İşe koştuğu doğrulamanın benzer önermelere uygulanıp uygulanamayacağını değerlendirir.",
+    "haftalar": [
+     {
+      "no": 1,
+      "pazartesi": "2026-09-14",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "6.1.2",
+    "konu": [
+     "6.1.2"
+    ],
+    "ad": "Bölünebilme Kriterleri",
+    "cikti": "Bir doğal sayının 2, 3, 4, 5, 6, 9 ve 10 ile tam bölünebilme kriterlerine ilişkin çıkarım yapabilme",
+    "surec": "a) Bir doğal sayının katlarını veya basamak değerlerini dikkate alarak 2, 3, 4, 5, 6, 9 ve 10’a tam bölünebilme kriterleri ile ilgili varsayımlarda bulunur. b) 2, 3, 4, 5, 6, 9 ve 10’un katlarını ve basamak değerlerini inceleyerek genellemeleri belirler. c) Elde ettiği genellemelerin, varsayımını karşılayıp karşılamadığını örnekler ile sınar. ç) Bir doğal sayının 2, 3, 4, 5, 6, 9 ve 10 ile tam bölünebilmesindeki kriterlere ilişkin önerme sunar. d) Bir doğal sayının 2, 3, 4, 5, 6, 9 ve 10 ile tam bölünebilmesindeki kriterlerin farklı durumlarda kullanışlılığını değerlendirir.",
+    "haftalar": [
+     {
+      "no": 2,
+      "pazartesi": "2026-09-21",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "6.1.3",
+    "konu": [
+     "6.1.3"
+    ],
+    "ad": "Asal Sayılar ve Asal Çarpanlar Bir Doğal Sayının Çarpanları ve Katları",
+    "cikti": "Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
+    "surec": "MAT.6.1.3. a) Bir doğal sayının asal olup olmadığını ve asal çarpanlarını belirler. b) Asal sayıların özelliklerini ve bir doğal sayı ile asal çarpanları arasındaki ilişkileri belirler. MAT.6.1.4 a) Problemlerde ya da matematiksel durumlarda verilen iki sayının ortak katlarını ve ortak bölenlerini inceler. b) İncelediği ortak kat veya ortak bölen ilişkilerini çizim, tablo ve sayı doğrusu gibi matematiksel temsillerle ifade eder. c) İki sayının ortak katlarını ve ortak bölenlerini kendi ifadelerini kullanarak açıklar.",
+    "haftalar": [
+     {
+      "no": 3,
+      "pazartesi": "2026-09-28",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "6.1.4",
+    "konu": [
+     "6.1.4"
+    ],
+    "ad": "Asal Sayılar ve Asal Çarpanlar Bir Doğal Sayının Çarpanları ve Katları",
+    "cikti": "Günlük hayat problemleri ya da matematiksel durumlar üzerinden ortak kat ve ortak böleni yorumlayabilme",
+    "surec": "MAT.6.1.3. a) Bir doğal sayının asal olup olmadığını ve asal çarpanlarını belirler. b) Asal sayıların özelliklerini ve bir doğal sayı ile asal çarpanları arasındaki ilişkileri belirler. MAT.6.1.4 a) Problemlerde ya da matematiksel durumlarda verilen iki sayının ortak katlarını ve ortak bölenlerini inceler. b) İncelediği ortak kat veya ortak bölen ilişkilerini çizim, tablo ve sayı doğrusu gibi matematiksel temsillerle ifade eder. c) İki sayının ortak katlarını ve ortak bölenlerini kendi ifadelerini kullanarak açıklar.",
+    "haftalar": [
+     {
+      "no": 3,
+      "pazartesi": "2026-09-28",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "6.6.1",
+    "konu": [
+     "6.3.1",
+     "6.3.2",
+     "6.3.3"
+    ],
+    "ad": "Deneysel Olasılık",
+    "cikti": "Bir olayın olasılığını gözleme dayalı tahmin edebilme",
+    "surec": "a) Bir olayın olasılığı ile deneylerden elde ettiği veriyi ilişkilendirir. b) Deneye ait tekrar sayısı ile deneyin çıktılarının göreli sıklıklarının ilişkisine yönelik çıkarım yapar. c) Çıkarımlardan hareketle olasılık değerini belirleme için göreli sıklığın kullanımına yönelik yargıda bulunur.",
+    "haftalar": [
+     {
+      "no": 4,
+      "pazartesi": "2026-10-05",
+      "saat": "5"
+     },
+     {
+      "no": 5,
+      "pazartesi": "2026-10-12",
+      "saat": "4+1"
+     }
+    ]
+   },
+   {
+    "kod": "6.1.5",
+    "konu": [
+     "6.4.2"
+    ],
+    "ad": "Deneysel Olasılık Ondalık Gösterimleri Çözümleme",
+    "cikti": "Gerçek yaşam durumlarında ondalık gösterimlerin basamak değerlerini kesirlerden yararlanarak yorumlayabilme",
+    "surec": "MAT.6.6.1. a) Bir olayın olasılığı ile deneylerden elde ettiği veriyi ilişkilendirir. b) Deneye ait tekrar sayısı ile deneyin çıktılarının göreli sıklıklarının ilişkisine yönelik çıkarım yapar. c) Çıkarımlardan hareketle olasılık değerini belirleme için göreli sıklığın kullanımına yönelik yargıda bulunur. MAT.6.1.5. a) Ondalık gösterimlerin basamak değerlerini inceler. b) Ondalık gösterimlerin basamak değerlerini paydası 10, 100 ve 1000 olan kesirlerin toplamlarını kullanarak yeniden ifade eder. c) Ondalık gösterimlerin basamak değerlerini kendi cümleleriyle açıklar.",
+    "haftalar": [
+     {
+      "no": 5,
+      "pazartesi": "2026-10-12",
+      "saat": "4+1"
+     },
+     {
+      "no": 6,
+      "pazartesi": "2026-10-19",
+      "saat": "3+2"
+     }
+    ]
+   },
+   {
+    "kod": "6.1.6",
+    "konu": [
+     "6.4.3"
+    ],
+    "ad": "Ondalık Gösterimleri Çözümleme Kesir-Bölme İlişkisi",
+    "cikti": "Kesir ve bölme işlemi arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme",
+    "surec": "MAT.6.1.5. a) Ondalık gösterimlerin basamak değerlerini inceler. b) Ondalık gösterimlerin basamak değerlerini paydası 10, 100 ve 1000 olan kesirlerin toplamlarını kullanarak yeniden ifade eder. c) Ondalık gösterimlerin basamak değerlerini kendi cümleleriyle açıklar. MAT.6.1.6. a) Kâğıt-kalemle ve hesap makinesinde bölme işlemi gerçekleştirerek kesirlerin ondalık gösterimlerine ilişkin gözlem yapar. b) Kesirlerin sonlu ve devirli ondalık gösterimlerine ait örüntüleri belirler. c) Örüntülerde keşfedilen ilişkileri geneller.",
+    "haftalar": [
+     {
+      "no": 6,
+      "pazartesi": "2026-10-19",
+      "saat": "3+2"
+     },
+     {
+      "no": 7,
+      "pazartesi": "2026-10-26",
+      "saat": "3+(2)*"
+     }
+    ]
+   },
+   {
+    "kod": "6.1.7",
+    "konu": [
+     "6.4.1"
+    ],
+    "ad": "Kesirlerle Dört İşlem İçeren Problem Çözme",
+    "cikti": "Gerçek yaşam durumlarında karşılaşılan kesir, ondalık ve yüzde gösterimleri ile ilgili dört işlem gerektiren problemleri çözebilme",
+    "surec": "a) Kesir, ondalık ve yüzde gösterimleri ile ilgili dört işlem problemlerinde sayı ve işlem bileşenlerini belirler. b) Kesir, ondalık ve yüzde gösterimleri ile ilgili dört işlem problemlerinde verilenler ile istenenlerin gerektirdiği işlemler arasındaki ilişkiyi belirler. c) Kesir, ondalık ve yüzde gösterimleri ile ilgili dört işlem problemlerinde problem bağlamına uygun temsilleri (şekil, tablo, diyagram gibi) kullanır. ç) Kullanılan temsil üzerinden problemi kendi ifadeleri ile açıklar. d) Problemlerin sonucuna ilişkin tahminde bulunur ve işlemleri gerçekleştirmek için stratejiler geliştirir. e) Stratejileri işe koşarak problemleri çözer. f) Çözüm yollarını kontrol eder ve çözüme ulaştırmayan stratejiyi değiştirir. g) Problemlerin çözümü için kullandığı veya geliştirdiği stratejileri gözden geçirerek kısa yolları değerlendirir. ğ) Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini değerlendirir.",
+    "haftalar": [
+     {
+      "no": 8,
+      "pazartesi": "2026-11-02",
+      "saat": "5"
+     },
+     {
+      "no": 9,
+      "pazartesi": "2026-11-09",
+      "saat": "5"
+     },
+     {
+      "no": 10,
+      "pazartesi": "2026-11-23",
+      "saat": "5"
+     },
+     {
+      "no": 11,
+      "pazartesi": "2026-11-30",
+      "saat": "5"
+     },
+     {
+      "no": 12,
+      "pazartesi": "2026-12-07",
+      "saat": "4+1"
+     }
+    ]
+   },
+   {
+    "kod": "6.1.8",
+    "konu": [
+     "6.4.4"
+    ],
+    "ad": "Kesirlerle Dört İşlem İçeren Problem Çözme Uzunluk Ölçme",
+    "cikti": "Karşılaştığı günlük hayat ya da matematiksel durumlarda standart uzunluk ölçme birimlerini değerlendirebilme",
+    "surec": "MAT.6.1.7. a) Kesir, ondalık ve yüzde gösterimleri ile ilgili dört işlem problemlerinde sayı ve işlem bileşenlerini belirler. b) Kesir, ondalık ve yüzde gösterimleri ile ilgili dört işlem problemlerinde verilenler ile istenenlerin gerektirdiği işlemler arasındaki ilişkiyi belirler. c) Kesir, ondalık ve yüzde gösterimleri ile ilgili dört işlem problemlerinde problem bağlamına uygun temsilleri (şekil, tablo, diyagram gibi) kullanır. ç) Kullanılan temsil üzerinden problemi kendi ifadeleri ile açıklar. d) Problemlerin sonucuna ilişkin tahminde bulunur ve işlemleri gerçekleştirmek için stratejiler geliştirir. e) Stratejileri işe koşarak problemleri çözer. f) Çözüm yollarını kontrol eder ve çözüme ulaştırmayan stratejiyi değiştirir. g) Problemlerin çözümü için kullandığı veya geliştirdiği stratejileri gözden geçirerek kısa yolları değerlendirir. ğ) Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini değerlendirir. MAT.6.1.8. a) Uzunluk ölçme birimlerinden metreyi ölçüt olarak belirler. b) Standart ölçme birimlerini kullanarak ölçme yapar. c) Ölçme sonuçlarını belirlediği ölçme birimleri ile karşılaştırır. ç) Karşılaştırmalarına ilişkin yargıda bulunur.",
+    "haftalar": [
+     {
+      "no": 12,
+      "pazartesi": "2026-12-07",
+      "saat": "4+1"
+     },
+     {
+      "no": 13,
+      "pazartesi": "2026-12-14",
+      "saat": "4+1"
+     }
+    ]
+   },
+   {
+    "kod": "6.5.1",
+    "konu": [
+     "6.2.1",
+     "6.2.2",
+     "6.2.3",
+     "6.2.4"
+    ],
+    "ad": "Uzunluk Ölçme Kategorik ve Nicel (Kesikli) Veri Dağılımları",
+    "cikti": "Kategorik veya nicel (kesikli) veri ile çalışabilme ve veriye dayalı karar verebilme",
+    "surec": "MAT.6.1.8. a) Uzunluk ölçme birimlerinden metreyi ölçüt olarak belirler. b) Standart ölçme birimlerini kullanarak ölçme yapar. c) Ölçme sonuçlarını belirlediği ölçme birimleri ile karşılaştırır. ç) Karşılaştırmalarına ilişkin yargıda bulunur. MAT.6.5.1. a) Kategorik veya nicel (kesikli) veriye dayanan istatistiksel araştırma gerektiren durumları fark eder. b) Kategorik veya nicel (kesikli) veriye dayanan betimleme veya karşılaştırma gerektirebilecek araştırma soruları oluşturur. c) Kategorik veya nicel (kesikli) veriye ulaşmak için plan yapar. ç) Araştırma sorusuna uygun hazırlanan anket sorularını kullanarak veri toplar veya hazır veriye ulaşır. d) Veri görselleştirme (kök-yaprak gösterimi, nokta grafiği gibi) ve özetleme (aritmetik ortalama, ortanca, tepe değer ve açıklık) araçlarını seçme gerekçelerini belirtir. e) Toplanan veriyi uygun araçlarla analiz eder. f) Araştırmada ulaştığı sonuçlara yönelik gerekçeler sunar. g) Araştırma sonuçlarının araştırma sorusuna ne düzeyde cevap verdiğini değerlendirerek araştırma sürecine uygun olmayan adımları yeniden planlar.",
+    "haftalar": [
+     {
+      "no": 13,
+      "pazartesi": "2026-12-14",
+      "saat": "4+1"
+     },
+     {
+      "no": 14,
+      "pazartesi": "2026-12-21",
+      "saat": "5"
+     },
+     {
+      "no": 15,
+      "pazartesi": "2026-12-28",
+      "saat": "3+(2)*"
+     },
+     {
+      "no": 16,
+      "pazartesi": "2027-01-04",
+      "saat": "5"
+     },
+     {
+      "no": 17,
+      "pazartesi": "2027-01-11",
+      "saat": "5"
+     },
+     {
+      "no": 18,
+      "pazartesi": "2027-01-18",
+      "saat": "1+4"
+     }
+    ]
+   },
+   {
+    "kod": "6.5.2",
+    "konu": [
+     "6.2.5"
+    ],
+    "ad": "Kategorik ve Nicel (Sürekli) Veri Dağılımları",
+    "cikti": "Başkaları tarafından oluşturulan kategorik veya nicel (kesikli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+    "surec": "MAT.6.5.1. a) Kategorik veya nicel (kesikli) veriye dayanan istatistiksel araştırma gerektiren durumları fark eder. b) Kategorik veya nicel (kesikli) veriye dayanan betimleme veya karşılaştırma gerektirebilecek araştırma soruları oluşturur. c) Kategorik veya nicel (kesikli) veriye ulaşmak için plan yapar. ç) Araştırma sorusuna uygun hazırlanan anket sorularını kullanarak veri toplar veya hazır veriye ulaşır. d) Veri görselleştirme (kök-yaprak gösterimi, nokta grafiği gibi) ve özetleme (aritmetik ortalama, ortanca, tepe değer ve açıklık) araçlarını seçme gerekçelerini belirtir. e) Toplanan veriyi uygun araçlarla analiz eder. f) Araştırmada ulaştığı sonuçlara yönelik gerekçeler sunar. g) Araştırma sonuçlarının araştırma sorusuna ne düzeyde cevap verdiğini değerlendirerek araştırma sürecine uygun olmayan adımları yeniden planlar. MAT.6.5.2. a) Başkaları tarafından oluşturulan kategorik veya nicel (kesikli) veriye dayalı istatistiksel sonuç veya yorumlara yönelik istatistiksel temellendirme yapar. b) Başkaları tarafından oluşturulan kategorik veya nicel (kesikli) veriye dayalı istatistiksel sonuç veya yorumlara yönelik hataları ya da yanlılıkları tespit eder. c) Başkaları tarafından oluşturulan kategorik veya nicel (kesikli) veriye dayalı istatistiksel sonuç veya yorumları çürütür ya da kabul eder.",
+    "haftalar": [
+     {
+      "no": 18,
+      "pazartesi": "2027-01-18",
+      "saat": "1+4"
+     }
+    ]
+   },
+   {
+    "kod": "6.3.1",
+    "konu": [
+     "6.6.1"
+    ],
+    "ad": "İki Paralel Doğrunun Bir Kesenile Oluşturduğu Açılar",
+    "cikti": "Düzlemde iki paralel doğru ve bir kesen ile oluşan açıları sınıflandırabilme",
+    "surec": "a) Düzlemde iki paralel doğru ve bir kesen ile oluşan açıları belirler. b) Düzlemde iki paralel doğru ve bir kesen ile oluşan açıları ayrıştırır. c) Düzlemde iki paralel doğru ve bir kesen ile oluşan açıları tasnif eder. ç) Bu tasnife göre açıları adlandırır.",
+    "haftalar": [
+     {
+      "no": 19,
+      "pazartesi": "2027-02-08",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "6.3.2",
+    "konu": [
+     "6.6.2",
+     "6.6.3"
+    ],
+    "ad": "Üçgenin Açıları Yamuk, Paralelkenar, Eşkenar Dörtgen, Dikdörtgen ve Karenin Kenar, Açı ve Köşegen Özellikleri",
+    "cikti": "Matematiksel araç ve teknolojiden yararlanarak iki paralel doğrunun iki kesenle oluşturduğu şekillerin özelliklerine dair çıkarım yapabilme",
+    "surec": "a) Düzlemde iki paralel doğrunun iki kesenle oluşturduğu şekillerin özelliklerine dair varsayımda bulunur. b) Oluşan şekilleri çeşitli özelliklerine göre listeler. c) Oluşan şekilleri kenar ve açı özelliklerini dikkate alarak varsayımları ile karşılaştırır. ç) Oluşan şekillerin iç açılarının ölçüleri toplamına ve yamuk, paralelkenar, eşkenar dörtgen, dikdörtgen, karenin ortak özelliklerine dair önermeler sunar. d) Sunduğu önermelerin dörtgenlerin sınıflandırılmasına yönelik katkısını değerlendirir.",
+    "haftalar": [
+     {
+      "no": 20,
+      "pazartesi": "2027-02-15",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "6.3.3",
+    "konu": [
+     "6.6.4"
+    ],
+    "ad": "Yamuk, Paralelkenar, Eşkenar Dörtgen, Dikdörtgen ve Karenin Kenar, Açı ve Köşegen Özellikleri",
+    "cikti": "Matematiksel araç ve teknolojiden yararlanarak birbirlerini ortalayan doğru parçalarını köşegen kabul eden dörtgenlere yönelik çıkarım yapabilme",
+    "surec": "a) Birbirlerini ortalayan doğru parçalarını köşegen kabul eden dörtgenlere yönelik varsayımlarda bulunur. b) Birbirlerini ortalayan doğru parçalarını köşegen kabul eden dörtgenleri oluşturur ve listeler. c) Oluşturulan dörtgenleri varsayımları ile karşılaştırır. ç) Özelliklerine bağlı olarak birbirlerini ortalayan doğru parçalarını köşegen kabul eden dörtgenlere yönelik önermeler sunar. d) Sunduğu önermelerin dörtgenlerin farklı yollardan tanımlanmasına yönelik katkısını değerlendirir.",
+    "haftalar": [
+     {
+      "no": 21,
+      "pazartesi": "2027-02-22",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "6.3.4",
+    "konu": [
+     "6.6.4"
+    ],
+    "ad": "Üçgenin Açıları Yamuk, Paralelkenar, Eşkenar Dörtgen, Dikdörtgen ve Karenin Kenar, Açı ve Köşegen Özellikleri",
+    "cikti": "Üçgen, yamuk, paralelkenar, eşkenar dörtgen, dikdörtgen ve karenin açıları ile ilgili problemleri çözebilme",
+    "surec": "a) Üçgen, yamuk, paralelkenar, eşkenar dörtgen, dikdörtgen ve karenin açıları ile ilgili problemlerde matematiksel bileşenleri (şekil, açı ölçüsü, kenar uzunluğu, paralellik, diklik gibi) belirler. b) Matematiksel bileşenler arasındaki ilişkiyi belirler. c) Problem bağlamındaki temsilleri farklı temsillere dönüştürür. ç) Matematiksel temsillere dönüştürdüğü problemi kendi ifadeleri ile açıklar. d) Problemin çözümü için stratejiler geliştirir. e) Belirlenen stratejileri çözüm için uygular. f) Çözüm yollarını kontrol eder ve çözüme ulaştırmayan stratejiyi değiştirir. g) Problemin çözümü için kullandığı veya geliştirdiği stratejileri gözden geçirerek alternatif çözüm yollarını değerlendirir. ğ) Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir.",
+    "haftalar": [
+     {
+      "no": 22,
+      "pazartesi": "2027-03-01",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "6.2.1",
+    "konu": [
+     "6.5.1"
+    ],
+    "ad": "Bilinmeyen Nicelikler",
+    "cikti": "Gerçek yaşam durumlarında bilinen niceliklerden bilinmeyen niceliklere ilişkin muhakeme yapabilme",
+    "surec": "a) Gerçek yaşam durumlarında nicelikleri belirler. b) Nicelikler arasındaki ilişkileri tablo temsili kullanarak belirler. c) Nicelikler arasındaki ilişkileri cebirsel olarak ifade eder. ç) Cebirsel ifadenin anlamını kendi cümleleri ile açıklar. d) Yorumladığı cebirsel ifadelere karşılık gelen durumlara yönelik varsayımda bulunur. e) Verilen cebirsel ifadelere yönelik varsayımda bulunduğu durumları inceleyerek değişkenlerin ve cebirsel ifadelerin anlamlarına yönelik genellemeleri belirler. f) Elde ettiği genellemelerin varsayımını karşılayıp karşılamadığını farklı sözel ve cebirsel ifadeler ile sınar. g) Doğrulayabileceği sözel ve cebirsel ifadeleri farklı değişken ve değerlerle sözel ve cebirsel olarak yeniden ifade eder. ğ) Cebirsel ifadelerin matematiğin farklı alanlarında ve gerçek yaşam durumlarında kullanımına yönelik katkısını ifade eder.",
+    "haftalar": [
+     {
+      "no": 23,
+      "pazartesi": "2027-03-15",
+      "saat": "5"
+     },
+     {
+      "no": 24,
+      "pazartesi": "2027-03-22",
+      "saat": "5"
+     },
+     {
+      "no": 25,
+      "pazartesi": "2027-03-29",
+      "saat": "3+(2)*"
+     }
+    ]
+   },
+   {
+    "kod": "6.2.2",
+    "konu": [
+     "6.5.2"
+    ],
+    "ad": "Örüntü",
+    "cikti": "Sayı ve şekil örüntülerini yorumlayabilme",
+    "surec": "a) Sayı ve şekil örüntülerindeki ilişkileri inceler. b) İncelediği ilişkileri tablo, grafik ve sözel temsiller aracılığıyla ifade eder. c) Farklı temsillerle gösterilen ilişkilerden yola çıkarak örüntülerdeki yapıları cebirsel olarak ifade eder.",
+    "haftalar": [
+     {
+      "no": 26,
+      "pazartesi": "2027-04-05",
+      "saat": "5"
+     },
+     {
+      "no": 27,
+      "pazartesi": "2027-04-12",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "6.2.3",
+    "konu": [
+     "6.5.3",
+     "6.5.4"
+    ],
+    "ad": "Cebirsel İfadeler ve Algoritma",
+    "cikti": "Cebirsel ifadeler içeren durumlardaki algoritmaları yorumlayabilme",
+    "surec": "a) Cebirsel ifadeler içeren durumlardaki algoritmik yapıyı inceler. b) İncelediği durumlardaki algoritmik yapıyı tablo temsiline veya cebirsel ifadelere dönüştürür. c) Dönüştürdüğü algoritmik yapının içerdiği matematiksel ilişkileri sözel olarak ifade eder.",
+    "haftalar": [
+     {
+      "no": 28,
+      "pazartesi": "2027-04-19",
+      "saat": "5"
+     },
+     {
+      "no": 29,
+      "pazartesi": "2027-04-26",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "6.4.1",
+    "konu": [
+     "6.7.1"
+    ],
+    "ad": "Uzunluk ve Alan Ölçme Birimleri Arasındaki İlişki",
+    "cikti": "Uzunluk ve alan ölçme birimleri arasındaki ilişkilerle ilgili analojik akıl yürütebilme",
+    "surec": "a) Uzunluk ve alan ölçme birimleri arasındaki ilişkileri gözlemler. b) Uzunluk ve alan ölçme birimleri arasındaki ilişkiyi tespit eder. c) Uzunluk ve alan ölçme birimleri arasında kurulan ilişkiden hareketle alan ölçme birimleri arasındaki ilişkiye dair çıkarım yapar.",
+    "haftalar": [
+     {
+      "no": 30,
+      "pazartesi": "2027-05-03",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "6.4.2",
+    "konu": [
+     "6.7.2"
+    ],
+    "ad": "Paralelkenar ve Üçgenin Alanı",
+    "cikti": "Dikdörtgenin alan bağıntısına yönelik deneyimlerini paralelkenar ve üçgenin alan bağıntılarına yansıtabilme",
+    "surec": "a) Dikdörtgenin alan bağıntısını gözden geçirir. b) Dikdörtgenin alan bağıntısından yola çıkarak paralelkenar ve üçgenin alan bağıntıları hakkında çıkarım yapar. c) Çıkarımını farklı örnekler üzerinden değerlendirir.",
+    "haftalar": [
+     {
+      "no": 31,
+      "pazartesi": "2027-05-10",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "6.4.3",
+    "konu": [
+     "6.7.2"
+    ],
+    "ad": "Uzunluk ve Alan Ölçme Birimleri Arasındaki İlişki Paralelkenar ve Üçgenin Alanı",
+    "cikti": "Geometrik şekillerin alanları ile modellenen gerçek yaşam durumlarına yönelik problem çözebilme",
+    "surec": "a) Geometrik şekillerin alanları ile modellenen gerçek yaşam probleminde ilgili matematiksel bileşenleri (alan, şekil, uzunluk, alan ölçme birimleri gibi) belirler. b) Matematiksel bileşenler arasındaki ilişkiyi belirler. c) Problem bağlamıyla ilişkili verilenleri uygun matematiksel temsillere dönüştürür. ç) Matematiksel temsillere dönüştürdüğü problemi kendi ifadeleri ile açıklar. d) Problemin sonucuna ilişkin tahminde bulunur ve işlemleri gerçekleştirmek için stratejiler geliştirir. e) Belirlediği stratejileri çözüm için uygular. f) Çözüm yollarını kontrol eder ve çözüme ulaştırmayan stratejiyi değiştirir. g) Problemin çözümü için kullandığı veya geliştirdiği stratejileri gözden geçirerek alternatif çözüm yollarını değerlendirir. ğ) Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir.",
+    "haftalar": [
+     {
+      "no": 32,
+      "pazartesi": "2027-05-17",
+      "saat": "5"
+     },
+     {
+      "no": 33,
+      "pazartesi": "2027-05-24",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "6.4.4",
+    "konu": [
+     "6.7.3"
+    ],
+    "ad": "Çemberin ve Çapın Uzunlukları Arasındaki İlişki",
+    "cikti": "Çemberin uzunluğu ile çap uzunluğu arasındaki ilişkiye yönelik çıkarım yapabilme",
+    "surec": "a) Çemberin uzunluğu ile çap uzunluğu arasındaki ilişkiye yönelik varsayımlarda bulunur. b) Çemberlerin uzunlukları ile çap uzunlukları arasındaki ilişkileri listeler. c) Çemberin uzunluğu ile çap uzunluğu arasındaki ilişkiyi varsayımlarıyla karşılaştırır. ç) Çemberin uzunluğu ile çap uzunluğu arasındaki ilişkiye yönelik önermeler sunar. d) Elde ettiği ilişkiye yönelik değerlendirmeler yapar.",
+    "haftalar": [
+     {
+      "no": 34,
+      "pazartesi": "2027-05-31",
+      "saat": "3+(2)*"
+     },
+     {
+      "no": 35,
+      "pazartesi": "2027-06-07",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "6.4.5",
+    "konu": [
+     "6.7.3"
+    ],
+    "ad": "Çemberin ve Çapın Uzunlukları Arasındaki İlişki Çemberde Merkez Açı ve Gördüğü Yay Uzunluğu",
+    "cikti": "Çap veya yarıçap uzunluğu verilen bir çemberin uzunluğu ile ilgili problemleri çözebilme",
+    "surec": "MAT.6.4.5. a) Çap veya yarıçap uzunluğu verilen bir çemberin uzunluğu ile ilgili problemlerde ilgili matematiksel bileşenleri (çap, yarıçap, çevre uzunluğu gibi) belirler. b) Matematiksel bileşenler arasındaki ilişkiyi belirler. c) Problem bağlamıyla ilişkili verilenleri uygun matematiksel temsillere dönüştürür. ç) Matematiksel temsillere dönüştürdüğü problemi kendi ifadeleri ile açıklar. d) Problemlerin sonucuna ilişkin tahminde bulunur ve işlemleri gerçekleştirmek için stratejiler geliştirir. e) Belirlediği stratejileri çözüm için uygular. f) Çözüm yollarını kontrol eder ve çözüme ulaştırmayan stratejiyi değiştirir. g) Problemin çözümü için kullandığı veya geliştirdiği stratejileri gözden geçirerek alternatif çözüm yollarını değerlendirir. ğ) Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir. MAT.6.4.6. a) Çemberde farklı ölçülere sahip merkez açıların gördüğü yayların uzunluklarına ilişkin gözlem yapar. b) Merkez açıların ölçüleri ile gördükleri yayların uzunlukları arasındaki ilişkiye dair örüntü bulur. c) Merkez açının ölçüsü ile gördüğü yayın uzunluğu arasındaki ilişkiye dair genelleme yapar.",
+    "haftalar": [
+     {
+      "no": 36,
+      "pazartesi": "2027-06-14",
+      "saat": "3+2"
+     }
+    ]
+   },
+   {
+    "kod": "6.4.6",
+    "konu": [
+     "6.7.4"
+    ],
+    "ad": "Çemberin ve Çapın Uzunlukları Arasındaki İlişki Çemberde Merkez Açı ve Gördüğü Yay Uzunluğu",
+    "cikti": "Çemberde merkez açının ölçüsü ile gördüğü yayın uzunluğu arasındaki ilişkiye dair tümevarımsal akıl yürütebilme",
+    "surec": "MAT.6.4.5. a) Çap veya yarıçap uzunluğu verilen bir çemberin uzunluğu ile ilgili problemlerde ilgili matematiksel bileşenleri (çap, yarıçap, çevre uzunluğu gibi) belirler. b) Matematiksel bileşenler arasındaki ilişkiyi belirler. c) Problem bağlamıyla ilişkili verilenleri uygun matematiksel temsillere dönüştürür. ç) Matematiksel temsillere dönüştürdüğü problemi kendi ifadeleri ile açıklar. d) Problemlerin sonucuna ilişkin tahminde bulunur ve işlemleri gerçekleştirmek için stratejiler geliştirir. e) Belirlediği stratejileri çözüm için uygular. f) Çözüm yollarını kontrol eder ve çözüme ulaştırmayan stratejiyi değiştirir. g) Problemin çözümü için kullandığı veya geliştirdiği stratejileri gözden geçirerek alternatif çözüm yollarını değerlendirir. ğ) Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir. MAT.6.4.6. a) Çemberde farklı ölçülere sahip merkez açıların gördüğü yayların uzunluklarına ilişkin gözlem yapar. b) Merkez açıların ölçüleri ile gördükleri yayların uzunlukları arasındaki ilişkiye dair örüntü bulur. c) Merkez açının ölçüsü ile gördüğü yayın uzunluğu arasındaki ilişkiye dair genelleme yapar.",
+    "haftalar": [
+     {
+      "no": 36,
+      "pazartesi": "2027-06-14",
+      "saat": "3+2"
+     }
+    ]
+   }
+  ],
+  "7": [
+   {
+    "kod": "7.1.1",
+    "konu": [
+     "7.1.1"
+    ],
+    "ad": "Tam Sayılar Rasyonel Sayılar ve Farklı Temsilleri",
+    "cikti": "Gerçek yaşam ya da matematiksel durumlarda doğal sayı, tam sayı ve rasyonel sayıları yorumlayabilme",
+    "surec": "a) Tam sayıları inceler. b) Tam sayıları rasyonel sayılara genişletir ve mutlak değerle sayı doğrusunda açıklar. c) Sayı doğrusu üzerinde her rasyonel sayının bir noktaya karşılık geldiğini açıklar.",
+    "haftalar": [
+     {
+      "no": 1,
+      "pazartesi": "2026-09-14",
+      "saat": "5"
+     },
+     {
+      "no": 2,
+      "pazartesi": "2026-09-21",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "7.1.2",
+    "konu": [
+     "7.1.2"
+    ],
+    "ad": "Rasyonel Sayılar ve Farklı Temsilleri",
+    "cikti": "Gerçek yaşam durumlarında rasyonel sayıların ondalık gösterimlerini yansıtabilme",
+    "surec": "a) Bölme işlemini kullanarak her rasyonel sayının bir ondalık gösterimi olduğunu inceler. b) Rasyonel sayıların ondalık gösterimlerinden bazılarının devirli olduğuna dair çıkarım yapar. c) Her rasyonel sayının devirli ya da devirsiz ondalık açılımları olduğunu değerlendirir.",
+    "haftalar": [
+     {
+      "no": 3,
+      "pazartesi": "2026-09-28",
+      "saat": "5"
+     },
+     {
+      "no": 4,
+      "pazartesi": "2026-10-05",
+      "saat": "3+2"
+     }
+    ]
+   },
+   {
+    "kod": "7.1.3",
+    "konu": [
+     "7.1.3"
+    ],
+    "ad": "Rasyonel Sayılar ve Farklı Temsilleri Rasyonel Sayılarda Karşılaştırma ve Sıralama",
+    "cikti": "Rasyonel sayıların karşılaştırma ve sıralama ilişkilerini yorumlayabilme",
+    "surec": "MAT.7.1.2. a) Bölme işlemini kullanarak her rasyonel sayının bir ondalık gösterimi olduğunu inceler. b) Rasyonel sayıların ondalık gösterimlerinden bazılarının devirli olduğuna dair çıkarım yapar. c) Her rasyonel sayının devirli ya da devirsiz ondalık açılımları olduğunu değerlendirir. MAT.7.1.3. a) Paydası 1 olan rasyonel sayılardan (tam sayılardan) başlayarak rasyonel sayıları sayı doğrusunda inceler. b) Rasyonel sayıların karşılaştırma ve sıralama ilişkilerini sembolik olarak ifade eder. c) Rasyonel sayıların karşılaştırma ve sıralama ilişkisini sayı doğrusu üzerinde kendi ifadeleriyle açıklar.",
+    "haftalar": [
+     {
+      "no": 4,
+      "pazartesi": "2026-10-05",
+      "saat": "3+2"
+     },
+     {
+      "no": 5,
+      "pazartesi": "2026-10-12",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "7.1.4",
+    "konu": [
+     "7.1.4"
+    ],
+    "ad": "Rasyonel Sayılarla İşlemler ve Problem Çözme",
+    "cikti": "Rasyonel sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+    "surec": "a) Rasyonel sayılarla toplama, çıkarma, çarpma ve bölme işlemlerini içeren problemlerde sayı ve işlem bileşenlerini belirler. b) Rasyonel sayılarla toplama, çıkarma, çarpma ve bölme işlemlerini içeren problemlerde istenenler ve seçilen işlemler arasındaki ilişkileri belirler. c) Rasyonel sayılarla toplama, çıkarma, çarpma ve bölme işlemlerini içeren problemlerde problem bağlamını uygun temsillere (şekil, sayı doğrusu gibi) dönüştürür. ç) Kullanılan temsil üzerinden problemi kendi ifadeleri ile açıklar. d) Problemlerin çözümü için stratejiler oluşturur. e) Stratejileri işe koşarak problemi çözer. f) Problemin çözümünü kontrol eder. g) Problemlerin olası farklı çözüm stratejilerini inceler. ğ) Çözüme ulaştıran stratejilere uygun genellemeler yapar. h) Genellemelerin geçerliliğini değerlendirir.",
+    "haftalar": [
+     {
+      "no": 6,
+      "pazartesi": "2026-10-19",
+      "saat": "5"
+     },
+     {
+      "no": 7,
+      "pazartesi": "2026-10-26",
+      "saat": "3+(2)*"
+     },
+     {
+      "no": 8,
+      "pazartesi": "2026-11-02",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "7.4.1",
+    "konu": [
+     "7.2.1"
+    ],
+    "ad": "Rasyonel Sayılarla İşlemler ve Problem Çözme Cisimlerin Farklı Yönlerden Görünümleri",
+    "cikti": "Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
+    "surec": "MAT.7.1.4. a) Rasyonel sayılarla toplama, çıkarma, çarpma ve bölme işlemlerini içeren problemlerde sayı ve işlem bileşenlerini belirler. b) Rasyonel sayılarla toplama, çıkarma, çarpma ve bölme işlemlerini içeren problemlerde istenenler ve seçilen işlemler arasındaki ilişkileri belirler. c) Rasyonel sayılarla toplama, çıkarma, çarpma ve bölme işlemlerini içeren problemlerde problem bağlamını uygun temsillere (şekil, sayı doğrusu gibi) dönüştürür. ç) Kullanılan temsil üzerinden problemi kendi ifadeleri ile açıklar. d) Problemlerin çözümü için stratejiler oluşturur. e) Stratejileri işe koşarak problemi çözer. f) Problemin çözümünü kontrol eder. g) Problemlerin olası farklı çözüm stratejilerini inceler. ğ) Çözüme ulaştıran stratejilere uygun genellemeler yapar. h) Genellemelerin geçerliliğini değerlendirir. MAT.7.4.1. a) Eş küplerle oluşturulan yapıların farklı yönlerden görünümlerini çizer ve görünümleri verilen yapıları eş küplerle oluşturur. b) Oluşturduğu yapı ile görünümleri arasındaki ilişkileri belirler.",
+    "haftalar": [
+     {
+      "no": 8,
+      "pazartesi": "2026-11-02",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "7.4.2",
+    "konu": [
+     "7.2.2"
+    ],
+    "ad": "Dikdörtgenler Prizmasının Hacmi ve Yüzey Alanı",
+    "cikti": "Dikdörtgenler prizmasının yüzey alanını yorumlayabilme",
+    "surec": "MAT.7.4.2. a) Dikdörtgenler prizmasının farklı yüzey açınımlarını inceler. b) Dikdörtgenler prizmasının yüzey açınımı ile yüzey alanı arasındaki ilişkileri ifade eder. c) Dikdörtgenler prizmalarının yüzey açınımlarından yararlanarak yüzey alanlarını hesaplar. MAT.7.4.3. a) Dikdörtgenler prizmalarının hacimlerini karşılaştırarak inceler. b) Eş nesneler ile doldurulmuş dikdörtgenler prizmasını oluşturur. c) Dikdörtgenler prizmasını oluşturan eş nesnelerin sayısını prizmanın hacmi olarak ifade eder. MAT.7.4.4. a) Dikdörtgenler prizmasının hacmini belirlemede ölçüt olarak birim küpleri belirler. b) Dikdörtgenler prizmasının hacmini belirlemek için prizmaların içine yerleştirilen birim küpleri sayar. c) Toplam birim küp sayısı ile dikdörtgenler prizmasının ayrıt uzunluklarını karşılaştırır. ç) Birim küpleri farklı stratejilerle sayarak dikdörtgenler prizmasının hacmini taban alanı ile yüksekliğin çarpımı olarak ifade eder.",
+    "haftalar": [
+     {
+      "no": 9,
+      "pazartesi": "2026-11-09",
+      "saat": "2+2+1"
+     }
+    ]
+   },
+   {
+    "kod": "7.4.3",
+    "konu": [
+     "7.2.3"
+    ],
+    "ad": "Dikdörtgenler Prizmasının Hacmi ve Yüzey Alanı",
+    "cikti": "Dikdörtgenler prizmasının hacmini eş nesneler aracılığıyla yorumlayabilme",
+    "surec": "MAT.7.4.2. a) Dikdörtgenler prizmasının farklı yüzey açınımlarını inceler. b) Dikdörtgenler prizmasının yüzey açınımı ile yüzey alanı arasındaki ilişkileri ifade eder. c) Dikdörtgenler prizmalarının yüzey açınımlarından yararlanarak yüzey alanlarını hesaplar. MAT.7.4.3. a) Dikdörtgenler prizmalarının hacimlerini karşılaştırarak inceler. b) Eş nesneler ile doldurulmuş dikdörtgenler prizmasını oluşturur. c) Dikdörtgenler prizmasını oluşturan eş nesnelerin sayısını prizmanın hacmi olarak ifade eder. MAT.7.4.4. a) Dikdörtgenler prizmasının hacmini belirlemede ölçüt olarak birim küpleri belirler. b) Dikdörtgenler prizmasının hacmini belirlemek için prizmaların içine yerleştirilen birim küpleri sayar. c) Toplam birim küp sayısı ile dikdörtgenler prizmasının ayrıt uzunluklarını karşılaştırır. ç) Birim küpleri farklı stratejilerle sayarak dikdörtgenler prizmasının hacmini taban alanı ile yüksekliğin çarpımı olarak ifade eder.",
+    "haftalar": [
+     {
+      "no": 9,
+      "pazartesi": "2026-11-09",
+      "saat": "2+2+1"
+     }
+    ]
+   },
+   {
+    "kod": "7.4.4",
+    "konu": [
+     "7.2.4"
+    ],
+    "ad": "Dikdörtgenler Prizmasının Hacmi ve Yüzey Alanı",
+    "cikti": "Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme",
+    "surec": "MAT.7.4.2. a) Dikdörtgenler prizmasının farklı yüzey açınımlarını inceler. b) Dikdörtgenler prizmasının yüzey açınımı ile yüzey alanı arasındaki ilişkileri ifade eder. c) Dikdörtgenler prizmalarının yüzey açınımlarından yararlanarak yüzey alanlarını hesaplar. MAT.7.4.3. a) Dikdörtgenler prizmalarının hacimlerini karşılaştırarak inceler. b) Eş nesneler ile doldurulmuş dikdörtgenler prizmasını oluşturur. c) Dikdörtgenler prizmasını oluşturan eş nesnelerin sayısını prizmanın hacmi olarak ifade eder. MAT.7.4.4. a) Dikdörtgenler prizmasının hacmini belirlemede ölçüt olarak birim küpleri belirler. b) Dikdörtgenler prizmasının hacmini belirlemek için prizmaların içine yerleştirilen birim küpleri sayar. c) Toplam birim küp sayısı ile dikdörtgenler prizmasının ayrıt uzunluklarını karşılaştırır. ç) Birim küpleri farklı stratejilerle sayarak dikdörtgenler prizmasının hacmini taban alanı ile yüksekliğin çarpımı olarak ifade eder.",
+    "haftalar": [
+     {
+      "no": 9,
+      "pazartesi": "2026-11-09",
+      "saat": "2+2+1"
+     },
+     {
+      "no": 10,
+      "pazartesi": "2026-11-23",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "7.4.5",
+    "konu": [
+     "7.2.5"
+    ],
+    "ad": "Dikdörtgenler Prizmasının Hacmi ve Yüzey Alanı Hacim Ölçme Birimleri",
+    "cikti": "Hacim ölçme birimleri arasındaki ilişkileri değerlendirebilme",
+    "surec": "MAT.7.4.4. a) Dikdörtgenler prizmasının hacmini belirlemede ölçüt olarak birim küpleri belirler. b) Dikdörtgenler prizmasının hacmini belirlemek için prizmaların içine yerleştirilen birim küpleri sayar. c) Toplam birim küp sayısı ile dikdörtgenler prizmasının ayrıt uzunluklarını karşılaştırır. ç) Birim küpleri farklı stratejilerle sayarak dikdörtgenler prizmasının hacmini taban alanı ile yüksekliğin çarpımı olarak ifade eder. MAT.7.4.5. a) Bir cismin hacmini ölçmede metreküpü ve litreyi ölçüt olarak belirler. b) Metreküp ve litreyi kullanarak ölçme yapar. c) Hacim ölçme sonuçlarını desimetreküp, santimetreküp ve milimetreküp; sıvı ölçme sonuçlarını desilitre, santilitre ve mililitre ile ilişkilendirerek karşılaştırır. ç) Karşılaştırmalarına ilişkin yargıda bulunur.",
+    "haftalar": [
+     {
+      "no": 10,
+      "pazartesi": "2026-11-23",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "7.4.6",
+    "konu": [
+     "7.2.6"
+    ],
+    "ad": "Dikdörtgenler Prizmasının Hacmi ve Yüzey Alanı",
+    "cikti": "Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme",
+    "surec": "a) Dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problemde ilgili matematiksel bileşenleri (şekil, cisim, uzunluk, alan, yükseklik gibi) belirler. b) Matematiksel bileşenler arasındaki ilişkileri belirler. c) Problem bağlamındaki temsilleri farklı temsillere dönüştürür. ç) Matematiksel temsillere dönüştürdüğü problemi kendi ifadeleri ile açıklar. d) Problemin sonucuna ilişkin tahminde bulunarak işlemleri gerçekleştirmek için stratejiler geliştirir. e) Belirlediği stratejileri çözüm için uygular. f) Çözüm yollarını kontrol eder ve çözüme ulaştırmayan stratejiyi değiştirir. g) Problemin çözümü için kullandığı veya geliştirdiği stratejileri gözden geçirerek alternatif çözüm yollarını değerlendirir. ğ) Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir.",
+    "haftalar": [
+     {
+      "no": 11,
+      "pazartesi": "2026-11-30",
+      "saat": "5"
+     },
+     {
+      "no": 12,
+      "pazartesi": "2026-12-07",
+      "saat": "1+4"
+     }
+    ]
+   },
+   {
+    "kod": "7.6.1",
+    "konu": [
+     "7.3.1"
+    ],
+    "ad": "Dikdörtgenler Prizmasının Hacmi ve Yüzey Alanı Kategorik ve Nicel (Sürekli) Veri Dağılımları",
+    "cikti": "Kategorik veya nicel (sürekli) veri ile çalışabilme ve veriye dayalı karar verebilme",
+    "surec": "MAT.7.4.6. a) Dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problemde ilgili matematiksel bileşenleri (şekil, cisim, uzunluk, alan, yükseklik gibi) belirler. b) Matematiksel bileşenler arasındaki ilişkileri belirler. c) Problem bağlamındaki temsilleri farklı temsillere dönüştürür. ç) Matematiksel temsillere dönüştürdüğü problemi kendi ifadeleri ile açıklar. d) Problemin sonucuna ilişkin tahminde bulunarak işlemleri gerçekleştirmek için stratejiler geliştirir. e) Belirlediği stratejileri çözüm için uygular. f) Çözüm yollarını kontrol eder ve çözüme ulaştırmayan stratejiyi değiştirir. g) Problemin çözümü için kullandığı veya geliştirdiği stratejileri gözden geçirerek alternatif çözüm yollarını değerlendirir. ğ) Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir. MAT.7.6.1. a) Kategorik veya nicel (sürekli) veriye dayanan istatistiksel araştırma gerektiren durumları fark eder. b) Kategorik veya nicel (sürekli) veriye dayanan betimleme veya karşılaştırma gerektirebilecek araştırma soruları oluşturur. c) Kategorik veya nicel (sürekli) veriye ulaşmak için plan yapar. ç) Araştırma sorusuna uygun hazırlanan anket sorularını kullanarak veri toplar veya hazır veriye ulaşır. d) Veri görselleştirme (çizgi grafiği, nokta grafiği gibi) ve özetleme (aritmetik orta lama, ortanca, tepe değer, açıklık ve ortalama mutlak sapma) araçlarını seçme gerekçelerini belirtir. e) Toplanan veriyi uygun araçlarla analiz eder. f) Araştırmada ulaştığı sonuçlara yönelik gerekçeler sunar. g) Araştırma sonuçlarının araştırma sorusuna ne düzeyde cevap verdiğini değerlendirerek araştırma sürecine uygun olmayan adımları yeniden planlar.",
+    "haftalar": [
+     {
+      "no": 12,
+      "pazartesi": "2026-12-07",
+      "saat": "1+4"
+     },
+     {
+      "no": 13,
+      "pazartesi": "2026-12-14",
+      "saat": "5"
+     },
+     {
+      "no": 14,
+      "pazartesi": "2026-12-21",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "7.6.2",
+    "konu": [
+     "7.3.2"
+    ],
+    "ad": "Kategorik ve Nicel (Sürekli) Veri Dağılımları",
+    "cikti": "Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+    "surec": "a) Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumlara yönelik istatistiksel temellendirme yapar. b) Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumlara yönelik hataları ya da yanlılıkları tespit eder. c) Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları çürütür ya da kabul eder.",
+    "haftalar": [
+     {
+      "no": 15,
+      "pazartesi": "2026-12-28",
+      "saat": "3+(2)*"
+     },
+     {
+      "no": 16,
+      "pazartesi": "2027-01-04",
+      "saat": "5"
+     },
+     {
+      "no": 17,
+      "pazartesi": "2027-01-11",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "7.3.1",
+    "konu": [
+     "7.4.1"
+    ],
+    "ad": "Kategorik ve Nicel (Sürekli) Veri Dağılımları Yansıma Dönüşümü",
+    "cikti": "Şekillerin yansıma dönüşümü altındaki görüntülerinin oluşturulmasına dair çıkarım yapabilme",
+    "surec": "MAT.7.6.2. a) Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumlara yönelik istatistiksel temellendirme yapar. b) Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumlara yönelik hataları ya da yanlılıkları tespit eder. c) Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları çürütür ya da kabul eder. MAT.7.3.1. a) Şekillerin yansıma dönüşümleri altındaki görüntülerini oluşturmaya dair varsayımlarda bulunur. b) Şekillerin yansıma dönüşümü altındaki görüntülerini oluşturur. c) Varsayımlarını doğrulamaya yönelik karşılaştırmalar yapar. ç) Bir şekil ile yansıma dönüşümü altındaki görüntüsü arasındaki ilişkilere dair önermeler sunar. d) Önermenin verilen iki eş şeklin bir doğruya göre simetrik olup olmadığını belirlemeye ve simetrik bir şeklin simetri doğrusunu oluşturmaya yönelik katkısını değerlendirir.",
+    "haftalar": [
+     {
+      "no": 17,
+      "pazartesi": "2027-01-11",
+      "saat": "2+3"
+     },
+     {
+      "no": 18,
+      "pazartesi": "2027-01-18",
+      "saat": "1+4"
+     }
+    ]
+   },
+   {
+    "kod": "7.3.2",
+    "konu": [
+     "7.4.2"
+    ],
+    "ad": "Yansıma Dönüşümü Orta Dikme ve Açıortay İnşası",
+    "cikti": "Yansıma dönüşümündeki deneyimlerini orta dikme ve açıortay inşasına yansıtabilme",
+    "surec": "MAT.7.3.1. a) Şekillerin yansıma dönüşümleri altındaki görüntülerini oluşturmaya dair varsayımlarda bulunur. b) Şekillerin yansıma dönüşümü altındaki görüntülerini oluşturur. c) Varsayımlarını doğrulamaya yönelik karşılaştırmalar yapar. ç) Bir şekil ile yansıma dönüşümü altındaki görüntüsü arasındaki ilişkilere dair önermeler sunar. d) Önermenin verilen iki eş şeklin bir doğruya göre simetrik olup olmadığını belirlemeye ve simetrik bir şeklin simetri doğrusunu oluşturmaya yönelik katkısını değerlendirir. MAT.7.3.2. a) Yansıma dönüşümünde simetri doğrusunun özelliklerini gözden geçirir. b) Simetri doğrusunun özelliklerinden hareketle bir doğru parçasına ait orta dikmenin ve bir açıya ait açıortayın inşasına dair çıkarım yapar. c) Çıkarımını farklı örnekler üzerinden değerlendirir.",
+    "haftalar": [
+     {
+      "no": 18,
+      "pazartesi": "2027-01-18",
+      "saat": "1+4"
+     }
+    ]
+   },
+   {
+    "kod": "7.5.1",
+    "konu": [
+     "7.5.1"
+    ],
+    "ad": "Üçgenlerde Kenarortay ve İnşası, Açıortay, Yükseklik",
+    "cikti": "Matematiksel araç ve teknolojiden yararlanarak üçgende kenarortayı, açıortayı ve yüksekliği çözümleyebilme",
+    "surec": "MAT.7.5.1. a) Üçgende kenarortayı, açıortayı ve yüksekliği belirler. b) Üçgende kenarortay, açıortay ve yükseklik arasındaki ilişkileri belirler. MAT.7.5.2. a) Orta dikme inşasına yönelik deneyimlerini gözden geçirir. b) Üçgende kenarortay inşasına yönelik çıkarım yapar. c) Çıkarımını farklı örnekler üzerinden değerlendirir.",
+    "haftalar": [
+     {
+      "no": 19,
+      "pazartesi": "2027-02-08",
+      "saat": "3+2"
+     }
+    ]
+   },
+   {
+    "kod": "7.5.2",
+    "konu": [
+     "7.5.2"
+    ],
+    "ad": "Üçgenlerde Kenarortay ve İnşası, Açıortay, Yükseklik",
+    "cikti": "Orta dikme inşasına yönelik deneyimlerini üçgende kenarortay inşasına yansıtabilme",
+    "surec": "MAT.7.5.1. a) Üçgende kenarortayı, açıortayı ve yüksekliği belirler. b) Üçgende kenarortay, açıortay ve yükseklik arasındaki ilişkileri belirler. MAT.7.5.2. a) Orta dikme inşasına yönelik deneyimlerini gözden geçirir. b) Üçgende kenarortay inşasına yönelik çıkarım yapar. c) Çıkarımını farklı örnekler üzerinden değerlendirir.",
+    "haftalar": [
+     {
+      "no": 19,
+      "pazartesi": "2027-02-08",
+      "saat": "3+2"
+     },
+     {
+      "no": 20,
+      "pazartesi": "2027-02-15",
+      "saat": "1+4"
+     }
+    ]
+   },
+   {
+    "kod": "7.1.5",
+    "konu": [
+     "7.6.1"
+    ],
+    "ad": "Üçgenlerde Kenarortay ve İnşası, Açıortay, Yükseklik Oran",
+    "cikti": "Gerçek yaşam durumları üzerinden oran ilişkileri hakkında muhakeme yapabilme",
+    "surec": "MAT.7.5.2. a) Orta dikme inşasına yönelik deneyimlerini gözden geçirir. b) Üçgende kenarortay inşasına yönelik çıkarım yapar. c) Çıkarımını farklı örnekler üzerinden değerlendirir. MAT.7.1.5. a) Gerçek yaşam durumları üzerinden iki niceliğin karşılaştırılmasında toplamsal (mutlak) ve çarpımsal (bağıl) ilişkileri ayırt eder. b) Gerçek yaşam durumları üzerinden oranın iki niceliğin çarpımsal ilişkiler kurularak karşılaştırılması olduğunu belirler. c) Çözümlediği gerçek yaşam durumlarının içerdiği oranı birimli ve birimsiz oran olarak ifade eder. ç) Birimli ve birimsiz oranı kendi ifadeleriyle açıklar. d) Yorumladığı gerçek yaşam durumundaki ilişkilere dayalı olarak denk orana ve birim orana ilişkin varsayımlarda bulunur. e) Varsayımındaki örneklere ait ilişkileri inceleyerek denk oran ve birim orana ilişkin genellemeleri belirler. f) Elde ettiği genellemelerin varsayımını karşılayıp karşılamadığını çeşitli temsiller (oran tabloları, çubuk diyagramı, çift sayı doğrusu, grafik, somut materyaller) ile sınar. g) Varsayımı ile ilgili ulaştığı sonuca yönelik doğrulayabileceği matematiksel bir önermeyi sunar. ğ) Sunduğu önermenin katkısına yönelik gerekçeler sunar.",
+    "haftalar": [
+     {
+      "no": 20,
+      "pazartesi": "2027-02-15",
+      "saat": "1+4"
+     },
+     {
+      "no": 21,
+      "pazartesi": "2027-02-22",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "7.1.6",
+    "konu": [
+     "7.6.2"
+    ],
+    "ad": "Oran Orantılı Durumlar",
+    "cikti": "Gerçek yaşam durumları üzerinden orantılı durumları yorumlayabilme",
+    "surec": "MAT.7.1.5. a) Gerçek yaşam durumları üzerinden iki niceliğin karşılaştırılmasında toplamsal (mutlak) ve çarpımsal (bağıl) ilişkileri ayırt eder. b) Gerçek yaşam durumları üzerinden oranın iki niceliğin çarpımsal ilişkiler kurularak karşılaştırılması olduğunu belirler. c) Çözümlediği gerçek yaşam durumlarının içerdiği oranı birimli ve birimsiz oran olarak ifade eder. ç) Birimli ve birimsiz oranı kendi ifadeleriyle açıklar. d) Yorumladığı gerçek yaşam durumundaki ilişkilere dayalı olarak denk orana ve birim orana ilişkin varsayımlarda bulunur. e) Varsayımındaki örneklere ait ilişkileri inceleyerek denk oran ve birim orana ilişkin genellemeleri belirler. f) Elde ettiği genellemelerin varsayımını karşılayıp karşılamadığını çeşitli temsiller (oran tabloları, çubuk diyagramı, çift sayı doğrusu, grafik, somut materyaller) ile sınar. g) Varsayımı ile ilgili ulaştığı sonuca yönelik doğrulayabileceği matematiksel bir önermeyi sunar. ğ) Sunduğu önermenin katkısına yönelik gerekçeler sunar. MAT.7.1.6. a) Gerçek yaşam durumlarında iki durumun orantılı olup olmadığını inceler. b) Orantılı olan iki durumun ilişkisini temsiller ile ifade eder. c) Orantı kavramını kendi ifadeleriyle yeniden açıklar.",
+    "haftalar": [
+     {
+      "no": 21,
+      "pazartesi": "2027-02-22",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "7.1.7",
+    "konu": [
+     "7.6.3"
+    ],
+    "ad": "Doğru Orantılı Durumlara İlişkin Problem Çözme",
+    "cikti": "Gerçek yaşam durumları üzerinden doğru orantılı durumlara ilişkin problemleri çözebilme",
+    "surec": "a) Doğru orantılı durumlara ilişkin problemlerde nicelikleri belirler. b) Doğru orantılı durumlar arasındaki ilişkileri belirler. c) Bu ilişkileri tablo ve grafik temsillerine dönüştürür. ç) Dönüştürdüğü temsillerin problem bağlamındaki anlamını ifade eder. d) Elde ettiği ve yorumladığı farklı temsillere dayalı olarak problemin çözümü için stratejiler oluşturur. e) Belirlediği stratejileri kullanır. f) Elde ettiği çözümü farklı stratejileri kullanarak doğrular. g) Problemin olası farklı çözüm stratejilerini inceler. ğ) Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir.",
+    "haftalar": [
+     {
+      "no": 22,
+      "pazartesi": "2027-03-01",
+      "saat": "5"
+     },
+     {
+      "no": 23,
+      "pazartesi": "2027-03-15",
+      "saat": "1+3+1"
+     }
+    ]
+   },
+   {
+    "kod": "7.7.1",
+    "konu": [
+     "7.9.1"
+    ],
+    "ad": "Doğru Orantılı Durumlara İlişkin Problem Çözme Teorik Olasılık",
+    "cikti": "Bir olayın ve tümleyeninin olasılığına ilişkin tümevarımsal akıl yürütebilme",
+    "surec": "MAT.7.1.7. a) Doğru orantılı durumlara ilişkin problemlerde nicelikleri belirler. b) Doğru orantılı durumlar arasındaki ilişkileri belirler. c) Bu ilişkileri tablo ve grafik temsillerine dönüştürür. ç) Dönüştürdüğü temsillerin problem bağlamındaki anlamını ifade eder. d) Elde ettiği ve yorumladığı farklı temsillere dayalı olarak problemin çözümü için stratejiler oluşturur. e) Belirlediği stratejileri kullanır. f) Elde ettiği çözümü farklı stratejileri kullanarak doğrular. g) Problemin olası farklı çözüm stratejilerini inceler. ğ) Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir. MAT.7.7.1. a) Bir olayın olasılığını hesaplamaya ilişkin olası tüm çıktıları gözlemler. b) Bir olayın ve tümleyeninin olasılığını hesaplamak için matematiksel ilişkiyi bulur. c) Bir olayın ve tümleyeninin olasılığının ilişkisine yönelik genelleme yapar. MAT.7.7.2. a) Eşit olasılıklı olan ve eşit olasılıklı olmayan olaylara ilişkin ölçüt belirler. b) Olayların eşit olasılıklı olma veya olmama olasılığına ilişkin hesaplama yapar. c) Hesaplama sonuçlarını belirlediği ölçütlerle karşılaştırır. ç) Karşılaştırmalarına ilişkin yargıda bulunur.",
+    "haftalar": [
+     {
+      "no": 23,
+      "pazartesi": "2027-03-15",
+      "saat": "1+3+1"
+     }
+    ]
+   },
+   {
+    "kod": "7.7.2",
+    "konu": [
+     "7.9.2"
+    ],
+    "ad": "Doğru Orantılı Durumlara İlişkin Problem Çözme Teorik Olasılık",
+    "cikti": "Aynı deneye ait olayların eşit olasılıklı olma durumlarını değerlendirebilme",
+    "surec": "MAT.7.1.7. a) Doğru orantılı durumlara ilişkin problemlerde nicelikleri belirler. b) Doğru orantılı durumlar arasındaki ilişkileri belirler. c) Bu ilişkileri tablo ve grafik temsillerine dönüştürür. ç) Dönüştürdüğü temsillerin problem bağlamındaki anlamını ifade eder. d) Elde ettiği ve yorumladığı farklı temsillere dayalı olarak problemin çözümü için stratejiler oluşturur. e) Belirlediği stratejileri kullanır. f) Elde ettiği çözümü farklı stratejileri kullanarak doğrular. g) Problemin olası farklı çözüm stratejilerini inceler. ğ) Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir. MAT.7.7.1. a) Bir olayın olasılığını hesaplamaya ilişkin olası tüm çıktıları gözlemler. b) Bir olayın ve tümleyeninin olasılığını hesaplamak için matematiksel ilişkiyi bulur. c) Bir olayın ve tümleyeninin olasılığının ilişkisine yönelik genelleme yapar. MAT.7.7.2. a) Eşit olasılıklı olan ve eşit olasılıklı olmayan olaylara ilişkin ölçüt belirler. b) Olayların eşit olasılıklı olma veya olmama olasılığına ilişkin hesaplama yapar. c) Hesaplama sonuçlarını belirlediği ölçütlerle karşılaştırır. ç) Karşılaştırmalarına ilişkin yargıda bulunur.",
+    "haftalar": [
+     {
+      "no": 23,
+      "pazartesi": "2027-03-15",
+      "saat": "1+3+1"
+     },
+     {
+      "no": 24,
+      "pazartesi": "2027-03-22",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "7.7.3",
+    "konu": [
+     "7.9.3"
+    ],
+    "ad": "Teorik Olasılık",
+    "cikti": "Olayları ayrık olma ve ayrık olmama durumlarına göre sınıflandırabilme",
+    "surec": "MAT.7.7.2. a) Eşit olasılıklı olan ve eşit olasılıklı olmayan olaylara ilişkin ölçüt belirler. b) Olayların eşit olasılıklı olma veya olmama olasılığına ilişkin hesaplama yapar. c) Hesaplama sonuçlarını belirlediği ölçütlerle karşılaştırır. ç) Karşılaştırmalarına ilişkin yargıda bulunur. MAT.7.7.3. a) Olayların ayrık olma ve ayrık olmama durumlarını olaylara ait çıktıların ortak olup olmamasını ölçüt alarak belirler. b) Olayları ayrık olma ve ayrık olmama durumuna göre ayrıştırır. c) Ayrık olan ve ayrık olmayan olayları tasnif eder. ç) Olayları ayrık olma veya olmama durumuna göre etiketler",
+    "haftalar": [
+     {
+      "no": 24,
+      "pazartesi": "2027-03-22",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "7.2.1",
+    "konu": [
+     "7.7.1"
+    ],
+    "ad": "Cebirsel İfadelerle İşlemler",
+    "cikti": "Gerçek yaşam durumları ya da matematiksel durumlar üzerinden cebirsel ifadelerle toplama, çıkarma ve bir rasyonel sayıyla çarpma işlemlerini yorumlayabilme",
+    "surec": "a) Gerçek yaşam durumlarına ya da matematiksel durumlara karşılık gelen cebirsel ifadelerle işlemleri inceler. b) Toplama ve çarpma işlemlerinin özelliklerini, cebirsel ifadelerde işlem yaparken kullanır. c) Bu işlemler ve sonuçları arasındaki denkliği açıklar.",
+    "haftalar": [
+     {
+      "no": 25,
+      "pazartesi": "2027-03-29",
+      "saat": "3+(2)*"
+     },
+     {
+      "no": 26,
+      "pazartesi": "2027-04-05",
+      "saat": "5"
+     },
+     {
+      "no": 27,
+      "pazartesi": "2027-04-12",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "7.2.2",
+    "konu": [
+     "7.7.2"
+    ],
+    "ad": "Cebirsel İfadelerle İşlemler Denklem ve Eşitsizlikler",
+    "cikti": "Birinci dereceden bir bilinmeyenli denklem ve birinci dereceden bir bilinmeyenli eşitsizlik içeren gerçek yaşam problemlerini çözebilme",
+    "surec": "MAT.7.2.1. a) Gerçek yaşam durumlarına ya da matematiksel durumlara karşılık gelen cebirsel ifadelerle işlemleri inceler. b) Toplama ve çarpma işlemlerinin özelliklerini, cebirsel ifadelerde işlem yaparken kullanır. c) Bu işlemler ve sonuçları arasındaki denkliği açıklar. MAT.7.2.2. a) Verilen gerçek yaşam problemlerindeki nicelikleri belirler. b) Nicelikler arasındaki eşitlik ve eşitsizlik ilişkilerini belirler. c) Belirlenen nicelikleri cebirsel olarak ifade eder. ç) Belirlenen nicelikleri ve ilişkileri denklem veya eşitsizlik olarak ifade eder. d) Denklem ve eşitsizliklerin çözümünde bir strateji oluşturur. e) Belirlediği stratejiyi çözüm için uygular. f) Çözümün doğruluğunu uygun örnek ve temsiller ile kontrol ederek çözüme ulaştırmayan stratejiyi değiştirir. g) Problemin çözümü için olası farklı çözüm stratejilerini inceler. ğ) Çözüme ulaştıran stratejilerin uyarlanabileceği uygun genelleme ve sınıflamalar yapar. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir.",
+    "haftalar": [
+     {
+      "no": 27,
+      "pazartesi": "2027-04-12",
+      "saat": "2+3"
+     },
+     {
+      "no": 28,
+      "pazartesi": "2027-04-19",
+      "saat": "5"
+     },
+     {
+      "no": 29,
+      "pazartesi": "2027-04-26",
+      "saat": "5"
+     },
+     {
+      "no": 30,
+      "pazartesi": "2027-05-03",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "7.2.3",
+    "konu": [
+     "7.7.3"
+    ],
+    "ad": "Denklem ve Eşitsizlikler İspat",
+    "cikti": "Sayılar ve özelliklerini içeren ispatlara ilişkin matematiksel muhakeme yapabilme",
+    "surec": "MAT.7.2.2. a) Verilen gerçek yaşam problemlerindeki nicelikleri belirler. b) Nicelikler arasındaki eşitlik ve eşitsizlik ilişkilerini belirler. c) Belirlenen nicelikleri cebirsel olarak ifade eder. ç) Belirlenen nicelikleri ve ilişkileri denklem veya eşitsizlik olarak ifade eder. d) Denklem ve eşitsizliklerin çözümünde bir strateji oluşturur. e) Belirlediği stratejiyi çözüm için uygular. f) Çözümün doğruluğunu uygun örnek ve temsiller ile kontrol ederek çözüme ulaştırmayan stratejiyi değiştirir. g) Problemin çözümü için olası farklı çözüm stratejilerini inceler. ğ) Çözüme ulaştıran stratejilerin uyarlanabileceği uygun genelleme ve sınıflamalar yapar. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir. MAT.7.2.3. a) Sayılar ve özellikleriyle ilgili ilişkilere yönelik örneklere ve örüntülere dayalı varsayımlarda bulunur. b) Varsayımına yönelik sayı örüntülerini listeler. c) Elde ettiği örüntülerin, varsayımını karşılayıp karşılamadığını sınar. ç) Ulaştığı sonuca yönelik doğrulayabileceği matematiksel bir önermeyi sözel veya cebirsel olarak ifade eder. d) Sunduğu önermenin katkısına yönelik gerekçeler sunar. e) Sayılar ve özelliklerine ilişkin durumlarda cebirsel ispat yöntemlerini seçerek işe koşar. f) Önermeyi gözden geçirerek yeni durumlara uyarlar.",
+    "haftalar": [
+     {
+      "no": 30,
+      "pazartesi": "2027-05-03",
+      "saat": "2+3"
+     },
+     {
+      "no": 31,
+      "pazartesi": "2027-05-10",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "7.2.4",
+    "konu": [
+     "7.7.4"
+    ],
+    "ad": "Cebirsel İfadelerle İşlemler ve Algoritma",
+    "cikti": "Temel aritmetik ve cebirsel ifadelerle işlem içeren durumlardaki süreci algoritma ifade yöntemlerini kullanarak yapılandırabilme",
+    "surec": "a) Aritmetik ve cebirsel ifadelerle işlem içeren durumlardaki adımları ve ilişkileri açıklar. b) Algoritma ifade yöntemlerini kullanarak incelediği adımlar ve ilişkilerden uyumlu bir bütün oluşturur.",
+    "haftalar": [
+     {
+      "no": 32,
+      "pazartesi": "2027-05-17",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "7.4.7",
+    "konu": [
+     "7.8.1"
+    ],
+    "ad": "Daire ve Daire Diliminin Alanı",
+    "cikti": "Dikdörtgenin, paralelkenarın alanına ve çemberin uzunluğuna ilişkin deneyimlerini dairenin alan bağıntısına yansıtabilme",
+    "surec": "MAT.7.4.7. a) Dikdörtgenin, paralelkenarın alanı ve çemberin uzunluğuna yönelik deneyimlerini gözden geçirir. b) Dikdörtgenin alan bağıntısı ve çemberin uzunluğundan yola çıkarak dairenin alan bağıntısına yönelik çıkarım yapar. c) Çıkarımını farklı örnekler üzerinden değerlendirir. MAT.7.4.8. a) Çemberde merkez açı ve gördüğü yay uzunluğu ile daire ve daire diliminin alanı arasındaki ilişkileri gözlemler. b) Çemberde merkez açı ve gördüğü yay uzunluğu ile daire ve daire diliminin alanı arasındaki ilişkiyi tespit eder. c) Çemberde merkez açı ve gördüğü yay uzunluğuyla daire ve daire diliminin alanı arasında kurulan ilişkiden hareketle daire diliminin alanına dair çıkarım yapar.",
+    "haftalar": [
+     {
+      "no": 33,
+      "pazartesi": "2027-05-24",
+      "saat": "4+1"
+     }
+    ]
+   },
+   {
+    "kod": "7.4.8",
+    "konu": [
+     "7.8.2"
+    ],
+    "ad": "Daire ve Daire Diliminin Alanı",
+    "cikti": "Çemberde merkez açı ve gördüğü yay uzunluğu arasındaki ilişkiden yola çıkarak daire ve daire diliminin alanları arasındaki ilişkiye yönelik analojik akıl yürütebilme",
+    "surec": "MAT.7.4.7. a) Dikdörtgenin, paralelkenarın alanı ve çemberin uzunluğuna yönelik deneyimlerini gözden geçirir. b) Dikdörtgenin alan bağıntısı ve çemberin uzunluğundan yola çıkarak dairenin alan bağıntısına yönelik çıkarım yapar. c) Çıkarımını farklı örnekler üzerinden değerlendirir. MAT.7.4.8. a) Çemberde merkez açı ve gördüğü yay uzunluğu ile daire ve daire diliminin alanı arasındaki ilişkileri gözlemler. b) Çemberde merkez açı ve gördüğü yay uzunluğu ile daire ve daire diliminin alanı arasındaki ilişkiyi tespit eder. c) Çemberde merkez açı ve gördüğü yay uzunluğuyla daire ve daire diliminin alanı arasında kurulan ilişkiden hareketle daire diliminin alanına dair çıkarım yapar.",
+    "haftalar": [
+     {
+      "no": 33,
+      "pazartesi": "2027-05-24",
+      "saat": "4+1"
+     },
+     {
+      "no": 34,
+      "pazartesi": "2027-05-31",
+      "saat": "3+(2)*"
+     }
+    ]
+   },
+   {
+    "kod": "7.4.9",
+    "konu": [
+     "7.8.3"
+    ],
+    "ad": "Eşkenar Dörtgen ve Yamuk",
+    "cikti": "Eşkenar dörtgen ve yamuğun alan bağıntılarına dair çıkarım yapabilme",
+    "surec": "a) Dikdörtgen, paralelkenar ve üçgenin alan bağıntısına dair ön bilgisiyle eşkenar dörtgenin ve yamuğun alan hesabına yönelik varsayımda bulunur. b) Eşkenar dörtgeni ve yamuğu parçalayarak veya tamamlayarak oluşturduğu geometrik şekillerin alanlarını belirler. c) Oluşturulan geometrik şekillerin alanlarını varsayımlarıyla karşılaştırır. ç) Eşkenar dörtgenin ve yamuğun alan bağıntılarına dair önermeler sunar. d) Çeşitli geometrik şekillerin alanlarının hesaplanmasında eşkenar dörtgenin ve yamuğun alan bağıntılarının katkılarını değerlendirir.",
+    "haftalar": [
+     {
+      "no": 35,
+      "pazartesi": "2027-06-07",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "7.4.10",
+    "konu": [
+     "7.8.4"
+    ],
+    "ad": "Daire ve Daire Diliminin Alanı Eşkenar Dörtgen ve Yamuk",
+    "cikti": "Günlük hayat durumlarında daire, daire dilimi, eşkenar dörtgen ve yamuğun alanına ilişkin problem çözebilme",
+    "surec": "a) Günlük hayat durumlarında daire, daire dilimi, eşkenar dörtgen ve yamuğun alanlarına ilişkin problemde ilgili matematiksel bileşenleri (şekil, uzunluk, alan, açı, köşegen, yarıçap, yükseklik gibi) belirler. b) Matematiksel bileşenler arasındaki ilişkileri belirler. c) Problem bağlamındaki temsilleri farklı temsillere dönüştürür. ç) Matematiksel temsillere dönüştürdüğü problemi kendi ifadeleri ile açıklar. d) Problemin sonucuna ilişkin tahminde bulunur ve işlemleri gerçekleştirmek için stratejiler geliştirir. e) Belirlenen stratejileri çözüm için uygular. f) Çözüm yollarını kontrol eder ve çözüme ulaştırmayan stratejiyi değiştirir. g) Problemin çözümü için kullandığı veya geliştirdiği stratejileri gözden geçirerek alternatif çözüm yollarını değerlendirir. ğ) Kullandığı strateji veya stratejileri farklı problemlerin çözümlerine geneller. h) Genellemenin geçerliliğini matematiksel örneklerle değerlendirir.",
+    "haftalar": [
+     {
+      "no": 36,
+      "pazartesi": "2027-06-14",
+      "saat": "5"
+     }
+    ]
+   }
+  ],
+  "8": [
+   {
+    "kod": "8.1.1.1",
+    "konu": [
+     "8.1.1"
+    ],
+    "ad": "M.8.1.1. Çarpanlar ve Katlar",
+    "cikti": "Verilen pozitif tam sayıların pozitif tam sayı çarpanlarını bulur, pozitif tam sayıların pozitif tam sayı çarpanlarını üslü ifadelerin çarpımı şeklinde yazar.",
+    "surec": "M.8.1.1.1 Bir pozitif tam sayının asal çarpanlarını bulmaya yönelik çalışmalara da yer verilir.",
+    "haftalar": [
+     {
+      "no": 1,
+      "pazartesi": "2026-09-14",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.1.2",
+    "konu": [
+     "8.1.1"
+    ],
+    "ad": "M.8.1.1. Çarpanlar ve Katlar",
+    "cikti": "İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
+    "surec": "M.8.1.1.2. Alan ve hacim hesaplamayı gerektiren problemlere girilmez.",
+    "haftalar": [
+     {
+      "no": 2,
+      "pazartesi": "2026-09-21",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.1.3",
+    "konu": [
+     "8.1.1"
+    ],
+    "ad": "M.8.1.1. Çarpanlar ve Katlar",
+    "cikti": "Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+    "surec": "M.8.1.1.2. Alan ve hacim hesaplamayı gerektiren problemlere girilmez.",
+    "haftalar": [
+     {
+      "no": 2,
+      "pazartesi": "2026-09-21",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.2.1",
+    "konu": [
+     "8.2.1"
+    ],
+    "ad": "M.8.1.2. Üslü İfadeler",
+    "cikti": "Tam sayıların, tam sayı kuvvetlerini hesaplar.",
+    "surec": "",
+    "haftalar": [
+     {
+      "no": 3,
+      "pazartesi": "2026-09-28",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.2.2",
+    "konu": [
+     "8.2.1"
+    ],
+    "ad": "M.8.1.2. Üslü İfadeler",
+    "cikti": "Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+    "surec": "",
+    "haftalar": [
+     {
+      "no": 3,
+      "pazartesi": "2026-09-28",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.2.3",
+    "konu": [
+     "8.2.1"
+    ],
+    "ad": "M.8.1.2. Üslü İfadeler",
+    "cikti": "Sayıların ondalık gösterimlerini 10’un tam sayı kuvvetlerini kullanarak çözümler.",
+    "surec": "M.8.1.2.3. Örneğin 82,53 = 8.10¹ + 2.10⁰ + 5.10⁻¹ + 3.10⁻² M.8.1.2.4.",
+    "haftalar": [
+     {
+      "no": 4,
+      "pazartesi": "2026-10-05",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.2.4",
+    "konu": [
+     "8.2.1"
+    ],
+    "ad": "M.8.1.2. Üslü İfadeler",
+    "cikti": "Verilen bir sayıyı 10’un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
+    "surec": "M.8.1.2.3. Örneğin 82,53 = 8.10¹ + 2.10⁰ + 5.10⁻¹ + 3.10⁻² M.8.1.2.4.",
+    "haftalar": [
+     {
+      "no": 4,
+      "pazartesi": "2026-10-05",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.2.5",
+    "konu": [
+     "8.2.1"
+    ],
+    "ad": "M.8.1.2. Üslü İfadeler",
+    "cikti": "Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+    "surec": "M.8.1.2.5.",
+    "haftalar": [
+     {
+      "no": 5,
+      "pazartesi": "2026-10-12",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.3.1",
+    "konu": [
+     "8.3.1"
+    ],
+    "ad": "M.8.1.3. Kareköklü İfadeler",
+    "cikti": "Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
+    "surec": "M.8.1.3.1. Kare modelleri kullanılarak alanla kenar arasındaki ilişkiden yararlanılarak bir sayıyla karekökü arasındaki ilişki ele alınabilir. M.8.1.3.2. Örneğin √31 sayısının 5 ile 6 sayıları arasında bulunduğunu ve 6’ya daha yakın olduğunu belirlemeye yönelik çalışmalar yapılır.",
+    "haftalar": [
+     {
+      "no": 6,
+      "pazartesi": "2026-10-19",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.3.2",
+    "konu": [
+     "8.3.1"
+    ],
+    "ad": "M.8.1.3. Kareköklü İfadeler",
+    "cikti": "Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
+    "surec": "M.8.1.3.1. Kare modelleri kullanılarak alanla kenar arasındaki ilişkiden yararlanılarak bir sayıyla karekökü arasındaki ilişki ele alınabilir. M.8.1.3.2. Örneğin √31 sayısının 5 ile 6 sayıları arasında bulunduğunu ve 6’ya daha yakın olduğunu belirlemeye yönelik çalışmalar yapılır.",
+    "haftalar": [
+     {
+      "no": 6,
+      "pazartesi": "2026-10-19",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.3.3",
+    "konu": [
+     "8.3.1"
+    ],
+    "ad": "M.8.1.3. Kareköklü İfadeler",
+    "cikti": "Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır.",
+    "surec": "",
+    "haftalar": [
+     {
+      "no": 7,
+      "pazartesi": "2026-10-26",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.3.4",
+    "konu": [
+     "8.3.1"
+    ],
+    "ad": "M.8.1.3. Kareköklü İfadeler",
+    "cikti": "Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+    "surec": "",
+    "haftalar": [
+     {
+      "no": 8,
+      "pazartesi": "2026-11-02",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.3.5",
+    "konu": [
+     "8.3.1"
+    ],
+    "ad": "M.8.1.3. Kareköklü İfadeler",
+    "cikti": "Kareköklü ifadelerde toplama ve çıkarma işlemlerini yapar.",
+    "surec": "",
+    "haftalar": [
+     {
+      "no": 8,
+      "pazartesi": "2026-11-02",
+      "saat": "5"
+     },
+     {
+      "no": 9,
+      "pazartesi": "2026-11-09",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.3.6",
+    "konu": [
+     "8.3.1"
+    ],
+    "ad": "M.8.1.3. Kareköklü İfadeler",
+    "cikti": "Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir.",
+    "surec": "",
+    "haftalar": [
+     {
+      "no": 9,
+      "pazartesi": "2026-11-09",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.3.7",
+    "konu": [
+     "8.3.1"
+    ],
+    "ad": "M.8.1.3. Kareköklü İfadeler",
+    "cikti": "Ondalık ifadelerin kareköklerini belirler.",
+    "surec": "M.8.1.3.7. Kesir olarak ifade edildiğinde payı ve paydası tam kare olan ondalık gösterimlerin kareköklerini bulmaya yönelik çalışmalara yer verilir. M.8.1.3.8. Tam kare olmayan sayıların kareköklerinin rasyonel sayı olarak belirtilemediğine (iki tam sayının oranı şeklinde yazılamadığına) dikkat çekilir. π sayısı bir irrasyonel sayı olarak tanıtılır. İrrasyonel sayı olmasına rağmen işlemlerde kolaylık sağlaması açısından π sayısı yerine 3; 3,14 veya 22/7 de alınabileceği vurgulanır.",
+    "haftalar": [
+     {
+      "no": 10,
+      "pazartesi": "2026-11-23",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.1.3.8",
+    "konu": [
+     "8.3.1"
+    ],
+    "ad": "M.8.1.3. Kareköklü İfadeler",
+    "cikti": "Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
+    "surec": "M.8.1.3.7. Kesir olarak ifade edildiğinde payı ve paydası tam kare olan ondalık gösterimlerin kareköklerini bulmaya yönelik çalışmalara yer verilir. M.8.1.3.8. Tam kare olmayan sayıların kareköklerinin rasyonel sayı olarak belirtilemediğine (iki tam sayının oranı şeklinde yazılamadığına) dikkat çekilir. π sayısı bir irrasyonel sayı olarak tanıtılır. İrrasyonel sayı olmasına rağmen işlemlerde kolaylık sağlaması açısından π sayısı yerine 3; 3,14 veya 22/7 de alınabileceği vurgulanır.",
+    "haftalar": [
+     {
+      "no": 10,
+      "pazartesi": "2026-11-23",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.4.1.1",
+    "konu": [
+     "8.4.1"
+    ],
+    "ad": "M.8.4.1. Veri Analizi",
+    "cikti": "En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+    "surec": "",
+    "haftalar": [
+     {
+      "no": 11,
+      "pazartesi": "2026-11-30",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.4.1.2",
+    "konu": [
+     "8.4.1"
+    ],
+    "ad": "M.8.4.1. Veri Analizi",
+    "cikti": "Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+    "surec": "M.8.4.1.2. Farklı gösterimlerin birbirlerine göre üstün ve zayıf yönleri üzerinde durulur.",
+    "haftalar": [
+     {
+      "no": 12,
+      "pazartesi": "2026-12-07",
+      "saat": "5"
+     },
+     {
+      "no": 13,
+      "pazartesi": "2026-12-14",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "8.5.1.1",
+    "konu": [
+     "8.5.1"
+    ],
+    "ad": "M.8.4.1. Veri Analizi M.8.5.1. Basit Olayların Olma Olasılığı",
+    "cikti": "Bir olaya ait olası durumları belirler.",
+    "surec": "M.8.4.1.2. Farklı gösterimlerin birbirlerine göre üstün ve zayıf yönleri üzerinde durulur. M.8.5.1.1. Örneğin 3 kırmızı, 5 mavi renkli topun bulunduğu bir torbadan top çekilmesi olayı ile ilgili olası durumların sayısının 8 olduğu ifade edilir. Birden fazla olayın olası durumları ele alınmaz M.8.5.1.2. Olasılığı hesaplamayı gerektirmeyen sezgisel durumlar ele alınır. Örneğin bir okuldaki tüm öğretmen ve öğrencilerin isimlerinin yazılı olduğu bir listeden rastgele çekilen bir ismin öğrenciye ait olma olasılığının daha fazla olduğu, 15’i erkek öğrenci ve 15’i kız öğrenci olan bir sınıftan rastgele seçilen birinin kız öğrenci olma olasılığı ile erkek öğrenci olma olasılığının eşit olduğunu belirten çalışmalar yapılır.",
+    "haftalar": [
+     {
+      "no": 13,
+      "pazartesi": "2026-12-14",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "8.5.1.2",
+    "konu": [
+     "8.5.1"
+    ],
+    "ad": "M.8.4.1. Veri Analizi M.8.5.1. Basit Olayların Olma Olasılığı",
+    "cikti": "“Daha fazla”, “eşit”, “daha az” olasılıklı olayları ayırt eder, örnek verir.",
+    "surec": "M.8.4.1.2. Farklı gösterimlerin birbirlerine göre üstün ve zayıf yönleri üzerinde durulur. M.8.5.1.1. Örneğin 3 kırmızı, 5 mavi renkli topun bulunduğu bir torbadan top çekilmesi olayı ile ilgili olası durumların sayısının 8 olduğu ifade edilir. Birden fazla olayın olası durumları ele alınmaz M.8.5.1.2. Olasılığı hesaplamayı gerektirmeyen sezgisel durumlar ele alınır. Örneğin bir okuldaki tüm öğretmen ve öğrencilerin isimlerinin yazılı olduğu bir listeden rastgele çekilen bir ismin öğrenciye ait olma olasılığının daha fazla olduğu, 15’i erkek öğrenci ve 15’i kız öğrenci olan bir sınıftan rastgele seçilen birinin kız öğrenci olma olasılığı ile erkek öğrenci olma olasılığının eşit olduğunu belirten çalışmalar yapılır.",
+    "haftalar": [
+     {
+      "no": 13,
+      "pazartesi": "2026-12-14",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "8.5.1.3",
+    "konu": [
+     "8.5.1"
+    ],
+    "ad": "M.8.5.1. Basit Olayların Olma Olasılığı",
+    "cikti": "Eşit şansa sahip olan olaylarda her bir çıktının olasılık değerinin eşit olduğunu ve bu değerin 1/n olduğunu açıklar.",
+    "surec": "M.8.5.1.3. a) Kazanım ifadesindeki n, olası durum sayısını temsil etmektedir. b) Eşit şansa sahip olan ve olmayan olayları ayırt etmeye yönelik çalışmalara yer verilir. c) Olasılığın bir olayın olma şansına (olabilirliğine) ilişkin bir ölçüm olduğu vurgulanır.",
+    "haftalar": [
+     {
+      "no": 14,
+      "pazartesi": "2026-12-21",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.5.1.4",
+    "konu": [
+     "8.5.1"
+    ],
+    "ad": "M.8.5.1. Basit Olayların Olma Olasılığı M.8.2.1. Cebirsel İfadeler ve Özdeşlikler",
+    "cikti": "Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+    "surec": "M.8.5.1.4. a) İmkânsız olay ve kesin olayın olasılık değerleri vurgulanır. b) Bir olayın olma olasılığı ile olmama olasılığının toplamının 1 olduğu fark ettirilir. M.8.5.1.5. a) Zar atıldığında tek sayı gelmesi gibi örnekler verilir. b) Ayrık olan ve olmayan, bağımlı ve bağımsız olayların olasılığına girilmez. c) Birden fazla olayın olma olasılığı ele alınmaz. M.8.2.1.1. a) Terim, katsayı ve değişkenin anlamları üzerinde durulur. Sabit terimin de bir katsayı olduğu vurgulanır. b) x+5, 3x, x², -6y², a².b, 2a+2b gibi temel cebirsel ifadeler üzerinde durulur.",
+    "haftalar": [
+     {
+      "no": 15,
+      "pazartesi": "2026-12-28",
+      "saat": "4+1"
+     }
+    ]
+   },
+   {
+    "kod": "8.5.1.5",
+    "konu": [
+     "8.5.1"
+    ],
+    "ad": "M.8.5.1. Basit Olayların Olma Olasılığı M.8.2.1. Cebirsel İfadeler ve Özdeşlikler",
+    "cikti": "Basit bir olayın olma olasılığını hesaplar.",
+    "surec": "M.8.5.1.4. a) İmkânsız olay ve kesin olayın olasılık değerleri vurgulanır. b) Bir olayın olma olasılığı ile olmama olasılığının toplamının 1 olduğu fark ettirilir. M.8.5.1.5. a) Zar atıldığında tek sayı gelmesi gibi örnekler verilir. b) Ayrık olan ve olmayan, bağımlı ve bağımsız olayların olasılığına girilmez. c) Birden fazla olayın olma olasılığı ele alınmaz. M.8.2.1.1. a) Terim, katsayı ve değişkenin anlamları üzerinde durulur. Sabit terimin de bir katsayı olduğu vurgulanır. b) x+5, 3x, x², -6y², a².b, 2a+2b gibi temel cebirsel ifadeler üzerinde durulur.",
+    "haftalar": [
+     {
+      "no": 15,
+      "pazartesi": "2026-12-28",
+      "saat": "4+1"
+     }
+    ]
+   },
+   {
+    "kod": "8.2.1.1",
+    "konu": [
+     "8.6.1"
+    ],
+    "ad": "M.8.5.1. Basit Olayların Olma Olasılığı M.8.2.1. Cebirsel İfadeler ve Özdeşlikler",
+    "cikti": "Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar.",
+    "surec": "M.8.5.1.4. a) İmkânsız olay ve kesin olayın olasılık değerleri vurgulanır. b) Bir olayın olma olasılığı ile olmama olasılığının toplamının 1 olduğu fark ettirilir. M.8.5.1.5. a) Zar atıldığında tek sayı gelmesi gibi örnekler verilir. b) Ayrık olan ve olmayan, bağımlı ve bağımsız olayların olasılığına girilmez. c) Birden fazla olayın olma olasılığı ele alınmaz. M.8.2.1.1. a) Terim, katsayı ve değişkenin anlamları üzerinde durulur. Sabit terimin de bir katsayı olduğu vurgulanır. b) x+5, 3x, x², -6y², a².b, 2a+2b gibi temel cebirsel ifadeler üzerinde durulur.",
+    "haftalar": [
+     {
+      "no": 15,
+      "pazartesi": "2026-12-28",
+      "saat": "4+1"
+     },
+     {
+      "no": 16,
+      "pazartesi": "2027-01-04",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.2.1.2",
+    "konu": [
+     "8.6.1"
+    ],
+    "ad": "M.8.2.1. Cebirsel İfadeler ve Özdeşlikler",
+    "cikti": "Cebirsel ifadelerin çarpımını yapar.",
+    "surec": "M.8.2.1.1. a) Terim, katsayı ve değişkenin anlamları üzerinde durulur. Sabit terimin de bir katsayı olduğu vurgulanır. b) x+5, 3x, x², -6y², a².b, 2a+2b gibi temel cebirsel ifadeler üzerinde durulur. M.8.2.1.2. a) y(3y-2), (2x+3)(5x-1) gibi işlemler üzerinde durulur. b) Cebirsel ifadelerdeki katsayılar tamsayılardan seçilir. c) Cebirsel ifadelerle çarpma işlemini modellerle yapmaya yönelik çalışmalara yer verilir.",
+    "haftalar": [
+     {
+      "no": 16,
+      "pazartesi": "2027-01-04",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.2.1.3",
+    "konu": [
+     "8.6.1"
+    ],
+    "ad": "M.8.2.1. Cebirsel İfadeler ve Özdeşlikler",
+    "cikti": "Özdeşlikleri modellerle açıklar.",
+    "surec": "M.8.2.1.3. a) (a ± b)² = a² ± 2ab + b² ve a² - b² = (a-b)(a+b) özdeşlikleriyle sınırlı kalınır. b) Özdeşliklerdeki katsayılar tam sayılardan seçilir.",
+    "haftalar": [
+     {
+      "no": 17,
+      "pazartesi": "2027-01-11",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.2.1.4",
+    "konu": [
+     "8.6.1"
+    ],
+    "ad": "M.8.2.1. Cebirsel İfadeler ve Özdeşlikler M.8.2.2. Doğrusal Denklemler",
+    "cikti": "Cebirsel ifadeleri çarpanlara ayırır.",
+    "surec": "M.8.2.1.4. a) Ortak çarpan parantezine alma ile iki kare farkı ve a² ± 2ab + b² biçimindeki tam kare ifadelerin çarpanlara ayırma işlemleri ele alınır. b) Cebirsel ifadelerdeki katsayılar ve kökleri tam sayılar içinde kalacak biçimde seçilir. c) Gruplandırarak çarpanlarına ayırma yöntemine girilmez. ç) Tam kare olmayan ikinci dereceden ifadelerin çarpanlara ayrılma işlemlerine girilmez. M.8.2.2.1. Bu sınıf düzeyinde katsayıları rasyonel sayı olan denklemlere yer verilir.",
+    "haftalar": [
+     {
+      "no": 18,
+      "pazartesi": "2027-01-18",
+      "saat": "4+1"
+     }
+    ]
+   },
+   {
+    "kod": "8.2.2.1",
+    "konu": [
+     "8.7.1"
+    ],
+    "ad": "M.8.2.1. Cebirsel İfadeler ve Özdeşlikler M.8.2.2. Doğrusal Denklemler",
+    "cikti": "Birinci dereceden bir bilinmeyenli denklemleri çözer.",
+    "surec": "M.8.2.1.4. a) Ortak çarpan parantezine alma ile iki kare farkı ve a² ± 2ab + b² biçimindeki tam kare ifadelerin çarpanlara ayırma işlemleri ele alınır. b) Cebirsel ifadelerdeki katsayılar ve kökleri tam sayılar içinde kalacak biçimde seçilir. c) Gruplandırarak çarpanlarına ayırma yöntemine girilmez. ç) Tam kare olmayan ikinci dereceden ifadelerin çarpanlara ayrılma işlemlerine girilmez. M.8.2.2.1. Bu sınıf düzeyinde katsayıları rasyonel sayı olan denklemlere yer verilir.",
+    "haftalar": [
+     {
+      "no": 18,
+      "pazartesi": "2027-01-18",
+      "saat": "4+1"
+     },
+     {
+      "no": 19,
+      "pazartesi": "2027-02-08",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.2.2.2",
+    "konu": [
+     "8.7.1"
+    ],
+    "ad": "M.8.2.2. Doğrusal Denklemler",
+    "cikti": "Koordinat sistemini özellikleriyle tanır ve sıralı ikilileri gösterir.",
+    "surec": "M.8.2.2.1. Bu sınıf düzeyinde katsayıları rasyonel sayı olan denklemlere yer verilir. M.8.2.2.2. Koordinat sistemi üzerinde yer belirlemeyle gerçek hayat durumlarını ilişkilendirmeye yönelik çalışmalara yer verilir.",
+    "haftalar": [
+     {
+      "no": 19,
+      "pazartesi": "2027-02-08",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.2.2.3",
+    "konu": [
+     "8.7.1"
+    ],
+    "ad": "M.8.2.2. Doğrusal Denklemler",
+    "cikti": "Aralarında doğrusal ilişki bulunan iki değişkenden birinin diğerine bağlı olarak nasıl değiştiğini tablo ve denklem ile ifade eder.",
+    "surec": "M.8.2.2.3 a) Tablo ile yapılan gösterimlerde sıralı ikililer biçiminde ifadelere de yer verilir. b) İki değişkenden birinin değerinin, diğer değişkenin aldığı değere göre nasıl değiştiği ve bu durumda hangisinin bağımlı hangisinin bağımsız değişken olduğu incelenir.",
+    "haftalar": [
+     {
+      "no": 20,
+      "pazartesi": "2027-02-15",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.2.2.4",
+    "konu": [
+     "8.7.1"
+    ],
+    "ad": "M.8.2.2. Doğrusal Denklemler",
+    "cikti": "Doğrusal denklemlerin grafiğini çizer.",
+    "surec": "M.8.2.2.4. Doğrunun eksenleri hangi noktalarda kestiği, eksenlere paralelliği, orijinden geçip geçmediği durumlar ele alınır.",
+    "haftalar": [
+     {
+      "no": 21,
+      "pazartesi": "2027-02-22",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.2.2.5",
+    "konu": [
+     "8.7.1"
+    ],
+    "ad": "M.8.2.2. Doğrusal Denklemler",
+    "cikti": "Doğrusal ilişki içeren gerçek hayat durumlarına ait denklem, tablo ve grafiği oluşturur ve yorumlar.",
+    "surec": "M.8.2.2.5. Doğrunun grafiği yorumlanırken doğru üzerindeki noktaların x ve y koordinatları arasındaki ilişki, eksenleri hangi noktalarda kestiği, orijinden geçip geçmediği, eksenlere paralelliği durumları ele alınır.",
+    "haftalar": [
+     {
+      "no": 22,
+      "pazartesi": "2027-03-01",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.2.2.6",
+    "konu": [
+     "8.7.1"
+    ],
+    "ad": "M.8.2.2. Doğrusal Denklemler",
+    "cikti": "Doğrunun eğimini modellerle açıklar, doğrusal denklemleri ve grafiklerini eğimle ilişkilendirir.",
+    "surec": "M.8.2.2.6. a) Eğimin işaretinin ve büyüklüğünün anlamı üzerinde durulur. b) Günlük hayatla ilişkili modellemelerde eğimin dikey uzunluğun yatay uzunluğa oranı olduğu dikkate alınarak işareti üzerinde durulmaz. c) Gerektiğinde uygun bilgi ve iletişim teknolojilerinden yararlanılır.",
+    "haftalar": [
+     {
+      "no": 23,
+      "pazartesi": "2027-03-15",
+      "saat": "5"
+     },
+     {
+      "no": 24,
+      "pazartesi": "2027-03-22",
+      "saat": "4+1"
+     }
+    ]
+   },
+   {
+    "kod": "8.2.3.1",
+    "konu": [
+     "8.8.1"
+    ],
+    "ad": "M.8.2.2. Doğrusal Denklemler M.8.2.3. Eşitsizlikler",
+    "cikti": "Birinci dereceden bir bilinmeyenli eşitsizlik içeren günlük hayat durumlarına uygun matematik cümleleri yazar.",
+    "surec": "M.8.2.2.6. a) Eğimin işaretinin ve büyüklüğünün anlamı üzerinde durulur. b) Günlük hayatla ilişkili modellemelerde eğimin dikey uzunluğun yatay uzunluğa oranı olduğu dikkate alınarak işareti üzerinde durulmaz. c) Gerektiğinde uygun bilgi ve iletişim teknolojilerinden yararlanılır. M.8.2.3.1. Örneğin “Anaokuluna en az 3 yaşında olan çocuklar kabul ediliyor.” ifadesinde çocukların yaşı x ile temsil edildiğinde, eşitsizlik x ≥ 3 olarak belirtilebilir.",
+    "haftalar": [
+     {
+      "no": 24,
+      "pazartesi": "2027-03-22",
+      "saat": "4+1"
+     },
+     {
+      "no": 25,
+      "pazartesi": "2027-03-29",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.2.3.2",
+    "konu": [
+     "8.8.1"
+    ],
+    "ad": "M.8.2.3. Eşitsizlikler",
+    "cikti": "Birinci dereceden bir bilinmeyenli eşitsizlikleri sayı doğrusunda gösterir.",
+    "surec": "M.8.2.3.1. Örneğin “Anaokuluna en az 3 yaşında olan çocuklar kabul ediliyor.” ifadesinde çocukların yaşı x ile temsil edildiğinde, eşitsizlik x ≥ 3 olarak belirtilebilir. M.8.2.3.2. x ≥ -1, -3 ≤ t < 7, a < 1 gibi durumlar inceletilir.",
+    "haftalar": [
+     {
+      "no": 25,
+      "pazartesi": "2027-03-29",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.2.3.3",
+    "konu": [
+     "8.8.1"
+    ],
+    "ad": "M.8.2.3. Eşitsizlikler M.8.3.1.Üçgenler",
+    "cikti": "Birinci dereceden bir bilinmeyenli eşitsizlikleri çözer.",
+    "surec": "M.8.2.3.3. a) En çok iki işlem gerektiren eşitsizlikler seçilir. b) Eşitsizliğin her iki tarafı negatif bir sayı ile çarpılır veya bölünürse eşitsizliğin yön değiştireceğinin fark edilmesine yönelik çalışmalara yer verilir. M.8.3.1.1. a) Kâğıtları katlayarak, keserek veya kareli kâğıt üzerinde çizim yaparak üçgenin elemanlarını oluşturmaya yönelik çalışmalara yer verilir. b) Eşkenar, ikizkenar ve dik üçgen gibi özel üçgenlerde kenarortay, açıortay ve yüksekliğin özelliklerini belirlemeye yönelik çalışmalara da yer verilir.",
+    "haftalar": [
+     {
+      "no": 26,
+      "pazartesi": "2027-04-05",
+      "saat": "4+1"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.1.1",
+    "konu": [
+     "8.9.1"
+    ],
+    "ad": "M.8.2.3. Eşitsizlikler M.8.3.1.Üçgenler",
+    "cikti": "Üçgende kenarortay, açıortay ve yüksekliği inşa eder.",
+    "surec": "M.8.2.3.3. a) En çok iki işlem gerektiren eşitsizlikler seçilir. b) Eşitsizliğin her iki tarafı negatif bir sayı ile çarpılır veya bölünürse eşitsizliğin yön değiştireceğinin fark edilmesine yönelik çalışmalara yer verilir. M.8.3.1.1. a) Kâğıtları katlayarak, keserek veya kareli kâğıt üzerinde çizim yaparak üçgenin elemanlarını oluşturmaya yönelik çalışmalara yer verilir. b) Eşkenar, ikizkenar ve dik üçgen gibi özel üçgenlerde kenarortay, açıortay ve yüksekliğin özelliklerini belirlemeye yönelik çalışmalara da yer verilir.",
+    "haftalar": [
+     {
+      "no": 26,
+      "pazartesi": "2027-04-05",
+      "saat": "4+1"
+     },
+     {
+      "no": 27,
+      "pazartesi": "2027-04-12",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.1.2",
+    "konu": [
+     "8.9.1"
+    ],
+    "ad": "M.8.3.1.Üçgenler",
+    "cikti": "Üçgenin iki kenar uzunluğunun toplamı veya farkı ile üçüncü kenarının uzunluğunu ilişkilendirir.",
+    "surec": "M.8.3.1.1. a) Kâğıtları katlayarak, keserek veya kareli kâğıt üzerinde çizim yaparak üçgenin elemanlarını oluşturmaya yönelik çalışmalara yer verilir. b) Eşkenar, ikizkenar ve dik üçgen gibi özel üçgenlerde kenarortay, açıortay ve yüksekliğin özelliklerini belirlemeye yönelik çalışmalara da yer verilir. M.8.3.1.2. a) Somut modeller kullanılarak yapılacak etkinliklere yer verilebilir. b) Uygun bilgisayar yazılımları ile üçgen eşitsizliğini anlamaya yönelik çalışmalara yer verilebilir.",
+    "haftalar": [
+     {
+      "no": 27,
+      "pazartesi": "2027-04-12",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.1.3",
+    "konu": [
+     "8.9.1"
+    ],
+    "ad": "M.8.3.1. Üçgenler",
+    "cikti": "Üçgenin kenar uzunlukları ile bu kenarların karşısındaki açıların ölçülerini ilişkilendirir.",
+    "surec": "M.8.3.1.4. a) (1) Üç kenarının uzunluğu, (2) bir kenarının uzunluğu ile iki açısının ölçüsü, (3) iki kenar uzunluğu ile bu kenarların arasındaki açının ölçüsü verilen üçgenlerin uygun araçlar kullanılarak çizilmesi sağlanır. b) Dinamik geometri yazılımları ile yapılacak çalışmalara yer verilebilir.",
+    "haftalar": [
+     {
+      "no": 28,
+      "pazartesi": "2027-04-19",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.1.4",
+    "konu": [
+     "8.9.1"
+    ],
+    "ad": "M.8.3.1. Üçgenler",
+    "cikti": "Yeterli sayıda elemanının ölçüleri verilen bir üçgeni çizer.",
+    "surec": "M.8.3.1.4. a) (1) Üç kenarının uzunluğu, (2) bir kenarının uzunluğu ile iki açısının ölçüsü, (3) iki kenar uzunluğu ile bu kenarların arasındaki açının ölçüsü verilen üçgenlerin uygun araçlar kullanılarak çizilmesi sağlanır. b) Dinamik geometri yazılımları ile yapılacak çalışmalara yer verilebilir.",
+    "haftalar": [
+     {
+      "no": 28,
+      "pazartesi": "2027-04-19",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.1.5",
+    "konu": [
+     "8.9.1"
+    ],
+    "ad": "M.8.3.1. Üçgenler",
+    "cikti": "Pisagor bağıntısını oluşturur, ilgili problemleri çözer.",
+    "surec": "M.8.3.1.5. a) Pisagor bağıntısının gerçek hayat uygulamalarına yönelik çalışmalara yer verilir. b) Koordinat düzlemi üzerinde verilen iki nokta arasındaki uzaklığı Pisagor bağıntısını kullanarak bulma çalışmalarına yer verilir. İki nokta arasındaki uzaklık formülü verilmez. c) Kenar uzunlukları verilen bir üçgenin dik üçgen olup olmadığına Pisagor bağıntısını kullanarak karar vermeye yönelik çalışmalar yapılır.",
+    "haftalar": [
+     {
+      "no": 29,
+      "pazartesi": "2027-04-26",
+      "saat": "5"
+     },
+     {
+      "no": 30,
+      "pazartesi": "2027-05-03",
+      "saat": "2+3"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.3.1",
+    "konu": [
+     "8.10.1"
+    ],
+    "ad": "M.8.3.1. Üçgenler M.8.3.3.Eşlik ve Benzerlik",
+    "cikti": "Eşlik ve benzerliği ilişkilendirir, eş ve benzer şekillerin kenar ve açı ilişkilerini belirler.",
+    "surec": "M.8.3.1.5 a) Pisagor bağıntısının gerçek hayat uygulamalarına yönelik çalışmalara yer verilir. b) Koordinat düzlemi üzerinde verilen iki nokta arasındaki uzaklığı Pisagor bağıntısını kullanarak bulma çalışmalarına yer verilir. İki nokta arasındaki uzaklık formülü verilmez. c) Kenar uzunlukları verilen bir üçgenin dik üçgen olup olmadığına Pisagor bağıntısını kullanarak karar vermeye yönelik çalışmalar yapılır. M.8.3.3.1. a) Düzlemsel şekilleri karşılaştırarak eş olup olmadıklarını belirlemeye yönelik etkinliklere yer verilir. b) Eş çokgenlerde karşılıklı kenar uzunluklarının ve açı ölçülerinin eşit, benzer çokgenlerde ise karşılık gelen açı ölçülerinin eşit fakat kenar uzunluklarının orantılı olduğu vurgulanır. Eş çokgenlerin benzer olduğu ancak benzer çokgenlerin eş olmalarının gerekmediği vurgulanır. KKK, AKA gibi üçgenlerde eşlik ve benzerlik kuralları özel olarak verilmez. c) Somut modellerle, kareli kâğıtla veya kâğıtları katlayarak yapılacak çalışmalara yer verilir.",
+    "haftalar": [
+     {
+      "no": 30,
+      "pazartesi": "2027-05-03",
+      "saat": "2+3"
+     },
+     {
+      "no": 31,
+      "pazartesi": "2027-05-10",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.3.2",
+    "konu": [
+     "8.10.1"
+    ],
+    "ad": "M.8.3.3.Eşlik ve Benzerlik",
+    "cikti": "Benzer çokgenlerin benzerlik oranını belirler, bir çokgene eş ve benzer çokgenler oluşturur",
+    "surec": "M.8.3.3.1. a) Düzlemsel şekilleri karşılaştırarak eş olup olmadıklarını belirlemeye yönelik etkinliklere yer verilir. b) Eş çokgenlerde karşılıklı kenar uzunluklarının ve açı ölçülerinin eşit, benzer çokgenlerde ise karşılık gelen açı ölçülerinin eşit fakat kenar uzunluklarının orantılı olduğu vurgulanır. Eş çokgenlerin benzer olduğu ancak benzer çokgenlerin eş olmalarının gerekmediği vurgulanır. KKK, AKA gibi üçgenlerde eşlik ve benzerlik kuralları özel olarak verilmez. c) Somut modellerle, kareli kâğıtla veya kâğıtları katlayarak yapılacak çalışmalara yer verilir. M.8.3.3.2. a) Somut modellerle, kareli kâğıtla veya kâğıtları katlayarak yapılacak çalışmalara yer verilir. b) Gerektiğinde uygun bilgi ve iletişim teknolojilerinden yararlanılır. c) Çokgenlerde benzerlik problemlerine girilmez.",
+    "haftalar": [
+     {
+      "no": 31,
+      "pazartesi": "2027-05-10",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.2.1",
+    "konu": [
+     "8.11.1"
+    ],
+    "ad": "M.8.3.2.Dönüşüm Geometrisi",
+    "cikti": "Nokta, doğru parçası ve diğer şekillerin öteleme sonucundaki görüntülerini çizer.",
+    "surec": "M.8.3.2.1. a) Kareli veya noktalı kâğıt, koordinat sistemi üzerinde çalışmalar yapılır. b) Dinamik geometri yazılımları ile yapılacak çalışmalara da yer verilebilir. c) Ötelemede şekil üzerindeki her bir noktanın aynı yönde hareket ettiği ve şekil ile görüntüsünün eş olduğu fark ettirilir.",
+    "haftalar": [
+     {
+      "no": 32,
+      "pazartesi": "2027-05-17",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.2.2",
+    "konu": [
+     "8.11.1"
+    ],
+    "ad": "M.8.3.2. Dönüşüm Geometrisi",
+    "cikti": "Nokta, doğru parçası ve diğer şekillerin yansıma sonucu oluşan görüntüsünü oluşturur.",
+    "surec": "M.8.3.2.2. a) Kareli veya noktalı kâğıt, koordinat sistemi üzerinde çalışmalar yapılır. b) Dinamik geometri yazılımları ile yapılacak çalışmalara da yer verilebilir. c) Yansımada şekil ile görüntüsü üzerinde birbirlerine karşılık gelen noktaların simetri doğrusuna dik ve aralarındaki uzaklıkların eşit olduğu bu nedenle şekil ile görüntüsünün eş olduğu fark ettirilir. ç) Simetri doğrularının üzerinde olan şekillerle de çalışmalar yapılır. M.8.3.2.3. a) En çok iki ardışık öteleme veya yansımaya yer verilir. b) Desen, motif ve benzeri görsellerde öteleme veya yansıma dönüşümlerini belirlemeye yönelik çalışmalara yer verilir. c) Geleneksel sanatlarımızdan (çini, seramik, dokuma vb.) örnekler de dikkate alınır.",
+    "haftalar": [
+     {
+      "no": 33,
+      "pazartesi": "2027-05-24",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.2.3",
+    "konu": [
+     "8.11.1"
+    ],
+    "ad": "M.8.3.2. Dönüşüm Geometrisi",
+    "cikti": "Çokgenlerin öteleme ve yansımalar sonucunda ortaya çıkan görüntüsünü oluşturur.",
+    "surec": "M.8.3.2.2. a) Kareli veya noktalı kâğıt, koordinat sistemi üzerinde çalışmalar yapılır. b) Dinamik geometri yazılımları ile yapılacak çalışmalara da yer verilebilir. c) Yansımada şekil ile görüntüsü üzerinde birbirlerine karşılık gelen noktaların simetri doğrusuna dik ve aralarındaki uzaklıkların eşit olduğu bu nedenle şekil ile görüntüsünün eş olduğu fark ettirilir. ç) Simetri doğrularının üzerinde olan şekillerle de çalışmalar yapılır. M.8.3.2.3. a) En çok iki ardışık öteleme veya yansımaya yer verilir. b) Desen, motif ve benzeri görsellerde öteleme veya yansıma dönüşümlerini belirlemeye yönelik çalışmalara yer verilir. c) Geleneksel sanatlarımızdan (çini, seramik, dokuma vb.) örnekler de dikkate alınır.",
+    "haftalar": [
+     {
+      "no": 33,
+      "pazartesi": "2027-05-24",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.4.1",
+    "konu": [
+     "8.12.1"
+    ],
+    "ad": "M.8.3.4. Geometrik Cisimler",
+    "cikti": "Dik prizmaları tanır, temel elemanlarını belirler, inşa eder ve açınımını çizer.",
+    "surec": "M.8.3.4.1. a) Somut modellerle çalışmalara yer verilir. b) Bilgi ve iletişim teknolojilerinden yararlanılabilir. M.8.3.4.2. a) Somut modellerle çalışmalara yer verilir. b) Bilgi ve iletişim teknolojilerinden yararlanılabilir.",
+    "haftalar": [
+     {
+      "no": 34,
+      "pazartesi": "2027-05-31",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.4.2",
+    "konu": [
+     "8.12.1"
+    ],
+    "ad": "M.8.3.4. Geometrik Cisimler",
+    "cikti": "Dik dairesel silindirin temel elemanlarını belirler, inşa eder ve açınımını çizer.",
+    "surec": "M.8.3.4.1. a) Somut modellerle çalışmalara yer verilir. b) Bilgi ve iletişim teknolojilerinden yararlanılabilir. M.8.3.4.2. a) Somut modellerle çalışmalara yer verilir. b) Bilgi ve iletişim teknolojilerinden yararlanılabilir.",
+    "haftalar": [
+     {
+      "no": 34,
+      "pazartesi": "2027-05-31",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.4.3",
+    "konu": [
+     "8.12.1"
+    ],
+    "ad": "M.8.3.4. Geometrik Cisimler",
+    "cikti": "Dik dairesel silindirin yüzey alanı bağıntısını oluşturur, ilgili problemleri çözer.",
+    "surec": "M.8.3.4.3. a) Somut modellerle çalışmalara yer verilir. b) Bilgi ve iletişim teknolojilerinden yararlanılabilir. M.8.3.4.4. a) Somut modellerle çalışmalara yer verilir. b) Bilgi ve iletişim teknolojilerinden yararlanılabilir. c) Dik dairesel silindirin hacmini tahmin etmeye yönelik çalışmalara yer verilir. ç) Dik dairesel silindirin hacim bağıntısını dik prizmanın hacim bağıntısı ile ilişkilendirmeye yönelik çalışmalara yer verilir.",
+    "haftalar": [
+     {
+      "no": 35,
+      "pazartesi": "2027-06-07",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.4.4",
+    "konu": [
+     "8.12.1"
+    ],
+    "ad": "M.8.3.4. Geometrik Cisimler",
+    "cikti": "Dik dairesel silindirin hacim bağıntısını oluşturur; ilgili problemleri çözer.",
+    "surec": "M.8.3.4.3. a) Somut modellerle çalışmalara yer verilir. b) Bilgi ve iletişim teknolojilerinden yararlanılabilir. M.8.3.4.4. a) Somut modellerle çalışmalara yer verilir. b) Bilgi ve iletişim teknolojilerinden yararlanılabilir. c) Dik dairesel silindirin hacmini tahmin etmeye yönelik çalışmalara yer verilir. ç) Dik dairesel silindirin hacim bağıntısını dik prizmanın hacim bağıntısı ile ilişkilendirmeye yönelik çalışmalara yer verilir.",
+    "haftalar": [
+     {
+      "no": 35,
+      "pazartesi": "2027-06-07",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.4.5",
+    "konu": [
+     "8.12.1"
+    ],
+    "ad": "M.8.3.4. Geometrik Cisimler",
+    "cikti": "Dik piramidi tanır, temel elemanlarını belirler, inşa eder ve açınımını çizer.",
+    "surec": "M.8.3.4.5. a) Somut modellerle çalışmalara yer verilir. b) Bilgi ve iletişim teknolojilerinden yararlanılabilir. c) Alan ve hacim problemlerine girilmez. M.8.3.4.6. a) Somut modellerle çalışmalara yer verilir. b) Bilgi ve iletişim teknolojilerinden yararlanılabilir. c) Alan ve hacim problemlerine girilmez.",
+    "haftalar": [
+     {
+      "no": 36,
+      "pazartesi": "2027-06-14",
+      "saat": "5"
+     }
+    ]
+   },
+   {
+    "kod": "8.3.4.6",
+    "konu": [
+     "8.12.1"
+    ],
+    "ad": "M.8.3.4. Geometrik Cisimler",
+    "cikti": "Dik koniyi tanır, temel elemanlarını belirler, inşa eder ve açınımını çizer.",
+    "surec": "M.8.3.4.5. a) Somut modellerle çalışmalara yer verilir. b) Bilgi ve iletişim teknolojilerinden yararlanılabilir. c) Alan ve hacim problemlerine girilmez. M.8.3.4.6. a) Somut modellerle çalışmalara yer verilir. b) Bilgi ve iletişim teknolojilerinden yararlanılabilir. c) Alan ve hacim problemlerine girilmez.",
+    "haftalar": [
+     {
+      "no": 36,
+      "pazartesi": "2027-06-14",
+      "saat": "5"
+     }
+    ]
+   }
+  ]
+ }
+}
