@@ -66,6 +66,12 @@ Konu dağılımı: o günlerde AÇIK konulara yaz (açılış = `hafta` + 14 gü
 - Alt ajan kotası: yazım Sonnet 334.883, kör çözüm Sonnet 123.140 + Haiku 63.585; toplam 521.608, soru başına ~6.200 (pilotta ~9.900).
 - Yazarların düzeltilen hataları: daire grafiğinde "yüzde açıdan bulunamaz" yanlış bilgisi; hatayla uyuşmayan yanlış şık; renk adlı seri başka renkte çizildi (serilere renk adı verme); "birden fazla olay" sınırı. Uzun sayı listesini tek `$...$` içine yazma, telefonda taşar.
 
+## 4d. Parti günlüğü ve kaldığımız yer (hedef sınıf başına 112; sıra 7, 6, 5, 9, 10, 11, 12, Mezun)
+- **8. sınıf: 112 tamam** (pilot-8, parti8-2). **7. sınıf: 112 tamam** (parti7-1, 7-0162 … 7-0273). **SIRADAKİ: 6. sınıf.**
+- 7. sınıf (19 Aralık): 7.1.* 37, 7.2.* 45, 7.3.* 18, 7.4.* 12; zorluk 33/57/22; 43 şekilli. Kör çözüm 110/112 aynı: 7-0244'te Haiku yanıldı, 7-0199'un köküne açıklama eklendi. Kota: yazım Sonnet 388.688, kör çözüm Sonnet 144.921 + Haiku 75.825; toplam 609.434, soru başına ~5.400.
+- Ortak betikler `izinde-arac/uretim/` (yollar `/home/claude/ort`, `/home/claude/partiN`). Yeni şekiller: eş küp, plan, görünüm, prizma, açınım, nokta grafiği, kareli zemin, pergel çizimi. Sıra: `kontrol.py` → ana model okur, düzeltir → `hazirla.py SINIF` → kör çözüm → yeniden `hazirla.py SINIF` (karşılaştırır).
+- 5-7 ve 9-11'de `ilk` = konunun SON haftası + 14 gün (iç sıra bilinmediği için). Yazara o tarihe dek işlenmemiş konuları SINIR satırında söyle (7'de denklemler nisanda; üç soru bu yüzden yeniden yazıldı).
+
 ## 5. Kim ne yapar
 | Aşama | Kim |
 |---|---|
