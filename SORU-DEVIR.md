@@ -57,6 +57,13 @@ Konu dağılımı: o günlerde AÇIK konulara yaz (açılış = `hafta` + 14 gü
 - Grafikleri ajan çizmez, veri verir; `grafik.py` SVG üretir.
 - Betiklerdeki yollar pilot oturumununkidir (`/home/claude/pilot/`, `/home/claude/mustafaktoriyel-11/odak/`); yeni oturumda değiştir. Sıra: `kontrol.py` → `hazirla.py` → `hesap.py` (sorulara özel) → kör çözüm → `dogrula.py` → `sayfa.js`.
 
+## 4c. 8. sınıf 2. parti (19 Aralık 2026, 84 soru) — Mustafa'nın onayı BEKLENİYOR
+- `izinde-arac/parti8-2/sorular.json` (8-0159 … 8-0242). Pilotla birlikte 8. sınıfın 112'si tamam. `sorular-8.json`'a EKLENMEDİ (önce Adım 0).
+- Dağılım: 8.1.1 10, 8.2.1 10, 8.3.1 12, 8.4.1 12, 8.5.1 18, 8.6.1 22; zorluk 28/40/16; doğru şık 21'er. 38 sorunun `ilk` tarihi 4 Ocak – 1 Şubat 2027; `ilk` desteklenmeden uygulamaya girerse İŞLENMEMİŞ konu sorulur.
+- Denetim: kör çözüm 84/84; kod 77, elle 7; `dogrula.py` temiz (kör çözüm 1 satır kırma ve 1 çözüm metni düzeltmesinden önce yapıldı; cevaplar değişmedi).
+- Alt ajan kotası: yazım Sonnet 334.883, kör çözüm Sonnet 123.140 + Haiku 63.585; toplam 521.608, soru başına ~6.200 (pilotta ~9.900).
+- Yazarların düzeltilen hataları: daire grafiğinde "yüzde açıdan bulunamaz" yanlış bilgisi; hatayla uyuşmayan yanlış şık; renk adlı seri başka renkte çizildi (serilere renk adı verme); "birden fazla olay" sınırı. Uzun sayı listesini tek `$...$` içine yazma, telefonda taşar.
+
 ## 5. Kim ne yapar
 | Aşama | Kim |
 |---|---|
