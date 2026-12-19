@@ -291,18 +291,29 @@
       for(var i=0;i<sr&&b+i<n;i++){var t=i/sr,env=t<0.02?t/0.02:Math.exp(-(t-0.02)*6);o[b+i]+=Math.sin(6.2832*f*t)*env*0.3;}});
     return wavUrl(sr,o);
   }
+  // Alarm dosyası tümüyle belleğe alınır: telefon kilitliyken tarayıcı boşta duran sesi bırakır, çalarken yeniden ister;
+  // ağ yanıt vermezse π Çanı yerine üretilen yedek zil çalıyordu (v356). Bellekten çalınca ağa hiç gidilmez.
+  var zilHafiza=false,zilIniyor=false,zilSonra='',zilHata=0;
+  function zilTak(){if(!zilSonra||!zilA||alarmT)return;zilA.src=zilSonra;zilSonra='';zilHafiza=true;}   // alarm çalarken kaynak değişmez, bitince takılır
+  function zilYukle(){
+    if(zilHafiza||zilSonra||zilIniyor||!window.fetch)return;zilIniyor=true;
+    fetch('ses/alarm/pi-cani.m4a').then(function(r){if(!r.ok)throw 0;return r.arrayBuffer();}).then(function(b){
+      zilSonra=URL.createObjectURL(new Blob([b],{type:'audio/mp4'}));zilTak();
+      // Arka planda (başka uygulama açık, ekran kilitli) Audio.play() reddedilebilir; yedek yol Web Audio ile AYNI alarmı çalsın diye çözülmüş hali de durur
+      var C=window.AudioContext||window.webkitAudioContext;if(!C||zilBuf)return;
+      var dc=new C();return new Promise(function(ok,no){var p=dc.decodeAudioData(b,ok,no);if(p&&p.then)p.then(ok,no);}).then(function(buf){zilBuf=buf;}).catch(function(){}).then(function(){acKapat(dc);});
+    }).catch(function(){}).then(function(){zilIniyor=false;});
+  }
   function zilKur(){
     if(zilA)return;
-    // MF Odak alarm imzası "π Çanı" (tasarim/muzik/alarm.py, gerçek enstrüman örnekleri); dosya yoksa üretilen zil
-    zilA=new Audio('ses/alarm/pi-cani.m4a');zilA.preload='auto';zilA.addEventListener('error',function(){if(zilA.src.indexOf('blob:')!==0)zilA.src=yedekZilYol();},{once:true});
-    // Arka planda (başka uygulama açık, ekran kilitli) Audio.play() reddedilir; yedek yol Web Audio ile AYNI alarmı (π Çanı) çalsın diye dosya belleğe çözülür
-    try{var C=window.AudioContext||window.webkitAudioContext;if(C&&window.fetch){var dc=new C();
-      fetch('ses/alarm/pi-cani.m4a').then(function(r){return r.arrayBuffer();}).then(function(b){return new Promise(function(ok,no){var p=dc.decodeAudioData(b,ok,no);if(p&&p.then)p.then(ok,no);});})
-        .then(function(buf){zilBuf=buf;}).catch(function(){}).then(function(){acKapat(dc)});}}catch(e){}
+    // MF Odak alarm imzası "π Çanı" (tasarim/muzik/alarm.py, gerçek enstrüman örnekleri); hiç yüklenemediyse üretilen zil
+    zilA=new Audio('ses/alarm/pi-cani.m4a');zilA.preload='auto';
+    zilA.addEventListener('error',function(){if(++zilHata>3)return;zilA.src=zilBuf?wavUrl(zilBuf.sampleRate,zilBuf.getChannelData(0)):yedekZilYol();});
+    zilYukle();
   }
   var zilAcik=false;
   function zilHazir(){
-    zilKur();if(zilAcik)return;zilAcik=true;
+    zilKur();zilYukle();if(zilAcik)return;zilAcik=true;
     // ilk dokunusta sessizce bir kez calip kilidi ac (sonradan arka planda calabilsin)
     zilA.muted=true;var p=zilA.play();
     if(p&&p.then)p.then(function(){if(zilA.muted){zilA.pause();zilA.currentTime=0;zilA.muted=false;}}).catch(function(){zilA.muted=false;});
@@ -340,7 +351,7 @@
     var a=$('alarm');a.classList.add('acik','sakin');
   }
   function alarmDurdur(yeniden){
-    clearInterval(alarmT);clearInterval(alarmN);alarmT=alarmN=null;
+    clearInterval(alarmT);clearInterval(alarmN);alarmT=alarmN=null;if(!yeniden)zilTak();
     if(navigator.vibrate)navigator.vibrate(0);if(window.MF_TITRET_DUR)window.MF_TITRET_DUR();
     if(zilA&&!zilA.muted){try{zilA.pause();}catch(e){}}zilWaDur();
     var a=$('alarm');if(a)a.classList.remove('acik','sakin');
