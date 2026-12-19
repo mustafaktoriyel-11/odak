@@ -3,6 +3,7 @@ K="#141B3F"; R=["#1E3BD6","#FF8A1F","#1FA463","#9AA3C7"]
 RAD={"mavi":R[0],"turuncu":R[1],"yesil":R[2],"gri":R[3]}
 def f(v): return ("%.1f"%v).rstrip("0").rstrip(".")
 def T(x,y,t,a="middle",s=10,w=""):
+    if isinstance(t,float): t=f(t).replace(".",",")
     t=str(t).replace("&","&amp;").replace("<","&lt;")
     return f'<text x="{f(x)}" y="{f(y)}" font-size="{s}" text-anchor="{a}" fill="{K}"{w}>{t}</text>'
 def L(x1,y1,x2,y2,c=K,w=1.5,d=""):
@@ -156,9 +157,11 @@ def ciz(g):
         return f'<svg viewBox="0 0 300 {y+22}">'+"".join(o)+"</svg>"
     if t=="kareli":
         n,m=g["en"],g["boy"]; u=min(22,300/n); P=lambda x,y:(10+x*u,10+(m-y)*u); o=[]
-        for i in range(n+1): o.append(L(*P(i,0),*P(i,m),"#9AA3C7",0.6))
-        for i in range(m+1): o.append(L(*P(0,i),*P(n,i),"#9AA3C7",0.6))
-        for i,c in enumerate(g.get("cokgen",[])): o.append('<polygon points="'+" ".join(",".join(map(f,P(*q))) for q in c)+f'" fill="{["#1E3BD6","#FF8A1F","#1FA463"][i%3]}" stroke="{K}" stroke-width="1.5"/>')
+        R2=["#9AA3C7","#FF8A1F","#1FA463"]; pt=lambda c:" ".join(",".join(map(f,P(*q))) for q in c)
+        for i,c in enumerate(g.get("cokgen",[])): o.append(f'<polygon points="{pt(c)}" fill="{R2[i%3]}" stroke="none"/>')
+        for i in range(n+1): o.append(L(*P(i,0),*P(i,m),"#141B3F" if g.get("cokgen") else "#9AA3C7",0.4))
+        for i in range(m+1): o.append(L(*P(0,i),*P(n,i),"#141B3F" if g.get("cokgen") else "#9AA3C7",0.4))
+        for c in g.get("cokgen",[]): o.append(f'<polygon points="{pt(c)}" fill="none" stroke="{K}" stroke-width="2"/>')
         for d in g.get("dogru",[]):
             o.append(L(*P(*d[:2]),*P(*d[2:4]),w=2))
             if len(d)>4: q=P(*d[2:4]); o.append(T(q[0]+8,q[1]+10,d[4],"start",13,' font-weight="bold"'))
@@ -166,11 +169,12 @@ def ciz(g):
             q=P(x,y); o.append(f'<circle cx="{f(q[0])}" cy="{f(q[1])}" r="3.2" fill="{K}"/>'); o.append(T(q[0]+5,q[1]-5,ad,"start",12,' font-weight="bold"'))
         return f'<svg viewBox="0 0 {f(n*u+30)} {f(m*u+20)}">'+"".join(o)+"</svg>"
     if t=="geo":
-        N=g["nokta"]; k=14; xs=[p[0] for p in N.values()]+[a[0] for a in g.get("yazi",[])]; ys=[p[1] for p in N.values()]+[a[1] for a in g.get("yazi",[])]
-        for m,r_,*_ in g.get("yay",[]): pass
+        N=g["nokta"]; k=g.get('olcek',14); xs=[p[0] for p in N.values()]+[a[0] for a in g.get("yazi",[])]; ys=[p[1] for p in N.values()]+[a[1] for a in g.get("yazi",[])]
+        for m,r_ in g.get("cember",[]): xs+=[N[m][0]-r_,N[m][0]+r_]; ys+=[N[m][1]-r_,N[m][1]+r_]
         x0,y1=min(xs),max(ys); P=lambda q:(24+(q[0]-x0)*k,22+(y1-q[1])*k); o=[]
         for a,b in g.get("dogru",[]): o.append(L(*P(N[a]),*P(N[b])))
         for a,b in g.get("kesik",[]): o.append(L(*P(N[a]),*P(N[b]),w=1.2,d=' stroke-dasharray="5 3"'))
+        for m,r_ in g.get("cember",[]): q=P(N[m]); o.append(f'<circle cx="{f(q[0])}" cy="{f(q[1])}" r="{f(r_*k)}" fill="none" stroke="#1E3BD6" stroke-width="1.5"/>')
         for m,R_,s1,s2 in g.get("yay",[]):
             q=P(N[m]); e=lambda t:(q[0]+R_*k*math.cos(math.radians(t)),q[1]-R_*k*math.sin(math.radians(t))); a,b=e(s1),e(s2)
             o.append(f'<path d="M {f(a[0])} {f(a[1])} A {f(R_*k)} {f(R_*k)} 0 {int(s2-s1>180)} 0 {f(b[0])} {f(b[1])}" fill="none" stroke="#FF8A1F" stroke-width="1.6"/>')
@@ -194,4 +198,15 @@ def ciz(g):
             for i in range(n): o.append(f'<rect x="{f(x+i*w)}" y="{y}" width="{f(w)}" height="26" fill="{"#9AA3C7" if i<r.get("boyali",0) else "none"}" stroke="{K}" stroke-width="1.3"/>')
             y+=36
         return f'<svg viewBox="0 0 290 {y}">'+"".join(o)+"</svg>"
+    if t=="iletki":
+        cx,cy,r=150,142,118; e=lambda t,R_:(cx+R_*math.cos(math.radians(t)),cy-R_*math.sin(math.radians(t))); o=[]
+        o.append(f'<path d="M {cx-r} {cy} A {r} {r} 0 0 1 {cx+r} {cy} Z" fill="none" stroke="{K}" stroke-width="1.3"/>')
+        for d in range(0,181,10):
+            a,b=e(d,r),e(d,r-(9 if d%30==0 else 6)); o.append(L(*a,*b,w=1))
+            u=3 if d%180 else -3; p=e(d,r-16); o.append(T(p[0],p[1]+u,d,s=7.5)); p=e(d,r-32)
+            if d%30==0: o.append(T(p[0],p[1]+u,180-d,s=7.5))
+        for i in g["isinlar"]:
+            b=e(i["aci"],r+8); o.append(L(cx,cy,*b,c="#FF8A1F",w=2.2)); p=e(i["aci"],r+19); o.append(T(p[0],p[1]+4,i["ad"],s=13,w=' font-weight="bold"'))
+        o.append(f'<circle cx="{cx}" cy="{cy}" r="3" fill="{K}"/>'); o.append(T(cx,cy+15,"O",s=12,w=' font-weight="bold"'))
+        return '<svg viewBox="0 0 300 162">'+"".join(o)+"</svg>"
     raise ValueError(t)

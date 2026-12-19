@@ -1,9 +1,9 @@
-const fs=require('fs'),S=process.argv[2],P=`/home/claude/parti${S}/`,SEC=process.argv[3].split(',');
+const fs=require('fs'),S=process.argv[2],P=process.argv[5]||`/home/claude/parti${S}/`,SEC=process.argv[3].split(',');
 const K=require('/home/claude/odak/lib/katex/katex.min.js');
-const Q=JSON.parse(fs.readFileSync(P+'sorular.json','utf8')).filter(x=>SEC.includes(x.soru.id));
+const Q=(process.argv[4]||P).split(',').flatMap(d=>JSON.parse(fs.readFileSync(d+'/sorular.json','utf8'))).filter(x=>SEC.includes(x.soru.id));
 const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 const m=t=>t.split('$').map((p,i)=>i%2?K.renderToString(p,{throwOnError:true,output:'html'}):esc(p)).join('');
-const MU=JSON.parse(fs.readFileSync('/home/claude/odak/veri/izinde/mufredat.json','utf8')).siniflar[S].uniteler.flatMap(u=>u.konular);const KONU={};for(const k of MU)if(Q.some(x=>x.soru.konu===k.id))KONU[k.id]=k.ad;
+const MU=JSON.parse(fs.readFileSync('/home/claude/odak/veri/izinde/mufredat.json','utf8')).siniflar;const KL=Object.keys(MU).filter(k=>/^\d+$/.test(k)).flatMap(k=>MU[k].uniteler).flatMap(u=>u.konular);const KONU={};for(const k of KL)if(Q.some(x=>x.soru.konu===k.id))KONU[k.id]=k.ad;
 const Z={1:'Kolay',2:'Orta',3:'Zor'};
 const gun=s=>{const a=['','Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'],p=s.split('-');return +p[2]+' '+a[+p[1]]};
 let no=0,html='';
@@ -19,5 +19,5 @@ for(const k in KONU){
 <textarea id="n${q.id}" rows="1" placeholder="Notun (isteğe bağlı)" aria-label="Soru ${no} notu"></textarea></div></article>`;}
   html+='</section>';
 }
-const t=fs.readFileSync('/home/claude/ort/sablon.html','utf8').replace(/SINIFX/g,S).replace('<!--SORULAR-->',()=>html);
+const t=fs.readFileSync('/home/claude/ort/sablon.html','utf8').replace(/SINIFX/g,process.argv[6]||S).replace('<!--SORULAR-->',()=>html);
 fs.writeFileSync(P+'sayfa/index.html',t);console.log(no,'soru',t.length);

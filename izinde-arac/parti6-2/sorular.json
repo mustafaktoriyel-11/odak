@@ -1,0 +1,95 @@
+[
+ {
+  "soru": {
+   "id": "6-0313",
+   "konu": "6.1.4",
+   "zorluk": 2,
+   "s": "Rakamları $7$ ve $A$ olan iki basamaklı $\\overline{7A}$ sayısı hem $6$ ile hem $9$ ile kalansız bölünebilmektedir. Bu sayı ile $60$'ın en büyük ortak böleni kaçtır?",
+   "o": [
+    "6",
+    "12",
+    "4",
+    "360"
+   ],
+   "c": 1,
+   "a": "$6$ ve $9$'a bölünen sayı $18$'in katıdır; $70$ ile $79$ arasında yalnız $72$ vardır. $72=2\\cdot2\\cdot2\\cdot3\\cdot3$ ve $60=2\\cdot2\\cdot3\\cdot5$ olduğundan en büyük ortak bölen $2\\cdot2\\cdot3=12$'dir.",
+   "kaynak": "ozgun"
+  },
+  "konular": [
+   "6.1.4",
+   "6.1.2"
+  ],
+  "harman": true,
+  "tip": "H1",
+  "hafta": "2026-09-28",
+  "ilk": "2026-10-12",
+  "hata": [
+   "$\\overline{7A}$ yerine $18$ alır, $18$ ile $60$'ın en büyük ortak bölenini bulur.",
+   "DOĞRU",
+   "Ortak çarpanlardan yalnız $2\\cdot2$'yi alır, $3$'ü katmaz.",
+   "En büyük ortak bölen yerine en küçük ortak katı bulur."
+  ]
+ },
+ {
+  "soru": {
+   "id": "6-0314",
+   "konu": "6.4.1",
+   "zorluk": 2,
+   "s": "Uzunluğu $3{,}6$ metre olan bir ipin $\\dfrac{5}{12}$'i kesilip ayrılıyor. Geriye kalan parçanın $\\%40$'ı boyanıyor. Boyanan kısım kaç santimetredir?",
+   "o": [
+    "84",
+    "60",
+    "126",
+    "144"
+   ],
+   "c": 0,
+   "a": "$3{,}6$ m $=360$ cm. Kesilen: $360\\cdot\\dfrac{5}{12}=150$ cm. Kalan: $360-150=210$ cm. Boyanan: $210\\cdot\\dfrac{40}{100}=84$ cm.",
+   "kaynak": "ozgun"
+  },
+  "konular": [
+   "6.4.1",
+   "6.4.4"
+  ],
+  "harman": true,
+  "tip": "H2",
+  "hafta": "2026-12-14",
+  "ilk": "2026-12-28",
+  "hata": [
+   "DOĞRU",
+   "$\\%40$'ı kesilen parçadan alır.",
+   "Boyanmayan kısmı ($\\%60$) bulur.",
+   "$\\%40$'ı kalan parçadan değil, ipin tamamından alır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "6-0315",
+   "konu": "6.3.2",
+   "zorluk": 3,
+   "s": "Bir torbadaki toplardan rastgele biri çekilip rengi not edildikten sonra torbaya geri atılıyor. İlk $40$ çekilişte kırmızı topun göreli sıklığı $0{,}35$ bulunuyor. Deneye $20$ çekiliş daha eklenince, $60$ çekilişin tamamında kırmızı topun göreli sıklığı $\\%40$ oluyor. Son $20$ çekilişin kaçında kırmızı top gelmiştir?",
+   "o": [
+    "6",
+    "24",
+    "10",
+    "8"
+   ],
+   "c": 2,
+   "a": "İlk $40$ çekilişte kırmızı sayısı $40\\cdot0{,}35=14$. $60$ çekilişte $60\\cdot\\dfrac{40}{100}=24$. Son $20$ çekilişte $24-14=10$ kez gelmiştir.",
+   "kaynak": "ozgun"
+  },
+  "konular": [
+   "6.3.2",
+   "6.4.1"
+  ],
+  "harman": true,
+  "tip": "H3",
+  "hafta": "2026-12-07",
+  "ilk": "2026-12-21",
+  "hata": [
+   "İlk $40$ çekilişteki kırmızı sayısını $20$'den çıkarır.",
+   "Toplam kırmızı sayısını ($24$) bulur, ilk $40$ çekilişteki $14$'ü çıkarmaz.",
+   "DOĞRU",
+   "$\\%40$'ı doğrudan son $20$ çekilişe uygular ($20\\cdot0{,}4$)."
+  ]
+ }
+]

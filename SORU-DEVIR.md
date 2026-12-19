@@ -48,6 +48,23 @@ Eski uygulama sürümleri `ilk` alanını yok sayar; onlarda bir miktar tekrar g
 
 Konu dağılımı: o günlerde AÇIK konulara yaz (açılış = `hafta` + 14 gün); son 21 günde açılan konular günlük setin en az %40'ını alır, onlara daha çok yaz. Mezun'da bütün konular açıktır. Sorusu hiç olmayan konular §7'de.
 
+## 4a. 1. AŞAMA: ocak sonu + sömestr (Mustafa, 19 Aralık 20:49)
+**"Her sınıfta ocak ayının sonunu görelim ilk aşamada; iki haftalık sömestrı hesaba kat, sömestrde genel tekrar soruları gösterebiliriz."**
+- Takvim (MEB): 1. dönem 22 Ocak Cuma biter; sömestr 25 Ocak – 5 Şubat; 2. dönem 8 Şubat. Son işlenen hafta 18 Ocak (9-11'de hafta tablosu 11 Ocak'ta biter).
+- **Kapsam:** her sınıfta 18 Ocak haftasına kadar işlenen BÜTÜN konular. 2. dönem konusu (8 Şubat ve sonrası) 1. aşamada yazılmaz; 8.7.1 gibi dönemi aşan konunun yalnız başlangıcı varsa 2. aşamaya kalır.
+- **Sayı:** dağıtım 28 Aralık'ta başlarsa 24 Ocak'a kadar 28 gün x 4 yeni = sınıf başına `ilk` < 25 Ocak olan 112 soru. Son haftaların soruları 14 gün kuralıyla sömestrde açılır; bunlar 112'ye EK sayılır.
+- **Sömestr seti (25 Ocak – 7 Şubat, Adım 0 koduna eklenecek ÖNERİ):** günde 5 sorunun 5'i de 1. dönem konularından genel tekrar, 5'i 5 ayrı konudan. Öncelik: (1) hiç görülmemiş sorular (sömestrde açılanlar + `harman` işaretliler), (2) en uzun süredir görülmeyenler, en az 15 gün önce çıkmış. Yeni soru şartı yok.
+- `harman: true` = en az iki konuyu birleştiren dönem tekrarı sorusu (`konular` alanı); 9-Mezun partilerinde de sınıf başına ~10 tane yazılsın.
+
+| Sınıf | Toplam yeni | 25 Ocak'tan önce açık | Sömestrde açılan | Harman |
+|---|---|---|---|---|
+| 5 | 120 | 112 | 8 | 0 |
+| 6 | 115 | 112 | 3 | 3 |
+| 7 | 132 | 112 | 20 | 20 |
+| 8 | 123 | 112 | 11 | 11 |
+
+- 6.2.1-6.2.4'ün açılışı (4 ve 18 Ocak) TAHMİN: resmî plan 6.5.1'i altı haftada tek çıktı verir, iç sıra `mufredat.json` başlangıçlarından alındı. Mustafa'ya sorulacak.
+
 ## 4b. Pilot sonucu (19 Aralık 2026, 8. sınıf, 28 soru) — Mustafa ONAYLADI
 - **Mustafa (19 Aralık 16:29): "Bütün sorular iyi beğendim."** 28 sorunun hepsi olduğu gibi kalır; soru işaretlemedi. Sonraki partilerde dil, zorluk ve yanlış şık ölçüsü bu 28 sorudur. Ana dala gönderme için ayrıca "gönder" gerekir.
 - Sorular `izinde-arac/pilot-8/sorular.json` (8-0131 … 8-0158; `soru` uygulamaya gidecek nesne, `ilk`/`kazanim`/`hata` yan bilgi). `veri/izinde/sorular-8.json`'a EKLENMEDİ: önce Adım 0.
@@ -66,10 +83,13 @@ Konu dağılımı: o günlerde AÇIK konulara yaz (açılış = `hafta` + 14 gü
 - Alt ajan kotası: yazım Sonnet 334.883, kör çözüm Sonnet 123.140 + Haiku 63.585; toplam 521.608, soru başına ~6.200 (pilotta ~9.900).
 - Yazarların düzeltilen hataları: daire grafiğinde "yüzde açıdan bulunamaz" yanlış bilgisi; hatayla uyuşmayan yanlış şık; renk adlı seri başka renkte çizildi (serilere renk adı verme); "birden fazla olay" sınırı. Uzun sayı listesini tek `$...$` içine yazma, telefonda taşar.
 
-## 4d. Parti günlüğü ve kaldığımız yer (hedef sınıf başına 112; sıra 7, 6, 5, 9, 10, 11, 12, Mezun)
-- **8. sınıf: 112 tamam** (pilot-8, parti8-2). **7. sınıf: 112 tamam** (parti7-1, 7-0162 … 7-0273). **6. sınıf: 112 tamam** (parti6-1, 6-0201 … 6-0312). **SIRADAKİ: 5. sınıf.**
+## 4d. Parti günlüğü ve kaldığımız yer (hedef sınıf başına 112; sıra 7, 6, 5, 9, 10, 11, 12, Mezun; hedef artık §4a)
+- **8. sınıf: 112 tamam** (pilot-8, parti8-2). **7. sınıf: 112 tamam** (parti7-1, 7-0162 … 7-0273). **6. sınıf: 112 tamam** (parti6-1, 6-0201 … 6-0312). **5. sınıf: 120 tamam** (parti5-1, 5-0147 … 5-0266). Ek harman: parti6-2 (3), parti7-2 (20), parti8-3 (11). **SIRADAKİ: 9. sınıf.**
 - 7. sınıf (19 Aralık): 7.1.* 37, 7.2.* 45, 7.3.* 18, 7.4.* 12; zorluk 33/57/22; 43 şekilli. Kör çözüm 110/112 aynı: 7-0244'te Haiku yanıldı, 7-0199'un köküne açıklama eklendi. Kota: yazım Sonnet 388.688, kör çözüm Sonnet 144.921 + Haiku 75.825; toplam 609.434, soru başına ~5.400.
 - 6. sınıf (19 Aralık): 6.1.* 32, 6.4.* 39, 6.2.* 24, 6.3.* 17; zorluk 33/57/22; 32 şekilli. Kör çözüm 109/112 aynı: ikisinde Haiku yanıldı, 6-0242'nin köküne parça sayıları yazıldı. Kota: yazım Sonnet 352.528, kör çözüm Sonnet 133.893 + Haiku 65.463; toplam 551.884, soru başına ~4.900. Kök-yaprakta silinen yaprak SIRASINA konur (sona değil).
+- 5. sınıf + ek harman (19 Aralık, 154 soru): 5. sınıf 5.3.* 60, 5.1.* 30, 5.4.* 30; zorluk 32/63/25; 59 şekilli. Kör çözüm: 153 çözüldü, 153'ü anahtarla aynı; atlanan 5-0243 kodla sağlandı; 5-0167'nin açıları kör çözümden SONRA okunur çizgilere alındı (cevap aynı). Kota: yazım Sonnet 527.972, kör çözüm Sonnet 160.536 + Haiku 74.658; toplam 763.166, soru başına ~5.000.
+- **Yeni denetim `benzer.py SINIF KLASOR`:** köklerin benzerliği; 6 soru bankadakine yapıca çok yakın çıktı, yeniden yazıldı. Kör çözümden ÖNCE çalıştır. `hazirla.py` çıktısını `head` ile KESME (kör dosyaları yarım kalır).
+- Lise dosyasında `konu` alanı metindir (ortaokulda liste); `hazirla.py` ikisini de okur.
 - Ortak betikler `izinde-arac/uretim/` (yollar `/home/claude/ort`, `/home/claude/partiN`). Yeni şekiller: eş küp, plan, görünüm, prizma, açınım, nokta grafiği, kareli zemin, pergel çizimi. Yeni sınıf: `liste.py` (örnek `parti6-1/tip/liste.py`) + `tipkur.py SINIF liste.py` tip dosyalarını ZATEN VAR listesiyle kurar. Sıra: `kontrol.py` → ana model okur, düzeltir → `hazirla.py SINIF` → kör çözüm → yeniden `hazirla.py SINIF` (karşılaştırır).
 - 5-7 ve 9-11'de `ilk` = konunun SON haftası + 14 gün (iç sıra bilinmediği için). Yazara o tarihe dek işlenmemiş konuları SINIR satırında söyle (7'de denklemler nisanda; üç soru bu yüzden yeniden yazıldı).
 

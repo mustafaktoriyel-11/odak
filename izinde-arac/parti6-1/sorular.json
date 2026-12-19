@@ -1872,14 +1872,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V1",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2026-12-21",
+  "ilk": "2027-01-04",
   "hata": [
    "Forma numarasını bir ölçüm sonucu sanır.",
    "Sayı olduğu için her verinin nicel olduğunu sanar.",
    "Numaraların kaç tane olduğunu saymayı verinin türüyle karıştırır.",
    "DOĞRU"
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -1898,14 +1899,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V1",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2026-12-21",
+  "ilk": "2027-01-04",
   "hata": [
    "Boyları 'kısa, orta, uzun' gibi gruplara ayrılmış sanır.",
    "Ölçmeyi saymayla karıştırır.",
    "DOĞRU",
    "Her sayısal veriyi kesikli sanır."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -1925,14 +1927,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V1",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2026-12-21",
+  "ilk": "2027-01-04",
   "hata": [
    "DOĞRU",
    "Süre ölçümünü sayma sonucu sanır.",
    "Sayı olan her şeyin ortalamasının anlamlı olduğunu sanır.",
    "Okul numarasını sayı olduğu için nicel sanır."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -1951,14 +1954,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V2",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2026-12-21",
+  "ilk": "2027-01-04",
   "hata": [
    "DOĞRU",
    "Soruyu yanıtlayacak kişinin öğretmen olduğunu sanır.",
    "Tek bir grubun tüm okulu temsil ettiğini sanır.",
    "Küçük ve taraflı bir grupla yetinir."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -1977,14 +1981,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V2",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2026-12-21",
+  "ilk": "2027-01-04",
   "hata": [
    "Sayısal yanıtlı soruyu uygunsuz sanır.",
    "Her sorunun tek bir yanıtı olması gerektiğini sanır.",
    "DOĞRU",
    "Kategorik yanıtlı soruyu uygunsuz sanır."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2004,14 +2009,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V3",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2026-12-21",
+  "ilk": "2027-01-04",
   "hata": [
    "Değerleri toplar: $3+4+5$.",
    "Yalnızca $3$'ten fazla izleyenleri sayar.",
    "DOĞRU",
    "Yalnızca $3$ film izleyenleri sayar."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2031,14 +2037,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V3",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2026-12-21",
+  "ilk": "2027-01-04",
   "hata": [
    "DOĞRU",
    "Ayran sütununu hiç saymaz.",
    "Ayranı $16$ ($3$ fazla) bulur.",
    "Ayranı $3$ sanar."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2058,14 +2065,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V3",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2026-12-21",
+  "ilk": "2027-01-04",
   "hata": [
    "Ölçeği her çizgi $10$ kitap sanarak okur.",
    "Salı ile Cuma değerlerini karıştırır.",
    "DOĞRU",
    "Çarşamba ile Perşembe değerlerini karıştırır."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2085,14 +2093,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V3",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2026-12-21",
+  "ilk": "2027-01-04",
   "hata": [
    "Çift ve tek değerlerin sayısına bakar, sıklığı unutur ($3-3$).",
    "Yalnızca çift olanları sayar ve farkı almaz.",
    "DOĞRU",
    "$0$ kitap okuyanları çift saymaz ($8-7$)."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2111,14 +2120,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V4",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2027-01-04",
+  "ilk": "2027-01-18",
   "hata": [
    "Yalnızca ilk rastladığı tepe değeri yazar.",
    "Tepe değer yerine en büyük sıklığı ($2$) yazar.",
    "İki değer aynı sıklıkta olunca tepe değer yok sanır.",
    "DOĞRU"
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2137,14 +2147,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V4",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2027-01-04",
+  "ilk": "2027-01-18",
   "hata": [
    "Veriyi sıralamadan yazılışa göre ortadaki iki sayının ($35$ ve $60$) ortalamasını alır.",
    "Tepe değeri ortanca sanır.",
    "DOĞRU",
    "Sıralamadan yazılışa göre $3.$ sayıyı alır."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2164,14 +2175,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V5",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2027-01-04",
+  "ilk": "2027-01-18",
   "hata": [
    "Tepe değer yerine sıklığı ($3$) alır.",
    "DOĞRU",
    "Ortalama ($15$) ile ortancayı karşılaştırır.",
    "Ortancayı sıralamadan ($10$ ve $18$'in ortalaması $14$) bulur."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2191,14 +2203,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V5",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2027-01-04",
+  "ilk": "2027-01-18",
   "hata": [
    "Ortancayı aritmetik ortalama ile karıştırır ($53\\div20$).",
    "Tablodaki beş değerin ortadakini ($3$) alır.",
    "DOĞRU",
    "Sıklıkların ($2,3,4,5,6$) ortancasını alır."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2217,14 +2230,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V5",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2027-01-04",
+  "ilk": "2027-01-18",
   "hata": [
    "DOĞRU",
    "Cem ile en az bilyesi olan Deniz arasındaki farkı ($21-7$) alır.",
    "Cem'in bilyesi yerine eşit paylaşımdaki sayıyı ($13$) yazar.",
    "Cem ile Burak arasındaki farkı ($21-15$) alır."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2243,14 +2257,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V6",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2027-01-04",
+  "ilk": "2027-01-18",
   "hata": [
    "DOĞRU",
    "Ortalamanın uç değerden etkilendiğini görmez.",
    "Ortancanın da uç değerden etkilendiğini sanır.",
    "Açıklığın uç değere bağlı olduğunu görmez."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2269,14 +2284,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V6",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2027-01-04",
+  "ilk": "2027-01-18",
   "hata": [
    "DOĞRU",
    "Yayılımı gösteren açıklığı tipik değer sanır.",
    "Uç değerin ortalamayı yükselttiğini fark etmez.",
    "Tipik değer yerine en büyük değeri alır."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2296,14 +2312,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V7",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2027-01-04",
+  "ilk": "2027-01-18",
   "hata": [
    "Yalnızca $5$ köküne ait yaprakları sayar.",
    "Yaprakları tek başına veri sanıp $5$'ten büyük yaprakları sayar.",
    "$50$'den küçük puanları sayar.",
    "DOĞRU"
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2323,14 +2340,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V7",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2027-01-04",
+  "ilk": "2027-01-18",
   "hata": [
    "Yalnızca en büyük kökü okur.",
    "DOĞRU",
    "İki basamaklı kökü hesaba katmaz, $9$ kökünün en büyüğünü alır.",
    "Yaprağı tek başına veri sanır."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2350,14 +2368,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V8",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2027-01-04",
+  "ilk": "2027-01-18",
   "hata": [
    "DOĞRU",
    "Yaprakları tek başına veri sanıp ortancasını bulur.",
    "Ortadaki kökün ilk verisini alır.",
    "$5.$ veriyi ortanca alır ($10$ veri çift sayıdır)."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2377,14 +2396,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V8",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2027-01-04",
+  "ilk": "2027-01-18",
   "hata": [
    "DOĞRU",
    "Açıklığı $64-50=14$ bulur.",
    "Açıklık yerine en büyük veriyi ($64$) alır.",
    "Tepe değer olarak en çok tekrar eden yaprağı ($5$) alır."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {
@@ -2404,14 +2424,15 @@
    "kaynak": "ozgun"
   },
   "tip": "V8",
-  "hafta": "2027-01-18",
-  "ilk": "2027-02-01",
+  "hafta": "2027-01-04",
+  "ilk": "2027-01-18",
   "hata": [
    "Veri sayısını $7$ alır.",
    "DOĞRU",
    "Silinen veriyi bulur ama yaprak yerine tam veriyi yazar.",
    "Yaprağı ortalamanın birler basamağıyla eşler."
-  ]
+  ],
+  "hafta_tahmin": true
  },
  {
   "soru": {

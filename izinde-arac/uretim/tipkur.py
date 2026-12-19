@@ -2,7 +2,7 @@
 import json,sys,runpy,glob,re
 S=sys.argv[1]; L=runpy.run_path(sys.argv[2])['L']; R='/home/claude/odak/'; P=f'/home/claude/parti{S}/'
 Q=json.load(open(R+f'veri/izinde/sorular-{S}.json'))['sorular']
-for f in glob.glob(R+f'izinde-arac/parti{S}*/sorular.json'): Q+=[x['soru'] for x in json.load(open(f))]
+for f in glob.glob(R+f'izinde-arac/parti{S}-*/sorular.json'): Q+=[x['soru'] for x in json.load(open(f))]
 O=[x for f in('pilot-8','parti7-1') for x in json.load(open(R+f'izinde-arac/{f}/sorular.json'))]
 for d,(ks,t) in L.items():
     n=sum(len(m.split(',')) for m in re.findall(r'\| z ([\d,]+) \|',t)); z=[c for m in re.findall(r'\| z ([\d,]+) \|',t) for c in m.split(',')]
