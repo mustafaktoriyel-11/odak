@@ -344,6 +344,8 @@
     if(!maskotsuz&&!gec(mk)){maskot();var sc=mk.className,sh=mk.style.height;mk.classList.remove('oe-kt','oe-kapan');mk.style.height='auto';var h=mk.getBoundingClientRect().height;mk.className=sc;mk.style.height=sh;sakla(mk,h);}
     snAl();mo.takeRecords();
   }
+  // yükleme ekranı: ölçüler ilk Başlat'tan önce, beklemeden alınsın
+  window.MF_ODAK_ON=function(){clearTimeout(pT);tSon=0;prime();};
   new MutationObserver(function(){guncelle(false);}).observe(bb,{childList:true,characterData:true,subtree:true});
   // Sekme değişimi (s-* sınıfları) sırasında odak yerleşimi geçişsiz, tek seferde değişir: yoksa gelen sekme dikey kayar, dönüşte kadran yeniden ölçeklenir
   var sonSekme='';

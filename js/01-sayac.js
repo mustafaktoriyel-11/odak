@@ -264,7 +264,14 @@
   // dalga dosyası yükleme ekranında önceden üretilir (js/33-acilis.js): ilk Başlat'ta üretmek basışı geciktiriyordu
   var tutU='';
   function tutYol(){if(!tutU){var sr=8000,o=new Float32Array(sr*12);for(var i=0;i<o.length;i++)o[i]=Math.sin(6.283185307*10*i/sr)*0.0015;tutU=wavUrl(sr,o);}return tutU;}
-  window.MF_SES_ON=tutYol;
+  // yükleme ekranı (js/33-acilis.js): ses nesneleri ve kilit ekranı görselleri ilk Başlat'tan önce hazır dursun; hiçbir şey çalmaz
+  window.MF_SES_ON=function(){waHazir();zilKur();if(!disMuzik())tutKur();if(MS)['kilit-calis.png','kilit-durdu.png'].forEach(function(u){(new Image()).src=u;});};
+  function tutKur(){
+    if(!tutA){
+      tutA=new Audio(tutYol());tutA.loop=true;tutA.preload='auto';
+      // baska bir uygulama (YouTube vb.) sesi aldiysa geri alma, yedek tutucuya gec
+      tutA.addEventListener('pause',function(){if(tutBiz){tutBiz=false;return;}tutDis=true;waBaslat();});}
+  }
   function tutGuncelle(){
     var gerek=d.calisiyor||!!alarmT;
     if(!gerek){
@@ -273,10 +280,7 @@
       return;
     }
     // 10 Hz: insan kulaginin duyamayacagi kadar alcak; tarayici yine de "ses caliyor" sayar. 12 sn = tam 120 dalga, dongu atlamasiz
-    if(!tutA){
-      tutA=new Audio(tutYol());tutA.loop=true;tutA.preload='auto';
-      // baska bir uygulama (YouTube vb.) sesi aldiysa geri alma, yedek tutucuya gec
-      tutA.addEventListener('pause',function(){if(tutBiz){tutBiz=false;return;}tutDis=true;waBaslat();});}
+    tutKur();
     if(tutDis){waBaslat();return;}
     if(tutA.paused){var p=tutA.play();if(p&&p.catch)p.catch(function(){tutDis=true;waBaslat();});}
   }
@@ -287,18 +291,22 @@
       for(var i=0;i<sr&&b+i<n;i++){var t=i/sr,env=t<0.02?t/0.02:Math.exp(-(t-0.02)*6);o[b+i]+=Math.sin(6.2832*f*t)*env*0.3;}});
     return wavUrl(sr,o);
   }
-  function zilHazir(){
+  function zilKur(){
     if(zilA)return;
     // MF Odak alarm imzası "π Çanı" (tasarim/muzik/alarm.py, gerçek enstrüman örnekleri); dosya yoksa üretilen zil
     zilA=new Audio('ses/alarm/pi-cani.m4a');zilA.preload='auto';zilA.addEventListener('error',function(){if(zilA.src.indexOf('blob:')!==0)zilA.src=yedekZilYol();},{once:true});
-    // ilk dokunusta sessizce bir kez calip kilidi ac (sonradan arka planda calabilsin)
-    zilA.muted=true;var p=zilA.play();
-    if(p&&p.then)p.then(function(){if(zilA.muted){zilA.pause();zilA.currentTime=0;zilA.muted=false;}}).catch(function(){zilA.muted=false;});
-    else zilA.muted=false;
     // Arka planda (başka uygulama açık, ekran kilitli) Audio.play() reddedilir; yedek yol Web Audio ile AYNI alarmı (π Çanı) çalsın diye dosya belleğe çözülür
     try{var C=window.AudioContext||window.webkitAudioContext;if(C&&window.fetch){var dc=new C();
       fetch('ses/alarm/pi-cani.m4a').then(function(r){return r.arrayBuffer();}).then(function(b){return new Promise(function(ok,no){var p=dc.decodeAudioData(b,ok,no);if(p&&p.then)p.then(ok,no);});})
         .then(function(buf){zilBuf=buf;}).catch(function(){}).then(function(){acKapat(dc)});}}catch(e){}
+  }
+  var zilAcik=false;
+  function zilHazir(){
+    zilKur();if(zilAcik)return;zilAcik=true;
+    // ilk dokunusta sessizce bir kez calip kilidi ac (sonradan arka planda calabilsin)
+    zilA.muted=true;var p=zilA.play();
+    if(p&&p.then)p.then(function(){if(zilA.muted){zilA.pause();zilA.currentTime=0;zilA.muted=false;}}).catch(function(){zilA.muted=false;});
+    else zilA.muted=false;
   }
   function bildir(B,M){
     try{if(document.hidden&&!window.Capacitor&&'Notification' in window&&Notification.permission==='granted'&&navigator.serviceWorker){

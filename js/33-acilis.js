@@ -22,7 +22,7 @@
     function(){return document.fonts?enCok(document.fonts.ready,1200):0;},
     function(){if(window.MF_SES_ON)window.MF_SES_ON();},
     kutuphane,
-    function(){return bekle(60);}   // boyama otursun
+    function(){if(window.MF_ODAK_ON)window.MF_ODAK_ON();return bekle(60);}   // sayaç büyümesinin ölçüleri; boyama otursun
   ];
   (async function(){
     await kare();await kare();   // önce logo görünsün
