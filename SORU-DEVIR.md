@@ -1,0 +1,144 @@
+# Matematiğin İzinde: soru üretim planı (19 Aralık 2026)
+
+Yeni oturum buradan başlar. Mustafa'nın istediği: yıl sonuna kadar her sınıfa her gün yetecek özgün soru; kalite öncelikli, kota için alt ajanlar (Sonnet, Haiku); en sonda sınıf sınıf soru bankası PDF'i.
+
+## 1. Kararlar
+- Günlük set 5 soru: **4 yeni + 1 genel tekrar** (Mustafa onayladı, 19 Aralık). Kod henüz 5'i de yeni seçiyor.
+- 9 sınıf: 5, 6, 7, 8, 9, 10, 11, 12, Mezun. Bitiş 25 Haziran 2027.
+- Ana dala gönderme yalnız Mustafa "gönder" deyince. Soruları önce o görür.
+- PDF en sonda; sayfa tasarımını Mustafa paylaşacak. Tek kaynak `veri/izinde/sorular-*.json` (cevap `c`, kısa açıklama `a`); sorular PDF için yeniden yazılmaz.
+
+## 2. İhtiyaç (`node izinde-arac/ihtiyac.js 5 2026-12-19`)
+- Mevcut 1.378 soru; 19 Aralık'ta bütün sınıfların setinde daha önce çıkmış soru var (havuz tükendi).
+- 19 Aralık – 25 Haziran 189 gün. 4 yeni/gün: sınıf başına 756, toplam 6.804; kullanılmamışlar düşünce **yaklaşık 6.500 yeni soru**.
+- Haftalık tüketim: sınıf başına 28, toplam 252. Hedef: hep en az 4 hafta önde olmak.
+
+## 3. ADIM 0 — toplu soru eklemeden ÖNCE kod düzeltmesi (Play güncellemesi ister)
+**Sorun:** `gununSeti` geçmişi kaydetmez, 23 Kasım'dan bugüne her günü ŞİMDİKİ havuzla yeniden hesaplar. Havuza soru eklenince hesaplanan geçmiş değişir ve öğrencinin gerçekten çözdüğü sorular "hiç çıkmamış" sanılır. Deneme: 140 yeni soru eklenince sonraki 28 günün 140 sorusundan 8. sınıfta 42, 9'da 64, Mezun'da 56'sı daha önce çıkmıştı.
+**Çözüm (öneri):**
+1. Soruya `ilk` alanı (YYYY-AA-GG): seçici g gününde yalnız `ilk` yoksa veya `ilk <= g` olan soruları görür. Böylece geçmiş günler değişmez. Yeni partide `ilk`, gönderimden en az 3 gün sonrası olsun (uygulama yeni dosyayı bir sonraki açılışta kullanır).
+2. 4+1 kuralı sabit bir başlangıç gününden itibaren uygulansın (önceki günler eski kuralla hesaplansın). Tekrar sorusu: en az 15 gün önce çıkmış, en uzun süredir görülmeyenlerden, o gün seçilen 4 sorunun konularından farklı bir konudan.
+3. `js/izinde-secim.js` ile `izinde-arac/izinde_ortak.py` BİRLİKTE değişir; `test_secim.py` eşleşmeli. `dogrula.py` `ALAN` listesine `ilk` eklenir ve tarih biçimi denetlenir. `js/18-izinde.js` `setAl`: "görülmüş soru yerine mantık sorusu" kuralı bilerek konan 1 tekrarı değiştirmesin.
+4. Deneme: yukarıdaki ekleme senaryosunda daha önce çıkmış soru yalnız bilerek konan tekrar olmalı.
+Eski uygulama sürümleri `ilk` alanını yok sayar; onlarda bir miktar tekrar görülür.
+
+## 4. Üretim sırası
+1. **Pilot:** 8. sınıf, 28 soru (1 hafta). Mustafa okur; kaliteyi ve harcanan kotayı ölç, bu dosyaya yaz.
+2. **İlk 4 hafta:** sınıf başına 112, toplam 1.008.
+3. **Sonra** haftalık 252; yarıyıl tatilinde arayı aç.
+4. **PDF** en sonda.
+
+Konu dağılımı: o günlerde AÇIK konulara yaz (açılış = `hafta` + 14 gün); son 21 günde açılan konular günlük setin en az %40'ını alır, onlara daha çok yaz. Mezun'da bütün konular açıktır. Sorusu hiç olmayan konular §7'de.
+
+## 5. Kim ne yapar
+| Aşama | Kim |
+|---|---|
+| Konu başına soru tipi listesi (kazanım, tipik öğrenci hataları, 2 örnek soru) | Ana model |
+| Yazım: her tipten en çok 2-3 soru | Sonnet |
+| Kör çözüm: cevap ve açıklama GÖSTERİLMEDEN çözme | Kolay (1) Haiku; orta ve zor (2, 3) Sonnet, yazandan ayrı ajan |
+| Hesap sağlaması (Python), biçim, tekrar | Kod: `dogrula.py` ve geçici betikler |
+| Kör çözümle uyuşmayanlar | Ana model düzeltir ya da atar |
+
+Kota: alt ajana yalnız ilgili konunun tip listesini ve biçim kurallarını ver, bütün depoyu okutma. Ajan sonucu dosyaya yazsın, sohbete dökmesin. Aynı anda az sayıda ajan; bir partide 1 konu ya da 20-30 soru.
+
+## 6. Kalite ve biçim
+- Özgün; kitaplardan, denemelerden, çıkmış sınavlardan kopya ya da sayısı değiştirilmiş soru yok. MEB kazanımının dışına çıkma, henüz işlenmemiş konuyu gerektirme.
+- Her yanlış şık gerçek bir öğrenci hatasından gelsin. Yalnız sayısı değişmiş aynı soru yazma.
+- Zorluk payı yaklaşık %30 kolay, %50 orta, %20 zor. Zor = çok adımlı düşünme, uzun işlem değil.
+- Doğru Türkçe, kısa ve tek anlamlı kök. Olumsuz kök BÜYÜK harfle (DEĞİLDİR, YANLIŞTIR).
+- Alanlar: `id` ("8-0126" gibi, dosyadaki son numaradan devam), `konu`, `zorluk` 1-3, `s` (en çok 400 karakter), `o` (5-8. sınıf 4 şık, diğerleri 5; şık en çok 120), `c` (0'dan başlar), `a` (açıklama, en çok 400), isteğe bağlı `sekil` (SVG, en çok 6000 karakter, izinli etiket ve renkler `dogrula.py` başında), `kaynak`: "ozgun". Formül `$...$` içinde (KaTeX).
+- Doğru şıklar dengeli dağılsın. Var olan kimlikler SİLİNMEZ, yeniden numaralanmaz, anlamı değiştirilmez (öğrenci kayıtları bunlara bağlı).
+- Gönderimden önce: `python3 izinde-arac/dogrula.py` (0 HATA), `python3 izinde-arac/test_secim.py`, şekilli soruları görüntüye çevirip bak.
+- `dogrula.py` matematiğin doğruluğunu denetlemez.
+
+Güncellemesiz dağıtım: ana dala giden dosya sitede yayınlanır; Play uygulaması Yolculuk açılınca arkada indirir (`js/18-izinde.js` `uzakTazele`), sonraki açılışta kullanır. İlk partide gerçek telefonda doğrula. Commit iletisine `[apk]` yalnız kod değişince yazılır.
+
+## 7. Henüz hiç sorusu olmayan 84 konu (açılış sırasıyla)
+Az sorulu: 6.2.3, 6.2.4, 6.2.5 (4'er), 9.4.4 (1).
+
+| Açılış | Konu | Ad |
+|---|---|---|
+| 2027-01-04 | 10.4.1 | Fonksiyon olma şartları ve nitel özellikler |
+| 2027-01-11 | 10.4.2 | Karesel fonksiyonlar |
+| 2027-01-11 | 11.3.1 | Trigonometrik fonksiyonlar ve nitel özellikleri |
+| 2027-01-11 | 7.3.2 | Başkalarının istatistiksel sonuç ve yorumlarını tartışma |
+| 2027-01-11 | 8.6.1 | Cebirsel ifadeler, özdeşlikler, çarpanlara ayırma |
+| 2027-01-11 | 9.4.1 | Geometrik dönüşümler |
+| 2027-01-25 | 10.4.3 | Karekök fonksiyonlar |
+| 2027-01-25 | 7.4.1 | Yansıma dönüşümü altındaki görüntüler |
+| 2027-01-25 | 9.4.2 | Üçgenlerde eşlik ve benzerlik koşulları |
+| 2027-02-01 | 7.4.2 | Orta dikme ve açıortay inşası |
+| 2027-02-01 | 8.7.1 | Doğrusal denklemler (koordinat düzlemi, grafik, eğim) |
+| 2027-02-22 | 10.4.4 | Rasyonel fonksiyonlar |
+| 2027-02-22 | 12.5.1 | Limit ve süreklilik |
+| 2027-02-22 | 5.1.3 | Kesirlerin farklı gösterimleri (model, sayı doğrusu) |
+| 2027-02-22 | 6.6.1 | Paralel doğrular ve kesen: yöndeş, iç ters, dış ters açılar |
+| 2027-02-22 | 7.5.1 | Üçgende yardımcı elemanlar (kenarortay, açıortay, yükseklik) |
+| 2027-02-22 | 7.5.2 | Orta dikme inşasını kenarortay inşasına uyarlama |
+| 2027-03-01 | 12.5.2 | Anlık değişim oranı ve türev |
+| 2027-03-01 | 6.6.2 | Üçgenin açıları |
+| 2027-03-01 | 6.6.3 | Yamuk, paralelkenar, eşkenar dörtgen, dikdörtgen, kare |
+| 2027-03-01 | 7.6.1 | Oran ilişkileri |
+| 2027-03-01 | 9.4.3 | Bir üçgenden benzer üçgenler oluşturma |
+| 2027-03-08 | 10.4.5 | Ters fonksiyonlar |
+| 2027-03-08 | 6.6.4 | Dörtgenlerin kenar, açı ve köşegen özellikleri |
+| 2027-03-08 | 7.6.2 | Orantılı durumları yorumlama |
+| 2027-03-08 | 9.4.5 | Eşlik ve benzerlik problemleri |
+| 2027-03-15 | 11.3.2 | Trigonometrik denklemler |
+| 2027-03-15 | 5.1.4 | Kesirleri karşılaştırma ve sıralama |
+| 2027-03-15 | 7.6.3 | Doğru orantı problemleri |
+| 2027-03-15 | 9.5.1 | Algoritma temelli problem çözme |
+| 2027-03-29 | 10.4.6 | Fonksiyonlarla denklem ve eşitsizlik problemleri |
+| 2027-03-29 | 11.4.1 | Üstel fonksiyonlar |
+| 2027-03-29 | 12.5.3 | Türevin uygulamaları |
+| 2027-03-29 | 6.5.1 | Bilinmeyen nicelikler ve değişken kavramı |
+| 2027-03-29 | 7.9.1 | Bir olayın ve tümleyeninin olasılığı |
+| 2027-03-29 | 7.9.2 | Eşit olasılıklı olaylar |
+| 2027-04-05 | 7.9.3 | Ayrık ve ayrık olmayan olaylar |
+| 2027-04-05 | 8.8.1 | Birinci dereceden bir bilinmeyenli eşitsizlikler |
+| 2027-04-12 | 10.5.1 | Sayma stratejileriyle problem çözme |
+| 2027-04-12 | 11.4.2 | Üstel fonksiyonların tersi ve logaritma |
+| 2027-04-12 | 7.7.1 | Cebirsel ifadelerle toplama, çıkarma ve rasyonel sayıyla çarpma |
+| 2027-04-19 | 11.4.3 | Logaritmik fonksiyonlar |
+| 2027-04-19 | 12.6.1 | Belirsiz integral |
+| 2027-04-19 | 5.5.1 | Kategorik veri, tablo ve sütun grafiği |
+| 2027-04-19 | 6.5.2 | Örüntüler |
+| 2027-04-19 | 8.9.1 | Üçgenler (üçgen eşitsizliği, Pisagor bağıntısı) |
+| 2027-04-19 | 9.5.2 | Mantık bağlaçları ve niceleyiciler |
+| 2027-04-26 | 7.7.2 | Birinci dereceden bir bilinmeyenli denklem ve eşitsizlik problemleri |
+| 2027-04-26 | 9.6.1 | Tek nicel değişkenli veri dağılımları ve veriye dayalı karar |
+| 2027-05-03 | 10.5.2 | Cebirsel ve fonksiyonel işlemleri algoritmik dille yapılandırma |
+| 2027-05-03 | 6.5.3 | Cebirsel ifadeler: terim, katsayı, sabit terim |
+| 2027-05-03 | 6.5.4 | Cebirsel ifadeler ve algoritma |
+| 2027-05-10 | 10.6.1 | İki nokta arası uzaklık ve doğru parçasını bölen nokta |
+| 2027-05-10 | 11.4.4 | Üstel/logaritmik denklem ve eşitsizlik problemleri |
+| 2027-05-10 | 12.6.2 | Belirli integral ve uygulamaları |
+| 2027-05-17 | 11.5.1 | Bileşke fonksiyonlar |
+| 2027-05-17 | 5.2.1 | Eşitliğin korunumu; değişme, birleşme, dağılma |
+| 2027-05-17 | 5.5.2 | Veriye dayalı sonuçları değerlendirme |
+| 2027-05-17 | 6.7.1 | Uzunluk ve alan ölçme birimleri arasındaki ilişkiler |
+| 2027-05-17 | 7.7.3 | Sayılar ve özellikleri: ispat ve muhakeme |
+| 2027-05-17 | 8.10.1 | Eşlik ve benzerlik |
+| 2027-05-24 | 10.6.2 | Dik koordinat sisteminde doğru ve doğru problemleri |
+| 2027-05-24 | 6.7.2 | Paralelkenarın ve üçgenin alanı |
+| 2027-05-31 | 5.2.2 | İşlem önceliği |
+| 2027-05-31 | 5.2.3 | Sayı ve şekil örüntüleri |
+| 2027-05-31 | 7.7.4 | Algoritma ile aritmetik/cebirsel süreçler |
+| 2027-05-31 | 8.11.1 | Dönüşüm geometrisi (öteleme, yansıma, dönme) |
+| 2027-06-07 | 10.7.1 | Koşullu olasılık |
+| 2027-06-07 | 12.7.1 | Çemberin analitik incelenmesi |
+| 2027-06-07 | 7.8.1 | Dairenin alan bağıntısı |
+| 2027-06-07 | 7.8.2 | Daire ve daire diliminin alanı |
+| 2027-06-07 | 9.6.2 | Başkalarının veri yorumlarını tartışma |
+| 2027-06-07 | 9.7.1 | Gözleme dayalı olasılık tahmini |
+| 2027-06-14 | 11.5.2 | Fonksiyonlarda dört işlem |
+| 2027-06-14 | 5.2.4 | Aritmetik işlemlerde algoritmalar |
+| 2027-06-14 | 6.7.3 | Çember ve çember uzunluğu (çap ilişkisi) |
+| 2027-06-14 | 8.12.1 | Geometrik cisimler (prizma, silindir, koni, piramit) |
+| 2027-06-14 | 9.7.2 | Teorik olasılık ve tümevarımsal akıl yürütme |
+| 2027-06-21 | 10.7.2 | Bayes teoremi |
+| 2027-06-21 | 5.6.1 | Olasılık spektrumu: imkânsız, kesin, eşit olasılıklı |
+| 2027-06-21 | 7.8.3 | Eşkenar dörtgen ve yamuğun alanı |
+| 2027-06-28 | 5.6.2 | Az ya da çok olasılıklı olaylar |
+| 2027-06-28 | 6.7.4 | Merkez açı, yay uzunluğu |
+| 2027-06-28 | 7.8.4 | Daire, daire dilimi, eşkenar dörtgen, yamuk alan problemleri |
