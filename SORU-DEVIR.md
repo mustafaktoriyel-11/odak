@@ -46,6 +46,17 @@ Eski uygulama sürümleri `ilk` alanını yok sayar; onlarda bir miktar tekrar g
 
 Konu dağılımı: o günlerde AÇIK konulara yaz (açılış = `hafta` + 14 gün); son 21 günde açılan konular günlük setin en az %40'ını alır, onlara daha çok yaz. Mezun'da bütün konular açıktır. Sorusu hiç olmayan konular §7'de.
 
+## 4b. Pilot sonucu (19 Aralık 2026, 8. sınıf, 28 soru) — Mustafa ONAYLADI
+- **Mustafa (19 Aralık 16:29): "Bütün sorular iyi beğendim."** 28 sorunun hepsi olduğu gibi kalır; soru işaretlemedi. Sonraki partilerde dil, zorluk ve yanlış şık ölçüsü bu 28 sorudur. Ana dala gönderme için ayrıca "gönder" gerekir.
+- Sorular `izinde-arac/pilot-8/sorular.json` (8-0131 … 8-0158; `soru` uygulamaya gidecek nesne, `ilk`/`kazanim`/`hata` yan bilgi). `veri/izinde/sorular-8.json`'a EKLENMEDİ: önce Adım 0.
+- Dağılım: 8.1.1 4, 8.2.1 5, 8.3.1 7, 8.4.1 8, 8.5.1 4; zorluk 9/13/6; doğru şık 7/7/7/7. 8.5.1'den yalnız 14 Aralık haftasının kazanımları (8.5.1.1, 8.5.1.2); olasılık değeri hesabı 28 Aralık haftasında işleniyor.
+- Kalite: kör çözümde 28/28 anahtarla aynı (Haiku 9, Sonnet 19). Hesap betiği 25 soruyu doğruladı, 3 sözel soru elle. `dogrula.py` 0 HATA, 0 UYARI.
+- Kör çözüm yalnız yanlış cevabı yakalar. Ana model okumasında esaslı değişen 7 soru: bankadakine ya da tip örneğine benzeyen 3 (C3, K6, O3), zorluğu düşük V3, şıkları zayıf K7 ve U4, kökü bulanık V8. Bu okuma adımı ATLANMAZ.
+- Alt ajan kotası (bildirilen belirteç): yazım Sonnet 85.744 + 76.334, kör çözüm Sonnet 58.723 + Haiku 56.907; toplam 277.708, soru başına ~9.900. Ana modelin kullanımı ölçülemedi.
+- Ders: yazara `konu` kimliğini örnekle ver (ad yazdılar); bankadaki benzer soruları "ZATEN VAR" satırında tam listele.
+- Grafikleri ajan çizmez, veri verir; `grafik.py` SVG üretir.
+- Betiklerdeki yollar pilot oturumununkidir (`/home/claude/pilot/`, `/home/claude/mustafaktoriyel-11/odak/`); yeni oturumda değiştir. Sıra: `kontrol.py` → `hazirla.py` → `hesap.py` (sorulara özel) → kör çözüm → `dogrula.py` → `sayfa.js`.
+
 ## 5. Kim ne yapar
 | Aşama | Kim |
 |---|---|

@@ -1,0 +1,767 @@
+[
+ {
+  "soru": {
+   "id": "8-0131",
+   "konu": "8.1.1",
+   "zorluk": 1,
+   "s": "Bir doğal sayının pozitif bölenleri küçükten büyüğe $1,\\ 2,\\ 3,\\ 4,\\ A,\\ 9,\\ 12,\\ B,\\ 36$ biçiminde sıralanmıştır. Buna göre $A+B$ kaçtır?",
+   "o": [
+    "23",
+    "24",
+    "30",
+    "21"
+   ],
+   "c": 1,
+   "a": "Bölenler çiftler hâlinde çarpımı $36$ olacak biçimde eşleşir: $4\\cdot9=36$ ve $6\\cdot6=36$ olduğundan $A=6$; $2\\cdot18=36$ olduğundan $B=18$. $A+B=24$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C1",
+  "kazanim": "8.1.1.1",
+  "hafta": "2026-09-14",
+  "ilk": "2026-09-28",
+  "hata": [
+   "$A=5$ alır (4'ten sonra ardışık sayı gelir sanır), $5+18=23$ bulur.",
+   "DOĞRU",
+   "$B=24$ alır ($12$'nin iki katı), $6+24=30$ bulur.",
+   "$B=15$ alır ($12$'den $3$ fazla), $6+15=21$ bulur."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0132",
+   "konu": "8.1.1",
+   "zorluk": 2,
+   "s": "Birbirini döndüren iki dişli çarktan birinde $12$, diğerinde $18$ diş vardır. Başlangıçta iki çarktan birer diş işaretleniyor ve bu dişler birbirine değiyor. İşaretli dişler ilk kez yeniden birbirine değdiğinde $18$ dişli çark kaç tur atmış olur?",
+   "o": [
+    "2 tur",
+    "3 tur",
+    "6 tur",
+    "36 tur"
+   ],
+   "c": 0,
+   "a": "İşaretli dişler yeniden karşılaşana kadar geçen diş sayısı $12$ ve $18$'in ortak katı olmalı; ilk kez için en küçüğü $36$'dır. $18$ dişli çark $36\\div18=2$ tur atar.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C2",
+  "kazanim": "8.1.1.2",
+  "hafta": "2026-09-21",
+  "ilk": "2026-10-05",
+  "hata": [
+   "DOĞRU",
+   "$12$ dişli çarkın tur sayısını ($36\\div12=3$) bulmuş.",
+   "Ortak diş sayısını ($12$ ile $18$'in ortak böleni $6$) alır, ortak katı aramaz.",
+   "Karşılaşma için geçen diş sayısı $36$'yı tur sayısı sanar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0133",
+   "konu": "8.1.1",
+   "zorluk": 2,
+   "s": "$a$ iki basamaklı bir doğal sayı ve $a<50$'dir. $a$ ile $10$ aralarında asaldır, $a$ ile $21$ ise aralarında asal DEĞİLDİR. Bu koşullara uyan kaç farklı $a$ sayısı vardır?",
+   "o": [
+    "$4$",
+    "$1$",
+    "$5$",
+    "$8$"
+   ],
+   "c": 2,
+   "a": "$10=2\\cdot5$ olduğundan $a$, $2$'ye ve $5$'e bölünmez. $21=3\\cdot7$ olduğundan $a$, $3$'e ya da $7$'ye bölünür. Bu sayılar $21,27,33,39,49$'dur; $5$ tanedir.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C3",
+  "kazanim": "8.1.1.3",
+  "hafta": "2026-09-21",
+  "ilk": "2026-10-05",
+  "hata": [
+   "$21$ ile ortak bölen için yalnız $3$'ün katlarına bakmış, $7$'nin katı olan $49$'u atlamış.",
+   "$21$ ile aralarında asal olmamak için $21$'in katı olmak gerektiğini sanmış.",
+   "DOĞRU",
+   "$10$ ile aralarında asal olmak için yalnız tek sayı olmayı yeterli görmüş, $5$'in katlarını da saymış."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0134",
+   "konu": "8.1.1",
+   "zorluk": 3,
+   "s": "$A$ makinesi her $12$ dakikada, $B$ makinesi her $18$ dakikada bir sinyal verir. Belirli bir anda $A$'nın son sinyalinin üzerinden $4$ dakika, $B$'nin son sinyalinin üzerinden $10$ dakika geçmiştir. Bu andan itibaren $100$ dakika içinde ($100.$ dakika dahil) iki makine kaç kez aynı anda sinyal verir?",
+   "o": [
+    "4",
+    "3",
+    "2",
+    "5"
+   ],
+   "c": 1,
+   "a": "$A$ $12-4=8$, $B$ $18-10=8$ dakika sonra sinyal verir; ilk ortak sinyal $8.$ dakikadadır. Sonra ortak sinyaller $12$ ve $18$'in en küçük ortak katı olan $36$ dakikada bir gelir: $8,\\ 44,\\ 80$ ($116>100$). Toplam $3$ kez.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C4",
+  "kazanim": "8.1.1.2",
+  "hafta": "2026-09-21",
+  "ilk": "2026-10-05",
+  "hata": [
+   "$100\\div36$ sonucunu yukarı yuvarlayıp ($3$) başlangıç anını da ekleyerek $4$ bulur.",
+   "DOĞRU",
+   "İlk ortak sinyali ($8.$ dakika) atlar, yalnız $36$'nın katlarını ($36$ ve $72$) sayar.",
+   "Yalnız $B$ makinesine bakar ($100\\div18$ işleminin tam kısmı $5$)."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0135",
+   "konu": "8.2.1",
+   "zorluk": 1,
+   "s": "$(2^{3})^{2}$ ifadesi aşağıdakilerden hangisine eşittir?",
+   "o": [
+    "$2^{5}$",
+    "$4^{3}$",
+    "$2^{9}$",
+    "$2^{4}$"
+   ],
+   "c": 1,
+   "a": "$(2^{3})^{2}=2^{3\\cdot2}=2^{6}$ olur. $4^{3}=(2^{2})^{3}=2^{6}$ olduğundan $4^{3}$ eşittir.",
+   "kaynak": "ozgun"
+  },
+  "tip": "U1",
+  "kazanim": "8.1.2.2",
+  "hafta": "2026-09-28",
+  "ilk": "2026-10-12",
+  "hata": [
+   "Üsleri toplar: $3+2=5$ alır.",
+   "DOĞRU",
+   "Üssün üssünü $3^{2}=9$ yapar.",
+   "İfadeyi $2^{3}+2^{3}=16=2^{4}$ gibi toplama çevirir."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0136",
+   "konu": "8.2.1",
+   "zorluk": 1,
+   "s": "$305{,}0702=3\\cdot10^{a}+5\\cdot10^{b}+7\\cdot10^{c}+2\\cdot10^{d}$ olduğuna göre $a+b+c+d$ kaçtır?",
+   "o": [
+    "$-4$",
+    "$8$",
+    "$0$",
+    "$-1$"
+   ],
+   "c": 0,
+   "a": "$305{,}0702$'de $3$ yüzler, $5$ birler basamağındadır: $a=2,\\ b=0$. Virgülden sonra $0,\\ 7,\\ 0,\\ 2$ gelir: $7$ yüzde birler, $2$ on binde birler basamağındadır: $c=-2,\\ d=-4$. Toplam $-4$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "U2",
+  "kazanim": "8.1.2.3",
+  "hafta": "2026-10-05",
+  "ilk": "2026-10-19",
+  "hata": [
+   "DOĞRU",
+   "Negatif üsleri pozitif yazar: $2+0+2+4=8$ bulur.",
+   "Birler basamağını $10^{1}$ sayıp bütün üsleri $1$ artırır, toplam $0$ bulur.",
+   "Sıfır olan basamakları saymaz: $c=-1,\\ d=-2$ alır, toplam $-1$ bulur."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0137",
+   "konu": "8.2.1",
+   "zorluk": 2,
+   "s": "$2500\\cdot10^{-6}=25\\cdot10^{a}=2{,}5\\cdot10^{b}$ olduğuna göre $a+b$ kaçtır?",
+   "o": [
+    "$-17$",
+    "$-7$",
+    "$5$",
+    "$-9$"
+   ],
+   "c": 1,
+   "a": "$2500\\cdot10^{-6}=25\\cdot10^{2}\\cdot10^{-6}=25\\cdot10^{-4}$, yani $a=-4$. $25\\cdot10^{-4}=2{,}5\\cdot10^{1}\\cdot10^{-4}=2{,}5\\cdot10^{-3}$, yani $b=-3$. Toplam $-7$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "U3",
+  "kazanim": "8.1.2.4",
+  "hafta": "2026-10-05",
+  "ilk": "2026-10-19",
+  "hata": [
+   "Virgül kaydırma yönünü ters alır: $a=-8,\\ b=-9$, toplam $-17$.",
+   "DOĞRU",
+   "$10^{-6}$ çarpanını hiç hesaba katmaz: $a=2,\\ b=3$, toplam $5$.",
+   "$a=-4$'ü doğru bulur, $2{,}5$'e geçerken yönü ters alıp $b=-5$ yazar, toplam $-9$."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0138",
+   "konu": "8.2.1",
+   "zorluk": 2,
+   "s": "Dört virüsün metre cinsinden çapları $A:\\ 4{,}5\\cdot10^{-7}$, $B:\\ 0{,}52\\cdot10^{-6}$, $C:\\ 2{,}1\\cdot10^{-7}$ ve $D:\\ 3\\cdot10^{-8}$'dir. Virüslerin çaplarına göre küçükten büyüğe sıralanışı aşağıdakilerden hangisidir?",
+   "o": [
+    "$D<B<C<A$",
+    "$B<C<A<D$",
+    "$B<C<D<A$",
+    "$D<C<A<B$"
+   ],
+   "c": 3,
+   "a": "$B=0{,}52\\cdot10^{-6}=5{,}2\\cdot10^{-7}$ yazılır. Ortak $10^{-7}$ ile: $D=0{,}3\\cdot10^{-7}$, $C=2{,}1$, $A=4{,}5$, $B=5{,}2$ ($\\cdot10^{-7}$). Sıra $D<C<A<B$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "U4",
+  "kazanim": "8.1.2.5",
+  "hafta": "2026-10-12",
+  "ilk": "2026-10-26",
+  "hata": [
+   "$B$'yi $5{,}2\\cdot10^{-8}$ yazar (virgülü ters yöne kaydırır).",
+   "Negatif üslerde $10^{-8}$'i $10^{-7}$ ve $10^{-6}$'dan büyük sanmış.",
+   "Yalnız katsayılara bakar: $0{,}52<2{,}1<3<4{,}5$.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0139",
+   "konu": "8.2.1",
+   "zorluk": 3,
+   "s": "Bir laboratuvarda $A$ kabındaki $5$ bakteri her saat sayısını iki katına çıkarmaktadır. $B$ kabındaki $1280$ bakteri ise her saat sayısını yarıya indirmektedir. Kaç saat sonra iki kaptaki bakteri sayısı eşit olur?",
+   "o": [
+    "16",
+    "8",
+    "4",
+    "2"
+   ],
+   "c": 2,
+   "a": "$t$ saat sonra $A$'da $5\\cdot2^{t}$, $B$'de $1280\\div2^{t}$ bakteri vardır. Eşitlenirse $5\\cdot2^{t}\\cdot2^{t}=1280$, yani $2^{2t}=256=2^{8}$. Buradan $2t=8$, $t=4$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "U5",
+  "kazanim": "8.1.2.2",
+  "hafta": "2026-09-28",
+  "ilk": "2026-10-12",
+  "hata": [
+   "$2^{2t}=2^{8}$ eşitliğinde $2t=8$ yerine $t=2\\cdot8=16$ yazar.",
+   "Yalnız $A$ kabına bakar: $5\\cdot2^{t}=1280$ diyerek $2^{t}=2^{8}$, $t=8$ bulur.",
+   "DOĞRU",
+   "$4^{t}=256$ eşitliğini $256=16^{2}$ yazıp $t=2$ alır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0140",
+   "konu": "8.3.1",
+   "zorluk": 1,
+   "s": "Şekilde sayı doğrusu üzerinde gösterilen $P$ noktasına karşılık gelen sayı aşağıdakilerden hangisi olabilir?",
+   "o": [
+    "$\\sqrt{65}$",
+    "$\\sqrt{55}$",
+    "$\\sqrt{72}$",
+    "$\\sqrt{48}$"
+   ],
+   "c": 1,
+   "a": "$P$, $7$ ile $8$ arasındadır: $\\sqrt{49}<\\sqrt{x}<\\sqrt{64}$ için $49<x<64$ olmalı. Yalnız $55$ bu aralıktadır; $\\sqrt{72}>8,\\ \\sqrt{65}>8,\\ \\sqrt{48}<7$.",
+   "sekil": "<svg viewBox=\"0 0 300 68\"><line x1=\"6\" y1=\"40\" x2=\"294\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"35\" x2=\"20\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"20\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"85\" y1=\"35\" x2=\"85\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"85\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"150\" y1=\"35\" x2=\"150\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"150\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"215\" y1=\"35\" x2=\"215\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"280\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text><circle cx=\"177.3\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"177.3\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "K1",
+  "kazanim": "8.1.3.2",
+  "hafta": "2026-10-19",
+  "ilk": "2026-11-02",
+  "hata": [
+   "$\\sqrt{65}$'i $\\sqrt{64}=8$'in solunda sanar; oysa $\\sqrt{65}>8$.",
+   "DOĞRU",
+   "$72$'yi $7{,}2$ gibi okuyup $7$ ile $8$ arasında sanar; oysa $\\sqrt{72}>8$.",
+   "$\\sqrt{48}$'i $\\sqrt{49}=7$'nin sağında sanar; oysa $\\sqrt{48}<7$."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0141",
+   "konu": "8.3.1",
+   "zorluk": 2,
+   "s": "Elif $\\sqrt{27}+2\\sqrt{12}$ işlemini şu adımlarla yapıyor: Adım 1: $\\sqrt{27}=\\sqrt{9\\cdot3}=3\\sqrt{3}$. Adım 2: $2\\sqrt{12}=2\\sqrt{4\\cdot3}=4\\sqrt{3}$. Adım 3: $3\\sqrt{3}+4\\sqrt{3}=7\\sqrt{3}$. Adım 4: $7\\sqrt{3}=\\sqrt{7\\cdot3}=\\sqrt{21}$. Elif ilk hatayı hangi adımda yapmıştır?",
+   "o": [
+    "Adım 1",
+    "Adım 2",
+    "Adım 3",
+    "Adım 4"
+   ],
+   "c": 3,
+   "a": "Adım 1, 2 ve 3 doğrudur. Adım 4'te katsayı $7$ kök içine alınırken karesi alınmalıdır: $7\\sqrt3=\\sqrt{49\\cdot3}=\\sqrt{147}$, $\\sqrt{21}$ değildir.",
+   "kaynak": "ozgun"
+  },
+  "tip": "K2",
+  "kazanim": "8.1.3.3",
+  "hafta": "2026-10-26",
+  "ilk": "2026-11-09",
+  "hata": [
+   "$\\sqrt{9\\cdot3}=3\\sqrt{3}$'ü yanlış sanır; oysa $9$ kök dışına $3$ olarak çıkar.",
+   "$2\\sqrt{4\\cdot3}=2\\cdot2\\sqrt3=4\\sqrt3$'ü yanlış sanır; oysa katsayı çarpılır.",
+   "Aynı köklü terimlerin katsayılarını toplamayı yanlış sanır; oysa $3+4=7$ doğrudur.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0142",
+   "konu": "8.3.1",
+   "zorluk": 2,
+   "s": "Alanı $60$ cm$^{2}$ olan bir dikdörtgenin kısa kenarı $\\sqrt{15}$ cm'dir. Bu dikdörtgenin çevresi kaç cm'dir?",
+   "o": [
+    "$8+2\\sqrt{15}$",
+    "$5\\sqrt{15}$",
+    "$4+2\\sqrt{15}$",
+    "$10\\sqrt{15}$"
+   ],
+   "c": 3,
+   "a": "$60=\\sqrt{3600}$ olduğundan uzun kenar $\\dfrac{\\sqrt{3600}}{\\sqrt{15}}=\\sqrt{240}=4\\sqrt{15}$ cm'dir. Çevre $2(\\sqrt{15}+4\\sqrt{15})=10\\sqrt{15}$ cm olur.",
+   "kaynak": "ozgun"
+  },
+  "tip": "K3",
+  "kazanim": "8.1.3.4",
+  "hafta": "2026-11-02",
+  "ilk": "2026-11-16",
+  "hata": [
+   "Uzun kenarı $60\\div15=4$ bulur, köklü çarpanı atar: $2(\\sqrt{15}+4)$.",
+   "Çevre yerine yalnız iki kenarın toplamını ($\\sqrt{15}+4\\sqrt{15}$) yazar.",
+   "Uzun kenarı $\\sqrt{60}\\div\\sqrt{15}=2$ bulur: $2(\\sqrt{15}+2)$.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0143",
+   "konu": "8.3.1",
+   "zorluk": 2,
+   "s": "Alanları $98$, $50$ ve $18$ cm$^{2}$ olan üç karenin birer kenarı uç uca eklenerek bir doğru parçası oluşturuluyor. Bu doğru parçası, en büyük karenin bir kenarından kaç cm uzundur?",
+   "o": [
+    "$34\\sqrt{2}$",
+    "$15\\sqrt{2}$",
+    "$8\\sqrt{2}$",
+    "$2\\sqrt{17}$"
+   ],
+   "c": 2,
+   "a": "Kenarlar $\\sqrt{98}=7\\sqrt2$, $\\sqrt{50}=5\\sqrt2$, $\\sqrt{18}=3\\sqrt2$ cm'dir. Fark, diğer iki kenarın toplamıdır: $5\\sqrt2+3\\sqrt2=8\\sqrt2$ cm.",
+   "kaynak": "ozgun"
+  },
+  "tip": "K4",
+  "kazanim": "8.1.3.5",
+  "hafta": "2026-11-09",
+  "ilk": "2026-11-23",
+  "hata": [
+   "$\\sqrt{50}=25\\sqrt2$ ve $\\sqrt{18}=9\\sqrt2$ yazar (çarpanı karekök almadan çıkarır), $25+9=34$.",
+   "En büyük karenin kenarını çıkarmayı unutur, üç kenarın toplamını ($7+5+3=15$) yazar.",
+   "DOĞRU",
+   "Kökleri toplar: $\\sqrt{50}+\\sqrt{18}=\\sqrt{68}=2\\sqrt{17}$."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0144",
+   "konu": "8.3.1",
+   "zorluk": 2,
+   "s": "$2\\sqrt{18}$ ile çarpıldığında sonucu doğal sayı yapan sayı aşağıdakilerden hangisidir?",
+   "o": [
+    "$\\sqrt{2}$",
+    "$\\sqrt{6}$",
+    "$\\sqrt{3}$",
+    "$\\sqrt{12}$"
+   ],
+   "c": 0,
+   "a": "$2\\sqrt{18}=2\\cdot3\\sqrt2=6\\sqrt2$. $6\\sqrt2\\cdot\\sqrt2=6\\cdot2=12$ doğal sayıdır. Diğer çarpanlarla $6\\sqrt6$, $12\\sqrt3$, $12\\sqrt6$ elde edilir.",
+   "kaynak": "ozgun"
+  },
+  "tip": "K5",
+  "kazanim": "8.1.3.6",
+  "hafta": "2026-11-09",
+  "ilk": "2026-11-23",
+  "hata": [
+   "DOĞRU",
+   "$2$ ile $3$'ü birlikte düşünüp $\\sqrt6$ seçer; sonuç $12\\sqrt3$ olur.",
+   "$18=9\\cdot2$'de kök dışına çıkan $3$'e bakıp $\\sqrt3$ ile tamamlanır sanır; sonuç $6\\sqrt6$ olur.",
+   "$18\\cdot12$ çarpımını tam kare sanır; sonuç $12\\sqrt6$ olur."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0145",
+   "konu": "8.3.1",
+   "zorluk": 1,
+   "s": "Aşağıdaki eşitliklerden hangisi doğrudur?",
+   "o": [
+    "$\\sqrt{1{,}6}=0{,}4$",
+    "$\\sqrt{0{,}4}=0{,}2$",
+    "$\\sqrt{0{,}0009}=0{,}03$",
+    "$\\sqrt{0{,}25}=0{,}05$"
+   ],
+   "c": 2,
+   "a": "$\\sqrt{0{,}0009}=\\sqrt{\\dfrac{9}{10000}}=\\dfrac{3}{100}=0{,}03$ olur. Sağlama: $0{,}2^2=0{,}04$, $0{,}05^2=0{,}0025$ ve $0{,}4^2=0{,}16$ olduğundan diğerleri yanlıştır.",
+   "kaynak": "ozgun"
+  },
+  "tip": "K6",
+  "kazanim": "8.1.3.7",
+  "hafta": "2026-11-23",
+  "ilk": "2026-12-07",
+  "hata": [
+   "$16$'nın karekökünü alıp virgülü gelişigüzel koymuş; oysa $0{,}4^2=0{,}16$.",
+   "$4$ tam kare olduğu için $0{,}4$'ü de tam kare gibi almış; oysa $0{,}2^2=0{,}04$.",
+   "DOĞRU",
+   "Karekökte virgülden sonraki basamak sayısını yarıya indirmemiş; oysa $0{,}05^2=0{,}0025$."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0146",
+   "konu": "8.3.1",
+   "zorluk": 3,
+   "s": "Aşağıdakilerden hangisi her zaman bir irrasyonel sayıdır?",
+   "o": [
+    "İki farklı irrasyonel sayının çarpımı",
+    "Bir rasyonel sayı ile bir irrasyonel sayının toplamı",
+    "İki farklı irrasyonel sayının toplamı",
+    "Bir rasyonel sayı ile bir irrasyonel sayının çarpımı"
+   ],
+   "c": 1,
+   "a": "Toplam rasyonel olsaydı, ondan rasyonel sayıyı çıkarınca irrasyonel sayı da rasyonel çıkardı; bu olamaz. Diğerleri rasyonel olabilir: $0\\cdot\\sqrt2=0$, $\\sqrt2+(-\\sqrt2)=0$, $\\sqrt2\\cdot\\sqrt8=4$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "K7",
+  "kazanim": "8.1.3.8",
+  "hafta": "2026-11-23",
+  "ilk": "2026-12-07",
+  "hata": [
+   "$\\sqrt2\\cdot\\sqrt8=4$ gibi bir örnek aramamış.",
+   "DOĞRU",
+   "$\\sqrt2+(-\\sqrt2)=0$ gibi bir örnek aramamış.",
+   "Rasyonel sayının $0$ olabileceğini düşünmemiş: $0\\cdot\\sqrt2=0$."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0147",
+   "konu": "8.4.1",
+   "zorluk": 1,
+   "s": "Şekildeki sütun grafiği, bir kütüphanede bir haftanın beş gününde ödünç verilen kitap ve dergi sayılarını göstermektedir. Kaç günde ödünç verilen kitap sayısı, dergi sayısından en az 20 fazladır?",
+   "o": [
+    "1",
+    "4",
+    "2",
+    "3"
+   ],
+   "c": 3,
+   "a": "Kitap-dergi farkı: Pzt 20, Sal 0, Çar 30, Per 10, Cum 20. Fark en az 20 olan gün sayısı 3'tür.",
+   "sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ödünç verilen sayısı</text><text x=\"26\" y=\"153\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><line x1=\"30\" y1=\"132.7\" x2=\"294\" y2=\"132.7\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"135.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">10</text><line x1=\"30\" y1=\"115.3\" x2=\"294\" y2=\"115.3\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"118.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">20</text><line x1=\"30\" y1=\"98\" x2=\"294\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"101\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">30</text><line x1=\"30\" y1=\"80.7\" x2=\"294\" y2=\"80.7\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"83.7\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">40</text><line x1=\"30\" y1=\"63.3\" x2=\"294\" y2=\"63.3\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"66.3\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">50</text><line x1=\"30\" y1=\"46\" x2=\"294\" y2=\"46\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"49\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">60</text><rect x=\"35.3\" y=\"80.7\" width=\"21.1\" height=\"69.3\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"56.4\" y=\"115.3\" width=\"21.1\" height=\"34.7\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"88.1\" y=\"98\" width=\"21.1\" height=\"52\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"109.2\" y=\"98\" width=\"21.1\" height=\"52\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"140.9\" y=\"63.3\" width=\"21.1\" height=\"86.7\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"162\" y=\"115.3\" width=\"21.1\" height=\"34.7\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"193.7\" y=\"115.3\" width=\"21.1\" height=\"34.7\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"214.8\" y=\"132.7\" width=\"21.1\" height=\"17.3\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"246.5\" y=\"46\" width=\"21.1\" height=\"104\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"267.6\" y=\"80.7\" width=\"21.1\" height=\"69.3\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"150\" x2=\"30\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"56.4\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Pzt</text><text x=\"109.2\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Sal</text><text x=\"162\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Çar</text><text x=\"214.8\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Per</text><text x=\"267.6\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Cum</text><rect x=\"96\" y=\"16\" width=\"9\" height=\"9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"108\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Kitap</text><rect x=\"150\" y=\"16\" width=\"9\" height=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"162\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Dergi</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "V1",
+  "kazanim": "8.4.1.1",
+  "hafta": "2026-11-30",
+  "ilk": "2026-12-14",
+  "hata": [
+   "Farkın tam 20 olduğu günleri saymayıp yalnız 20'den büyük olanı almış.",
+   "Kitap sayısının dergiden yalnızca fazla olduğu günleri saymış, farkı denetlememiş.",
+   "Fark 20 olan günleri sayıp 30 olan günü atlamış.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0148",
+   "konu": "8.4.1",
+   "zorluk": 2,
+   "s": "Şekildeki çizgi grafiği, bir mağazada altı ay boyunca satılan bisiklet ve paten sayılarını göstermektedir. Hangi ay aralığında bisiklet satışı artarken paten satışı azalmıştır?",
+   "o": [
+    "Mart - Nisan",
+    "Ocak - Şubat",
+    "Şubat - Mart",
+    "Mayıs - Haziran"
+   ],
+   "c": 0,
+   "a": "Mart-Nisan'da bisiklet 30'dan 40'a çıkmış, paten 50'den 30'a düşmüştür. Diğer aralıkların hiçbirinde bu durum yoktur.",
+   "sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Aylık satış sayısı</text><text x=\"26\" y=\"153\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><line x1=\"30\" y1=\"129.2\" x2=\"294\" y2=\"129.2\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"132.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">10</text><line x1=\"30\" y1=\"108.4\" x2=\"294\" y2=\"108.4\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"111.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">20</text><line x1=\"30\" y1=\"87.6\" x2=\"294\" y2=\"87.6\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"90.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">30</text><line x1=\"30\" y1=\"66.8\" x2=\"294\" y2=\"66.8\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"69.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">40</text><line x1=\"30\" y1=\"46\" x2=\"294\" y2=\"46\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"49\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">50</text><polyline points=\"52,108.4 96,87.6 140,87.6 184,66.8 228,46 272,66.8\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"108.4\" r=\"2.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"96\" cy=\"87.6\" r=\"2.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"140\" cy=\"87.6\" r=\"2.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"184\" cy=\"66.8\" r=\"2.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"228\" cy=\"46\" r=\"2.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"272\" cy=\"66.8\" r=\"2.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><polyline points=\"52,87.6 96,66.8 140,46 184,87.6 228,66.8 272,46\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"2\" stroke-dasharray=\"6 3\"/><circle cx=\"52\" cy=\"87.6\" r=\"2.6\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"96\" cy=\"66.8\" r=\"2.6\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"140\" cy=\"46\" r=\"2.6\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"184\" cy=\"87.6\" r=\"2.6\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"228\" cy=\"66.8\" r=\"2.6\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><circle cx=\"272\" cy=\"46\" r=\"2.6\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"150\" x2=\"30\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"52\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Ocak</text><text x=\"96\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Şubat</text><text x=\"140\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Mart</text><text x=\"184\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Nisan</text><text x=\"228\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Mayıs</text><text x=\"272\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Haziran</text><rect x=\"87\" y=\"16\" width=\"9\" height=\"9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"99\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Bisiklet</text><rect x=\"159\" y=\"16\" width=\"9\" height=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"171\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Paten</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "V2",
+  "kazanim": "8.4.1.1",
+  "hafta": "2026-11-30",
+  "ilk": "2026-12-14",
+  "hata": [
+   "DOĞRU",
+   "Her iki satışın da arttığı aralığı seçmiş.",
+   "Bisikletin değişmediği aralığı seçmiş, paten artışını görmemiş.",
+   "Hangi serinin arttığını karıştırıp rolleri ters okumuş."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0149",
+   "konu": "8.4.1",
+   "zorluk": 3,
+   "s": "Grafikte dört 8. sınıf şubesindeki öğrencilerin tercih ettiği spor dalları gösterilmiştir. Her öğrenci bir dal seçmiştir. Öğrenci sayısı en fazla olan şubede, dört şubenin toplamında en çok tercih edilen dalı seçen kaç öğrenci vardır?",
+   "o": [
+    "$130$",
+    "$50$",
+    "$90$",
+    "$40$"
+   ],
+   "c": 3,
+   "a": "Şubeler: 8/A $60$, 8/B $90$, 8/C $80$, 8/D $80$; en kalabalık 8/B. Dallar: futbol $100$, basketbol $80$, voleybol $130$; en çok voleybol. 8/B'de voleybolu $40$ öğrenci seçmiştir.",
+   "sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Tercih edilen spor dalı</text><text x=\"26\" y=\"153\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">0</text><line x1=\"30\" y1=\"129.2\" x2=\"294\" y2=\"129.2\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"132.2\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">10</text><line x1=\"30\" y1=\"108.4\" x2=\"294\" y2=\"108.4\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"111.4\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">20</text><line x1=\"30\" y1=\"87.6\" x2=\"294\" y2=\"87.6\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"90.6\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">30</text><line x1=\"30\" y1=\"66.8\" x2=\"294\" y2=\"66.8\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"69.8\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">40</text><line x1=\"30\" y1=\"46\" x2=\"294\" y2=\"46\" stroke=\"#9AA3C7\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"26\" y=\"49\" font-size=\"9\" text-anchor=\"end\" fill=\"#141B3F\">50</text><rect x=\"36.6\" y=\"87.6\" width=\"17.6\" height=\"62.4\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"54.2\" y=\"108.4\" width=\"17.6\" height=\"41.6\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"71.8\" y=\"129.2\" width=\"17.6\" height=\"20.8\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"102.6\" y=\"108.4\" width=\"17.6\" height=\"41.6\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"120.2\" y=\"87.6\" width=\"17.6\" height=\"62.4\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"137.8\" y=\"66.8\" width=\"17.6\" height=\"83.2\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"168.6\" y=\"66.8\" width=\"17.6\" height=\"83.2\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"186.2\" y=\"129.2\" width=\"17.6\" height=\"20.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"203.8\" y=\"87.6\" width=\"17.6\" height=\"62.4\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"234.6\" y=\"129.2\" width=\"17.6\" height=\"20.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"252.2\" y=\"108.4\" width=\"17.6\" height=\"41.6\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><rect x=\"269.8\" y=\"46\" width=\"17.6\" height=\"104\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"150\" x2=\"30\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"63\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">8/A</text><text x=\"129\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">8/B</text><text x=\"195\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">8/C</text><text x=\"261\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">8/D</text><rect x=\"45\" y=\"16\" width=\"9\" height=\"9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"57\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Futbol</text><rect x=\"105\" y=\"16\" width=\"9\" height=\"9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"117\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Basketbol</text><rect x=\"183\" y=\"16\" width=\"9\" height=\"9\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"195\" y=\"24\" font-size=\"10\" text-anchor=\"start\" fill=\"#141B3F\">Voleybol</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "V3",
+  "kazanim": "8.4.1.1",
+  "hafta": "2026-11-30",
+  "ilk": "2026-12-14",
+  "hata": [
+   "Voleybolun dört şubedeki toplamını almış.",
+   "Öğrenci sayısı en fazla olan şube yerine voleybolun en yüksek sütununa (8/D) bakmış.",
+   "En kalabalık şubenin bütün öğrencilerini almış.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0150",
+   "konu": "8.4.1",
+   "zorluk": 2,
+   "s": "Şekildeki daire grafiği, bir okuldaki öğrencilerin kulüp tercihlerini göstermektedir. Satranç kulübüne 18 öğrenci yazıldığına göre robotik kulübüne kaç öğrenci yazılmıştır?",
+   "o": [
+    "63",
+    "140",
+    "162",
+    "118"
+   ],
+   "c": 0,
+   "a": "$40^\\circ$ için 18 öğrenci varsa $20^\\circ$ için 9 öğrenci vardır. Robotik: $140^\\circ = 7 \\cdot 20^\\circ$ olduğundan $7 \\cdot 9 = 63$ öğrenci.",
+   "sekil": "<svg viewBox=\"0 0 290 150\"><path d=\"M 75 75 L 75 13 A 62 62 0 0 1 114.9 27.5 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"34\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"43\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Satranç 40°</text><path d=\"M 75 75 L 114.9 27.5 A 62 62 0 0 1 75 137 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"56\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"65\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Robotik 140°</text><path d=\"M 75 75 L 75 137 A 62 62 0 0 1 13.9 64.2 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"78\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"87\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Tiyatro 100°</text><path d=\"M 75 75 L 13.9 64.2 A 62 62 0 0 1 75 13 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"100\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"109\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Müzik 80°</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "V4",
+  "kazanim": "8.4.1.2",
+  "hafta": "2026-12-14",
+  "ilk": "2026-12-28",
+  "hata": [
+   "DOĞRU",
+   "Dilimin merkez açısını öğrenci sayısı sanmış.",
+   "Toplam öğrenci sayısını (18 · 9 = 162) bulup orada bırakmış.",
+   "Açı farkı olan 100'ü öğrenci sayısına eklemiş (18 + 100)."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0151",
+   "konu": "8.4.1",
+   "zorluk": 2,
+   "s": "Tabloda bir kitaplıktaki kitapların türlere göre sayısı verilmiştir. Kitaplığa 6 tane daha şiir kitabı eklenirse bu veriler bir daire grafiğiyle gösterildiğinde şiir kitaplarını gösteren dilimin merkez açısı kaç derece olur?",
+   "o": [
+    "$150^\\circ$",
+    "$60^\\circ$",
+    "$120^\\circ$",
+    "$72^\\circ$"
+   ],
+   "c": 2,
+   "a": "Eklemeden sonra şiir 10, toplam $12+8+10=30$ olur. Merkez açı $\\dfrac{10}{30}\\cdot 360^\\circ=120^\\circ$.",
+   "sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Tür</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kitap sayısı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Roman</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Hikâye</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Şiir</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "V5",
+  "kazanim": "8.4.1.2",
+  "hafta": "2026-12-14",
+  "ilk": "2026-12-28",
+  "hata": [
+   "Toplamı 24 olarak bırakıp yalnız şiir sayısını güncellemiş (10 / 24).",
+   "Ekleme öncesindeki durumu hesaplamış (4 / 24).",
+   "DOĞRU",
+   "Eklenen 6 kitabı son değer yerine kullanmış (6 / 30)."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0152",
+   "konu": "8.4.1",
+   "zorluk": 2,
+   "s": "Şekildeki sütun grafiği, bir kafede bir günde satılan çay, kahve ve süt bardağı sayılarını göstermektedir. Bu veriler daire grafiğiyle gösterilirse çay, kahve ve süt dilimlerinin merkez açıları sırasıyla hangisi olur?",
+   "o": [
+    "$20^\\circ, 10^\\circ, 30^\\circ$",
+    "$120^\\circ, 60^\\circ, 180^\\circ$",
+    "$180^\\circ, 60^\\circ, 120^\\circ$",
+    "$60^\\circ, 30^\\circ, 90^\\circ$"
+   ],
+   "c": 1,
+   "a": "Toplam $20+10+30=60$ bardaktır. Her bardak $360^\\circ:60=6^\\circ$ eder. Açılar: $120^\\circ$, $60^\\circ$, $180^\\circ$.",
+   "sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Satılan bardak sayısı</text><rect x=\"47.7\" y=\"74\" width=\"26\" height=\"76\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"60.7\" y=\"71\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">20</text><rect x=\"141\" y=\"112\" width=\"26\" height=\"38\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"154\" y=\"109\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><rect x=\"234.3\" y=\"36\" width=\"26\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"247.3\" y=\"33\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">30</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"60.7\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Çay</text><text x=\"154\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Kahve</text><text x=\"247.3\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Süt</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "V6",
+  "kazanim": "8.4.1.2",
+  "hafta": "2026-12-14",
+  "ilk": "2026-12-28",
+  "hata": [
+   "Satış sayılarını doğrudan derece yazmış.",
+   "DOĞRU",
+   "Değerleri doğru oranlayıp açıları ters sırada yazmış.",
+   "Her bir bardak için 3 derece almış, toplamın 360 olması gerektiğini unutmuş."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0153",
+   "konu": "8.4.1",
+   "zorluk": 1,
+   "s": "Bir okul, öğrencilerinin okula geliş biçimlerini (yürüyerek, servisle, bisikletle) ve her biçimin tüm öğrencilerin ne kadarını oluşturduğunu göstermek istiyor. Bunun için hangi grafik türü ve neden uygundur?",
+   "o": [
+    "Çizgi grafiği; çünkü zaman içindeki değişim görülür",
+    "Sütun grafiği; çünkü bütünün parçaları tek bir sütunda toplanır",
+    "Daire grafiği; çünkü parçaların bütün içindeki payı görülür",
+    "Çizgi grafiği; çünkü noktaların birleşimi bütünü gösterir"
+   ],
+   "c": 2,
+   "a": "Amaç, her biçimin bütünün ne kadarını oluşturduğunu göstermektir. Parça-bütün ilişkisi daire grafiğiyle en iyi gösterilir.",
+   "kaynak": "ozgun"
+  },
+  "tip": "V7",
+  "kazanim": "8.4.1.2",
+  "hafta": "2026-12-14",
+  "ilk": "2026-12-28",
+  "hata": [
+   "Amaç pay göstermekken zamanla değişimi gösteren türü seçmiş.",
+   "Sütun grafiğinin parçaları bütün içinde göstermediğini düşünmemiş.",
+   "DOĞRU",
+   "Çizgi grafiğinin payı gösterdiğini sanmış."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0154",
+   "konu": "8.4.1",
+   "zorluk": 3,
+   "s": "Grafikte bir okuldaki öğrencilerin en sevdiği kitap türlerinin dağılımı merkez açılarıyla verilmiştir. Her öğrenci bir tür seçmiştir. Romanı seçenler hikâyeyi seçenlerden $8$ kişi fazla olduğuna göre şiir ile denemeyi seçenler toplam kaç kişidir?",
+   "o": [
+    "80",
+    "16",
+    "24",
+    "108"
+   ],
+   "c": 2,
+   "a": "Roman-hikâye açı farkı $36^\\circ$ ve 8 kişidir; $9^\\circ$ için 2 kişi eder. Şiir ve deneme: $72^\\circ+36^\\circ=108^\\circ=12\\cdot9^\\circ$; $12\\cdot2=24$ kişi.",
+   "sekil": "<svg viewBox=\"0 0 290 150\"><path d=\"M 75 75 L 75 13 A 62 62 0 0 1 111.4 125.2 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"34\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"43\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Roman 144°</text><path d=\"M 75 75 L 111.4 125.2 A 62 62 0 0 1 16 94.2 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"56\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"65\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Hikâye 108°</text><path d=\"M 75 75 L 16 94.2 A 62 62 0 0 1 38.6 24.8 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"78\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"87\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Şiir 72°</text><path d=\"M 75 75 L 38.6 24.8 A 62 62 0 0 1 75 13 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"100\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"109\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Deneme 36°</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "V8",
+  "kazanim": "8.4.1.2",
+  "hafta": "2026-12-14",
+  "ilk": "2026-12-28",
+  "hata": [
+   "Bütün öğrencilerin sayısını bulup orada bitirmiş.",
+   "Yalnız şiiri seçenleri bulmuş, denemeyi eklememiş.",
+   "DOĞRU",
+   "Şiir ve deneme dilimlerinin açı toplamını öğrenci sayısı sanmış."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0155",
+   "konu": "8.5.1",
+   "zorluk": 1,
+   "s": "Bir kutuda 7 kırmızı kart vardır. Mor kart sayısı kırmızı kart sayısından 5 fazla, yeşil kart sayısı ise mor kart sayısının yarısı kadardır. Kutudan bakmadan bir kart çekilecektir. Bu çekilişin olası durum sayısı kaçtır?",
+   "o": [
+    "25",
+    "31",
+    "3",
+    "19"
+   ],
+   "c": 0,
+   "a": "Mor: $7+5=12$, yeşil: $12:2=6$. Olası durum sayısı kart sayısına eşittir: $7+12+6=25$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "O1",
+  "kazanim": "8.5.1.1",
+  "hafta": "2026-12-14",
+  "ilk": "2026-12-28",
+  "hata": [
+   "DOĞRU",
+   "Yeşil kart sayısını mor kart sayısına eşit almış (7 + 12 + 12).",
+   "Renk çeşidini olası durum sayısı sanmış.",
+   "Yeşil kartları saymayı unutmuş (7 + 12)."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0156",
+   "konu": "8.5.1",
+   "zorluk": 1,
+   "s": "Şekildeki eş dilimli çark çevrilip kendiliğinden durduğunda ok bir renkte kalacaktır. Aşağıdakilerden hangisi doğrudur?",
+   "o": [
+    "Mavide durma olasılığı, gride durma olasılığından daha fazladır.",
+    "Dört renk olduğu için dört renkte durma olasılıkları eşittir.",
+    "Turuncuda durma olasılığı, yeşilde durma olasılığından daha fazladır.",
+    "Yeşilde durma olasılığı, gride durma olasılığından daha fazladır."
+   ],
+   "c": 0,
+   "a": "Çarkta $3$ mavi, $1$ turuncu, $2$ yeşil ve $2$ gri dilim vardır. Mavi dilim sayısı gri dilim sayısından fazla olduğundan mavide durma olasılığı daha fazladır.",
+   "sekil": "<svg viewBox=\"0 0 260 160\"><path d=\"M 80 85 L 80 17 A 68 68 0 0 1 128.1 36.9 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 128.1 36.9 A 68 68 0 0 1 148 85 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 148 85 A 68 68 0 0 1 128.1 133.1 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 128.1 133.1 A 68 68 0 0 1 80 153 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 80 153 A 68 68 0 0 1 31.9 133.1 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 31.9 133.1 A 68 68 0 0 1 12 85 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 12 85 A 68 68 0 0 1 31.9 36.9 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 80 85 L 31.9 36.9 A 68 68 0 0 1 80 17 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><polygon points=\"74,4 86,4 80,20\" fill=\"#141B3F\"/><rect x=\"170\" y=\"50\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"59\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Mavi</text><rect x=\"170\" y=\"72\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"81\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Turuncu</text><rect x=\"170\" y=\"94\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"103\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Yeşil</text><rect x=\"170\" y=\"116\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"185\" y=\"125\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Gri</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "O2",
+  "kazanim": "8.5.1.2",
+  "hafta": "2026-12-14",
+  "ilk": "2026-12-28",
+  "hata": [
+   "DOĞRU",
+   "Renk çeşidi sayısına bakıp hepsini eşit sanmış.",
+   "Tek dilimli rengi daha olası sanmış.",
+   "Dilim sayıları eşit olan yeşil ile griyi karşılaştırmada birini fazla sanmış."
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0157",
+   "konu": "8.5.1",
+   "zorluk": 2,
+   "s": "Bir torbada yalnız renkleri farklı $8$ kırmızı, $5$ mavi ve $2$ yeşil top vardır. Torbadan rastgele bir top çekildiğinde üç rengin de gelme olasılığı eşit olsun isteniyor. Hiç top çıkarılmadan torbaya en az kaç top eklenmelidir?",
+   "o": [
+    "$6$",
+    "$3$",
+    "$24$",
+    "$9$"
+   ],
+   "c": 3,
+   "a": "Üç renkten de eşit sayıda top olmalıdır. Kırmızı $8$ olduğundan $8-5=3$ mavi ve $8-2=6$ yeşil eklenir; toplam $3+6=9$ top.",
+   "kaynak": "ozgun"
+  },
+  "tip": "O3",
+  "kazanim": "8.5.1.2",
+  "hafta": "2026-12-14",
+  "ilk": "2026-12-28",
+  "hata": [
+   "Yalnız yeşilleri kırmızıya eşitlemiş, mavileri unutmuş.",
+   "Yalnız mavileri kırmızıya eşitlemiş, yeşilleri unutmuş.",
+   "Eklenen top sayısı yerine torbadaki son top sayısını bulmuş.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "8-0158",
+   "konu": "8.5.1",
+   "zorluk": 3,
+   "s": "Bir torbada yalnızca sarı, yeşil ve kırmızı toplam 12 top vardır. Her renkten en az bir top vardır. Sarı top sayısı yeşil top sayısından, yeşil top sayısı kırmızı top sayısından fazladır. Torbada en çok kaç sarı top olabilir?",
+   "o": [
+    "11",
+    "10",
+    "8",
+    "9"
+   ],
+   "c": 3,
+   "a": "Sarı en çok olsun diye diğerleri en az olmalı: kırmızı 1, yeşil 2. Sarı $12-1-2=9$ olur; $9>2>1$ koşulu sağlanır.",
+   "kaynak": "ozgun"
+  },
+  "tip": "O4",
+  "kazanim": "8.5.1.2",
+  "hafta": "2026-12-14",
+  "ilk": "2026-12-28",
+  "hata": [
+   "Yeşil topun hiç olmayabileceğini düşünmüş.",
+   "Yeşilin kırmızıdan fazla olması koşulunu atlayıp ikisini 1 almış.",
+   "Yeşili kırmızıdan 2 fazla alarak gereğinden fazla top ayırmış.",
+   "DOĞRU"
+  ]
+ }
+]
