@@ -48,6 +48,6 @@ for x in out:
     if 'sekil' in q:
         k=P+f"kor/{q['id']}"; open(k+'.svg','w').write(q['sekil'].replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" ',1))
         subprocess.run(['rsvg-convert','-w','600','-b','white',k+'.svg','-o',k+'.png'],check=True); os.remove(k+'.svg'); t+=f"\nŞekil: {k}.png"
-    L['kolay' if q['zorluk']==1 else 'ortazor'].append(t)
-L['ortazor1']=L['ortazor'][:(len(L['ortazor'])+1)//2]; L['ortazor2']=L['ortazor'][len(L['ortazor1']):]; del L['ortazor']
+    L['hepsi'].append(t)
+m=(len(L['hepsi'])+1)//2; L={'haiku1':L['hepsi'][:m],'haiku2':L['hepsi'][m:]}
 for k,v in L.items(): open(P+f'kor/{k}.md','w').write("\n\n".join(v)+"\n"); print(k,len(v))

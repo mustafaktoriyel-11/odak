@@ -8,6 +8,12 @@ Yeni oturum buradan başlar. Mustafa'nın istediği: yıl sonuna kadar her sın�
 - Ana dala gönderme yalnız Mustafa "gönder" deyince.
 - **Mustafa (19 Aralık 17:12): "Her defasında soruları kontrol etmek istemiyorum."** Partiler ona onaya sunulmaz, inceleme sayfası yapılmaz. Ana model her soruyu kendisi okur, kuşkulu soruyu düzeltir ya da atar; yalnız onun karar vermesi gereken bir konu varsa tek soruyla sorar.
 - **Mustafa (19 Aralık 17:23): biten partiler (yalnız bu not + `izinde-arac/parti*` klasörleri) ana dala ona AYRICA SORULMADAN gönderilir; her 100 soruda rastgele 5'i ona gösterilir.** Uygulama kodu, `veri/` ve `[apk]` için "gönder" kuralı sürer.
+- **Mustafa (19 Aralık 22:08), kota kararları; 10. sınıftan itibaren geçerli:**
+  - Yazımı parti başına 2 Sonnet ajanı yapar.
+  - Kör çözümün TAMAMINI önce Haiku yapar; Sonnet yalnız anahtarla uyuşmayan (ya da "sorun" yazılan) sorulara bakar.
+  - Ajan bitişlerinde ara rapor yazılmaz; ana model soruları ve şekilleri tek seferde okur.
+  - **Mezun için ayrı soru YAZILMAZ**; Mezun soruları 9-12 partilerinden seçilir.
+  - Parti bitince durulur; sonraki sınıf Mustafa isteyince başlar.
 - Lisede Anadolu lisesi planı esas; fen lisesi planı biraz farklı (11 aynı), kullanılmıyor.
 - Yapılacak küçük düzeltme: `mufredat.json` 8.11.1 adındaki "dönme" çıkarılır (planda yok). Mevcut sorularda da plan dışı içerik taranır.
 - Soru dili, zorluk ve yanlış şıklar için Mustafa'nın pilotta işaretledikleri bu dosyaya örnek olarak yazılır.
@@ -54,7 +60,7 @@ Konu dağılımı: o günlerde AÇIK konulara yaz (açılış = `hafta` + 14 gü
 - **Kapsam:** her sınıfta 18 Ocak haftasına kadar işlenen BÜTÜN konular. 2. dönem konusu (8 Şubat ve sonrası) 1. aşamada yazılmaz; 8.7.1 gibi dönemi aşan konunun yalnız başlangıcı varsa 2. aşamaya kalır.
 - **Sayı:** dağıtım 28 Aralık'ta başlarsa 24 Ocak'a kadar 28 gün x 4 yeni = sınıf başına `ilk` < 25 Ocak olan 112 soru. Son haftaların soruları 14 gün kuralıyla sömestrde açılır; bunlar 112'ye EK sayılır.
 - **Sömestr seti (25 Ocak – 7 Şubat, Adım 0 koduna eklenecek ÖNERİ):** günde 5 sorunun 5'i de 1. dönem konularından genel tekrar, 5'i 5 ayrı konudan. Öncelik: (1) hiç görülmemiş sorular (sömestrde açılanlar + `harman` işaretliler), (2) en uzun süredir görülmeyenler, en az 15 gün önce çıkmış. Yeni soru şartı yok.
-- `harman: true` = en az iki konuyu birleştiren dönem tekrarı sorusu (`konular` alanı); 9-Mezun partilerinde de sınıf başına ~10 tane yazılsın.
+- `harman: true` = en az iki konuyu birleştiren dönem tekrarı sorusu (`konular` alanı); 9-12 partilerinde de sınıf başına ~10 tane yazılsın.
 
 | Sınıf | Toplam yeni | 25 Ocak'tan önce açık | Sömestrde açılan | Harman |
 |---|---|---|---|---|
@@ -63,6 +69,7 @@ Konu dağılımı: o günlerde AÇIK konulara yaz (açılış = `hafta` + 14 gü
 | 7 | 132 | 112 | 20 | 20 |
 | 8 | 123 | 112 | 11 | 11 |
 | 9 | 126 | 112 | 14 | 10 |
+| 10 | 126 | 112 | 14 | 10 |
 
 - 6.2.1-6.2.4'ün açılışı (4 ve 18 Ocak): Mustafa 19 Aralık'ta onayladı ("Sıra doğru").
 
@@ -84,14 +91,18 @@ Konu dağılımı: o günlerde AÇIK konulara yaz (açılış = `hafta` + 14 gü
 - Alt ajan kotası: yazım Sonnet 334.883, kör çözüm Sonnet 123.140 + Haiku 63.585; toplam 521.608, soru başına ~6.200 (pilotta ~9.900).
 - Yazarların düzeltilen hataları: daire grafiğinde "yüzde açıdan bulunamaz" yanlış bilgisi; hatayla uyuşmayan yanlış şık; renk adlı seri başka renkte çizildi (serilere renk adı verme); "birden fazla olay" sınırı. Uzun sayı listesini tek `$...$` içine yazma, telefonda taşar.
 
-## 4d. Parti günlüğü ve kaldığımız yer (hedef sınıf başına 112; sıra 7, 6, 5, 9, 10, 11, 12, Mezun; hedef artık §4a)
-- **8. sınıf: 112 tamam** (pilot-8, parti8-2). **7. sınıf: 112 tamam** (parti7-1, 7-0162 … 7-0273). **6. sınıf: 112 tamam** (parti6-1, 6-0201 … 6-0312). **5. sınıf: 120 tamam** (parti5-1, 5-0147 … 5-0266). Ek harman: parti6-2 (3), parti7-2 (20), parti8-3 (11). **9. sınıf: 126 tamam** (parti9-1, 9-0146 … 9-0271; 10'u harman). **SIRADAKİ: 10. sınıf.**
+## 4d. Parti günlüğü ve kaldığımız yer (hedef sınıf başına 112; sıra 7, 6, 5, 9, 10, 11, 12; Mezun 9-12'den seçilir; hedef artık §4a)
+- **8. sınıf: 112 tamam** (pilot-8, parti8-2). **7. sınıf: 112 tamam** (parti7-1, 7-0162 … 7-0273). **6. sınıf: 112 tamam** (parti6-1, 6-0201 … 6-0312). **5. sınıf: 120 tamam** (parti5-1, 5-0147 … 5-0266). Ek harman: parti6-2 (3), parti7-2 (20), parti8-3 (11). **9. sınıf: 126 tamam** (parti9-1, 9-0146 … 9-0271; 10'u harman). **10. sınıf: 126 tamam** (parti10-1, 10-0155 … 10-0280; 10'u harman). **SIRADAKİ: 11. sınıf (Mustafa isteyince).**
 - 7. sınıf (19 Aralık): 7.1.* 37, 7.2.* 45, 7.3.* 18, 7.4.* 12; zorluk 33/57/22; 43 şekilli. Kör çözüm 110/112 aynı: 7-0244'te Haiku yanıldı, 7-0199'un köküne açıklama eklendi. Kota: yazım Sonnet 388.688, kör çözüm Sonnet 144.921 + Haiku 75.825; toplam 609.434, soru başına ~5.400.
 - 6. sınıf (19 Aralık): 6.1.* 32, 6.4.* 39, 6.2.* 24, 6.3.* 17; zorluk 33/57/22; 32 şekilli. Kör çözüm 109/112 aynı: ikisinde Haiku yanıldı, 6-0242'nin köküne parça sayıları yazıldı. Kota: yazım Sonnet 352.528, kör çözüm Sonnet 133.893 + Haiku 65.463; toplam 551.884, soru başına ~4.900. Kök-yaprakta silinen yaprak SIRASINA konur (sona değil).
 - 5. sınıf + ek harman (19 Aralık, 154 soru): 5. sınıf 5.3.* 60, 5.1.* 30, 5.4.* 30; zorluk 32/63/25; 59 şekilli. Kör çözüm: 153 çözüldü, 153'ü anahtarla aynı; atlanan 5-0243 kodla sağlandı; 5-0167'nin açıları kör çözümden SONRA okunur çizgilere alındı (cevap aynı). Kota: yazım Sonnet 527.972, kör çözüm Sonnet 160.536 + Haiku 74.658; toplam 763.166, soru başına ~5.000.
 - **Yeni denetim `benzer.py SINIF KLASOR`:** köklerin benzerliği; 6 soru bankadakine yapıca çok yakın çıktı, yeniden yazıldı. Kör çözümden ÖNCE çalıştır. `hazirla.py` çıktısını `head` ile KESME (kör dosyaları yarım kalır).
 - Lise dosyasında `konu` alanı metindir (ortaokulda liste); `hazirla.py` ikisini de okur.
 - 9. sınıf (19 Aralık, 126 soru): 9.1.* 50, 9.2.* 46, 9.3.1 14, 9.4.1 14 + harmanlar bu sayıların içinde; zorluk 37/63/26; 56 şekilli. 9.4.2 ikinci dönemde bittiği için yazılmadı. Kör çözüm 126: 124'ü anahtarla aynı; 9-0218'de çizgi eksen yazısının üstünden geçiyordu (düzeltildi), 9-0237 kökü belirsizdi ("bütün gerçek sayılarda tanımlı" eklendi, 9-0235'e de). Kota: yazım Sonnet 560.678, kör çözüm Sonnet 140.302 + Haiku 71.153; toplam 772.133, soru başına ~6.100.
+- 10. sınıf (20 Aralık, 126 soru): 10.1.* 44, 10.2.* 19, 10.3.* 33, 10.4.1 16, 10.4.2 14 (harmanlar içinde); zorluk 36/63/27; 56 şekilli. 10.4.3 8 Şubat haftasında bittiği için yazılmadı (2. aşama). Kör çözüm: Haiku 126'nın 125'ini anahtarla aynı çözdü; 10-0161'de yanıldı, Sonnet anahtarı doğruladı. Kota: yazım Sonnet 361.749 (A ajanı 5 saatlik sınırda kesildi, sürdürüldükten sonraki sayı; kesilmeden önceki bölüm bu toplama girmemiş olabilir), kör çözüm Haiku 186.711 + Sonnet 48.115; toplam en az 596.575, soru başına ~4.700. Tek soru için açılan Sonnet ajanı bile 48 bin belirteç harcadı.
+- Ana model okumasında 10. sınıfta düzeltilenler: imkânsız üçgen alanı (iki kenarın çarpımının yarısından büyük alan), paralel olmayan "paralel" şekil, yanlış yerde köşegen kesişimi, cevabı gösteren 6 şekil, bankadakine ya da partideki başka soruya benzeyen sorular. Yazara şunu da söyle: şekil cevabı göstermesin, verilen alan mümkün olsun.
+- **10. sınıf sınırları (tymm ünite 260, 271, 244, 250):** 10.3.3'te büyük kuvvetin kalanı, faktöriyel ve 7 ile bölünebilme sayfada geçmiyor; bankadaki 10-0055, 10-0057, 10-0060, 10-0130 bu türden. 10.1.3-10.1.4'te Heron, abc/4R ve sinüs teoreminde 2R geçmiyor; 10-0022, 10-0105, 10-0108 bu türden. Adım 0'da çıkarılıp çıkarılmayacağı Mustafa'ya sorulacak.
+- `grafik.py`'ye `parabol`, `acik` (boş nokta) ve `dik` (dik açı işareti) eklendi. `hazirla.py` kör dosyalarını artık iki eşit Haiku dosyası (`haiku1.md`, `haiku2.md`) yapar.
 - `grafik.py`'ye `koor` (koordinat düzlemi) ve `aralik` (sayı doğrusunda aralık) eklendi.
 - **BANKA HATASI (9.1.4):** resmî içerik tam kare ve iki kare farkı özdeşlikleri + işlem özellikleri + çarpanlara ayırma (tymm.meb.gov.tr, ünite 21). Bankadaki 18 eski 9.1.4 sorusunun çoğu "a*b = ..." ikili işlem tanımı; programda YOK. Sonsuz iç içe kök sorusu da (9.1.1) program dışı. **KARAR (Mustafa, 19 Aralık 22:10: "Çıkart"):** Adım 0 yapılırken şu 14 soru bankadan çıkarılacak: 9-0007, 9-0025 … 9-0029, 9-0096 … 9-0103. Yerlerine parti9-1'deki 9.1.4 soruları geçer. Şimdi çıkarılmadı: `veri/` Adım 0'a kadar değişmiyor. (Sonsuz iç içe kök sorusu sorulmadı, ayrıca sorulacak.) Diğer lise sınıflarında da yazmadan önce tymm ünite sayfasından sınırlar okunsun (9. sınıf: ünite 21, 23, 83).
 - Ortak betikler `izinde-arac/uretim/` (yollar `/home/claude/ort`, `/home/claude/partiN`). Yeni şekiller: eş küp, plan, görünüm, prizma, açınım, nokta grafiği, kareli zemin, pergel çizimi. Yeni sınıf: `liste.py` (örnek `parti6-1/tip/liste.py`) + `tipkur.py SINIF liste.py` tip dosyalarını ZATEN VAR listesiyle kurar. Sıra: `kontrol.py` → ana model okur, düzeltir → `hazirla.py SINIF` → kör çözüm → yeniden `hazirla.py SINIF` (karşılaştırır).
@@ -101,10 +112,10 @@ Konu dağılımı: o günlerde AÇIK konulara yaz (açılış = `hafta` + 14 gü
 | Aşama | Kim |
 |---|---|
 | Konu başına soru tipi listesi (kazanım, tipik öğrenci hataları, 2 örnek soru) | Ana model |
-| Yazım: her tipten en çok 2-3 soru | Sonnet |
-| Kör çözüm: cevap ve açıklama GÖSTERİLMEDEN çözme | Kolay (1) Haiku; orta ve zor (2, 3) Sonnet, yazandan ayrı ajan |
+| Yazım | 2 Sonnet ajanı (parti başına) |
+| Kör çözüm: cevap ve açıklama GÖSTERİLMEDEN çözme | Hepsi önce Haiku; yalnız uyuşmayanlar Sonnet (yazandan ayrı ajan) |
 | Hesap sağlaması (Python), biçim, tekrar | Kod: `dogrula.py` ve geçici betikler |
-| Kör çözümle uyuşmayanlar | Ana model düzeltir ya da atar |
+| Sonnet'in de anahtarla uyuşmadığı sorular | Ana model düzeltir ya da atar |
 
 Kota: alt ajana yalnız ilgili konunun tip listesini ve biçim kurallarını ver, bütün depoyu okutma. Ajan sonucu dosyaya yazsın, sohbete dökmesin. Aynı anda az sayıda ajan; bir partide 1 konu ya da 20-30 soru.
 

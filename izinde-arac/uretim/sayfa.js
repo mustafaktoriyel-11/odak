@@ -19,5 +19,5 @@ for(const k in KONU){
 <textarea id="n${q.id}" rows="1" placeholder="Notun (isteğe bağlı)" aria-label="Soru ${no} notu"></textarea></div></article>`;}
   html+='</section>';
 }
-const t=fs.readFileSync('/home/claude/ort/sablon.html','utf8').replace(/SINIFX/g,process.argv[6]||S).replace('<!--SORULAR-->',()=>html);
+const t=fs.readFileSync('/home/claude/ort/sablon.html','utf8').replace(/SINIF_NO/g,S).replace(/SINIFX/g,process.argv[6]||S).replace('<!--SORULAR-->',()=>html);
 fs.writeFileSync(P+'sayfa/index.html',t);console.log(no,'soru',t.length);

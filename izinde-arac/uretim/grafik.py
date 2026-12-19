@@ -178,6 +178,11 @@ def ciz(g):
         for m,R_,s1,s2 in g.get("yay",[]):
             q=P(N[m]); e=lambda t:(q[0]+R_*k*math.cos(math.radians(t)),q[1]-R_*k*math.sin(math.radians(t))); a,b=e(s1),e(s2)
             o.append(f'<path d="M {f(a[0])} {f(a[1])} A {f(R_*k)} {f(R_*k)} 0 {int(s2-s1>180)} 0 {f(b[0])} {f(b[1])}" fill="none" stroke="#FF8A1F" stroke-width="1.6"/>')
+        for m,u1,u2 in g.get("dik",[]):
+            q=P(N[m]); V=[]
+            for u in(u1,u2): t_=P(N[u]); n_=math.hypot(t_[0]-q[0],t_[1]-q[1]); V.append(((t_[0]-q[0])/n_*8,(t_[1]-q[1])/n_*8))
+            assert abs(V[0][0]*V[1][0]+V[0][1]*V[1][1])<2,"dik işaretli açı 90 derece değil: "+m
+            o.append(f'<polyline points="{f(q[0]+V[0][0])},{f(q[1]+V[0][1])} {f(q[0]+V[0][0]+V[1][0])},{f(q[1]+V[0][1]+V[1][1])} {f(q[0]+V[1][0])},{f(q[1]+V[1][1])}" fill="none" stroke="{K}" stroke-width="1.1"/>')
         cx=sum(xs)/len(xs); cy=sum(ys)/len(ys)
         for ad,p in N.items():
             q=P(p); o.append(f'<circle cx="{f(q[0])}" cy="{f(q[1])}" r="2.2" fill="{K}"/>')
@@ -211,6 +216,13 @@ def ciz(g):
         return '<svg viewBox="0 0 300 162">'+"".join(o)+"</svg>"
     if t=="koor":
         (a,b),(c,d)=g["x"],g["y"]; sx,sy=g.get("xadim",1),g.get("yadim",1); nx,ny=(b-a)/sx,(d-c)/sy
+        if g.get("parabol"):
+            g=dict(g); g["cizgi"]=list(g.get("cizgi",[]))
+            for q in g["parabol"]:
+                F=lambda x:q["a"]*(x-q["r"])**2+q["k"]; x1,x2=max(a,q.get("x1",a)),min(b,q.get("x2",b))
+                w=[((y_-q["k"])/q["a"]) for y_ in(c,d)]; m_=math.sqrt(max(0,*w)); x1,x2=max(x1,q["r"]-m_),min(x2,q["r"]+m_); assert x1<x2,"parabol pencere dışında"
+                V=sorted({x1+(x2-x1)*i/40 for i in range(41)}|({q["r"]} if x1<q["r"]<x2 else set()))
+                g["cizgi"].append([[round(x,3),min(d,max(c,round(F(x),3)))] for x in V])
         for cz in g.get("cizgi",[])+g.get("kesik",[])+g.get("cokgen",[]):
             for p in cz: assert a<=p[0]<=b and c<=p[1]<=d,"çizgi noktası eksen sınırı dışında: %s"%(p,)
         esit=sx==sy and g.get("esit",True); ux=min(250/nx,200/ny) if esit else 240/nx; uy=ux if esit else 170/ny
@@ -233,6 +245,7 @@ def ciz(g):
         for x,y,ad in g.get("nokta",[]):
             o.append(f'<circle cx="{f(X(x))}" cy="{f(Y(y))}" r="2.8" fill="{K}"/>')
             if ad: o.append(T(X(x)+5,Y(y)-5,ad,"start",12,' font-weight="bold"'))
+        for x,y in g.get("acik",[]): o.append(f'<circle cx="{f(X(x))}" cy="{f(Y(y))}" r="3" fill="none" stroke="{K}" stroke-width="1.6"/>')
         return f'<svg viewBox="0 0 {f(52+nx*ux+2*pad)} {f(32+ny*uy+(14 if len(xa)>2 else 0))}">'+"".join(o)+"</svg>"
     if t=="aralik":
         a,b=g["min"],g["max"]; A=g["aralik"]; y=14+22*len(A); X=lambda v:30+240*(v-a)/(b-a); o=[]; ad=g.get("adim",1)
