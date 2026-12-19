@@ -6,6 +6,10 @@ Yeni oturum buradan başlar. Mustafa'nın istediği: yıl sonuna kadar her sın�
 - Günlük set 5 soru: **4 yeni + 1 genel tekrar** (Mustafa onayladı, 19 Aralık). Kod henüz 5'i de yeni seçiyor.
 - 9 sınıf: 5, 6, 7, 8, 9, 10, 11, 12, Mezun. Bitiş 25 Haziran 2027.
 - Ana dala gönderme yalnız Mustafa "gönder" deyince. Soruları önce o görür.
+- Lisede Anadolu lisesi planı esas; fen lisesi planı biraz farklı (11 aynı), kullanılmıyor.
+- Yapılacak küçük düzeltme: `mufredat.json` 8.11.1 adındaki "dönme" çıkarılır (planda yok). Mevcut sorularda da plan dışı içerik taranır.
+- Soru dili, zorluk ve yanlış şıklar için Mustafa'nın pilotta işaretledikleri bu dosyaya örnek olarak yazılır.
+- Uygulamanın güncel durumu ve bekleyen işler: `PLAY-DEVIR.md` §0 ve §1.
 - PDF en sonda; sayfa tasarımını Mustafa paylaşacak. Tek kaynak `veri/izinde/sorular-*.json` (cevap `c`, kısa açıklama `a`); sorular PDF için yeniden yazılmaz.
 
 ## 2. İhtiyaç (`node izinde-arac/ihtiyac.js 5 2026-12-19`)

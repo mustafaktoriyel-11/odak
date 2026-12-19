@@ -1,4 +1,4 @@
-# MF Odak devir notu (son güncelleme 15 Aralık 2026, 18:57)
+# MF Odak devir notu (son güncelleme 19 Aralık 2026, 16:10)
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
@@ -16,6 +16,15 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - **Dayanak:** sürüm geçmişi ve notları, tanıdıkların mesajları, test raporu, yazışmalar. Bilindiği kadarıyla form belge istemiyor; cevaplar Play verileriyle çelişmemeli.
 
 ## 1. Kısa durum
+- 🆕 **19 Aralık: v351–v357 sitede; v357 (versionCode 357288, 1.0.357) Play kapalı testinde YAYINDA.** Mustafa 19 Aralık 16:07: "yayında, sorun yok, çalışıyor her şey". Son sürüm v357.
+  - **Yükleme ekranı (kedili açılış kalktı):** `index.html` `#mf-acilis` (M! + birim çember, zemin #141B3F, stiller BİLEREK sayfanın içinde: güncelleme sonrası ilk açılışta eski CSS önbelleğiyle siyah daire çıkıyordu) + `js/33-acilis.js`. Arkasında Kütüphane bir kez çizilir, sesler ve sayaç ölçüleri hazırlanır; dokunarak geçilmez, en geç 6 sn'de kapanır. Çember yalnız transform ile döner (v357), süre tahminîdir.
+  - **Performans (6x yavaş işlemci, laboratuvar):** Kütüphane'ye ilk giriş 276 → 134 ms; ilk Başlat'ta en uzun donma 107 → 80 ms (v354). Mustafa J8'de (web) iyileşmeyi hissetti. Sayaç büyümesini gizli prova etmek denendi, kazandırmadı.
+  - **Kitap kapağı (v352):** büyüyen kopya raftaki `overflow:hidden`'ı miras alıyordu, dönen kapak kesiliyordu; perspektif Lex ile aynı (900 px).
+  - **Alarm (v355–v356):** arka planda çan çalıyorsa bildirim bir kez gelir; iki sekmede sayaç tek alarm ve tek kayıt (`mf-bitti`); π Çanı açılışta belleğe alınır (`zilYukle`), kilitliyken ağ yoksa eski sentez zil çalmaz.
+  - **Yolculuk haritası (v355):** gizli sekmede ölçek 0'a düşüp boş/donuk kalıyordu (`kamGizli`).
+  - **Ayrıca teyit edilmedi (Mustafa genel olarak "çalışıyor" dedi):** kilitliyken 5+ dk sonra π Çanı (önce web, sonra Play uygulaması; uygulamada alarm ayrı yoldan çalar); lacivert açılış → çember geçişi. J8'de sürüm yazısı numarasız görünmüştü (numara ağdan okunur, büyük olasılıkla bağlantı).
+  - **Dahili test tuzağı:** dahili teste katılan hesap kapalı testten düşer (Play yardım). Kapalı testçileri ve Mustafa'nın kapalı testteki hesabını dahili teste EKLEME.
+  - **Soru üretimi ayrı notta: `SORU-DEVIR.md`.** Adım 0 kod düzeltmesi Play güncellemesi ister; zamanı üretim başvurusuyla birlikte planlanır.
 - 🆕 **15 Aralık gece: v350 gönderildi (`[apk]`), Play'e yükleme Mustafa'da.** (1) **Dosyalarım kitap açılışı:** `kaAcSade` içinde `kb` için kapak −112° yerine Lex Odak gibi **−72°** aralanır (kaybolmaz), ortaya büyüme korunur; soru/not defteri açılışı aynı (`js/05-kutuphane.js`). (2) **Raf lakesi kaldırıldı:** `.kt-raf`/`.kt-sirt-raf` lake zemini, tahta, gölge, yaldızlı kenar ve `--rl/--rd/--rb` silindi; yalnız kitaplar (`css/uygulama.css` sonu). (3) **Lex v337 taşındı:** telefonda sayaç durunca "Bugün" kartının 12 px sıçraması — `.tb-yan{display:flow-root}`, boşluklar sarmalayıcıda (Playwright 412×915 ile ölçüldü: sıçrama yok). (4) **Bildirim ikonu:** `android-ayar/res/drawable/mf_bildirim.xml` kronometre yerine **M!** logosu (glyph.png'den ölçülmüş vektör; durum çubuğu tek renk). **Telefonda denenecek:** kitap açılışı, raf görünümü (gündüz/gece/iki renkli tema), sayaç durdurma, bildirim ikonu + v349'un denenmemiş maddeleri.
 - 🆕 **13 Aralık öğlen: üretim başvurusu hazırlığı.** Play kontrol paneli: 12 testçi kesintisiz **7 gündür** kayıtlı → 14 gün ~**20 Aralık**'ta dolar, "Üretime başvur" açılır. v349 Play'e yüklendi (Mustafa). İstatistikte yalnız **5 yükleme** (4 TR, 1 HK; veri 11 Ara'ya kadar) → Testers Community'ye (ücretli testçi servisi) testçilerin uygulamayı Play'den yükleyip açması için 11:53'te e-posta gönderildi, yanıt bekleniyor.
   - Testers Community raporları geldi: geri bildirim raporu (hata/çökme yok; öneriler: ASO, ilk açılış rehberi, geri tuşunda çıkış onayı, "Uygulamayı paylaş") + üretim formu için hazır 10 cevap (genel şablon, uydurma kısımlar var: "anket", "matematik problemi çözme").
