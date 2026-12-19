@@ -209,4 +209,43 @@ def ciz(g):
             b=e(i["aci"],r+8); o.append(L(cx,cy,*b,c="#FF8A1F",w=2.2)); p=e(i["aci"],r+19); o.append(T(p[0],p[1]+4,i["ad"],s=13,w=' font-weight="bold"'))
         o.append(f'<circle cx="{cx}" cy="{cy}" r="3" fill="{K}"/>'); o.append(T(cx,cy+15,"O",s=12,w=' font-weight="bold"'))
         return '<svg viewBox="0 0 300 162">'+"".join(o)+"</svg>"
+    if t=="koor":
+        (a,b),(c,d)=g["x"],g["y"]; sx,sy=g.get("xadim",1),g.get("yadim",1); nx,ny=(b-a)/sx,(d-c)/sy
+        for cz in g.get("cizgi",[])+g.get("kesik",[])+g.get("cokgen",[]):
+            for p in cz: assert a<=p[0]<=b and c<=p[1]<=d,"çizgi noktası eksen sınırı dışında: %s"%(p,)
+        esit=sx==sy and g.get("esit",True); ux=min(250/nx,200/ny) if esit else 240/nx; uy=ux if esit else 170/ny
+        pad=max(0,(290-52-nx*ux)/2); X=lambda v:26+pad+(v-a)/sx*ux; Y=lambda v:16+(d-v)/sy*uy; o=[]; x0,y0=min(max(0,a),b),min(max(0,c),d)
+        iz=g.get("izgara",True); say=lambda v:f(v).replace(".",",").replace("-","\u2212")
+        for i in range(int(round(nx))+1):
+            v=a+i*sx
+            if iz: o.append(L(X(v),Y(c),X(v),Y(d),"#9AA3C7",0.5))
+            if v!=0 and (v in g["xe"] if "xe" in g else True): o+=[L(X(v),Y(y0)-2.5,X(v),Y(y0)+2.5,w=1),T(X(v),Y(y0)+12,say(v),s=9)]
+        for i in range(int(round(ny))+1):
+            v=c+i*sy
+            if iz: o.append(L(X(a),Y(v),X(b),Y(v),"#9AA3C7",0.5))
+            if v!=0 and (v in g["ye"] if "ye" in g else True): o+=[L(X(x0)-2.5,Y(v),X(x0)+2.5,Y(v),w=1),T(X(x0)-4,Y(v)+(-4 if any(p[1]==q[1]==v and p[0]<x0<=q[0] for cz in g.get("cizgi",[]) for p,q in zip(cz,cz[1:])) else 3),say(v),"end",9)]
+        o+=[L(X(a)-4,Y(y0),X(b)+10,Y(y0),w=1.3),L(X(x0),Y(c)+4,X(x0),Y(d)-10,w=1.3),T(X(x0)-5,Y(y0)+11,"0","end",9)]
+        o+=[f'<polygon points="{f(X(b)+14)},{f(Y(y0))} {f(X(b)+7)},{f(Y(y0)-3)} {f(X(b)+7)},{f(Y(y0)+3)}" fill="{K}"/>',f'<polygon points="{f(X(x0))},{f(Y(d)-14)} {f(X(x0)-3)},{f(Y(d)-7)} {f(X(x0)+3)},{f(Y(d)-7)}" fill="{K}"/>']
+        xa=g.get("xad","x"); ya=g.get("yad","y"); o+=[T(X(b)+12,Y(y0)-6 if len(xa)<3 else Y(y0)+24,xa,"start" if len(xa)<3 else "end",11),T(X(x0)+6,Y(d)-6,ya,"start",11)]
+        for i,cz in enumerate(g.get("cokgen",[])): o.append(f'<polygon points="{" ".join(f(X(p[0]))+","+f(Y(p[1])) for p in cz)}" fill="none" stroke="{[K,R[1],R[2]][i%3]}" stroke-width="2"/>')
+        for i,cz in enumerate(g.get("cizgi",[])): o.append(f'<polyline points="{" ".join(f(X(p[0]))+","+f(Y(p[1])) for p in cz)}" fill="none" stroke="{[R[0],R[1],R[2]][i%3]}" stroke-width="2"/>')
+        for cz in g.get("kesik",[]): o.append(f'<polyline points="{" ".join(f(X(p[0]))+","+f(Y(p[1])) for p in cz)}" fill="none" stroke="{K}" stroke-width="1" stroke-dasharray="4 3"/>')
+        for x,y,ad in g.get("nokta",[]):
+            o.append(f'<circle cx="{f(X(x))}" cy="{f(Y(y))}" r="2.8" fill="{K}"/>')
+            if ad: o.append(T(X(x)+5,Y(y)-5,ad,"start",12,' font-weight="bold"'))
+        return f'<svg viewBox="0 0 {f(52+nx*ux+2*pad)} {f(32+ny*uy+(14 if len(xa)>2 else 0))}">'+"".join(o)+"</svg>"
+    if t=="aralik":
+        a,b=g["min"],g["max"]; A=g["aralik"]; y=14+22*len(A); X=lambda v:30+240*(v-a)/(b-a); o=[]; ad=g.get("adim",1)
+        ak=sorted(X(r[k]) for r in A if len(A)==1 for k in"ab" if r.get(k) is not None and r.get(k+"u")!="kapali"); x=8
+        for q in ak: o.append(L(x,y,q-4,y)); x=q+4
+        o.append(L(x,y,292,y))
+        for v in range(a,b+1):
+            if (v-a)%ad==0: o+=[L(X(v),y-4,X(v),y+4,w=1)]*(X(v) not in ak)+[T(X(v),y+17,str(v).replace("-","\u2212"),s=11)]
+        for i,r in enumerate(A):
+            h=y-22*(i+1)+6 if len(A)>1 else y; x1=X(r["a"]) if r.get("a") is not None else 10; x2=X(r["b"]) if r.get("b") is not None else 290; c=R[i%3]
+            o.append(L(x1+(4 if r.get("a") is not None and r.get("au")!="kapali" else 0),h,x2-(4 if r.get("b") is not None and r.get("bu")!="kapali" else 0),h,c,3.2))
+            for k,xx,uc in(("a",x1,r.get("au")),("b",x2,r.get("bu"))):
+                if r.get(k) is not None: o.append(f'<circle cx="{f(xx)}" cy="{f(h)}" r="4" fill="{c if uc=="kapali" else "none"}" stroke="{c}" stroke-width="1.8"/>')
+            if r.get("ad"): o.append(T(6,h+4,r["ad"],s=12,w=' font-weight="bold"') if r.get("a") is not None else T(296,h-6,r["ad"],"end",12,' font-weight="bold"'))
+        return f'<svg viewBox="0 0 300 {y+24}">'+"".join(o)+"</svg>"
     raise ValueError(t)

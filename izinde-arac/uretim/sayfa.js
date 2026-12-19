@@ -13,7 +13,7 @@ for(const k in KONU){
   for(const x of L){const q=x.soru;no++;
     html+=`<article data-id="${q.id}"><p class="ust"><b>${no}</b><span>${Z[q.zorluk]}</span><span>${q.id}</span></p>
 <p class="kok">${m(q.s)}</p>${q.sekil?`<div class="sekil">${q.sekil}</div>`:''}
-<ol>${q.o.map((o,i)=>`<li class="${i===q.c?'d':''}"><i>${'ABCD'[i]}</i><div>${m(o)}${i===q.c?'':`<em>${m(x.hata[i])}</em>`}</div></li>`).join('')}</ol>
+<ol>${q.o.map((o,i)=>`<li class="${i===q.c?'d':''}"><i>${'ABCDE'[i]}</i><div>${m(o)}${i===q.c?'':`<em>${m(x.hata[i])}</em>`}</div></li>`).join('')}</ol>
 <p class="coz"><b>Çözüm.</b> ${m(q.a)}</p>
 <div class="not"><div class="sec" role="group" aria-label="Soru ${no} için karar">${['Olur','Düzelt','At'].map(t=>`<button type="button" data-v="${t}" aria-pressed="false">${t}</button>`).join('')}</div>
 <textarea id="n${q.id}" rows="1" placeholder="Notun (isteğe bağlı)" aria-label="Soru ${no} notu"></textarea></div></article>`;}

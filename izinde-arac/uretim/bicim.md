@@ -35,6 +35,8 @@ Grafik biçimleri:
 - {"tur":"prizma","en":"6 cm","derinlik":"4 cm","yuk":"3 cm","oran":[6,4,3],"su":0.5} su isteğe bağlı (dolu oran)
 - {"tur":"acinim","a":6,"b":4,"c":3,"yazi":{"a":"6 cm","b":"4 cm","c":"3 cm"}} prizma açınımı (a,b taban, c yükseklik)
 - {"tur":"kareli","en":12,"boy":7,"cokgen":[[[1,1],[4,1],[2,5]]],"dogru":[[6,0,6,7,"d"]],"nokta":[[9,3,"A"]]} kareli zemin, sol alt köşe (0,0)
+- {"tur":"koor","x":[-3,6],"y":[-4,5],"cizgi":[[[-1,-3],[4,2]]],"nokta":[[0,-2,"A"]]} koordinat düzlemi; cizgi: her grafik için köşe listesi, uçlar x/y sınırı İÇİNDE (uç noktayı kendin hesapla). İsteğe bağlı: "cokgen":[[[1,1],[3,1],[2,4]]], "kesik":[[[2,0],[2,3]]], "xadim":1,"yadim":10 (bölme aralığı), "xad":"Süre (sa)","yad":"Ücret (TL)", "xe":[2],"ye":[-3] (yalnız bu değerler yazılır; liste boşsa hiçbiri), "izgara":false, "esit":false. Her eksende en çok 12 bölme
+- {"tur":"aralik","min":-4,"max":6,"aralik":[{"a":-2,"b":3,"au":"kapali","bu":"acik","ad":"A"}]} sayı doğrusunda aralık (en çok 3; a ya da b null ise o yönde sonsuz)
 - {"tur":"kokyaprak","satirlar":[["1","2 5 8"],["2","0 3"]],"anahtar":"1 | 2 = 12"} yapraklar sıralı
 - {"tur":"serit","seritler":[{"parca":8,"boyali":3,"ad":"A"}]} eş parçalı kesir şeridi
 - {"tur":"iletki","isinlar":[{"ad":"A","aci":0},{"ad":"B","aci":40}]} iletki üzerinde O merkezli ışınlar; dış sıra sağdan 0-180, iç sıra soldan 0-180

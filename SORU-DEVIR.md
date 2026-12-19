@@ -62,8 +62,9 @@ Konu dağılımı: o günlerde AÇIK konulara yaz (açılış = `hafta` + 14 gü
 | 6 | 115 | 112 | 3 | 3 |
 | 7 | 132 | 112 | 20 | 20 |
 | 8 | 123 | 112 | 11 | 11 |
+| 9 | 126 | 112 | 14 | 10 |
 
-- 6.2.1-6.2.4'ün açılışı (4 ve 18 Ocak) TAHMİN: resmî plan 6.5.1'i altı haftada tek çıktı verir, iç sıra `mufredat.json` başlangıçlarından alındı. Mustafa'ya sorulacak.
+- 6.2.1-6.2.4'ün açılışı (4 ve 18 Ocak): Mustafa 19 Aralık'ta onayladı ("Sıra doğru").
 
 ## 4b. Pilot sonucu (19 Aralık 2026, 8. sınıf, 28 soru) — Mustafa ONAYLADI
 - **Mustafa (19 Aralık 16:29): "Bütün sorular iyi beğendim."** 28 sorunun hepsi olduğu gibi kalır; soru işaretlemedi. Sonraki partilerde dil, zorluk ve yanlış şık ölçüsü bu 28 sorudur. Ana dala gönderme için ayrıca "gönder" gerekir.
@@ -84,12 +85,15 @@ Konu dağılımı: o günlerde AÇIK konulara yaz (açılış = `hafta` + 14 gü
 - Yazarların düzeltilen hataları: daire grafiğinde "yüzde açıdan bulunamaz" yanlış bilgisi; hatayla uyuşmayan yanlış şık; renk adlı seri başka renkte çizildi (serilere renk adı verme); "birden fazla olay" sınırı. Uzun sayı listesini tek `$...$` içine yazma, telefonda taşar.
 
 ## 4d. Parti günlüğü ve kaldığımız yer (hedef sınıf başına 112; sıra 7, 6, 5, 9, 10, 11, 12, Mezun; hedef artık §4a)
-- **8. sınıf: 112 tamam** (pilot-8, parti8-2). **7. sınıf: 112 tamam** (parti7-1, 7-0162 … 7-0273). **6. sınıf: 112 tamam** (parti6-1, 6-0201 … 6-0312). **5. sınıf: 120 tamam** (parti5-1, 5-0147 … 5-0266). Ek harman: parti6-2 (3), parti7-2 (20), parti8-3 (11). **SIRADAKİ: 9. sınıf.**
+- **8. sınıf: 112 tamam** (pilot-8, parti8-2). **7. sınıf: 112 tamam** (parti7-1, 7-0162 … 7-0273). **6. sınıf: 112 tamam** (parti6-1, 6-0201 … 6-0312). **5. sınıf: 120 tamam** (parti5-1, 5-0147 … 5-0266). Ek harman: parti6-2 (3), parti7-2 (20), parti8-3 (11). **9. sınıf: 126 tamam** (parti9-1, 9-0146 … 9-0271; 10'u harman). **SIRADAKİ: 10. sınıf.**
 - 7. sınıf (19 Aralık): 7.1.* 37, 7.2.* 45, 7.3.* 18, 7.4.* 12; zorluk 33/57/22; 43 şekilli. Kör çözüm 110/112 aynı: 7-0244'te Haiku yanıldı, 7-0199'un köküne açıklama eklendi. Kota: yazım Sonnet 388.688, kör çözüm Sonnet 144.921 + Haiku 75.825; toplam 609.434, soru başına ~5.400.
 - 6. sınıf (19 Aralık): 6.1.* 32, 6.4.* 39, 6.2.* 24, 6.3.* 17; zorluk 33/57/22; 32 şekilli. Kör çözüm 109/112 aynı: ikisinde Haiku yanıldı, 6-0242'nin köküne parça sayıları yazıldı. Kota: yazım Sonnet 352.528, kör çözüm Sonnet 133.893 + Haiku 65.463; toplam 551.884, soru başına ~4.900. Kök-yaprakta silinen yaprak SIRASINA konur (sona değil).
 - 5. sınıf + ek harman (19 Aralık, 154 soru): 5. sınıf 5.3.* 60, 5.1.* 30, 5.4.* 30; zorluk 32/63/25; 59 şekilli. Kör çözüm: 153 çözüldü, 153'ü anahtarla aynı; atlanan 5-0243 kodla sağlandı; 5-0167'nin açıları kör çözümden SONRA okunur çizgilere alındı (cevap aynı). Kota: yazım Sonnet 527.972, kör çözüm Sonnet 160.536 + Haiku 74.658; toplam 763.166, soru başına ~5.000.
 - **Yeni denetim `benzer.py SINIF KLASOR`:** köklerin benzerliği; 6 soru bankadakine yapıca çok yakın çıktı, yeniden yazıldı. Kör çözümden ÖNCE çalıştır. `hazirla.py` çıktısını `head` ile KESME (kör dosyaları yarım kalır).
 - Lise dosyasında `konu` alanı metindir (ortaokulda liste); `hazirla.py` ikisini de okur.
+- 9. sınıf (19 Aralık, 126 soru): 9.1.* 50, 9.2.* 46, 9.3.1 14, 9.4.1 14 + harmanlar bu sayıların içinde; zorluk 37/63/26; 56 şekilli. 9.4.2 ikinci dönemde bittiği için yazılmadı. Kör çözüm 126: 124'ü anahtarla aynı; 9-0218'de çizgi eksen yazısının üstünden geçiyordu (düzeltildi), 9-0237 kökü belirsizdi ("bütün gerçek sayılarda tanımlı" eklendi, 9-0235'e de). Kota: yazım Sonnet 560.678, kör çözüm Sonnet 140.302 + Haiku 71.153; toplam 772.133, soru başına ~6.100.
+- `grafik.py`'ye `koor` (koordinat düzlemi) ve `aralik` (sayı doğrusunda aralık) eklendi.
+- **BANKA HATASI (9.1.4):** resmî içerik tam kare ve iki kare farkı özdeşlikleri + işlem özellikleri + çarpanlara ayırma (tymm.meb.gov.tr, ünite 21). Bankadaki 18 eski 9.1.4 sorusunun çoğu "a*b = ..." ikili işlem tanımı; programda YOK. Sonsuz iç içe kök sorusu da (9.1.1) program dışı. Adım 0 sırasında çıkarılması/değiştirilmesi Mustafa'ya sorulacak. Diğer lise sınıflarında da yazmadan önce tymm ünite sayfasından sınırlar okunsun (9. sınıf: ünite 21, 23, 83).
 - Ortak betikler `izinde-arac/uretim/` (yollar `/home/claude/ort`, `/home/claude/partiN`). Yeni şekiller: eş küp, plan, görünüm, prizma, açınım, nokta grafiği, kareli zemin, pergel çizimi. Yeni sınıf: `liste.py` (örnek `parti6-1/tip/liste.py`) + `tipkur.py SINIF liste.py` tip dosyalarını ZATEN VAR listesiyle kurar. Sıra: `kontrol.py` → ana model okur, düzeltir → `hazirla.py SINIF` → kör çözüm → yeniden `hazirla.py SINIF` (karşılaştırır).
 - 5-7 ve 9-11'de `ilk` = konunun SON haftası + 14 gün (iç sıra bilinmediği için). Yazara o tarihe dek işlenmemiş konuları SINIR satırında söyle (7'de denklemler nisanda; üç soru bu yüzden yeniden yazıldı).
 
