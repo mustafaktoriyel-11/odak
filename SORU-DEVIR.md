@@ -7,6 +7,7 @@ Yeni oturum buradan başlar. Mustafa'nın istediği: yıl sonuna kadar her sın�
 - 9 sınıf: 5, 6, 7, 8, 9, 10, 11, 12, Mezun. Bitiş 25 Haziran 2027.
 - Ana dala gönderme yalnız Mustafa "gönder" deyince.
 - **Mustafa (19 Aralık 17:12): "Her defasında soruları kontrol etmek istemiyorum."** Partiler ona onaya sunulmaz, inceleme sayfası yapılmaz. Ana model her soruyu kendisi okur, kuşkulu soruyu düzeltir ya da atar; yalnız onun karar vermesi gereken bir konu varsa tek soruyla sorar.
+- **Mustafa (19 Aralık 17:23): biten partiler (yalnız bu not + `izinde-arac/parti*` klasörleri) ana dala ona AYRICA SORULMADAN gönderilir; her 100 soruda rastgele 5'i ona gösterilir.** Uygulama kodu, `veri/` ve `[apk]` için "gönder" kuralı sürer.
 - Lisede Anadolu lisesi planı esas; fen lisesi planı biraz farklı (11 aynı), kullanılmıyor.
 - Yapılacak küçük düzeltme: `mufredat.json` 8.11.1 adındaki "dönme" çıkarılır (planda yok). Mevcut sorularda da plan dışı içerik taranır.
 - Soru dili, zorluk ve yanlış şıklar için Mustafa'nın pilotta işaretledikleri bu dosyaya örnek olarak yazılır.
