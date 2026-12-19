@@ -67,9 +67,10 @@ Konu dağılımı: o günlerde AÇIK konulara yaz (açılış = `hafta` + 14 gü
 - Yazarların düzeltilen hataları: daire grafiğinde "yüzde açıdan bulunamaz" yanlış bilgisi; hatayla uyuşmayan yanlış şık; renk adlı seri başka renkte çizildi (serilere renk adı verme); "birden fazla olay" sınırı. Uzun sayı listesini tek `$...$` içine yazma, telefonda taşar.
 
 ## 4d. Parti günlüğü ve kaldığımız yer (hedef sınıf başına 112; sıra 7, 6, 5, 9, 10, 11, 12, Mezun)
-- **8. sınıf: 112 tamam** (pilot-8, parti8-2). **7. sınıf: 112 tamam** (parti7-1, 7-0162 … 7-0273). **SIRADAKİ: 6. sınıf.**
+- **8. sınıf: 112 tamam** (pilot-8, parti8-2). **7. sınıf: 112 tamam** (parti7-1, 7-0162 … 7-0273). **6. sınıf: 112 tamam** (parti6-1, 6-0201 … 6-0312). **SIRADAKİ: 5. sınıf.**
 - 7. sınıf (19 Aralık): 7.1.* 37, 7.2.* 45, 7.3.* 18, 7.4.* 12; zorluk 33/57/22; 43 şekilli. Kör çözüm 110/112 aynı: 7-0244'te Haiku yanıldı, 7-0199'un köküne açıklama eklendi. Kota: yazım Sonnet 388.688, kör çözüm Sonnet 144.921 + Haiku 75.825; toplam 609.434, soru başına ~5.400.
-- Ortak betikler `izinde-arac/uretim/` (yollar `/home/claude/ort`, `/home/claude/partiN`). Yeni şekiller: eş küp, plan, görünüm, prizma, açınım, nokta grafiği, kareli zemin, pergel çizimi. Sıra: `kontrol.py` → ana model okur, düzeltir → `hazirla.py SINIF` → kör çözüm → yeniden `hazirla.py SINIF` (karşılaştırır).
+- 6. sınıf (19 Aralık): 6.1.* 32, 6.4.* 39, 6.2.* 24, 6.3.* 17; zorluk 33/57/22; 32 şekilli. Kör çözüm 109/112 aynı: ikisinde Haiku yanıldı, 6-0242'nin köküne parça sayıları yazıldı. Kota: yazım Sonnet 352.528, kör çözüm Sonnet 133.893 + Haiku 65.463; toplam 551.884, soru başına ~4.900. Kök-yaprakta silinen yaprak SIRASINA konur (sona değil).
+- Ortak betikler `izinde-arac/uretim/` (yollar `/home/claude/ort`, `/home/claude/partiN`). Yeni şekiller: eş küp, plan, görünüm, prizma, açınım, nokta grafiği, kareli zemin, pergel çizimi. Yeni sınıf: `liste.py` (örnek `parti6-1/tip/liste.py`) + `tipkur.py SINIF liste.py` tip dosyalarını ZATEN VAR listesiyle kurar. Sıra: `kontrol.py` → ana model okur, düzeltir → `hazirla.py SINIF` → kör çözüm → yeniden `hazirla.py SINIF` (karşılaştırır).
 - 5-7 ve 9-11'de `ilk` = konunun SON haftası + 14 gün (iç sıra bilinmediği için). Yazara o tarihe dek işlenmemiş konuları SINIR satırında söyle (7'de denklemler nisanda; üç soru bu yüzden yeniden yazıldı).
 
 ## 5. Kim ne yapar

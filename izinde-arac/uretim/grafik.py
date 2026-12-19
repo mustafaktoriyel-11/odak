@@ -180,4 +180,18 @@ def ciz(g):
             if not ad.startswith("_"): o.append(T(q[0]+(10 if p[0]>=cx else -10),q[1]+(-5 if p[1]>=cy else 14),ad,s=13,w=' font-weight="bold"'))
         for x,y,s in g.get("yazi",[]): o.append(T(*P((x,y)),s,s=11))
         return f'<svg viewBox="0 0 {f(48+(max(xs)-x0)*k)} {f(46+(y1-min(ys))*k)}">'+"".join(o)+"</svg>"
+    if t=="kokyaprak":
+        R_=g["satirlar"]; o=[T(50,16,"Kök",s=12,w=' font-weight="bold"'),T(96,16,"Yaprak","start",12,' font-weight="bold"'),L(12,22,230,22),L(80,4,80,30+20*len(R_))]
+        for i,(k,y) in enumerate(R_): o+=[T(50,40+20*i,k,s=13),T(96,40+20*i,"  ".join(str(y).split()),"start",13)]
+        h=36+20*len(R_)
+        if g.get("anahtar"): o.append(T(12,h+12,"Anahtar: "+g["anahtar"],"start",11)); h+=18
+        return f'<svg viewBox="0 0 240 {h}">'+"".join(o)+"</svg>"
+    if t=="serit":
+        o=[]; y=6
+        for r in g["seritler"]:
+            n=r["parca"]; w=220/n; x=10
+            if r.get("ad"): o.append(T(236,y+18,r["ad"],"start",12))
+            for i in range(n): o.append(f'<rect x="{f(x+i*w)}" y="{y}" width="{f(w)}" height="26" fill="{"#9AA3C7" if i<r.get("boyali",0) else "none"}" stroke="{K}" stroke-width="1.3"/>')
+            y+=36
+        return f'<svg viewBox="0 0 290 {y}">'+"".join(o)+"</svg>"
     raise ValueError(t)

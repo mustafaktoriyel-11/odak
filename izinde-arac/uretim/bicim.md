@@ -34,6 +34,10 @@ Grafik biçimleri:
 - {"tur":"prizma","en":"6 cm","derinlik":"4 cm","yuk":"3 cm","oran":[6,4,3],"su":0.5} su isteğe bağlı (dolu oran)
 - {"tur":"acinim","a":6,"b":4,"c":3,"yazi":{"a":"6 cm","b":"4 cm","c":"3 cm"}} prizma açınımı (a,b taban, c yükseklik)
 - {"tur":"kareli","en":12,"boy":7,"cokgen":[[[1,1],[4,1],[2,5]]],"dogru":[[6,0,6,7,"d"]],"nokta":[[9,3,"A"]]} kareli zemin, sol alt köşe (0,0)
+- {"tur":"kokyaprak","satirlar":[["1","2 5 8"],["2","0 3"]],"anahtar":"1 | 2 = 12"} yapraklar sıralı
+- {"tur":"serit","seritler":[{"parca":8,"boyali":3,"ad":"A"}]} eş parçalı kesir şeridi
 - {"tur":"geo","nokta":{"A":[0,0],"B":[10,0],"_p":[5,4]},"dogru":[["A","B"]],"kesik":[["_p","A"]],"yay":[["A",6.4,-50,50]],"yazi":[[2.5,-1,"5 cm"]]} genel çizim, birim 0-18 arası; adı _ ile başlayan noktaya harf yazılmaz; yay: merkez, yarıçap, başlangıç ve bitiş açısı
+
+Sayısal çözüm denklem gerektiriyorsa ve denklem SINIR'da yasaksa soruyu modelle/tersten işlemle çözülür kur.
 
 Bitirmeden önce her cevabı ve her yanlış şıkkı Python'la hesapla; `python3 /home/claude/ort/kontrol.py DOSYA` çalıştır, 0 HATA olana dek düzelt. Depoyu gezme, web'e bakma, başka dosya okuma. Soruları sohbete dökme; son mesajın tek satır: "N soru yazıldı".
