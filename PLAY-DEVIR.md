@@ -15,6 +15,7 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - [ ] Sabit duyuru gönderisi (görsel + metin, uygulamanın gerçek ekranlarıyla) henüz yok; Mustafa isteyince yapılacak.
 
 ## 0b. 🌐 v359 WEB'DE (21 Aralık 00:58, Mustafa "web'e gönderip görelim"); APK/AAB ve Play YOK — Mustafa 21 Ara'da gönderecek
+- **21 Ara 01:35: v360 web'de** (SURUM +1 yalnız önbellek için; Play'e gidecek sürüm artık **v360** = v359 içeriği + bu düzeltme). Koç kodu kontrolü Apps Script'te 3–5 sn sürüyordu, ekran donuk bekliyordu (Mustafa: "tatsız"): onay penceresi **hemen açılır**, altta "Kod kontrol ediliyor…" yazar, "Onaylıyorum" kod doğrulanınca açılır; kod yoksa pencere kapanır ve kartta hata yazar.
 - **21 Ara 00:55: Apps Script v21 dağıtıldı ve çalışıyor** (`?islem=kodkontrol` JSON dönüyor). Telefonda eski dosya silinemedi/boşaltılamadı (silme düğmesi tepki vermiyor; klavyede Tümünü seç yok): projede eski v20 dosyası duruyor, **v21 dosyası listede altta** (sonra yüklenen geçerli). İleride bilgisayardan eski dosya boşaltılmalı.
 - ⚠️ **Mustafa Apps Script düzenlemeyi sevmiyor** (telefonda çok zor). Önce script'e dokunmadan çöz; gerekirse değişiklikleri biriktir, tek seferde ver; mümkünse bilgisayardan yapmasını öner. Güncel kopya: `apps-script/koc-apps-script-v21.txt` (şifre yer tutuculu; Mustafa'nın şifresi depoya yazılmaz).
 - **Sıradaki:** telefonda web'de dene → "gönder" denince `[apk]` derleme → kapalı test → telefonda (sıkı modda kilitli zil, normal modda tek zil, sessizde titreşim, açınca susma; koç kodu doğrulama) → üretim.

@@ -451,21 +451,24 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
       if(!v){kodKaldir();return;}
       if(onayli(v)){kodUygula(v);return;}
       // v359: kod koç listesinde var mı (Apps Script v21 islem=kodkontrol). Rastgele ya da yanlış yazılmış kod kabul edilmez.
-      // Eski script JSON dönmez: o zaman eski davranış (doğrulamadan onay penceresi), uygulama script'ten önce de çalışsın.
-      if(kkSor)return;
+      // Apps Script 3-5 sn cevap veriyor: onay penceresi hemen açılır, kontrol arkada sürer; "Onaylıyorum" kod doğrulanınca açılır.
+      // Eski script JSON dönmez: o zaman eski davranış (doğrulamadan), uygulama script'ten önce de çalışsın.
       if(!navigator.onLine){durum('Kodu doğrulamak için internet gerekli','hata');return;}
-      var btn=document.getElementById('pm-koc-katil');kkSor=true;btn.disabled=true;durum('Kod kontrol ediliyor…','');
-      var ac=function(){bekleyen=v;o1.checked=false;o2.checked=false;ot.disabled=true;pen.classList.add('acik');durum('','');};
+      bekleyen=v;o1.checked=false;o2.checked=false;kodOk=false;kkYaz('bekle');onayGuncelle();pen.classList.add('acik');durum('','');
+      var bu=++kkSira,bitir=function(ok,hata){if(bu!==kkSira||bekleyen!==v)return;
+        if(ok){kodOk=true;kkYaz('ok');onayGuncelle();return;}
+        pen.classList.remove('acik');bekleyen='';kkYaz('');durum(hata,'hata');};
       fetch(KOC_URL+'?islem=kodkontrol&kod='+encodeURIComponent(v)+'&_='+Date.now(),{cache:'no-store'}).then(function(r){return r.text();}).then(function(t){
         var r=null;try{r=JSON.parse(t);}catch(x){r=null;}
-        if(!r||typeof r.var!=='boolean'){ac();return;}   // eski script: doğrulama yok
-        if(!r.var){durum('✗ Bu kod bulunamadı. Harfleri ve rakamları kontrol et ya da koçundan kodu yeniden iste.','hata');return;}
-        if(!r.aktif){durum('✗ Bu kod şu an kullanımda değil. Koçunla konuş.','hata');return;}
-        ac();
-      }).catch(function(){durum('Kod doğrulanamadı, internet bağlantını kontrol edip yeniden dene','hata');})
-        .then(function(){kkSor=false;btn.disabled=false;});
+        if(!r||typeof r.var!=='boolean'){bitir(true);return;}   // eski script: doğrulama yok
+        if(!r.var){bitir(false,'✗ Bu kod bulunamadı. Harfleri ve rakamları kontrol et ya da koçundan kodu yeniden iste.');return;}
+        if(!r.aktif){bitir(false,'✗ Bu kod şu an kullanımda değil. Koçunla konuş.');return;}
+        bitir(true);
+      }).catch(function(){bitir(false,'Kod doğrulanamadı, internet bağlantını kontrol edip yeniden dene');});
     }
-    var kkSor=false;
+    var kodOk=true,kkSira=0;
+    function kkYaz(d){var e=document.getElementById('onay-kk');if(!e)return;e.className='onay-kk'+(d?' '+d:'');e.textContent=d==='bekle'?'Kod kontrol ediliyor':d==='ok'?'✓ Kod doğrulandı':'';}
+
     // kod kaldirilinca hocaya bildir; internet yoksa sonra gonder
     function ayrilBildir(kod){var cid='';try{cid=localStorage.getItem('mf-cihaz')||'';}catch(e){}
       var v={tip:'ayril',kod:kod,cihaz:cid,zaman:new Date().toISOString()};try{localStorage.setItem('mf-ayril',JSON.stringify(v));}catch(e){}ayrilGonder();}
@@ -482,11 +485,11 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
       try{localStorage.removeItem('mf-koc-kod');localStorage.removeItem('mf-koc-onay');}catch(e){}
       kaydet([]);ki.value='';arayuz();durum('Paylaşım durduruldu','');
     }
-    function onayGuncelle(){ot.disabled=!(o1.checked&&o2.checked);}
+    function onayGuncelle(){ot.disabled=!(o1.checked&&o2.checked&&kodOk);}
     o1.addEventListener('change',onayGuncelle);o2.addEventListener('change',onayGuncelle);
     ot.addEventListener('click',function(){try{localStorage.setItem('mf-koc-onay',JSON.stringify({kod:bekleyen,zaman:new Date().toISOString()}));}catch(e){}
       pen.classList.remove('acik');kodUygula(bekleyen);bekleyen='';});
-    document.getElementById('onay-vazgec').addEventListener('click',function(){pen.classList.remove('acik');bekleyen='';});
+    document.getElementById('onay-vazgec').addEventListener('click',function(){pen.classList.remove('acik');bekleyen='';kkSira++;kkYaz('');});
     document.getElementById('pm-koc-katil').addEventListener('click',function(){if(!ki.value.trim()){ki.focus();return;}kodIste();});
     ki.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();ki.blur();if(ki.value.trim())kodIste();}});
     // Kodu kaldır: yalnız Ayarlar'da; yanlışlıkla kaldırmayı önlemek için kod elle yazılır (kod pencerede görünür: amaç hapsetmek değil)
