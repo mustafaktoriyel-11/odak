@@ -1,4 +1,4 @@
-# MF Odak devir notu (son güncelleme 20 Aralık 2026, 00:10)
+# MF Odak devir notu (son güncelleme 20 Aralık 2026, 21:15)
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
@@ -7,6 +7,27 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - **v358 ana dalda:** içerik ve deneme listesi `SORU-DEVIR.md` §3a-2. Sıra: AAB → **kapalı test** → Mustafa'nın telefonunda deneme → üretim. Yeni sorular **4 Ocak 2027**'de başlar; başlangıç tarihi artık DEĞİŞTİRİLMEZ.
 - **Duyuru v358 üretime çıkınca** (Mustafa). Şimdilik bağlantı yaygın paylaşılmıyor.
 - 16 KB: ML Kit 19.0.0 ile çözüldü, CI her derlemede denetler.
+
+- **20 Aralık 20:59:** v358 (versionCode **358313**, 1.0.358) kapalı testte yayınlandı, Mustafa telefonunda güncelledi: "hiçbir sorun görünmüyor". Sürüm notu yazıldı; üretime aynı paketle ("Kitaplıktan ekle" → 358313) Mustafa gönderecek. Instagram duyurusu **24 Aralık Perşembe 20.00**.
+
+## 0b. ⏭️ v359 YAPILACAKLAR (kod henüz YAZILMADI; v358'i bekletmez)
+### 1. [ ] Koç kodunu kaldırmayı zorlaştır (Mustafa, 20 Aralık)
+- **Sorun:** "Kodu kaldır" → `confirm` → Tamam, iki dokunuş. Küçük öğrenci yanlışlıkla ya da takipten kaçmak için kaldırabilir. Kaldırınca gönderilmemiş kayıtlar silinir (`kaydet([])`), sonraki çalışmalar hocaya gitmez.
+- **Yapılacak:**
+  - [ ] "Kodu kaldır" (`#pm-koc-kaldir`, `index.html`) koç kartından kalksın, Ayarlar'a taşınsın (`js/20-ayarlar.js`); yalnız kod varken görünsün.
+  - [ ] `confirm` yerine uygulama içi pencere: "Koçun artık çalışmalarını göremeyecek ve ayrıldığın ona bildirilecek. 18 yaşından küçüksen önce velinle konuş."
+  - [ ] Kaldırmak için koç kodu elle yazılsın; kod eşleşmeden düğme kapalı. Öğrenci kodunu unutmuş olabilir: kod pencerede görünsün (amaç yanlışlıkla kaldırmayı önlemek, hapsetmek değil).
+  - [ ] Onay metni (`#koc-onay`) ve gizlilik metni (`js/27-gizlilik.js` madde 3) yeni yeri söylesin: "Ayarlar › Kodu kaldır". Sitedeki gizlilik sayfası da aynı metne getirilsin (Mustafa).
+  - [ ] Koç panelinde ayrılma bildirimi görünüyor mu, bak. Uygulama `tip:'ayril'` gönderiyor (`ayrilBildir`, `js/02-mantik.js`); panel tarafı denetlenmedi.
+- **Tamamen kilitlenmeyecek:** onay ekranı ve gizlilik metni "istediğin an durdurabilirsin" diyor; açık onay geri alınabilir olmalı.
+- **Yedek fikir (şimdi yapılmayacak):** katılırken velinin belirlediği 4 haneli şifre. Yalnız kodu kaldırıp kaçan öğrenci olursa; gizlilik metni değişir, unutulan şifre için yol gerekir.
+- **Dikkat:** kaldırma kodu `kodKaldir` içinde; bildirim şeridi ve koç mesajları `mf-koc-kod`'a bakar (`js/12-bildirim.js`, `js/13-koc-mesaj.js`). Geri tuşu ve kilit için yeni pencere `js/31-kilit.js` ile `js/02-mantik.js` listelerine eklensin.
+
+### 2. [ ] Web'de güncellemeden sonraki ilk açılış
+- Yeni HTML eski CSS ile açılıyor: v358'de "Uygulamayı paylaş" biçimsiz, gizli sürüm yazısı görünür çıktı; ikinci açılışta düzeldi. Play uygulamasını etkilemesi beklenmez (dosyalar paketin içinde).
+- [ ] CSS ve JS adresleri sürümle birlikte değişsin ya da `sw.js` HTML ile CSS'i aynı sürümden versin. Deneme: eski sürüm önbellekteyken yeni sürüme geçip **ilk** açılışa bak.
+
+**Sıra:** kod ayrı dalda → tarayıcı denemesi → Mustafa "Gönder" deyince ana dal `[apk]` → kapalı test → telefon → üretim.
 
 ### (Eski) Üretim başvurusu (20 Aralık 00:06)
 - **20 Ara 00:06: "Üretime erişim için başvuru" gönderildi.** Play: "Başvurunuzu aldık, genellikle 7 gün veya daha kısa"; sonuç hesap sahibine e-postayla gelir.
