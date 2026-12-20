@@ -1,4 +1,4 @@
-# MF Odak devir notu (son güncelleme 20 Aralık 2026, 21:15)
+# MF Odak devir notu (son güncelleme 20 Aralık 2026, 21:30)
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
@@ -9,6 +9,10 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - 16 KB: ML Kit 19.0.0 ile çözüldü, CI her derlemede denetler.
 
 - **20 Aralık 20:59:** v358 (versionCode **358313**, 1.0.358) kapalı testte yayınlandı, Mustafa telefonunda güncelledi: "hiçbir sorun görünmüyor". Sürüm notu yazıldı; üretime aynı paketle ("Kitaplıktan ekle" → 358313) Mustafa gönderecek. Instagram duyurusu **24 Aralık Perşembe 20.00**.
+
+- **20 Aralık 21:28: v358 yayında (Mustafa bildirdi).** Duyuru 24 Aralık yerine **bu akşam (20 Aralık) Instagram hikâyesinde** başlıyor; duyuruyu Mustafa kendisi hazırlıyor.
+- **Instagram:** 7 soru + 7 çözüm hikâyesi hazır ve Mustafa'da (halı, asansör, kule, park, çay, kibrit, top; üzerlerinde sınıf ve gün yazmaz). Düzen: akşam soru + anket, ertesi gün çözüm + bağlantı çıkartması. Tarz: kırmızı/mavi kareli zemin, Montserrat, gerçek nesneli çizim, M! logosu; ÖSYM logosu yok, "sınavda çıkacak" sözü yok.
+- [ ] Sabit duyuru gönderisi (görsel + metin, uygulamanın gerçek ekranlarıyla) henüz yok; Mustafa isteyince yapılacak.
 
 ## 0b. ⏭️ v359 YAPILACAKLAR (kod henüz YAZILMADI; v358'i bekletmez)
 ### 1. [ ] HATA: Ayarlar'da "Bildirimler" başlığı var, altındaki satır yok (Mustafa, 20 Aralık 21:19, v358 telefon; kapatıp açınca düzeldi)
