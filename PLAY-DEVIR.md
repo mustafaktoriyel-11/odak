@@ -14,7 +14,10 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - **Instagram:** 7 soru + 7 çözüm hikâyesi hazır ve Mustafa'da (halı, asansör, kule, park, çay, kibrit, top; üzerlerinde sınıf ve gün yazmaz). Düzen: akşam soru + anket, ertesi gün çözüm + bağlantı çıkartması. Tarz: kırmızı/mavi kareli zemin, Montserrat, gerçek nesneli çizim, M! logosu; ÖSYM logosu yok, "sınavda çıkacak" sözü yok.
 - [ ] Sabit duyuru gönderisi (görsel + metin, uygulamanın gerçek ekranlarıyla) henüz yok; Mustafa isteyince yapılacak.
 
-## 0b. ⏭️ v359 (20 Aralık gece: kod `v359` dalında, PUSH EDİLMEDİ; Mustafa "Gönder" deyince ana dal + `[apk]`)
+## 0b. ⏸️ v359 BEKLİYOR (Mustafa, 20 Aralık 21:56: "şimdilik dursun")
+- Kod depoda **`v359` dalında**, ana dala ALINMADI, `[apk]` yok. Mustafa açıkça istemeden birleştirme/derleme yok.
+- Sitedeki gizlilik sayfası güncellemesi de v359 ile birlikte bekliyor (metin aşağıda "Açık" satırında).
+- 20 Aralık akşamı Mustafa Instagram duyurusunu yapıyor (v358 üretimde).
 - **Durum:** 3 madde de yazıldı ve tarayıcıda denendi. SURUM zaten v359 (`tasarim/surum.py` ile). Sırada: Mustafa onayı → push → kapalı test → telefon → üretim.
 - 1 ✅ `katlamaCoz` (`js/12-bildirim.js`); `bildirim_satiri_dene.py` 412 ve 1000 px'te hepsi "GORUNUYOR ve aciliyor".
 - 2 ✅ "Koç kodunu kaldır" Ayarlar'ın en altında, "Uygulamayı paylaş"ın altında küçük soluk yazı (kod varken; Mustafa: belli belirsiz olsun); pencere `#koc-kaldir-p`, kod elle yazılınca (büyük/küçük harf fark etmez) düğme açılır, kod pencerede görünür; geri tuşu kapatır; `ayril` kaydı gidiyor. Onay ve gizlilik metni "Ayarlar › Kodu kaldır". **Açık:** sitedeki gizlilik sayfası (Mustafa): 3. maddede "Kodu kaldır" → "Ayarlar › Koç kodunu kaldır" + ayrılma bildirimi cümlesi (v357'den beri gidiyordu, metinde yoktu), tarih 20 Aralık 2026 · koç panelinde ayrılma bildirimi görünüyor mu (koc deposu, bakılmadı).
