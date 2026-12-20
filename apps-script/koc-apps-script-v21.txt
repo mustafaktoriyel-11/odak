@@ -1,0 +1,772 @@
+// ==== KOÇ PANELİ ŞİFRESİ: tırnakların arasını kendi şifrenle değiştir (en az 8 karakter) ====
+var PANEL_SIFRE = 'BURAYA-SIFRENI-YAZ';
+var PANEL_GUN = 120; // panelin okuyacağı geçmiş (gün)
+// v21 (20 Aralık 2026): uygulama koç kodunu katılmadan önce doğrular (islem=kodkontrol); yanlış ya da rastgele kod kabul edilmez.
+// v20 (29 Kasım 2026): MF Odak Yolculuk soru hatası bildirimleri (tip 'sorubildir') -> SoruHatalari sayfası; panelde "En çok bildirilen sorular".
+// v19: öğrenciler koç panelinden eklenir, düzenlenir, pasife alınır (Ogrenciler: D = Durum, E = Eklenme).
+// v18: panele sınıf dağılımı ve kanala göre yeni kurulumlar. Android uygulaması sayaçta "Uygulama" olarak gelir.
+
+var SAYFA_KAYIT = 'Kayitlar';
+var SAYFA_OGRENCI = 'Ogrenciler';
+var SAYFA_OZET = 'Ozet';
+var SAYFA_GUNLUK = 'Gunluk';
+var SAYFA_KURULUM = 'Kurulumlar';
+var SAYFA_DENEME = 'Denemeler';
+var SAYFA_AYRIL = 'Ayrilanlar';
+var SAYFA_BILDIRIM = 'Bildirim';
+var SAYFA_MESAJ = 'Mesajlar';
+var SAYFA_SORU = 'SoruHatalari';
+var SORU_NEDEN = ['Cevap yanlış', 'Soru hatalı', 'Seçenekler hatalı', 'Yazım hatası', 'Şekil hatalı'];
+var FCM_PROJE = 'mf-odak'; // Firebase proje kimliği (Project ID)
+var DNM_DERS = [['tur', 'Türkçe'], ['sos', 'Sosyal'], ['tmat', 'Temel Mat'], ['fen', 'Fen'], ['mat', 'AYT Mat'], ['fiz', 'Fizik'], ['kim', 'Kimya'], ['bio', 'Biyoloji'], ['edb', 'Edebiyat'], ['tar1', 'Tarih-1'], ['cog1', 'Coğrafya-1'], ['tar2', 'Tarih-2'], ['cog2', 'Coğrafya-2'], ['fel', 'Felsefe Gr.'], ['din', 'Din'], ['ydl', 'Yabancı Dil']];
+var DNM_SINAV = {TYT: 'TYT', SAY: 'AYT Sayısal', EA: 'AYT Eşit Ağırlık', SOZ: 'AYT Sözel', YDT: 'YDT', LGS1: 'LGS Sözel', LGS2: 'LGS Sayısal'};
+var LGS_AD = {sos: 'İnkılap', tmat: 'Matematik'};
+
+function gunluk(ham, sonuc) {
+var ss = SpreadsheetApp.getActiveSpreadsheet();
+var g = ss.getSheetByName(SAYFA_GUNLUK) || ss.insertSheet(SAYFA_GUNLUK);
+if (g.getLastRow() === 0) g.appendRow(['Zaman', 'Gelen veri', 'Sonuc']);
+g.appendRow([new Date(), String(ham).slice(0, 400), sonuc]);
+}
+
+function kurulum() {
+var ss = SpreadsheetApp.getActiveSpreadsheet();
+
+var o = ss.getSheetByName(SAYFA_OGRENCI) || ss.insertSheet(SAYFA_OGRENCI);
+if (o.getLastRow() === 0) {
+o.appendRow(['Kod', 'Öğrenci (takma ad)', 'Not', 'Durum', 'Eklenme']);
+o.appendRow(['MF-DENEME', 'Deneme Öğrenci', 'Test için, sonra silebilirsin', 'Aktif', new Date()]);
+o.getRange('A1:E1').setFontWeight('bold');
+o.setFrozenRows(1);
+}
+
+var k = ss.getSheetByName(SAYFA_KAYIT) || ss.insertSheet(SAYFA_KAYIT);
+if (k.getLastRow() === 0) {
+k.appendRow(['Alındı', 'Çalışma zamanı', 'Kod', 'Öğrenci', 'Ders', 'Dakika', 'Tam tur']);
+k.getRange('A1:G1').setFontWeight('bold');
+k.setFrozenRows(1);
+}
+
+var z = ss.getSheetByName(SAYFA_OZET) || ss.insertSheet(SAYFA_OZET);
+z.clear();
+z.getRange('A1').setValue('Son 7 gün - öğrenci bazında').setFontWeight('bold');
+z.getRange('A2').setFormula(OZET_FORMUL("D, sum(F), count(F)", "D", "sum(F) desc"));
+z.getRange('F1').setValue('Son 7 gün - öğrenci ve ders').setFontWeight('bold');
+z.getRange('F2').setFormula(OZET_FORMUL("D, E, sum(F)", "D, E", "D, sum(F) desc"));
+
+ozetSoru(ss, true);
+}
+
+function ozetSoru(ss, zorla) {
+var z = ss.getSheetByName(SAYFA_OZET);
+if (!z) return;
+if (!zorla && z.getRange('K1').getValue() !== '') return;
+var q = String.fromCharCode(34);
+var tarih = q + '&TEXT(NOW()-7,' + q + 'yyyy-mm-dd HH:mm:ss' + q + ')&' + q;
+var sorgu = 'select D, count(H), sum(J), sum(K), sum(L), sum(M) where B >= datetime ' + "'" + tarih + "'" + ' and H <> ' + "''" + ' group by D order by sum(J) desc label count(H) ' + "'Notlu seans'" + ', sum(J) ' + "'Soru'" + ', sum(K) ' + "'Doğru'" + ', sum(L) ' + "'Yanlış'" + ', sum(M) ' + "'Net'";
+z.getRange('K1').setValue('Son 7 gün - soru çözümü').setFontWeight('bold');
+z.getRange('K2').setFormula('=IFERROR(QUERY(Kayitlar!B2:M,' + q + sorgu + q + ',0),' + q + 'Henuz not yok' + q + ')');
+}
+
+function OZET_FORMUL(sec, grup, sira) {
+var q = String.fromCharCode(34);
+var tarih = q + '&TEXT(NOW()-7,' + q + 'yyyy-mm-dd HH:mm:ss' + q + ')&' + q;
+var sorgu = 'select ' + sec;
+sorgu += ' where B >= datetime ' + "'" + tarih + "'";
+sorgu += ' group by ' + grup;
+sorgu += ' order by ' + sira;
+var f = '=IFERROR(QUERY(Kayitlar!B2:G,' + q + sorgu + q + ',0),';
+f += q + 'Henuz kayit yok' + q + ')';
+return f;
+}
+
+function sayac(veri) {
+var ss = SpreadsheetApp.getActiveSpreadsheet();
+var s = ss.getSheetByName(SAYFA_KURULUM);
+if (!s) {
+s = ss.insertSheet(SAYFA_KURULUM);
+s.appendRow(['Cihaz', 'İlk açılış', 'Son açılış', 'Platform', 'Durum', 'Koç kodu', 'Açtığı gün sayısı', 'Sınıf']);
+s.getRange('A1:H1').setFontWeight('bold');
+s.setFrozenRows(1);
+s.getRange('I1:J1').setValues([['Özet', 'Sayı']]).setFontWeight('bold');
+s.getRange('I2').setValue('Toplam cihaz');
+s.getRange('J2').setFormula('=COUNTA(A2:A)');
+s.getRange('I3').setValue('Ana ekrana kuran');
+s.getRange('J3').setFormula('=COUNTIF(E2:E,"Kurulu")');
+s.getRange('I4').setValue('Son 7 günde açan');
+s.getRange('J4').setFormula('=COUNTIF(C2:C,">="&(TODAY()-7))');
+s.getRange('I5').setValue('Bugün açan');
+s.getRange('J5').setFormula('=COUNTIF(C2:C,">="&TODAY())');
+s.getRange('I6').setValue('Koç kodlu');
+s.getRange('J6').setFormula('=COUNTIF(F2:F,"<>")');
+s.getRange('B:C').setNumberFormat('dd.mm.yyyy HH:mm');
+}
+if (s.getRange('H1').getValue() === '') s.getRange('H1').setValue('Sınıf').setFontWeight('bold');
+var cihaz = String(veri.cihaz || '').slice(0, 12);
+if (!cihaz) return;
+var mod = String(veri.mod || '').slice(0, 20);
+var plt = String(veri.platform || '').slice(0, 12);
+var kod = String(veri.kod || '').trim().toUpperCase().slice(0, 30);
+var sinif = String(veri.sinif || '').replace(/[^0-9A-Za-zÇĞİÖŞÜçğıöşü ]/g, '').slice(0, 12);
+var simdi = new Date();
+var bul = s.getRange('A2:A').createTextFinder(cihaz).matchEntireCell(true).findNext();
+if (bul) {
+var r = bul.getRow();
+var eski = s.getRange(r, 1, 1, 8).getValues()[0];
+// "Kurulu" (ana ekrana eklenmiş web) ve "Uygulama" (Android uygulaması) kalıcıdır
+var durum = (eski[4] === 'Kurulu' || eski[4] === 'Uygulama') ? eski[4] : mod;
+if (mod === 'Uygulama') durum = 'Uygulama';
+s.getRange(r, 3, 1, 6).setValues([[simdi, plt, durum, kod || eski[5], (Number(eski[6]) || 0) + 1, sinif || eski[7]]]);
+} else {
+s.appendRow([cihaz, simdi, simdi, plt, mod, kod, 1, sinif]);
+}
+}
+
+function denemeSatiri(simdi, kod, ad, r) {
+var dersler = r.dersler || {};
+var lgs = String(r.sinav || '').indexOf('LGS') === 0;
+var bol = lgs ? 3 : 4;
+var satir = [simdi, new Date(r.tarih), kod, ad, DNM_SINAV[r.sinav] || String(r.sinav || '').slice(0, 20), String(r.ad || '').slice(0, 50), Math.max(0, Math.min(300, Number(r.dk) || 0)), 0];
+var top = 0;
+var ayrinti = [];
+for (var i = 0; i < DNM_DERS.length; i++) {
+var x = dersler[DNM_DERS[i][0]];
+if (x) {
+var dg = sayi(x.d) || 0, yn = sayi(x.y) || 0;
+var net = Number((dg - yn / bol).toFixed(2));
+top += net;
+satir.push(net);
+var etiket = (lgs && LGS_AD[DNM_DERS[i][0]]) ? LGS_AD[DNM_DERS[i][0]] : DNM_DERS[i][1];
+ayrinti.push(etiket + ' ' + dg + 'D ' + yn + 'Y');
+} else {
+satir.push('');
+}
+}
+satir[7] = Number(top.toFixed(2));
+satir.push(ayrinti.join(' · '));
+return satir;
+}
+
+function denemeYaz(ss, satirlar) {
+var s = ss.getSheetByName(SAYFA_DENEME);
+if (!s) {
+s = ss.insertSheet(SAYFA_DENEME);
+var bas = ['Alındı', 'Deneme tarihi', 'Kod', 'Öğrenci', 'Sınav', 'Deneme adı', 'Süre (dk)', 'Toplam net'];
+for (var i = 0; i < DNM_DERS.length; i++) bas.push(DNM_DERS[i][1]);
+bas.push('Ayrıntı');
+s.appendRow(bas);
+s.getRange(1, 1, 1, bas.length).setFontWeight('bold');
+s.setFrozenRows(1);
+s.getRange('A:B').setNumberFormat('dd.mm.yyyy HH:mm');
+}
+s.getRange(s.getLastRow() + 1, 1, satirlar.length, satirlar[0].length).setValues(satirlar);
+}
+
+function sayi(v) {
+if (v === null || v === undefined || v === '') return '';
+var n = Math.floor(Number(v));
+if (isNaN(n)) return '';
+return Math.max(0, Math.min(999, n));
+}
+
+function ayril(veri) {
+var ss = SpreadsheetApp.getActiveSpreadsheet();
+var s = ss.getSheetByName(SAYFA_AYRIL);
+if (!s) { s = ss.insertSheet(SAYFA_AYRIL); s.appendRow(['Zaman', 'Koç kodu', 'Cihaz']); s.getRange('A1:C1').setFontWeight('bold'); s.setFrozenRows(1); s.getRange('A:A').setNumberFormat('dd.mm.yyyy HH:mm'); }
+var kod = String(veri.kod || '').trim().toUpperCase().slice(0, 30);
+if (!kod) return;
+var z = new Date(veri.zaman || Date.now());
+if (isNaN(z.getTime())) z = new Date();
+s.appendRow([z, kod, String(veri.cihaz || '').slice(0, 12)]);
+}
+
+function doPost(e) {
+var kilit = LockService.getScriptLock();
+kilit.waitLock(20000);
+try {
+var ham = (e && e.postData) ? e.postData.contents : '(bos)';
+var veri = JSON.parse(ham);
+if (veri.tip === 'sayac') { sayac(veri); return ContentService.createTextOutput('ok'); }
+if (veri.tip === 'ayril') { ayril(veri); return ContentService.createTextOutput('ok'); }
+if (veri.tip === 'bildirim') { bildirimKayit(veri); return ContentService.createTextOutput('ok'); }
+if (veri.tip === 'mesajgor') { mesajGor(veri); return ContentService.createTextOutput('ok'); }
+if (veri.tip === 'sorubildir') { soruBildir(veri); return ContentService.createTextOutput('ok'); }
+var kod = String(veri.kod || '').trim().toUpperCase();
+var ss = SpreadsheetApp.getActiveSpreadsheet();
+
+var ogr = ss.getSheetByName(SAYFA_OGRENCI).getDataRange().getValues();
+var ad = null;
+for (var i = 1; i < ogr.length; i++) {
+if (String(ogr[i][0]).trim().toUpperCase() === kod) { ad = ogr[i][1] || kod; break; }
+}
+if (!ad) { gunluk(ham, 'KOD BULUNAMADI: [' + kod + ']'); return ContentService.createTextOutput('kod-yok'); }
+
+var kayitlar = (veri.kayitlar || []).slice(0, 200);
+var sayfa = ss.getSheetByName(SAYFA_KAYIT);
+var simdi = new Date();
+var satirlar = [];
+var denemeler = [];
+for (var j = 0; j < kayitlar.length; j++) {
+var r = kayitlar[j];
+if (r.tip === 'deneme') { denemeler.push(denemeSatiri(simdi, kod, ad, r)); continue; }
+var dk = Math.max(0, Math.min(300, Number(r.dk) || 0));
+if (!dk) continue;
+var zaman = new Date(r.tarih);
+if (isNaN(zaman.getTime())) zaman = simdi;
+var yapti = String(r.yapti || '').slice(0, 20);
+var soru = sayi(r.soru), dg = sayi(r.d), yn = sayi(r.y);
+var net = (dg !== '' || yn !== '') ? Number(((Number(dg) || 0) - (Number(yn) || 0) / 4).toFixed(2)) : '';
+satirlar.push([simdi, zaman, kod, ad, String(r.ders || '').slice(0, 40), dk, r.tam ? 'Evet' : 'Hayır', yapti, String(r.konu || '').slice(0, 60), soru, dg, yn, net, r.elle ? 'Elle' : '']);
+}
+if (sayfa.getRange('H1').getValue() === '') {
+sayfa.getRange('H1:M1').setValues([['Ne yaptı', 'Konu', 'Soru', 'Doğru', 'Yanlış', 'Net']]).setFontWeight('bold');
+}
+if (sayfa.getRange('N1').getValue() === '') sayfa.getRange('N1').setValue('Kaynak').setFontWeight('bold');
+ozetSoru(ss, false);
+if (satirlar.length) sayfa.getRange(sayfa.getLastRow() + 1, 1, satirlar.length, 14).setValues(satirlar);
+sayfa.getRange('A2:B').setNumberFormat('dd.mm.yyyy HH:mm');
+if (denemeler.length) denemeYaz(ss, denemeler);
+gunluk(ham, 'YAZILDI: ' + satirlar.length + ' satir, ' + denemeler.length + ' deneme');
+return ContentService.createTextOutput('ok');
+} catch (hata) {
+gunluk(e && e.postData ? e.postData.contents : '(bos)', 'HATA: ' + hata);
+return ContentService.createTextOutput('hata');
+} finally {
+kilit.releaseLock();
+}
+}
+
+function json(o) {
+return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
+}
+
+function tarihStr(v) {
+if (v instanceof Date && !isNaN(v.getTime())) return v.toISOString();
+var d = new Date(v);
+return isNaN(d.getTime()) ? '' : d.toISOString();
+}
+
+function panelVeri() {
+var ss = SpreadsheetApp.getActiveSpreadsheet();
+var sinir = new Date(Date.now() - PANEL_GUN * 864e5);
+var out = {zaman: new Date().toISOString(), ogrenciler: [], kayitlar: [], denemeler: [], son: {}};
+var o = ss.getSheetByName(SAYFA_OGRENCI);
+if (o && o.getLastRow() > 1) {
+var ov = o.getRange(2, 1, o.getLastRow() - 1, 4).getValues();
+for (var i = 0; i < ov.length; i++) {
+var kod = String(ov[i][0]).trim().toUpperCase();
+if (kod) out.ogrenciler.push({kod: kod, ad: String(ov[i][1] || kod), not: String(ov[i][2] || ''), durum: ov[i][3] === 'Pasif' ? 'Pasif' : 'Aktif'});
+}
+}
+var k = ss.getSheetByName(SAYFA_KAYIT);
+if (k && k.getLastRow() > 1) {
+var kv = k.getRange(2, 1, k.getLastRow() - 1, 14).getValues();
+for (var j = 0; j < kv.length; j++) {
+var r = kv[j], z = r[1] instanceof Date ? r[1] : new Date(r[1]);
+if (isNaN(z.getTime()) || z < sinir) continue;
+out.kayitlar.push([z.toISOString(), String(r[2]).toUpperCase(), String(r[4]), Number(r[5]) || 0, r[6] === 'Evet' ? 1 : 0, String(r[7] || ''), String(r[8] || ''), r[9] === '' ? null : Number(r[9]), r[10] === '' ? null : Number(r[10]), r[11] === '' ? null : Number(r[11]), r[13] === 'Elle' ? 1 : 0]);
+}
+}
+var d = ss.getSheetByName(SAYFA_DENEME);
+if (d && d.getLastRow() > 1) {
+var w = 8 + DNM_DERS.length;
+var dv = d.getRange(2, 1, d.getLastRow() - 1, w).getValues();
+for (var m = 0; m < dv.length; m++) {
+var x = dv[m], nets = {};
+for (var n = 0; n < DNM_DERS.length; n++) if (x[8 + n] !== '') nets[DNM_DERS[n][1]] = Number(x[8 + n]);
+out.denemeler.push({t: tarihStr(x[1]), kod: String(x[2]).toUpperCase(), sinav: String(x[4]), ad: String(x[5] || ''), dk: Number(x[6]) || 0, net: Number(x[7]) || 0, d: nets});
+}
+}
+var s = ss.getSheetByName(SAYFA_KURULUM);
+// sinif: {"12 SAY": {t: toplam cihaz, a: son 7 günde açan}} ("-" = seçmeyen)
+// yeni: kanal -> ilk açılışı bugün (g), son 7 gün (h), son 30 gün (a) ve tüm zamanlar (t) olan cihaz sayısı
+out.kurulum = {toplam: 0, kurulu: 0, son7: 0, bugun: 0, koclu: 0, sinif: {}, yeni: {}};
+out.cihazlar = {};
+if (s && s.getLastRow() > 1) {
+var sv = s.getRange(2, 1, s.getLastRow() - 1, 8).getValues();
+var bugunBas = new Date(); bugunBas.setHours(0, 0, 0, 0);
+var son7 = Date.now() - 7 * 864e5, son30 = Date.now() - 30 * 864e5;
+for (var p = 0; p < sv.length; p++) {
+var rw = sv[p];
+if (!rw[0]) continue;
+var ilk = tarihStr(rw[1]), sonA = tarihStr(rw[2]), durum = String(rw[4] || ''), plt = String(rw[3] || ''), kd = String(rw[5] || '').toUpperCase(), gun = Number(rw[6]) || 0;
+out.kurulum.toplam++;
+if (durum === 'Kurulu') out.kurulum.kurulu++;
+var sd = rw[2] instanceof Date ? rw[2] : new Date(rw[2]);
+var aktif7 = !isNaN(sd.getTime()) && sd.getTime() >= son7;
+if (!isNaN(sd.getTime())) { if (aktif7) out.kurulum.son7++; if (sd.getTime() >= bugunBas.getTime()) out.kurulum.bugun++; }
+var sn = String(rw[7] || '').trim() || '-';
+var so = out.kurulum.sinif[sn] || (out.kurulum.sinif[sn] = {t: 0, a: 0});
+so.t++; if (aktif7) so.a++;
+var kanal = durum === 'Uygulama' ? 'Uygulama' : (durum === 'Kurulu' ? 'Kurulu' : (durum === 'Instagram/TikTok' ? 'Instagram/TikTok' : 'Tarayıcı'));
+var yk = out.kurulum.yeni[kanal] || (out.kurulum.yeni[kanal] = {g: 0, h: 0, a: 0, t: 0});
+yk.t++;
+var id = rw[1] instanceof Date ? rw[1] : new Date(rw[1]);
+if (!isNaN(id.getTime())) { if (id.getTime() >= bugunBas.getTime()) yk.g++; if (id.getTime() >= son7) yk.h++; if (id.getTime() >= son30) yk.a++; }
+if (kd) {
+out.kurulum.koclu++;
+if (!out.son[kd] || sonA > out.son[kd]) out.son[kd] = sonA;
+var c = out.cihazlar[kd];
+if (!c) c = out.cihazlar[kd] = {ilk: ilk, son: sonA, plt: plt, kurulu: false, gun: 0, cihaz: 0};
+if (ilk && (!c.ilk || ilk < c.ilk)) c.ilk = ilk;
+if (sonA >= c.son) { c.son = sonA; c.plt = plt; }
+if (durum === 'Kurulu' || durum === 'Uygulama') c.kurulu = true;
+c.gun += gun; c.cihaz++;
+}
+}
+}
+out.ayrilan = {};
+var ay = ss.getSheetByName(SAYFA_AYRIL);
+if (ay && ay.getLastRow() > 1) {
+var av = ay.getRange(2, 1, ay.getLastRow() - 1, 2).getValues();
+for (var q = 0; q < av.length; q++) {
+var ak = String(av[q][1] || '').toUpperCase(), at = tarihStr(av[q][0]);
+if (ak && at && (!out.ayrilan[ak] || at > out.ayrilan[ak])) out.ayrilan[ak] = at;
+}
+}
+out.bildirim = {};
+var bs = ss.getSheetByName(SAYFA_BILDIRIM);
+if (bs && bs.getLastRow() > 1) {
+var bv = bs.getRange(2, 1, bs.getLastRow() - 1, 10).getValues();
+for (var b = 0; b < bv.length; b++) {
+var bk = String(bv[b][5] || '').toUpperCase();
+if (!bk) continue;
+var eski = out.bildirim[bk];
+var yeni = {durum: String(bv[b][4] || ''), s1: saatOku(bv[b][2], ss), s2: saatOku(bv[b][3], ss), son: sonGonderim(bv[b][8])};
+if (!eski || (yeni.durum === 'Açık' && eski.durum !== 'Açık')) out.bildirim[bk] = yeni;
+}
+}
+out.mesajlar = {};
+var ms = ss.getSheetByName(SAYFA_MESAJ);
+if (ms && ms.getLastRow() > 1) {
+var mv = ms.getRange(2, 1, ms.getLastRow() - 1, 6).getValues();
+for (var u = mv.length - 1; u >= 0; u--) {
+var mk = String(mv[u][2] || '').toUpperCase();
+if (!mk) continue;
+var L = out.mesajlar[mk] = out.mesajlar[mk] || [];
+if (L.length < 5) L.push({id: String(mv[u][0]), t: tarihStr(mv[u][1]), metin: String(mv[u][3]), durum: String(mv[u][4]), gor: tarihStr(mv[u][5])});
+}
+}
+out.soruHata = soruHataOzet(ss);
+return out;
+}
+
+// Panel şifresi: sorun yoksa null, varsa hata yanıtı
+function sifreHata(prm) {
+if (PANEL_SIFRE === 'BURAYA-SIFRENI-YAZ' || String(PANEL_SIFRE).length < 8) return {hata: 'sifre-ayarlanmamis'};
+if (String(prm.p || '') !== PANEL_SIFRE) { Utilities.sleep(1500); return {hata: 'sifre'}; }
+return null;
+}
+
+function doGet(e) {
+var prm = (e && e.parameter) || {};
+if (prm.islem === 'mesajlarim') { try { return json(mesajlarim(prm.kod)); } catch (h) { return json([]); } }
+if (prm.islem === 'kodkontrol') { try { return json(kodKontrol(prm.kod)); } catch (h) { return json({hata: 'okuma'}); } }
+if (prm.islem === 'mesaj') {
+var sh = sifreHata(prm); if (sh) return json(sh);
+try { return json(mesajGonder(prm.kod, prm.metin)); } catch (h) { return json({hata: 'gonderim', ayrinti: String(h)}); }
+}
+if (prm.islem === 'ogrenci') {
+var so = sifreHata(prm); if (so) return json(so);
+try { return json(ogrenciIslem(prm)); } catch (h) { return json({hata: 'yazma', ayrinti: String(h)}); }
+}
+if (prm.islem === 'sorudurum') {
+var sd = sifreHata(prm); if (sd) return json(sd);
+try { return json(soruDurum(prm.id, prm.durum)); } catch (h) { return json({hata: 'yazma', ayrinti: String(h)}); }
+}
+if (prm.islem === 'veri') {
+var sv = sifreHata(prm); if (sv) return json(sv);
+try { return json(panelVeri()); } catch (h) { return json({hata: 'okuma', ayrinti: String(h)}); }
+}
+return ContentService.createTextOutput('MustaFaktoriyel koç takip servisi çalışıyor.');
+}
+
+// ===================== KOD KONTROLÜ (v21) =====================
+// Uygulama "Katıl"a basınca sorar: bu kod Ogrenciler sayfasında var mı, aktif mi. Yalnız evet/hayır döner, ad ya da veri dönmez.
+// Bulunamayan kodda kısa bekleme: kodları tek tek deneyerek bulmak yavaşlasın.
+function kodKontrol(kod) {
+kod = String(kod || '').trim().toUpperCase().slice(0, 30);
+if (!kod) return {var: false, aktif: false};
+var o = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SAYFA_OGRENCI);
+if (o && o.getLastRow() > 1) {
+var v = o.getRange(2, 1, o.getLastRow() - 1, 4).getValues();
+for (var i = 0; i < v.length; i++) {
+if (String(v[i][0]).trim().toUpperCase() === kod) return {var: true, aktif: v[i][3] !== 'Pasif'};
+}
+}
+Utilities.sleep(1200);
+return {var: false, aktif: false};
+}
+
+// ===================== SORU HATASI BİLDİRİMLERİ (v20) =====================
+// MF Odak Yolculuk: öğrenci bir soruda "Hata bildir"e dokunup listeden neden seçer. Serbest metin yok.
+// Gelen: {tip:'sorubildir', liste:[{id, gun, sira, neden, sinif, cihaz, surum, zaman}]}
+// SoruHatalari: A Zaman · B Soru · C Set günü · D Sıra · E Neden · F Sınıf · G Cihaz · H Sürüm · I Durum · J Anahtar (cihaz|soru, tekrarı önler)
+function soruSayfa(ss) {
+var s = ss.getSheetByName(SAYFA_SORU);
+if (!s) {
+s = ss.insertSheet(SAYFA_SORU);
+s.appendRow(['Zaman', 'Soru', 'Set günü', 'Sıra', 'Neden', 'Sınıf', 'Cihaz', 'Sürüm', 'Durum', 'Anahtar']);
+s.getRange('A1:J1').setFontWeight('bold');
+s.setFrozenRows(1);
+s.getRange('A:A').setNumberFormat('dd.mm.yyyy HH:mm');
+s.getRange('B:C').setNumberFormat('@');
+}
+return s;
+}
+
+function soruBildir(veri) {
+var liste = (veri.liste || []).slice(0, 20);
+if (!liste.length) return;
+var ss = SpreadsheetApp.getActiveSpreadsheet();
+var s = soruSayfa(ss);
+var son = s.getLastRow();
+var var_ = {};
+if (son > 1) { var kv = s.getRange(2, 10, son - 1, 1).getValues(); for (var i = 0; i < kv.length; i++) var_[String(kv[i][0])] = 1; }
+var satirlar = [];
+for (var j = 0; j < liste.length; j++) {
+var x = liste[j] || {};
+var id = String(x.id || '').replace(/[^0-9A-Za-z_-]/g, '').slice(0, 30);
+var neden = SORU_NEDEN.indexOf(String(x.neden)) >= 0 ? String(x.neden) : '';
+var cihaz = String(x.cihaz || '').replace(/[^0-9A-Za-z-]/g, '').slice(0, 12);
+if (!id || !neden) continue;
+var anahtar = (cihaz || '?') + '|' + id;
+if (cihaz && var_[anahtar]) continue; // aynı cihaz aynı soruyu bir kez bildirir
+var_[anahtar] = 1;
+var gun = /^\d{4}-\d{2}-\d{2}$/.test(String(x.gun || '')) ? String(x.gun) : '';
+var z = new Date(Number(x.zaman) || Date.now());
+if (isNaN(z.getTime()) || z.getTime() > Date.now() + 864e5) z = new Date();
+var sinif = String(x.sinif || '').replace(/[^0-9A-Za-zÇĞİÖŞÜçğıöşü ]/g, '').slice(0, 12);
+satirlar.push([z, id, gun, Math.max(0, Math.min(20, Math.floor(Number(x.sira) || 0))), neden, sinif, cihaz, String(x.surum || '').replace(/[^0-9A-Za-z.]/g, '').slice(0, 10), 'Açık', anahtar]);
+}
+if (satirlar.length) s.getRange(s.getLastRow() + 1, 1, satirlar.length, 10).setValues(satirlar);
+}
+
+// Panel: açık bildirimi olan sorular, en çok bildirilen önce (en fazla 30)
+function soruHataOzet(ss) {
+var s = ss.getSheetByName(SAYFA_SORU);
+var out = {acik: 0, duzeltilen: 0, sorular: []};
+if (!s || s.getLastRow() < 2) return out;
+var v = s.getRange(2, 1, s.getLastRow() - 1, 9).getValues(), by = {};
+for (var i = 0; i < v.length; i++) {
+var id = String(v[i][1] || '');
+if (!id) continue;
+var dr = String(v[i][8] || 'Açık');
+if (dr === 'Düzeltildi' || dr === 'Hata yok') { out.duzeltilen++; continue; }
+out.acik++;
+var x = by[id] || (by[id] = {id: id, n: 0, neden: {}, sinif: {}, son: '', gun: ''});
+x.n++;
+var nd = String(v[i][4] || ''); x.neden[nd] = (x.neden[nd] || 0) + 1;
+var sn = String(v[i][5] || '').trim(); if (sn) x.sinif[sn] = (x.sinif[sn] || 0) + 1;
+var t = tarihStr(v[i][0]); if (t > x.son) { x.son = t; x.gun = String(v[i][2] || ''); }
+}
+out.sorular = Object.keys(by).map(function (k) { return by[k]; }).sort(function (a, b) { return b.n - a.n || (a.son < b.son ? 1 : -1); }).slice(0, 30);
+return out;
+}
+
+// Panel: bir sorunun tüm açık bildirimlerini kapatır (durum: Düzeltildi | Hata yok)
+function soruDurum(id, durum) {
+id = String(id || '').replace(/[^0-9A-Za-z_-]/g, '').slice(0, 30);
+durum = durum === 'Hata yok' ? 'Hata yok' : 'Düzeltildi';
+if (!id) return {hata: 'id'};
+var ss = SpreadsheetApp.getActiveSpreadsheet();
+var s = ss.getSheetByName(SAYFA_SORU);
+if (!s || s.getLastRow() < 2) return {ok: true, n: 0};
+var kilit = LockService.getScriptLock();
+kilit.waitLock(20000);
+try {
+var r = s.getRange(2, 2, s.getLastRow() - 1, 8).getValues(), n = 0;
+var dv = r.map(function (x) { if (String(x[0]) === id && String(x[7] || 'Açık') === 'Açık') { n++; return [durum]; } return [x[7]]; });
+if (n) s.getRange(2, 9, dv.length, 1).setValues(dv);
+return {ok: true, n: n};
+} finally { kilit.releaseLock(); }
+}
+
+// ===================== ÖĞRENCİ YÖNETİMİ (v19) =====================
+// Koç panelinden: alt=ekle (ad, not) -> yeni MF-1234 kodu; alt=duzenle (kod, ad, not); alt=durum (kod, durum=Aktif|Pasif)
+// Pasif öğrenci silinmez: kayıtları durur, panelde ayrı listede görünür, "hepsine mesaj"a girmez.
+function hucreMetni(v, n) {
+var t = String(v || '').replace(/\s+/g, ' ').trim().slice(0, n);
+return /^[=+\-@]/.test(t) ? "'" + t : t; // tabloda formül gibi çalışmasın
+}
+
+function ogrenciIslem(prm) {
+var ss = SpreadsheetApp.getActiveSpreadsheet();
+var o = ss.getSheetByName(SAYFA_OGRENCI) || ss.insertSheet(SAYFA_OGRENCI);
+var kilit = LockService.getScriptLock();
+kilit.waitLock(20000);
+try {
+if (o.getLastRow() === 0) o.appendRow(['Kod', 'Öğrenci (takma ad)', 'Not', 'Durum', 'Eklenme']);
+if (o.getRange('D1').getValue() === '') o.getRange('D1:E1').setValues([['Durum', 'Eklenme']]).setFontWeight('bold');
+var son = o.getLastRow();
+var kodlar = son > 1 ? o.getRange(2, 1, son - 1, 1).getValues().map(function (r) { return String(r[0]).trim().toUpperCase(); }) : [];
+var alt = String(prm.alt || '');
+var ad = hucreMetni(prm.ad, 40), not = hucreMetni(prm.not, 100);
+if (alt === 'ekle') {
+if (!ad) return {hata: 'ad'};
+var kod = '';
+for (var t = 0; t < 300; t++) {
+var aday = 'MF-' + (1000 + Math.floor(Math.random() * 9000));
+if (kodlar.indexOf(aday) < 0) { kod = aday; break; }
+}
+if (!kod) return {hata: 'kod-uretilemedi'};
+o.appendRow([kod, ad, not, 'Aktif', new Date()]);
+o.getRange(o.getLastRow(), 5).setNumberFormat('dd.mm.yyyy HH:mm');
+return {ok: true, kod: kod, ad: ad, not: not};
+}
+var hedef = String(prm.kod || '').trim().toUpperCase().slice(0, 30);
+if (!hedef) return {hata: 'kod'};
+var i = kodlar.indexOf(hedef);
+if (alt === 'duzenle') {
+if (!ad) return {hata: 'ad'};
+if (i < 0) { o.appendRow([hedef, ad, not, 'Aktif', new Date()]); return {ok: true}; } // yalnız kayıtlarda görünen kod: listeye eklenir
+o.getRange(i + 2, 2, 1, 2).setValues([[ad, not]]);
+return {ok: true};
+}
+if (alt === 'durum') {
+var dr = prm.durum === 'Pasif' ? 'Pasif' : 'Aktif';
+if (i < 0) { o.appendRow([hedef, hedef, '', dr, new Date()]); return {ok: true}; }
+o.getRange(i + 2, 4).setValue(dr);
+return {ok: true};
+}
+return {hata: 'islem'};
+} finally { kilit.releaseLock(); }
+}
+
+// ===================== BİLDİRİMLER (v15) =====================
+// Uygulama yalnızca cihaz kimliği, bildirim adresi (token) ve saatleri gönderir.
+// Mesajın içeriğini telefon kendi verisinden üretir; burada çalışma verisi yok.
+
+function bildirimSayfa(ss) {
+var s = ss.getSheetByName(SAYFA_BILDIRIM);
+if (!s) {
+s = ss.insertSheet(SAYFA_BILDIRIM);
+s.appendRow(['Cihaz', 'Token', 'Gün içi', 'Akşam', 'Durum', 'Koç kodu', 'İlk kayıt', 'Son açılış', 'Gönderilen', 'Son hata']);
+s.getRange('A1:J1').setFontWeight('bold');
+s.setFrozenRows(1);
+s.getRange('C:D').setNumberFormat('@');
+s.getRange('G:H').setNumberFormat('dd.mm.yyyy HH:mm');
+}
+return s;
+}
+
+function saatTemiz(v, vars) {
+var m = String(v || '').match(/^(\d{1,2}):(\d{2})$/);
+if (!m) return vars;
+var h = Number(m[1]), d = Number(m[2]);
+if (h > 23 || (d !== 0 && d !== 30)) return vars;
+return (h < 10 ? '0' : '') + h + ':' + (d ? '30' : '00');
+}
+
+function bildirimKayit(veri) {
+var cihaz = String(veri.cihaz || '').slice(0, 12);
+var token = String(veri.token || '').slice(0, 400);
+if (!cihaz) return;
+var ss = SpreadsheetApp.getActiveSpreadsheet();
+var s = bildirimSayfa(ss);
+var acik = veri.acik ? 'Açık' : 'Kapalı';
+var s1 = saatTemiz(veri.s1, '17:00'), s2 = saatTemiz(veri.s2, '21:30');
+var kod = String(veri.kod || '').trim().toUpperCase().slice(0, 30);
+var simdi = new Date();
+var son = s.getLastRow();
+if (son > 1) {
+var ids = s.getRange(2, 1, son - 1, 2).getValues();
+for (var i = 0; i < ids.length; i++) {
+if (String(ids[i][0]) === cihaz) {
+var r = i + 2;
+s.getRange(r, 3, 1, 2).setNumberFormat('@');
+s.getRange(r, 2, 1, 5).setValues([[token || ids[i][1], s1, s2, acik, kod]]);
+s.getRange(r, 8).setValue(simdi);
+s.getRange(r, 10).setValue('');
+return;
+}
+}
+}
+s.appendRow([cihaz, token, s1, s2, acik, kod, simdi, simdi, '', '']);
+s.getRange(s.getLastRow(), 3, 1, 2).setNumberFormat('@').setValues([[s1, s2]]);
+}
+
+// Tablo "17:00"ı saate çevirebilir: hem metni hem saat değerini okur
+function saatOku(v, ss) {
+if (v instanceof Date) return Utilities.formatDate(v, ss.getSpreadsheetTimeZone(), 'HH:mm');
+return saatTemiz(v, '');
+}
+
+function dkSaat(t) { var p = String(t).split(':'); return Number(p[0]) * 60 + Number(p[1]); }
+
+// Her 15 dakikada bir çalışır (bildirimKur kurar)
+function bildirimGonder() {
+var kilit = LockService.getScriptLock();
+if (!kilit.tryLock(20000)) return;
+try {
+var ss = SpreadsheetApp.getActiveSpreadsheet();
+var s = ss.getSheetByName(SAYFA_BILDIRIM);
+if (!s || s.getLastRow() < 2) return;
+var tz = 'Europe/Istanbul', simdi = new Date();
+var bugun = Utilities.formatDate(simdi, tz, 'yyyy-MM-dd');
+var dk = dkSaat(Utilities.formatDate(simdi, tz, 'HH:mm'));
+var pazar = Utilities.formatDate(simdi, tz, 'u') === '7';
+var v = s.getRange(2, 1, s.getLastRow() - 1, 10).getValues();
+var istek = [], hedef = [];
+for (var i = 0; i < v.length; i++) {
+var x = v[i];
+if (x[4] !== 'Açık' || !x[1]) continue;
+var sonAc = x[7] instanceof Date ? x[7].getTime() : 0;
+if (simdi.getTime() - sonAc > 14 * 864e5) continue; // 14 gündür açmayana gönderme
+var gonderilen = String(x[8] || '');
+if (gonderilen.indexOf(bugun) !== 0) gonderilen = bugun;
+var saatler = [[saatOku(x[2], ss), 'gun'], [saatOku(x[3], ss), pazar ? 'hafta' : 'aksam']];
+for (var j = 0; j < 2; j++) {
+var t = dkSaat(saatler[j][0]);
+if (isNaN(t) || dk < t || dk >= t + 30) continue;
+var anahtar = '|' + saatler[j][0];
+if (gonderilen.indexOf(anahtar) >= 0) continue;
+gonderilen += anahtar;
+istek.push(fcmIstek(x[1], saatler[j][1]));
+hedef.push(i);
+}
+v[i][8] = gonderilen;
+}
+if (!istek.length) return;
+var cevap = UrlFetchApp.fetchAll(istek);
+var hatalar = {};
+for (var k = 0; k < cevap.length; k++) {
+var kod = cevap[k].getResponseCode();
+if (kod === 200) continue;
+var metin = cevap[k].getContentText().slice(0, 200);
+hatalar[hedef[k]] = kod + ' ' + metin;
+if (kod === 404 || metin.indexOf('UNREGISTERED') >= 0 || metin.indexOf('INVALID_ARGUMENT') >= 0) v[hedef[k]][4] = 'Silindi';
+}
+s.getRange(2, 5, v.length, 1).setValues(v.map(function (x) { return [x[4]]; }));
+s.getRange(2, 9, v.length, 1).setValues(v.map(function (x) { return [x[8]]; }));
+for (var r in hatalar) s.getRange(Number(r) + 2, 10).setValue(hatalar[r]);
+} finally { kilit.releaseLock(); }
+}
+
+function fcmIstek(token, tur) {
+return {
+url: 'https://fcm.googleapis.com/v1/projects/' + FCM_PROJE + '/messages:send',
+method: 'post',
+contentType: 'application/json',
+muteHttpExceptions: true,
+headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken(), 'x-goog-user-project': FCM_PROJE },
+payload: JSON.stringify({ message: { token: token, data: { tur: tur }, webpush: { headers: { Urgency: 'high', TTL: '7200' } } } })
+};
+}
+
+// BİR KEZ elle çalıştır: izin ister ve 15 dakikalık zamanlayıcıyı kurar
+function bildirimKur() {
+var t = ScriptApp.getProjectTriggers();
+for (var i = 0; i < t.length; i++) if (t[i].getHandlerFunction() === 'bildirimGonder') ScriptApp.deleteTrigger(t[i]);
+ScriptApp.newTrigger('bildirimGonder').timeBased().everyMinutes(15).create();
+bildirimSayfa(SpreadsheetApp.getActiveSpreadsheet());
+Logger.log('Kuruldu: bildirimGonder her 15 dakikada bir çalışacak.');
+}
+
+// Deneme: Bildirim sayfasındaki SON satıra hemen bir bildirim yollar
+function bildirimTest() {
+var s = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SAYFA_BILDIRIM);
+if (!s || s.getLastRow() < 2) { Logger.log('Henüz kayıtlı cihaz yok.'); return; }
+var token = s.getRange(s.getLastRow(), 2).getValue();
+var c = UrlFetchApp.fetch(fcmIstek(token, 'gun').url, fcmIstek(token, 'gun'));
+Logger.log(c.getResponseCode() + ' ' + c.getContentText());
+}
+
+// ===================== KOÇ MESAJLARI (v16) =====================
+function mesajSayfa(ss) {
+var s = ss.getSheetByName(SAYFA_MESAJ);
+if (!s) {
+s = ss.insertSheet(SAYFA_MESAJ);
+s.appendRow(['Kimlik', 'Zaman', 'Koç kodu', 'Mesaj', 'Durum', 'Görüldü']);
+s.getRange('A1:F1').setFontWeight('bold');
+s.setFrozenRows(1);
+s.getRange('B:B').setNumberFormat('dd.mm.yyyy HH:mm');
+s.getRange('F:F').setNumberFormat('dd.mm.yyyy HH:mm');
+}
+return s;
+}
+
+// "2026-11-14|17:00|21:30" -> son gönderim zamanı (ISO)
+function sonGonderim(v) {
+var p = String(v || '').split('|');
+if (p.length < 2 || !/^\d{4}-\d{2}-\d{2}$/.test(p[0])) return '';
+var saat = p[p.length - 1], q = p[0].split('-'), h = saat.split(':');
+return new Date(Number(q[0]), Number(q[1]) - 1, Number(q[2]), Number(h[0]), Number(h[1])).toISOString();
+}
+
+function mesajGonder(kod, metin) {
+kod = String(kod || '').trim().toUpperCase();
+metin = String(metin || '').replace(/\s+$/, '').slice(0, 300);
+if (!metin.trim()) return {hata: 'metin'};
+var ss = SpreadsheetApp.getActiveSpreadsheet();
+var ov = ss.getSheetByName(SAYFA_OGRENCI).getDataRange().getValues();
+var kodlar = [];
+for (var i = 1; i < ov.length; i++) { var k = String(ov[i][0]).trim().toUpperCase(); if (k && ov[i][3] !== 'Pasif') kodlar.push(k); }
+var hedefler = kod === 'HEPSI' ? kodlar : (kodlar.indexOf(kod) >= 0 ? [kod] : []);
+if (!hedefler.length) return {hata: 'kod'};
+var kilit = LockService.getScriptLock();
+kilit.waitLock(20000);
+try {
+var bs = ss.getSheetByName(SAYFA_BILDIRIM);
+var bv = bs && bs.getLastRow() > 1 ? bs.getRange(2, 1, bs.getLastRow() - 1, 6).getValues() : [];
+var ms = mesajSayfa(ss), simdi = new Date(), gitti = 0, satirlar = [], istek = [], sahip = [];
+for (var h = 0; h < hedefler.length; h++) {
+var id = 'm' + simdi.getTime().toString(36) + h;
+var n = 0;
+for (var j = 0; j < bv.length; j++) {
+if (String(bv[j][5] || '').toUpperCase() !== hedefler[h] || bv[j][4] !== 'Açık' || !bv[j][1]) continue;
+istek.push(kocIstek(bv[j][1], metin, id)); sahip.push(h); n++;
+}
+satirlar.push([id, simdi, hedefler[h], metin, n ? 'gitti' : 'kapali', '']);
+}
+var basarili = {};
+if (istek.length) {
+var cevap = UrlFetchApp.fetchAll(istek);
+for (var c = 0; c < cevap.length; c++) if (cevap[c].getResponseCode() === 200) basarili[sahip[c]] = (basarili[sahip[c]] || 0) + 1;
+}
+var cihaz = 0;
+for (var r = 0; r < satirlar.length; r++) {
+if (satirlar[r][4] === 'gitti') { if (basarili[r]) { gitti++; cihaz += basarili[r]; } else satirlar[r][4] = 'hata'; }
+}
+ms.getRange(ms.getLastRow() + 1, 1, satirlar.length, 6).setValues(satirlar);
+} finally { kilit.releaseLock(); }
+if (kod === 'HEPSI') return {ok: true, ogrenci: hedefler.length, gitti: gitti};
+return satirlar[0][4] === 'hata' ? {hata: 'gonderim'} : {ok: true, durum: satirlar[0][4], cihaz: cihaz};
+}
+
+function kocIstek(token, metin, id) {
+var r = fcmIstek(token, 'koc');
+var p = JSON.parse(r.payload);
+p.message.data.metin = metin;
+p.message.data.id = id;
+p.message.webpush.headers.TTL = '86400';
+r.payload = JSON.stringify(p);
+return r;
+}
+
+// Uygulama: bu koç koduna gelen ve görülmemiş mesajlar (son 14 gün)
+function mesajlarim(kod) {
+kod = String(kod || '').trim().toUpperCase();
+if (!kod) return [];
+var s = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SAYFA_MESAJ);
+if (!s || s.getLastRow() < 2) return [];
+var v = s.getRange(2, 1, s.getLastRow() - 1, 6).getValues(), sinir = Date.now() - 14 * 864e5, out = [];
+for (var i = 0; i < v.length; i++) {
+if (String(v[i][2]).toUpperCase() !== kod || v[i][5]) continue;
+var z = v[i][1] instanceof Date ? v[i][1] : new Date(v[i][1]);
+if (isNaN(z.getTime()) || z.getTime() < sinir) continue;
+out.push({id: String(v[i][0]), t: z.toISOString(), metin: String(v[i][3])});
+}
+return out.slice(-5);
+}
+
+function mesajGor(veri) {
+var kod = String(veri.kod || '').trim().toUpperCase(), id = String(veri.id || '');
+if (!kod || !id) return;
+var s = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SAYFA_MESAJ);
+if (!s || s.getLastRow() < 2) return;
+var v = s.getRange(2, 1, s.getLastRow() - 1, 3).getValues();
+for (var i = v.length - 1; i >= 0; i--) {
+if (String(v[i][0]) === id && String(v[i][2]).toUpperCase() === kod) { s.getRange(i + 2, 6).setValue(new Date()); return; }
+}
+}

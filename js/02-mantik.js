@@ -450,8 +450,22 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
       if(v===mev)return;
       if(!v){kodKaldir();return;}
       if(onayli(v)){kodUygula(v);return;}
-      bekleyen=v;o1.checked=false;o2.checked=false;ot.disabled=true;pen.classList.add('acik');
+      // v359: kod koç listesinde var mı (Apps Script v21 islem=kodkontrol). Rastgele ya da yanlış yazılmış kod kabul edilmez.
+      // Eski script JSON dönmez: o zaman eski davranış (doğrulamadan onay penceresi), uygulama script'ten önce de çalışsın.
+      if(kkSor)return;
+      if(!navigator.onLine){durum('Kodu doğrulamak için internet gerekli','hata');return;}
+      var btn=document.getElementById('pm-koc-katil');kkSor=true;btn.disabled=true;durum('Kod kontrol ediliyor…','');
+      var ac=function(){bekleyen=v;o1.checked=false;o2.checked=false;ot.disabled=true;pen.classList.add('acik');durum('','');};
+      fetch(KOC_URL+'?islem=kodkontrol&kod='+encodeURIComponent(v)+'&_='+Date.now(),{cache:'no-store'}).then(function(r){return r.text();}).then(function(t){
+        var r=null;try{r=JSON.parse(t);}catch(x){r=null;}
+        if(!r||typeof r.var!=='boolean'){ac();return;}   // eski script: doğrulama yok
+        if(!r.var){durum('✗ Bu kod bulunamadı. Harfleri ve rakamları kontrol et ya da koçundan kodu yeniden iste.','hata');return;}
+        if(!r.aktif){durum('✗ Bu kod şu an kullanımda değil. Koçunla konuş.','hata');return;}
+        ac();
+      }).catch(function(){durum('Kod doğrulanamadı, internet bağlantını kontrol edip yeniden dene','hata');})
+        .then(function(){kkSor=false;btn.disabled=false;});
     }
+    var kkSor=false;
     // kod kaldirilinca hocaya bildir; internet yoksa sonra gonder
     function ayrilBildir(kod){var cid='';try{cid=localStorage.getItem('mf-cihaz')||'';}catch(e){}
       var v={tip:'ayril',kod:kod,cihaz:cid,zaman:new Date().toISOString()};try{localStorage.setItem('mf-ayril',JSON.stringify(v));}catch(e){}ayrilGonder();}
