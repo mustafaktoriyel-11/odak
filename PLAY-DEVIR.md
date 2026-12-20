@@ -2,7 +2,13 @@
 
 Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yapıyor: yanıtlar kısa, Türkçe, mobil ekrana göre. Şifre, anahtar ve kişisel bilgi bu dosyada yok, olmamalı (depo herkese açık).
 
-## 0. 🟡 ÜRETİM BAŞVURUSU GÖNDERİLDİ (20 Aralık 00:06) — sonuç bekleniyor
+## 0. 🟢 UYGULAMA YAYINDA (20 Aralık 2026 akşamı): v357 (357288), yalnız Türkiye
+- Üretim erişimi 20 Aralık'ta verildi; v357 aynı akşam incelemeden geçti. 20:05'te mağaza sayfası hesapsız ve Türkiye ayarıyla açılıyordu.
+- **v358 ana dalda:** içerik ve deneme listesi `SORU-DEVIR.md` §3a-2. Sıra: AAB → **kapalı test** → Mustafa'nın telefonunda deneme → üretim. Yeni sorular **4 Ocak 2027**'de başlar; başlangıç tarihi artık DEĞİŞTİRİLMEZ.
+- **Duyuru v358 üretime çıkınca** (Mustafa). Şimdilik bağlantı yaygın paylaşılmıyor.
+- 16 KB: ML Kit 19.0.0 ile çözüldü, CI her derlemede denetler.
+
+### (Eski) Üretim başvurusu (20 Aralık 00:06)
 - **20 Ara 00:06: "Üretime erişim için başvuru" gönderildi.** Play: "Başvurunuzu aldık, genellikle 7 gün veya daha kısa"; sonuç hesap sahibine e-postayla gelir.
 - Form **Türkçe**, her metin kutusu **en fazla 300 karakter**. Verilen cevaplar (özet): testçi bulma = Instagram + site beta sayfası + açık Google Grubu + tanıdıklar + Testers Community · zorluk **Zor** · etkileşim/geri bildirim = gerçek testçi geri bildirimi yalnız büyük yazı boyutu taşması (v349'da düzeltildi), Testers Community raporunda çökme yok; kadran sıçraması, eski telefonda yavaşlık, arka planda alarm Mustafa'nın kendi testlerinden (2 telefon + tablet) · hedef kitle = Türkiye'de YKS/LGS öğrencileri + öğretmen/koçlar · değişiklikler = yazı boyutu, dikey kilit, kadran, performans, alarm, yükleme ekranı; ilk açılış rehberi yayından sonra · hazır olma = son sürüm 1.0.357 iki telefon + tablette denendi. Çıkış onayı/paylaş düğmesi forma yazılmadı (yapılmadı).
 - Kapalı test tüm ülkelere açık (testçi bulmak için); sorun değil. **Onay gelince üretimde yalnız Türkiye seçilecek**; kapalı test ülke ayarı kalabilir.
