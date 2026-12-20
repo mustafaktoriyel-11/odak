@@ -14,7 +14,17 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - **Instagram:** 7 soru + 7 çözüm hikâyesi hazır ve Mustafa'da (halı, asansör, kule, park, çay, kibrit, top; üzerlerinde sınıf ve gün yazmaz). Düzen: akşam soru + anket, ertesi gün çözüm + bağlantı çıkartması. Tarz: kırmızı/mavi kareli zemin, Montserrat, gerçek nesneli çizim, M! logosu; ÖSYM logosu yok, "sınavda çıkacak" sözü yok.
 - [ ] Sabit duyuru gönderisi (görsel + metin, uygulamanın gerçek ekranlarıyla) henüz yok; Mustafa isteyince yapılacak.
 
-## 0b. ⏭️ v359 YAPILACAKLAR (kod henüz YAZILMADI; v358'i bekletmez)
+## 0b. ⏸️ v359 BEKLİYOR (Mustafa, 20 Aralık 21:56: "şimdilik dursun")
+- Kod depoda **`v359` dalında**, ana dala ALINMADI, `[apk]` yok. Mustafa açıkça istemeden birleştirme/derleme yok.
+- Sitedeki gizlilik sayfası güncellemesi de v359 ile birlikte bekliyor (metin aşağıda "Açık" satırında).
+- 20 Aralık akşamı Mustafa Instagram duyurusunu yapıyor (v358 üretimde).
+- **Durum:** 3 madde de yazıldı ve tarayıcıda denendi. SURUM zaten v359 (`tasarim/surum.py` ile). Sırada: Mustafa onayı → push → kapalı test → telefon → üretim.
+- 1 ✅ `katlamaCoz` (`js/12-bildirim.js`); `bildirim_satiri_dene.py` 412 ve 1000 px'te hepsi "GORUNUYOR ve aciliyor".
+- 2 ✅ "Koç kodunu kaldır" Ayarlar'ın en altında, "Uygulamayı paylaş"ın altında küçük soluk yazı (kod varken; Mustafa: belli belirsiz olsun); pencere `#koc-kaldir-p`, kod elle yazılınca (büyük/küçük harf fark etmez) düğme açılır, kod pencerede görünür; geri tuşu kapatır; `ayril` kaydı gidiyor. Onay ve gizlilik metni "Ayarlar › Kodu kaldır". **Açık:** sitedeki gizlilik sayfası (Mustafa): 3. maddede "Kodu kaldır" → "Ayarlar › Koç kodunu kaldır" + ayrılma bildirimi cümlesi (v357'den beri gidiyordu, metinde yoktu), tarih 20 Aralık 2026 · koç panelinde ayrılma bildirimi görünüyor mu (koc deposu, bakılmadı).
+- 3 ✅ css/js adresleri `?v=SURUM`; eski service worker yeni adresi bulamayıp ağdan alıyor. Playwright: v358 önbellekteyken v359'a geçişte ilk açılışta yeni CSS (düzeltmesiz denemede yeni koç penceresi ilk açılışta biçimsiz ve AÇIK görünüyordu).
+- **Telefonda bakılacak:** Ayarlar'da Bildirimler satırı (sayaç çalışırken uygulamayı kapat-aç, durdur, Ayarlar) · Koç kodu kaldırma akışı (gece/gündüz) · web'de güncelleme sonrası ilk açılış · Play uygulamasında dosyalar `?v=` ile sorunsuz yükleniyor mu (beklenen: evet).
+
+### Eski plan (yazılmadan önceki notlar)
 ### 1. [ ] HATA: Ayarlar'da "Bildirimler" başlığı var, altındaki satır yok (Mustafa, 20 Aralık 21:19, v358 telefon; kapatıp açınca düzeldi)
 - **Neden (tarayıcıda birebir oluşturuldu, telefon ve tablet genişliğinde):** sayaç çalışırken `js/14-sayac-katla.js` `.bl-satir`'ı katlıyor (yükseklik 0, `oe-kt oe-kapan`, `inert`, `_oeK=1`). O sırada bildirim izni okununca `satirGuncelle` (`js/12-bildirim.js`) satırı Ayarlar'a taşıyor; sayaç durunca `hedefler()` satırı yalnız `#pg-sayac` içinde aradığı için bir daha açılmıyor.
 - **Ne zaman:** sayaç çalışırken uygulama yeniden açılınca ya da izin sayaç çalışırken verilince. Sayaç dururken uygulama kapatılıp açılınca düzelir. v358 ile gelmedi (bu iki dosya değişmedi), v357'de de var. Hatırlatmaların planı etkilenmez, yalnız satır görünmez.
@@ -96,7 +106,7 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - Test APK (Play dışı, farklı imza; Play sürümünden önce telefondan kaldırılmalı): https://github.com/mustafaktoriyel-11/odak/releases/download/android-test/mf-odak-test.apk
 
 ## 2. Çalışma kuralları
-- Yeni sürüm: `sw.js` içinde `SURUM 'mf-odak-vNNN'` +1; commit mesajında `[apk]` → derleme. `versionCode = SURUM*1000 + run_number%1000`.
+- Yeni sürüm: **`python3 tasarim/surum.py`** (v359'dan beri; `sw.js` SURUM +1 ve `index.html`'deki css/js adreslerinin `?v=NNN` eki + `sw.js` ön yükleme listesi birlikte). SURUM'u elle artırma: `?v=` eşleşmezse web'de güncelleme sonrası ilk açılış eski CSS ile gelir; CI `--denetle` ile durdurur. Yeni js dosyası eklenirse `--esitle`. Commit mesajında `[apk]` → derleme. `versionCode = SURUM*1000 + run_number%1000`.
 - **Mustafa "dur" derse hemen dur**, onay gelmeden devam etme.
 - **Push'u Mustafa onaylar ("Gönder").** Commit sonuna `Co-Authored-By: Claude …` satırı.
 - Emoji ikon yok (SVG ikon seti). "Pomodoro" değil "tur / odak turu". Menüye sormadan düğme eklenmez.
