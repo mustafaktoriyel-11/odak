@@ -45,6 +45,9 @@ jobs:
         with:
           cache-read-only: false
 
+      - name: Sürüm denetimi (index.html ?v= ekleri sw.js SURUM ile aynı mı)
+        run: python3 tasarim/surum.py --denetle
+
       - name: Web dosyalarını www/ klasörüne topla
         run: |
           mkdir www
