@@ -11,7 +11,13 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - **20 Aralık 20:59:** v358 (versionCode **358313**, 1.0.358) kapalı testte yayınlandı, Mustafa telefonunda güncelledi: "hiçbir sorun görünmüyor". Sürüm notu yazıldı; üretime aynı paketle ("Kitaplıktan ekle" → 358313) Mustafa gönderecek. Instagram duyurusu **24 Aralık Perşembe 20.00**.
 
 ## 0b. ⏭️ v359 YAPILACAKLAR (kod henüz YAZILMADI; v358'i bekletmez)
-### 1. [ ] Koç kodunu kaldırmayı zorlaştır (Mustafa, 20 Aralık)
+### 1. [ ] HATA: Ayarlar'da "Bildirimler" başlığı var, altındaki satır yok (Mustafa, 20 Aralık 21:19, v358 telefon; kapatıp açınca düzeldi)
+- **Neden (tarayıcıda birebir oluşturuldu, telefon ve tablet genişliğinde):** sayaç çalışırken `js/14-sayac-katla.js` `.bl-satir`'ı katlıyor (yükseklik 0, `oe-kt oe-kapan`, `inert`, `_oeK=1`). O sırada bildirim izni okununca `satirGuncelle` (`js/12-bildirim.js`) satırı Ayarlar'a taşıyor; sayaç durunca `hedefler()` satırı yalnız `#pg-sayac` içinde aradığı için bir daha açılmıyor.
+- **Ne zaman:** sayaç çalışırken uygulama yeniden açılınca ya da izin sayaç çalışırken verilince. Sayaç dururken uygulama kapatılıp açılınca düzelir. v358 ile gelmedi (bu iki dosya değişmedi), v357'de de var. Hatırlatmaların planı etkilenmez, yalnız satır görünmez.
+- [ ] **Düzeltme:** satır `#ay-bl`'e taşınırken katlamayı kaldır: `oe-kt/oe-kapan/seans-gizli` sınıfları, satır içi `height/overflow/box-sizing`, `inert`, `aria-hidden`, `_oeK=0`; süren geçişin `bitir` zamanlayıcısı için `_oeTok` artırılsın, tabletteki `_flO` canlandırması iptal edilsin.
+- [ ] **Deneme:** `python3 izinde-arac/bildirim_satiri_dene.py . 8131`. Şimdi 2 ve 3 "KAYIP" diyor; düzeltmeden sonra hepsi "GORUNUYOR ve aciliyor" olmalı.
+
+### 2. [ ] Koç kodunu kaldırmayı zorlaştır (Mustafa, 20 Aralık)
 - **Sorun:** "Kodu kaldır" → `confirm` → Tamam, iki dokunuş. Küçük öğrenci yanlışlıkla ya da takipten kaçmak için kaldırabilir. Kaldırınca gönderilmemiş kayıtlar silinir (`kaydet([])`), sonraki çalışmalar hocaya gitmez.
 - **Yapılacak:**
   - [ ] "Kodu kaldır" (`#pm-koc-kaldir`, `index.html`) koç kartından kalksın, Ayarlar'a taşınsın (`js/20-ayarlar.js`); yalnız kod varken görünsün.
@@ -23,7 +29,7 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - **Yedek fikir (şimdi yapılmayacak):** katılırken velinin belirlediği 4 haneli şifre. Yalnız kodu kaldırıp kaçan öğrenci olursa; gizlilik metni değişir, unutulan şifre için yol gerekir.
 - **Dikkat:** kaldırma kodu `kodKaldir` içinde; bildirim şeridi ve koç mesajları `mf-koc-kod`'a bakar (`js/12-bildirim.js`, `js/13-koc-mesaj.js`). Geri tuşu ve kilit için yeni pencere `js/31-kilit.js` ile `js/02-mantik.js` listelerine eklensin.
 
-### 2. [ ] Web'de güncellemeden sonraki ilk açılış
+### 3. [ ] Web'de güncellemeden sonraki ilk açılış
 - Yeni HTML eski CSS ile açılıyor: v358'de "Uygulamayı paylaş" biçimsiz, gizli sürüm yazısı görünür çıktı; ikinci açılışta düzeldi. Play uygulamasını etkilemesi beklenmez (dosyalar paketin içinde).
 - [ ] CSS ve JS adresleri sürümle birlikte değişsin ya da `sw.js` HTML ile CSS'i aynı sürümden versin. Deneme: eski sürüm önbellekteyken yeni sürüme geçip **ilk** açılışa bak.
 
