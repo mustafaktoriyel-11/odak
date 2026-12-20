@@ -15,6 +15,7 @@ Yeni bir Claude oturumu buradan devam eder. Mustafa her şeyi **telefondan** yap
 - [ ] Sabit duyuru gönderisi (görsel + metin, uygulamanın gerçek ekranlarıyla) henüz yok; Mustafa isteyince yapılacak.
 
 ## 0b. ⏸️ v359 BEKLİYOR (Mustafa, 20 Aralık 21:56: "şimdilik dursun")
+- 🆕 **20 Ara 23:20: 4. madde — sıkı modda kilitliyken zil çalmıyordu** (Mustafa; titreşim çalışıyordu). Neden: sıkı modda tur kararı dönüşe kadar bekliyor (`sikBekliyor`), web zili de onunla bekliyordu; kalan tek ses bildirim kanalıydı (izin 3 turdan sonra soruluyor). Çözüm: `MfTitresimAlici` titreşimle birlikte `MfKilitPlugin.zilCal` çağırır → π Çanı **USAGE_ALARM**, 30 sn döngü, uygulama öne gelince (`handleOnResume`) ya da Tamam'da (`zilSustur`) susar; **telefon sessiz/titreşimdeyse ses yok**. Bildirim kanalı sessiz `sure-bilgi` (importance 2), eski `sure-pi` silinir. JS: Android'de arkadayken `zil()` çalmaz (`MF_YEREL_ZIL`); web'de sıkı modda dışarıdayken biten turda `sikZil` 5 kez çalar, kayıt kararı yine dönüşte. **Telefonda denenecek:** sıkı mod açık, kilitli → zil + titreşim; normal mod kilitli → tek zil (iki zil üst üste değil); sessizde yalnız titreşim; uygulamayı açınca zil susuyor.
 - Kod depoda **`v359` dalında**, ana dala ALINMADI, `[apk]` yok. Mustafa açıkça istemeden birleştirme/derleme yok.
 - Sitedeki gizlilik sayfası güncellemesi de v359 ile birlikte bekliyor (metin aşağıda "Açık" satırında).
 - 20 Aralık akşamı Mustafa Instagram duyurusunu yapıyor (v358 üretimde).

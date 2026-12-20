@@ -360,6 +360,7 @@
   }
   $('alarm-tamam').addEventListener('click',function(){alarmDurdur();setTimeout(function(){try{if(window.MF_IZIN&&!sikiAktif())window.MF_IZIN.sor();}catch(e){}},700);});   // sakin an: bitiş ekranı kapanınca izin kartı (3 tur sonra)
   function zil(){
+    if(window.MF_YEREL_ZIL&&document.hidden)return;   // v359: Android'de arkadayken / kilitliyken zili telefon çalar (MfTitresimAlici)
     try{zilHazir();zilA.muted=false;zilA.currentTime=0;var p=zilA.play();if(p&&p.then)p.then(function(){zilSon=Date.now();},zilEski);}catch(e){zilEski();}
   }
   function acKapat(c){try{if(c&&c.state!=='closed'){var p=c.close();if(p&&p.catch)p.catch(function(){});}}catch(e){}}
@@ -617,7 +618,13 @@
     $('sik-sor-p').textContent='Sıkı moddayken '+(dk>=1?dk+' dakika':Math.round(uzak/1000)+' saniye')+' uygulamanın dışındaydın. Telefonu kilitleyip bıraktıysan turun '+(kalanMs()<=0?'sayılır.':'devam eder.');
     sikSorC=c;$('sik-sor').classList.add('acik');
   }
-  var sikSorC=0;
+  var sikSorC=0,sikZilB=0;
+  // v359: sıkı modda tur dışarıdayken biterse kayıt kararı dönüşe kadar bekler ama zil beklemez (web; Android'de zili telefon çalar)
+  function sikZil(){
+    if(window.MF_YEREL_ZIL||sikZilB===d.bitis)return;sikZilB=d.bitis;
+    var n=0;(function tek(){if(!d.calisiyor||!document.hidden||n++>=5)return;zil();if(navigator.vibrate)navigator.vibrate([300,150,300,150,300]);setTimeout(tek,3000);})();
+    bildir(T.bitOdak,T.bitOdakM);
+  }
   // Sıkı mod kuralı: odak turu, öğrenci uygulamanın dışındayken (telefon kilitli değilken) biterse sayılmaz.
   // Bu yüzden tur dışarıdayken biterse karar dönüşe kadar bekler: cikisKontrol ya çürütür ya da (kilitliydiyse) tur normal biter.
   function sikBekliyor(){
@@ -679,7 +686,7 @@
   var acc=$('pm-acc');if(acc){try{acc.open=localStorage.getItem('mf-kayit-acik')==='1';}catch(e){}
     acc.addEventListener('toggle',function(){try{localStorage.setItem('mf-kayit-acik',acc.open?'1':'0');}catch(e){}});}
   function tik(){if(!d.calisiyor&&document.hidden)return;   // arka planda durmuş sayaç: çizecek bir şey yok (pil)
-    if(d.calisiyor&&kalanMs()<=0){if(!sikBekliyor())bitti();}else ciz();}
+    if(d.calisiyor&&kalanMs()<=0){if(!sikBekliyor())bitti();else sikZil();}else ciz();}
   setInterval(tik,1000);
   document.addEventListener('visibilitychange',tik);
   // --- deneme sonucu ---
