@@ -19,7 +19,8 @@ import xml.etree.ElementTree as ET
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import izinde_ortak as ort  # noqa: E402
 
-ALAN = {"id", "konu", "zorluk", "s", "o", "c", "a", "sekil", "kaynak", "ornek"}
+ALAN = {"id", "konu", "zorluk", "s", "o", "c", "a", "sekil", "kaynak", "ornek", "ilk", "bitis", "gun"}
+TARIH = re.compile(r"^20\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$")
 ETIKET = {"svg", "g", "line", "polyline", "polygon", "path", "circle", "ellipse", "rect", "text", "tspan"}
 OZNITELIK = {"viewBox", "width", "height", "x", "y", "x1", "y1", "x2", "y2", "cx", "cy", "r", "rx", "ry",
              "points", "d", "fill", "stroke", "stroke-width", "stroke-dasharray", "font-size",
@@ -198,6 +199,14 @@ def dosya_denetle(yol, muf):
                 harf[c] += 1
         if "sekil" in q:
             svg_denetle(q["sekil"], h)
+        for k in ("ilk", "bitis", "gun"):
+            if k in q:
+                try:
+                    gecerli = bool(TARIH.match(q[k])) and bool(datetime.date.fromisoformat(q[k]))
+                except (TypeError, ValueError):
+                    gecerli = False
+                if not gecerli:
+                    h("%s YYYY-AA-GG biciminde gercek bir tarih olmali: %r" % (k, q[k]))
         if q.get("kaynak") != "ozgun":
             h('kaynak "ozgun" olmali')
         if "ornek" in q:
