@@ -991,7 +991,7 @@
      "konular": [
       {
        "id": "8.11.1",
-       "ad": "Dönüşüm geometrisi (öteleme, yansıma, dönme)",
+       "ad": "Dönüşüm geometrisi (öteleme, yansıma)",
        "alan": "geometri",
        "hafta": "2027-05-17",
        "sinav": [
@@ -2317,5 +2317,12 @@
  "kaynak": {
   "6-8": "MEB 2026-2027 taslak çerçeve yıllık plan (5-8. sınıf matematik), resmî hafta dağılımı",
   "9-12": "MEB 2026-2027 Anadolu lisesi 9-12. sınıf matematik taslak yıllık planı, resmî hafta dağılımı"
+ },
+ "secim": {
+  "baslangic": "2027-01-04",
+  "somestr": [
+   "2027-01-25",
+   "2027-02-07"
+  ]
  }
 }

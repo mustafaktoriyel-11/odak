@@ -151,7 +151,7 @@ jobs:
           cat >> android/app/build.gradle <<'GRADLE'
 
           dependencies {
-              implementation 'com.google.mlkit:digital-ink-recognition:18.1.0'
+              implementation 'com.google.mlkit:digital-ink-recognition:19.0.0'   // 19.0.0: 16 KB bellek sayfası desteği (Play şartı)
           }
           GRADLE
           tail -20 android/app/build.gradle
@@ -162,8 +162,28 @@ jobs:
           # sabit test imzası: yeni sürüm eskisinin üzerine kurulabilsin (yalnız test içindir, Play imzası değildir)
           mkdir -p ~/.android && cp ../android-ayar/test-imza.keystore ~/.android/debug.keystore
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon || { echo 'Bağımlılık indirme hatası, 60 sn sonra yeniden deneniyor'; sleep 60; ./gradlew assembleDebug --no-daemon; }
+          ./gradlew assembleDebug --no-daemon || { echo 'Derleme hatası, 60 sn sonra yeniden deneniyor'; sleep 60; ./gradlew assembleDebug --no-daemon; }
           cp app/build/outputs/apk/debug/app-debug.apk ../mf-odak-test.apk
+
+      - name: Hata olursa ML Kit paket adlarını yaz
+        if: failure()
+        run: |
+          for a in $(find ~/.gradle/caches -name 'digital-ink-recognition*.aar' | sort -u); do echo "== $a"; mkdir -p /tmp/ml && unzip -qo "$a" classes.jar -d /tmp/ml && unzip -l /tmp/ml/classes.jar | grep -o 'com/google/mlkit/vision/digitalink/.*class' | grep -v '\$\|/internal/' ; done
+
+      - name: 16 KB bellek sayfası denetimi (64 bit yerel kitaplıklar)
+        run: |
+          python3 - <<'PY'
+          import zipfile,struct,sys
+          z=zipfile.ZipFile('mf-odak-test.apk');kotu=0
+          for n in z.namelist():
+              if not n.endswith('.so'): continue
+              b=z.read(n)
+              if b[4]!=2: continue
+              po,=struct.unpack_from('<Q',b,32);ps,pn=struct.unpack_from('<HH',b,54)
+              al=[struct.unpack_from('<Q',b,po+i*ps+48)[0] for i in range(pn) if struct.unpack_from('<I',b,po+i*ps)[0]==1]
+              iyi=min(al)>=0x4000;kotu+=not iyi;print('tamam' if iyi else 'UYUMSUZ',n,[hex(a) for a in al])
+          sys.exit(1 if kotu else 0)
+          PY
 
       - name: Yayın paketi (AAB, Play için)
         if: github.ref == 'refs/heads/main'
