@@ -468,7 +468,7 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     }
     var kodOk=true,kkSira=0;
     // hata kodu girerken görünür yerde (pm-koc-son yalnız takipteyken görünüyordu): kutunun hemen altında, kutu kırmızı çerçeveli
-    function kodHata(t){var e=document.getElementById('pm-kod-hata');if(e){e.textContent=t;e.hidden=!t;}ki.classList.toggle('hata',!!t);if(t){try{ki.focus();ki.select();}catch(x){}}}
+    function kodHata(t,sessiz){var e=document.getElementById('pm-kod-hata');if(e){e.textContent=t;e.hidden=!t;}ki.classList.toggle('hata',!!t);if(t&&!sessiz){try{ki.focus();ki.select();}catch(x){}}}
     ki.addEventListener('input',function(){if(ki.classList.contains('hata'))kodHata('');});
     function kkYaz(d){var e=document.getElementById('onay-kk');if(!e)return;e.className='onay-kk'+(d?' '+d:'');e.textContent=d==='bekle'?'Kod kontrol ediliyor':d==='ok'?'✓ Kod doğrulandı':'';}
 
@@ -513,6 +513,25 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#ay-koc-kaldir'))kkAc();});
     document.addEventListener('DOMContentLoaded',ayKocYaz);
     arayuz();
+    // v361: önceden rastgele / yanlış kod girmiş öğrenci (kontrol yalnız Katıl'da yapılıyordu): kayıtları koça hiç ulaşmıyordu (Apps Script yazmıyor).
+    // Açılışta günde bir kez kayıtlı kod sorulur; listede HİÇ yoksa kod kaldırılır, kart giriş haline döner, kutunun altında uyarı çıkar.
+    // Pasif koda dokunulmaz (koç yeniden aktif edebilir). Script'e ulaşılamazsa / eski script ise hiçbir şey yapılmaz. Ayrılma bildirimi gönderilmez (gerçek bir koç yok).
+    (function kayitliKodDenetle(){
+      var kod=kayitliKod();if(!kod||!navigator.onLine)return;
+      var g=new Date().toISOString().slice(0,10),isaret=g+'|'+kod;
+      try{if(localStorage.getItem('mf-koc-denetim')===isaret)return;}catch(e){}
+      setTimeout(function(){
+        fetch(KOC_URL+'?islem=kodkontrol&kod='+encodeURIComponent(kod)+'&_='+Date.now(),{cache:'no-store'}).then(function(r){return r.text();}).then(function(t){
+          var r=null;try{r=JSON.parse(t);}catch(x){return;}
+          if(!r||typeof r.var!=='boolean')return;
+          try{localStorage.setItem('mf-koc-denetim',isaret);}catch(e){}
+          if(r.var||kayitliKod()!==kod)return;
+          try{localStorage.removeItem('mf-koc-kod');localStorage.removeItem('mf-koc-onay');localStorage.removeItem('mf-koc-son');}catch(e){}
+          kaydet([]);ki.value='';kocAcik=true;arayuz();durum('','');
+          kodHata('Girdiğin koç kodu ('+kod+') koçunun listesinde bulunamadı, bu yüzden çalışmaların ona ulaşmıyordu. Doğru kodu koçundan iste.',true);
+        }).catch(function(){});
+      },4000);
+    })();
     function kuyrugaEkle(k){var q=kuyruk();q.push(k);kaydet(q.slice(-200));gonder();}
     function notSakla(k){if(!k.yapti)return;try{var l=mfJson('mf-notlar',[]),sinir=Date.now()-366*864e5;
       l.push({t:k.tarih,ders:k.ders,dk:k.dk,yapti:k.yapti,konu:k.konu||'',soru:k.soru==null?null:k.soru,d:k.d==null?null:k.d,y:k.y==null?null:k.y});
