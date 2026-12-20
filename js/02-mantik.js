@@ -515,7 +515,7 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     arayuz();
     // v361: önceden rastgele / yanlış kod girmiş öğrenci (kontrol yalnız Katıl'da yapılıyordu): kayıtları koça hiç ulaşmıyordu (Apps Script yazmıyor).
     // Açılışta günde bir kez kayıtlı kod sorulur; listede HİÇ yoksa kod kaldırılır, kart giriş haline döner, kutunun altında uyarı çıkar.
-    // Pasif koda dokunulmaz (koç yeniden aktif edebilir). Script'e ulaşılamazsa / eski script ise hiçbir şey yapılmaz. Ayrılma bildirimi gönderilmez (gerçek bir koç yok).
+    // Pasif koda dokunulmaz (koç yeniden aktif edebilir). Script'e ulaşılamazsa / eski script ise hiçbir şey yapılmaz. Ayrılma bildirimi gönderilir (Mustafa panelde görmek istedi).
     (function kayitliKodDenetle(){
       var kod=kayitliKod();if(!kod||!navigator.onLine)return;
       var g=new Date().toISOString().slice(0,10),isaret=g+'|'+kod;
@@ -526,6 +526,7 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
           if(!r||typeof r.var!=='boolean')return;
           try{localStorage.setItem('mf-koc-denetim',isaret);}catch(e){}
           if(r.var||kayitliKod()!==kod)return;
+          ayrilBildir(kod);   // Ayrilanlar sayfasına düşer; koç paneli listede olmayan kodları "Geçersiz kodlar" bölümünde gösterir
           try{localStorage.removeItem('mf-koc-kod');localStorage.removeItem('mf-koc-onay');localStorage.removeItem('mf-koc-son');}catch(e){}
           kaydet([]);ki.value='';kocAcik=true;arayuz();durum('','');
           kodHata('Girdiğin koç kodu ('+kod+') koçunun listesinde bulunamadı, bu yüzden çalışmaların ona ulaşmıyordu. Doğru kodu koçundan iste.',true);
