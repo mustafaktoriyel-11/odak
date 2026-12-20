@@ -17,7 +17,7 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     var kg=document.getElementById('kt-gor');if(kg&&!kg.hidden)return true;
     if(window.MF_KILIT&&MF_KILIT.acikMi())return true;   // tüm kart/pencere/sayfalar için merkezî kontrol
     if(document.querySelector('.iz-pencere,.iz-sahne'))return true;   // Yolculuk: açık durak sahnesi/pencere
-    if(document.querySelector('.pm-sheet.acik,#alarm.acik,#sik-sor.acik,#pm-curu.acik,#koc-onay.acik,#pm-not.acik,#pm-dnm.acik,#sil-p.acik'))return true;
+    if(document.querySelector('.pm-sheet.acik,#alarm.acik,#sik-sor.acik,#pm-curu.acik,#koc-onay.acik,#koc-kaldir-p.acik,#pm-not.acik,#pm-dnm.acik,#sil-p.acik'))return true;
     return !!(el&&el.closest&&el.closest('input,select,textarea,.kaydir,.pm-chips,.mt-sec,.mt-noktalar,.pr-gunler,.alt-nav,.st-cizim,.dg-cip,.dg-d,.kt-gor,.kt-ort,.kt-yan,.iz-test-ust'));
   }
   var bekX=0,bekR=0,katman=false,odTy=0,odKal=false;
@@ -441,13 +441,14 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     var kocAcik=false;document.getElementById('koc-ac').addEventListener('click',function(){kocAcik=true;arayuz();}); // klavye kendiliğinden açılmasın: öğrenci önce açıklamayı okur, isterse kutuya dokunur
     document.getElementById('koc-kapat').addEventListener('click',function(){kocAcik=false;arayuz();});
     function arayuz(){var kod=kayitliKod();document.getElementById('pm-koc').classList.toggle('kapali',!kod&&!kocAcik);document.getElementById('koc-kapat').hidden=!!kod||!kocAcik;document.getElementById('koc-ac').setAttribute('aria-expanded',String(!!(kod||kocAcik)));document.getElementById('koc-giris').hidden=!!kod;document.getElementById('pm-koc').classList.toggle('kucuk',!!kod);document.getElementById('koc-aktif').hidden=!kod;document.getElementById('koc-kod-goster').textContent=kod;if(!kod)ki.value='';
+      ayKocYaz();if(!kod)kkKapat();
       var wa=document.getElementById('pm-wa'),wn=document.getElementById('pm-wa-not');if(wa)wa.style.display=kod?'none':'';if(wn)wn.style.display=kod?'none':'';}
     function kodUygula(v){try{localStorage.setItem('mf-koc-kod',v);}catch(e){}arayuz();durum('✓ Katıldın','ok');gonder();}
     function kodIste(){
       if(pen.classList.contains('acik'))return;
       var v=ki.value.trim().toUpperCase();ki.value=v;var mev=kayitliKod();
       if(v===mev)return;
-      if(!v){kodKaldir(true);return;}
+      if(!v){kodKaldir();return;}
       if(onayli(v)){kodUygula(v);return;}
       bekleyen=v;o1.checked=false;o2.checked=false;ot.disabled=true;pen.classList.add('acik');
     }
@@ -462,8 +463,7 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     document.getElementById('koc-ders').addEventListener('click',function(){dsec.classList.add('acik');});
     document.getElementById('ders-sec-k').addEventListener('click',function(){dsec.classList.remove('acik');});
     dsec.addEventListener('click',function(e){if(e.target===dsec||e.target.closest('.ds-b'))dsec.classList.remove('acik');});
-    function kodKaldir(sessiz){
-      if(!sessiz&&!confirm('Koç kodun kaldırılsın mı? Bundan sonra hiçbir kayıt gönderilmez.'))return;
+    function kodKaldir(){
       var eskiKod=kayitliKod();if(eskiKod)ayrilBildir(eskiKod);
       try{localStorage.removeItem('mf-koc-kod');localStorage.removeItem('mf-koc-onay');}catch(e){}
       kaydet([]);ki.value='';arayuz();durum('Paylaşım durduruldu','');
@@ -475,7 +475,23 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
     document.getElementById('onay-vazgec').addEventListener('click',function(){pen.classList.remove('acik');bekleyen='';});
     document.getElementById('pm-koc-katil').addEventListener('click',function(){if(!ki.value.trim()){ki.focus();return;}kodIste();});
     ki.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();ki.blur();if(ki.value.trim())kodIste();}});
-    document.getElementById('pm-koc-kaldir').addEventListener('click',function(){kodKaldir(false);});
+    // Kodu kaldır: yalnız Ayarlar'da; yanlışlıkla kaldırmayı önlemek için kod elle yazılır (kod pencerede görünür: amaç hapsetmek değil)
+    var kkP=document.getElementById('koc-kaldir-p'),kkG=document.getElementById('kk-gir'),kkT=document.getElementById('kk-tamam');
+    function kkNorm(v){return String(v||'').replace(/\s+/g,'').toLocaleUpperCase('tr-TR');}
+    function kkUyar(){kkT.disabled=!kayitliKod()||kkNorm(kkG.value)!==kkNorm(kayitliKod());}
+    function kkAc(){var kod=kayitliKod();if(!kod||kkP.classList.contains('acik'))return;
+      document.getElementById('kk-kod').textContent=kod;kkG.value='';kkUyar();kkP.classList.add('acik');
+      if(window.LEX_GERI&&LEX_GERI.ekle)LEX_GERI.ekle('kk',kkKapat);}
+    function kkKapat(){if(!kkP||!kkP.classList.contains('acik'))return;kkP.classList.remove('acik');kkG.value='';kkG.blur();}
+    function kkKapatTikla(){if(window.LEX_GERI&&LEX_GERI.dus)LEX_GERI.dus('kk');kkKapat();}
+    kkG.addEventListener('input',kkUyar);
+    kkG.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();if(!kkT.disabled)kkT.click();}});
+    document.getElementById('kk-vazgec').addEventListener('click',kkKapatTikla);
+    kkT.addEventListener('click',function(){kkUyar();if(kkT.disabled)return;kkKapatTikla();kodKaldir();});
+    // Ayarlar sayfası bu betikten sonra geliyor: düğme olay devriyle, görünürlük sayfa yüklenince de yazılır
+    function ayKocYaz(){var ak=document.getElementById('ay-koc');if(ak)ak.hidden=!kayitliKod();}
+    document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#ay-koc-kaldir'))kkAc();});
+    document.addEventListener('DOMContentLoaded',ayKocYaz);
     arayuz();
     function kuyrugaEkle(k){var q=kuyruk();q.push(k);kaydet(q.slice(-200));gonder();}
     function notSakla(k){if(!k.yapti)return;try{var l=mfJson('mf-notlar',[]),sinir=Date.now()-366*864e5;

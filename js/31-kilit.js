@@ -3,7 +3,7 @@
 // Konum korunur (position:fixed kullanılmaz; overflow:hidden kaydırma konumunu bozmaz).
 // MF_KILIT.acikMi(): kaydırma/geçiş hareketleri için tek "kaplama açık mı" sorusu.
 (function(){
-  var KAPLAMA='.pm-sheet.acik,#alarm.acik,#sik-sor.acik,#pm-curu.acik,#koc-onay.acik,#pm-not.acik,#pm-dnm.acik,#sil-p.acik,#alm-izn.acik,#bil-izn.acik,#sik-izn.acik,#ders-sec.acik,#gzl.acik,'+
+  var KAPLAMA='.pm-sheet.acik,#alarm.acik,#sik-sor.acik,#pm-curu.acik,#koc-onay.acik,#koc-kaldir-p.acik,#pm-not.acik,#pm-dnm.acik,#sil-p.acik,#alm-izn.acik,#bil-izn.acik,#sik-izn.acik,#ders-sec.acik,#gzl.acik,'+
     '.kt-ort:not([hidden]),.el-ort:not([hidden]),.iz-pencere,.iz-sahne,.sl-ekran.acik,.sl-od';
   // Kendi kaydırma/çizim/dokunuş yönetimi olan tam ekran görüntüleyiciler: arka planı kilitler ama dokunuşlarına karışılmaz
   var TAM='#kt-gor:not([hidden]),#kt-soru-gor:not([hidden])';
@@ -23,7 +23,7 @@
   function planla(){if(!bekle)bekle=requestAnimationFrame(denetle);}
   // Yalnız kaplama olabilecek öğelerle ilgili değişiklikler denetimi tetikler (durum sınıfları .acik / :not([hidden]) dışarıda bırakılmış "olası kaplama" seçicisi).
   // Her KAPLAMA/TAM seçicisi yalnız öğenin kendi id/sınıf/hidden durumuna bakar, o yüzden başka öğelerin (ör. sayaç yazıları) değişimi sonucu etkilemez.
-  var OLASI='.pm-sheet,#alarm,#sik-sor,#pm-curu,#koc-onay,#pm-not,#pm-dnm,#sil-p,#alm-izn,#bil-izn,#sik-izn,#ders-sec,#gzl,.kt-ort,.el-ort,.iz-pencere,.iz-sahne,.sl-ekran,.sl-od,#kt-gor,#kt-soru-gor';
+  var OLASI='.pm-sheet,#alarm,#sik-sor,#pm-curu,#koc-onay,#koc-kaldir-p,#pm-not,#pm-dnm,#sil-p,#alm-izn,#bil-izn,#sik-izn,#ders-sec,#gzl,.kt-ort,.el-ort,.iz-pencere,.iz-sahne,.sl-ekran,.sl-od,#kt-gor,#kt-soru-gor';
   var ESKI=/(?:^|\s)(?:acik|pm-sheet|kt-ort|el-ort|iz-pencere|iz-sahne|sl-ekran|sl-od)(?:\s|$)/;   // sınıf kaybedilerek kaplama olmaktan çıkan öğe: eski değerden yakalanır
   function olasi(n){return n.nodeType===1&&(n.matches(OLASI)||!!n.querySelector(OLASI));}
   new MutationObserver(function(kayit){

@@ -262,7 +262,7 @@ setTimeout(window.MF_ACILIS_KAPAT,6000);
 <div id="koc-aktif" hidden>
 <p class="koc-ok"><i class="koc-nokta" aria-hidden="true"></i><span>Koç takibindesin</span><b id="koc-kod-goster" hidden></b></p>
 <a class="koc-zoom" href="https://us05web.zoom.us/j/89891516986?pwd=aBY861uah7KeDQrNKkA0Aohp0oJxfN.1" target="_blank" rel="noopener"><span aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-video"/></svg></span><b>Online derse katıl</b><i aria-hidden="true">›</i></a>
-<div class="koc-alt"><span id="pm-koc-son"></span><button type="button" id="pm-koc-kaldir">Kodu kaldır</button></div>
+<div class="koc-alt"><span id="pm-koc-son"></span></div>
 </div>
 </section>
 <div class="sn-kart" id="sn-kart" hidden><button type="button" class="sn-deg" id="sn-deg" aria-label="Sınıfı değiştir"><span id="sn-et"></span><i aria-hidden="true">›</i></button></div><button type="button" class="sn-ince" id="sn-ince" hidden><svg class="ic" aria-hidden="true"><use href="#i-mezun"/></svg>Sınıfını seç, sana göre ayarlayalım ›</button>
@@ -513,10 +513,17 @@ setTimeout(window.MF_ACILIS_KAPAT,6000);
 <p>Koç kodunu girersen bu uygulamada yaptığın çalışmaların şu bilgileri hocan <b>Mustafa Gökdemir</b> ile paylaşılır:</p>
 <ul><li>Çalıştığın ders</li><li>Çalışma süresi (dakika)</li><li>Çalışmanın tarihi ve saati</li><li>Seans sonunda kendi girdiğin notlar (konu, soru sayısı, doğru/yanlış) ve deneme sonuçların</li></ul>
 <p>Adın, telefon numaran, konumun gibi bilgiler <b>paylaşılmaz</b>; kayıtlarda yalnızca kodunla görünürsün. Bilgiler sadece hocanın erişebildiği bir tabloda tutulur ve yalnızca çalışma takibin için kullanılır.</p>
-<p>Katılım isteğe bağlıdır. İstediğin an <b>Kodu kaldır</b> diyerek paylaşımı durdurabilir, kayıtlarının silinmesini hocandan isteyebilirsin. <a href="https://www.mustafaktoriyel.com/p/gizlilik-politikasi.html" target="_blank" rel="noopener">Gizlilik Politikası</a></p>
+<p>Katılım isteğe bağlıdır. İstediğin an <b>Ayarlar › Kodu kaldır</b> ile paylaşımı durdurabilir, kayıtlarının silinmesini hocandan isteyebilirsin. <a href="https://www.mustafaktoriyel.com/p/gizlilik-politikasi.html" target="_blank" rel="noopener">Gizlilik Politikası</a></p>
 <label class="onay-c"><input type="checkbox" id="onay-1"><span>Yukarıdakileri okudum ve kabul ediyorum.</span></label>
 <label class="onay-c"><input type="checkbox" id="onay-2"><span>18 yaşından büyüğüm ya da velim bilgilendirildi ve onay verdi.</span></label>
 <div class="onay-b"><button type="button" id="onay-vazgec">Vazgeç</button><button type="button" id="onay-tamam" disabled>Onaylıyorum</button></div>
+</div></div>
+<div id="koc-kaldir-p" role="dialog" aria-modal="true" aria-labelledby="kk-bas"><div class="onay-k">
+<b class="onay-t" id="kk-bas">Koç kodunu kaldır</b>
+<p>Koçun artık çalışmalarını göremeyecek ve ayrıldığın ona bildirilecek. 18 yaşından küçüksen önce velinle konuş.</p>
+<p>Kaldırmak için koç kodunu aşağıya yaz. Kodun: <b id="kk-kod"></b></p>
+<input type="text" id="kk-gir" class="kk-gir" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Koç kodunu yaz">
+<div class="onay-b"><button type="button" id="kk-vazgec">Vazgeç</button><button type="button" id="kk-tamam" disabled>Kodu kaldır</button></div>
 </div></div>
 <div id="pm-not" role="dialog" aria-modal="true"><div class="onay-k not-k">
 <b class="onay-t"><svg class="ic" aria-hidden="true"><use href="#i-deneme"/></svg>Bu seansta ne yaptın?</b>
@@ -824,6 +831,7 @@ var KOC_URL='https://script.google.com/macros/s/AKfycbzbFUmUiOH8SKpDHL0BRuQdUU1W
 <div class="ay-grup"><span class="ay-et">Kadran</span><div class="pm-chips" id="pm-kadran-c" role="radiogroup" aria-label="Kadran"></div></div>
 <div class="ay-grup"><span class="ay-et">Renk</span><div class="ay-renk" id="ay-renk" role="radiogroup" aria-label="Uygulama rengi"></div></div>
 <div class="ay-grup" id="ay-bl" hidden><span class="ay-et">Bildirimler</span></div>
+<div class="ay-grup" id="ay-koc" hidden><span class="ay-et">Koç takibi</span><button type="button" class="ay-sec ay-koc-kaldir" id="ay-koc-kaldir"><span>Kodu kaldır</span><i aria-hidden="true">›</i></button></div>
 <button type="button" class="mt-btn" id="ay-tamam">Tamam</button>
 <button type="button" class="ay-paylas" id="ay-paylas"><svg class="ic" aria-hidden="true"><use href="#i-paylas"/></svg><span>Uygulamayı paylaş</span></button>
 <p class="ay-surum" id="ay-surum" aria-hidden="true">Sürüm</p>
