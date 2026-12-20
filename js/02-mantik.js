@@ -453,11 +453,11 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
       // v359: kod koç listesinde var mı (Apps Script v21 islem=kodkontrol). Rastgele ya da yanlış yazılmış kod kabul edilmez.
       // Apps Script 3-5 sn cevap veriyor: onay penceresi hemen açılır, kontrol arkada sürer; "Onaylıyorum" kod doğrulanınca açılır.
       // Eski script JSON dönmez: o zaman eski davranış (doğrulamadan), uygulama script'ten önce de çalışsın.
-      if(!navigator.onLine){durum('Kodu doğrulamak için internet gerekli','hata');return;}
-      bekleyen=v;o1.checked=false;o2.checked=false;kodOk=false;kkYaz('bekle');onayGuncelle();pen.classList.add('acik');durum('','');
+      if(!navigator.onLine){kodHata('Kodu doğrulamak için internet gerekli.');return;}
+      bekleyen=v;o1.checked=false;o2.checked=false;kodOk=false;kkYaz('bekle');onayGuncelle();pen.classList.add('acik');kodHata('');
       var bu=++kkSira,bitir=function(ok,hata){if(bu!==kkSira||bekleyen!==v)return;
         if(ok){kodOk=true;kkYaz('ok');onayGuncelle();return;}
-        pen.classList.remove('acik');bekleyen='';kkYaz('');durum(hata,'hata');};
+        pen.classList.remove('acik');bekleyen='';kkYaz('');kodHata(hata);};
       fetch(KOC_URL+'?islem=kodkontrol&kod='+encodeURIComponent(v)+'&_='+Date.now(),{cache:'no-store'}).then(function(r){return r.text();}).then(function(t){
         var r=null;try{r=JSON.parse(t);}catch(x){r=null;}
         if(!r||typeof r.var!=='boolean'){bitir(true);return;}   // eski script: doğrulama yok
@@ -467,6 +467,9 @@ function mfJson(k,v){try{var x=localStorage.getItem(k);if(!x)return v;var j=JSON
       }).catch(function(){bitir(false,'Kod doğrulanamadı, internet bağlantını kontrol edip yeniden dene');});
     }
     var kodOk=true,kkSira=0;
+    // hata kodu girerken görünür yerde (pm-koc-son yalnız takipteyken görünüyordu): kutunun hemen altında, kutu kırmızı çerçeveli
+    function kodHata(t){var e=document.getElementById('pm-kod-hata');if(e){e.textContent=t;e.hidden=!t;}ki.classList.toggle('hata',!!t);if(t){try{ki.focus();ki.select();}catch(x){}}}
+    ki.addEventListener('input',function(){if(ki.classList.contains('hata'))kodHata('');});
     function kkYaz(d){var e=document.getElementById('onay-kk');if(!e)return;e.className='onay-kk'+(d?' '+d:'');e.textContent=d==='bekle'?'Kod kontrol ediliyor':d==='ok'?'✓ Kod doğrulandı':'';}
 
     // kod kaldirilinca hocaya bildir; internet yoksa sonra gonder

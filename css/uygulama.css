@@ -57,6 +57,8 @@ details.kart summary{font-weight:700;color:var(--m-1e3bd6);cursor:pointer;font-s
 .koc-alt{display:flex;align-items:center;gap:10px;margin:8px 0 0;flex-wrap:wrap}
 .koc-alt button{border:1px solid var(--m-b8c5ff);background:#fff;color:var(--m-1e3bd6);border-radius:999px;padding:7px 14px;font-weight:700;font-size:13px;cursor:pointer}
 #pm-koc-son{font-size:13px;color:var(--z-7a8099)}
+.koc-kod-hata{margin:8px 2px 0;font-size:13.5px;line-height:1.4;font-weight:600;color:#FF8A80}
+#pm-kod.hata{border-color:#FF8A80!important;box-shadow:0 0 0 2px rgba(255,138,128,.25)}
 #pm-koc-son.ok{color:#1FA463}#pm-koc-son.hata{color:#C0392B}
 html.mf-gece .koc-alt button{background:var(--z-232b52);border-color:var(--z-3a4ba0);color:var(--m-b7c5ff)}
 .imza{text-align:center;font-size:12px;color:var(--z-8a90a8);margin:8px 0 0}
