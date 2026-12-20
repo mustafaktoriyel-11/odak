@@ -35,6 +35,15 @@ Yeni oturum buradan başlar. Mustafa'nın istediği: yıl sonuna kadar her sın�
 4. Deneme: yukarıdaki ekleme senaryosunda daha önce çıkmış soru yalnız bilerek konan tekrar olmalı.
 Eski uygulama sürümleri `ilk` alanını yok sayar; onlarda bir miktar tekrar görülür.
 
+### 3a. ADIM 0 HAZIR: `adim-0` dalında (20 Aralık 2026), ana dala GİRMEDİ
+**Mustafa (20 Aralık 03:28): Play üretim incelemesi bitmeden Adım 0 ana dala/Play'e gitmez.** 03:29'da dalda hazırlanıp denenmesini istedi. `veri/` dalda da değişmedi; veriyi yayın günü betik üretir.
+- **Alanlar:** `ilk` (o günden önce seçilmez), `bitis` (o günden itibaren seçilmez; soru dosyada KALIR, yoksa kayıtlı setler eksilir), `gun` (o günün yeni sorularına önce alınır; Mezun'da dört sınıf karması). Çıkarılacak 46 soru silinmez, `bitis` alır.
+- **Kural `mufredat.json` `secim` ile açılır** (`baslangic`, `somestr`): başlangıçtan önceki günler eski kuralla aynen hesaplanır. Normal gün 4 yeni + 1 tekrar (en az 15 gün önce çıkmış, farklı konu). Sömestr (25 Ocak - 7 Şubat): 5 ayrı konudan tekrar, en çok 2'si hiç çıkmamış soru (hepsi ilk günlerde bitmesin diye). Bilerek konan tekrar mantık sorusuyla değişmez.
+- **Eski uygulama sürümleri:** yeni soru dosyaları `min_surum: 2` taşır, eski sürüm bunları almaz, telefondaki kopyayla sürer (işlenmemiş konu görmez). Yeni sorular için Play güncellemesi şart.
+- **Denendi:** `test_secim.py` JS = Python 3.075/3.075; `senaryo.js` 28 Aralık ve 6 Ocak başlangıcıyla 9 sınıfta geçmiş günlerde değişiklik 0, istenmeyen tekrar 0, erken soru 0, her normal günde 4 yeni; `ilk` silinince senaryo hatayı yakalıyor. Tarayıcıda 9 sınıf x 3 tarih baştan sona çözüldü, hata yok; eski/yeni Android sürümünün uzaktan veri alışı taklit edildi. **Gerçek telefonda denenmedi.**
+- **Yayın günü sırası (onay + "gönder" sonrası):** (1) `git merge adim-0`; (2) `python3 izinde-arac/yayinla.py BASLANGIC --yaz` (başlangıç, gönderimden en az 3 gün sonra; Play güncellemesinin yayılma süresi de hesaba katılır); (3) `dogrula.py`, `test_secim.py`, `senaryo.js ESKI YENI`; (4) "Uygulamayı paylaş" (PLAY-DEVIR §1); (5) `sw.js` SURUM +1, commit `[apk]`; (6) Play'e yükleme Mustafa'da; (7) gerçek telefonda doğrula.
+- 2. dönem partileri de `yayinla.py` ile eklenir (`parti*` klasörlerini okur). Dikkat: ilk yayından SONRA başlangıç tarihi DEĞİŞTİRİLMEZ, yoksa geçmiş kayar; betik yeni partide o tarihten önceki `ilk`'i gönderim + 3 güne çekecek biçimde genişletilmeli.
+
 ## 3b. ADIM 1 — hafta hafta müfredat (soru yazmadan önce)
 - `veri/izinde/mufredat.json` 5-12. sınıf konu BAŞLANGIÇ haftaları MEB 2026-2027 taslak yıllık planlarından (Mustafa 21 Kasım'da yükledi; `izinde-arac/plan_uygula.py`). `tasarim/mufredat-kaynaklar.md` daha eski: oradaki "haftalar tahmin" notu 5-12 için geçersiz. Mezun'un haftası yok; TYT/AYT kapsamı 2027 ÖSYM kılavuzuyla doğrulanmadı.
 - **Eksik:** uzun konuların İÇ haftaları yok. Konu başladıktan 14 gün sonra bütün soruları açılıyor; oysa konu 4-6 hafta sürüyorsa son haftaların kazanımı henüz işlenmemiş olur.
