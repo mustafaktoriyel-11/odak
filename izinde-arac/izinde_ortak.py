@@ -101,6 +101,94 @@ def acik_konular(mufredat, sinif, tarih):
     return out
 
 
+def gecerli_gun(q, tarih):
+    return not (q.get("ilk") and q["ilk"] > tarih) and not (q.get("bitis") and q["bitis"] <= tarih)
+
+
+def yeni_kural(mufredat, tarih):
+    s = mufredat.get("secim") or {}
+    return bool(s.get("baslangic")) and tarih >= s["baslangic"]
+
+
+def somestr_mi(mufredat, tarih):
+    a = (mufredat.get("secim") or {}).get("somestr")
+    return bool(a) and a[0] <= tarih <= a[1]
+
+
+def _set_yeni(sorular, mufredat, sinif, tarih, n, yasak, son, bilincli):
+    """YENI kural: (n-1) yeni + 1 genel tekrar; somestrde hepsi tekrar (JS setYeni karsiligi)."""
+    acik_id, yeni_id, geo_id = set(), set(), set()
+    t = gun_no(tarih)
+    for k in acik_konular(mufredat, sinif, tarih):
+        acik_id.add(k["id"])
+        if k["alan"] == "geometri":
+            geo_id.add(k["id"])
+        a = acilis_gunu(mufredat, k)
+        if a is not None and t - YENI_KONU_GUN < a <= t:
+            yeni_id.add(k["id"])
+    havuz = sorted([q for q in sorular if q["konu"] in acik_id and gecerli_gun(q, tarih)], key=lambda q: q["id"])
+    rnd = mulberry32(fnv1a(tarih + "|" + str(sinif)))
+    hic = [q for q in havuz if q["id"] not in yasak and q["id"] not in son]
+    eski = [q for q in havuz if q["id"] not in yasak and q["id"] in son]
+    bayat = [q for q in havuz if q["id"] in yasak]
+    for x in (hic, eski, bayat):
+        karistir(x, rnd)
+    eski.sort(key=lambda q: son[q["id"]])
+    bayat.sort(key=lambda q: son[q["id"]])
+    secilen, secildi, konu_say, zor_say = [], set(), {}, {1: 0, 2: 0, 3: 0}
+    ust = (1, 2, 3, 100000)
+
+    def sec(liste, uygun, en_cok):
+        for q in liste:
+            if q["id"] in secildi or konu_say.get(q["konu"], 0) >= en_cok or (uygun and not uygun(q)):
+                continue
+            secildi.add(q["id"])
+            secilen.append(q)
+            konu_say[q["konu"]] = konu_say.get(q["konu"], 0) + 1
+            zor_say[q["zorluk"]] += 1
+            return True
+        return False
+
+    def doldur(liste, kac, en_cok):
+        while len(secilen) < kac and sec(liste, None, en_cok):
+            pass
+
+    def geo(q):
+        return q["konu"] in geo_id
+
+    if somestr_mi(mufredat, tarih):
+        if not sec(hic, geo, 1):
+            sec(eski, geo, 1)
+        hic_say = 1 if secilen and secilen[0]["id"] not in son else 0
+        while hic_say < 2 and len(secilen) < n and sec(hic, None, 1):
+            hic_say += 1
+        for u in ust:
+            doldur(eski, n, u)
+            doldur(hic, n, u)
+        for u in ust:
+            doldur(bayat, n, u)
+        bilincli.update(q["id"] for q in secilen)
+        return karistir(secilen, rnd)
+    m = n - 1
+    while len(secilen) < m and sec(hic, lambda q: q.get("gun") == tarih, 100000):
+        pass  # o gune ayrilmis sorular (Mezun karmasi)
+    if len(secilen) < m and not any(geo(q) for q in secilen):
+        sec(hic, geo, 2)
+    for z in (1, 2, 3):
+        if zor_say[z] == 0 and len(secilen) < m:
+            sec(hic, lambda q, z=z: q["zorluk"] == z, 2)
+    hedef = (2 * m + 4) // 5
+    while len(secilen) < m and sum(q["konu"] in yeni_id for q in secilen) < hedef and sec(hic, lambda q: q["konu"] in yeni_id, 2):
+        pass
+    for liste in (hic, eski, bayat):
+        for u in ust[1:]:
+            doldur(liste, m, u)
+    once = len(secilen)
+    if sec(eski, None, 1) or sec(eski, None, 100000) or sec(hic, None, 100000) or sec(bayat, None, 100000):
+        bilincli.add(secilen[once]["id"])
+    return karistir(secilen, rnd)
+
+
 def _set_sec(sorular, mufredat, sinif, tarih, n, yasak, son=None):
     son = son or {}
     acik = acik_konular(mufredat, sinif, tarih)
@@ -113,7 +201,7 @@ def _set_sec(sorular, mufredat, sinif, tarih, n, yasak, son=None):
         a = acilis_gunu(mufredat, k)
         if a is not None and t - YENI_KONU_GUN < a <= t:
             yeni_id.add(k["id"])
-    havuz = [q for q in sorular if q["konu"] in acik_id]
+    havuz = [q for q in sorular if q["konu"] in acik_id and gecerli_gun(q, tarih)]
     rnd = mulberry32(fnv1a(tarih + "|" + str(sinif)))
     hic = sorted([q for q in havuz if q["id"] not in yasak and q["id"] not in son], key=lambda q: q["id"])
     eski = sorted([q for q in havuz if q["id"] not in yasak and q["id"] in son], key=lambda q: q["id"])
@@ -183,6 +271,7 @@ class Secici(object):
         kon = set(k["id"] for k in konular(mufredat, self.sinif))
         self.sorular = [q for q in sorular if q["konu"] in kon]
         self.gunler = {}
+        self.bilincli = {}
 
     def set(self, tarih):
         t = gun_no(tarih)
@@ -200,5 +289,9 @@ class Secici(object):
                             son[q["id"]] = g - d
                             if d <= GECMIS_GUN:
                                 yasak.add(q["id"])
-                self.gunler[iso] = _set_sec(self.sorular, self.mufredat, self.sinif, iso, self.n, yasak, son)
+                if yeni_kural(self.mufredat, iso):
+                    self.bilincli[iso] = set()
+                    self.gunler[iso] = _set_yeni(self.sorular, self.mufredat, self.sinif, iso, self.n, yasak, son, self.bilincli[iso])
+                else:
+                    self.gunler[iso] = _set_sec(self.sorular, self.mufredat, self.sinif, iso, self.n, yasak, son)
         return list(self.gunler[tarih])

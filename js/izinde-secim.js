@@ -2,7 +2,10 @@
    window.IZINDE_SECIM = { acikKonular(mufredat, sinif, tarihISO), gununSeti(sorular, mufredat, sinif, tarihISO, n) }
    Ayni sinif + ayni tarih -> herkes ayni seti gorur (deterministik).
    Python karsiligi: izinde-arac/izinde_ortak.py (ikisi AYNI sonucu vermeli; izinde-arac/test_secim.py denetler).
-   Mantigi degistirirsen iki dosyayi birlikte degistir. */
+   Mantigi degistirirsen iki dosyayi birlikte degistir.
+   Soru alanlari: ilk (bu gunden once secilmez), gun (o gunun yeni sorularina once alinir), bitis (bu gunden itibaren secilmez; soru dosyada KALIR, kayitli setler bozulmaz).
+   mufredat.secim = { baslangic, somestr:[ilk gun, son gun] }: baslangictan itibaren 4 yeni + 1 genel tekrar, somestrde hepsi tekrar.
+   secim yoksa ya da gun baslangictan onceyse eski kural aynen isler (gecmis gunler degismez). */
 (function (root) {
   'use strict';
 
@@ -74,7 +77,19 @@
     return out;
   }
 
-  // Tek gunun seti (gecmis haric tutma listesi disaridan verilir).
+  function gecerliGun(q, tarihISO) { // ISO tarihler metin olarak karsilastirilir
+    return !(q.ilk && q.ilk > tarihISO) && !(q.bitis && q.bitis <= tarihISO);
+  }
+  function yeniKural(mufredat, tarihISO) {
+    var s = mufredat && mufredat.secim;
+    return !!(s && s.baslangic && tarihISO >= s.baslangic);
+  }
+  function somestrMi(mufredat, tarihISO) {
+    var a = mufredat && mufredat.secim && mufredat.secim.somestr;
+    return !!(a && tarihISO >= a[0] && tarihISO <= a[1]);
+  }
+
+  // Tek gunun seti, ESKI kural (gecmis haric tutma listesi disaridan verilir).
   function setSec(sorular, mufredat, sinif, tarihISO, n, yasak, son) {
     son = son || {};
     var acik = acikKonular(mufredat, sinif, tarihISO);
@@ -87,7 +102,7 @@
       if (a !== null && a > t - YENI_KONU_GUN && a <= t) yeniId[acik[i].id] = true;
     }
     var havuz = [];
-    for (i = 0; i < sorular.length; i++) if (acikId[sorular[i].konu]) havuz.push(sorular[i]);
+    for (i = 0; i < sorular.length; i++) if (acikId[sorular[i].konu] && gecerliGun(sorular[i], tarihISO)) havuz.push(sorular[i]);
     var rnd = mulberry32(fnv1a(tarihISO + '|' + sinif));
     var hic = [], eski = [], bayat = [];
     for (i = 0; i < havuz.length; i++) {
@@ -153,7 +168,79 @@
     return karistir(secilen, rnd);
   }
 
-  var onbellek = { sorular: null, mufredat: null, n: null, sinif: null, gunler: {} };
+  // Tek gunun seti, YENI kural: (n-1) yeni + 1 genel tekrar; somestrde hepsi 1. donem tekrari (en cok 2'si hic cikmamis).
+  // bilincli: bilerek konan tekrarlar (uygulama bunlari mantik sorusuyla degistirmez).
+  function setYeni(sorular, mufredat, sinif, tarihISO, n, yasak, son, bilincli) {
+    var acik = acikKonular(mufredat, sinif, tarihISO);
+    var acikId = {}, yeniId = {}, geoId = {}, i, t = gunNo(tarihISO);
+    for (i = 0; i < acik.length; i++) {
+      acikId[acik[i].id] = true;
+      if (acik[i].alan === 'geometri') geoId[acik[i].id] = true;
+      var a = acilisGunu(mufredat, acik[i]);
+      if (a !== null && a > t - YENI_KONU_GUN && a <= t) yeniId[acik[i].id] = true;
+    }
+    var rnd = mulberry32(fnv1a(tarihISO + '|' + sinif));
+    var hic = [], eski = [], bayat = [];
+    for (i = 0; i < sorular.length; i++) {
+      var hq = sorular[i];
+      if (!acikId[hq.konu] || !gecerliGun(hq, tarihISO)) continue;
+      (yasak[hq.id] ? bayat : (son[hq.id] === undefined ? hic : eski)).push(hq);
+    }
+    hic.sort(idSirala); eski.sort(idSirala); bayat.sort(idSirala);
+    karistir(hic, rnd); karistir(eski, rnd); karistir(bayat, rnd);
+    eski.sort(function (x, y) { return son[x.id] - son[y.id]; });
+    bayat.sort(function (x, y) { return son[x.id] - son[y.id]; });
+
+    var secilen = [], secildi = {}, konuSay = {}, zorSay = {1: 0, 2: 0, 3: 0}, yeniSay = 0, ust = [1, 2, 3, 100000], u;
+    function sec(liste, uygun, enCok) {
+      for (var k = 0; k < liste.length; k++) {
+        var q = liste[k];
+        if (secildi[q.id] || (konuSay[q.konu] || 0) >= enCok || (uygun && !uygun(q))) continue;
+        secildi[q.id] = true; secilen.push(q);
+        konuSay[q.konu] = (konuSay[q.konu] || 0) + 1;
+        zorSay[q.zorluk]++;
+        if (yeniId[q.konu]) yeniSay++;
+        return true;
+      }
+      return false;
+    }
+    function geo(q) { return geoId[q.konu]; }
+    function yeniKonu(q) { return yeniId[q.konu]; }
+
+    if (somestrMi(mufredat, tarihISO)) {
+      if (!sec(hic, geo, 1)) sec(eski, geo, 1);
+      var hicSay = secilen.length && son[secilen[0].id] === undefined ? 1 : 0;
+      while (hicSay < 2 && secilen.length < n && sec(hic, null, 1)) hicSay++;
+      for (u = 0; u < ust.length; u++) {
+        while (secilen.length < n && sec(eski, null, ust[u])) { /* devam */ }
+        while (secilen.length < n && sec(hic, null, ust[u])) { /* devam */ }
+      }
+      for (u = 0; u < ust.length; u++) while (secilen.length < n && sec(bayat, null, ust[u])) { /* devam */ }
+      for (i = 0; i < secilen.length; i++) bilincli[secilen[i].id] = true;
+      return karistir(secilen, rnd);
+    }
+
+    var m = n - 1; // yeni soru sayisi
+    while (secilen.length < m && sec(hic, function (q) { return q.gun === tarihISO; }, 100000)) { /* o gune ayrilmis sorular (Mezun karmasi) */ }
+    if (secilen.length < m && !secilen.some(geo)) sec(hic, geo, 2);
+    for (var z = 1; z <= 3; z++) {
+      if (zorSay[z] === 0 && secilen.length < m) sec(hic, function (q) { return q.zorluk === z; }, 2);
+    }
+    var hedef = Math.floor((2 * m + 4) / 5); // ceil(0.4*m)
+    while (secilen.length < m && yeniSay < hedef && sec(hic, yeniKonu, 2)) { /* devam */ }
+    var kaynak = [hic, eski, bayat];
+    for (var l = 0; l < 3; l++) {
+      for (u = 1; u < ust.length; u++) while (secilen.length < m && sec(kaynak[l], null, ust[u])) { /* devam */ }
+    }
+    // genel tekrar: en az 15 gun once cikmis, en uzun suredir gorulmeyen, gunun konularindan farkli
+    var once = secilen.length;
+    if (sec(eski, null, 1) || sec(eski, null, 100000) || sec(hic, null, 100000) || sec(bayat, null, 100000)) {
+      if (secilen.length > once) bilincli[secilen[once].id] = true;
+    }
+    return karistir(secilen, rnd);
+  }
+
+  var onbellek = { sorular: null, mufredat: null, n: null, sinif: null, gunler: {}, bilincli: {} };
 
   function gununSeti(sorular, mufredat, sinif, tarihISO, n) {
     sinif = String(sinif);
@@ -164,7 +251,7 @@
 
     if (onbellek.sorular !== sorular || onbellek.mufredat !== mufredat ||
         onbellek.n !== n || onbellek.sinif !== sinif) {
-      onbellek = { sorular: sorular, mufredat: mufredat, n: n, sinif: sinif, gunler: {} };
+      onbellek = { sorular: sorular, mufredat: mufredat, n: n, sinif: sinif, gunler: {}, bilincli: {} };
     }
     var t = gunNo(tarihISO);
     var bas = Math.max(gunNo(DAYANAK), t - ZINCIR_EN_FAZLA);
@@ -181,7 +268,11 @@
             if (d <= GECMIS_GUN) yasak[onceki[k].id] = true;
           }
         }
-        onbellek.gunler[iso] = setSec(sinifSorular, mufredat, sinif, iso, n, yasak, son);
+        if (yeniKural(mufredat, iso)) {
+          var bil = {};
+          onbellek.gunler[iso] = setYeni(sinifSorular, mufredat, sinif, iso, n, yasak, son, bil);
+          onbellek.bilincli[iso] = bil;
+        } else onbellek.gunler[iso] = setSec(sinifSorular, mufredat, sinif, iso, n, yasak, son);
       }
     }
     // dayanaktan once: gecmissiz tek hesap
@@ -199,7 +290,10 @@
     return g;
   }
 
-  var API = { acikKonular: acikKonular, gununSeti: gununSeti, gorulmus: gorulmus };
+  // o gunun setinde BILEREK konan tekrarlar (gununSeti ayni argumanlarla once cagrilmis olmali)
+  function bilincliTekrar(tarihISO) { return onbellek.bilincli[tarihISO] || {}; }
+
+  var API = { acikKonular: acikKonular, gununSeti: gununSeti, gorulmus: gorulmus, bilincliTekrar: bilincliTekrar };
   root.IZINDE_SECIM = API;
   if (typeof module !== 'undefined' && module.exports) module.exports = API;
 })(typeof window !== 'undefined' ? window : this);

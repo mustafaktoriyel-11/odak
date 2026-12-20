@@ -2430,6 +2430,2170 @@
    "c": 1,
    "a": "Toplam $50$ olduğundan beşinci sayı $50-36=14$'tür. Sapmalar $4,2,0,2,4$; toplamı $12$ ve $12:5=2{,}4$.",
    "kaynak": "ozgun"
+  },
+  {
+   "id": "7-0162",
+   "konu": "7.1.1",
+   "zorluk": 1,
+   "s": "Üç öğrenci sayı kümeleri hakkında şu iddiaları ileri sürüyor. Ayşe: \"Her tam sayı bir doğal sayıdır.\" Burak: \"Her doğal sayı bir rasyonel sayıdır.\" Cem: \"Her rasyonel sayı bir tam sayıdır.\" Hangi öğrencilerin iddiası doğrudur?",
+   "o": [
+    "Ayşe'nin ve Burak'ın",
+    "Yalnız Burak'ın",
+    "Burak'ın ve Cem'in",
+    "Üçünün de"
+   ],
+   "c": 1,
+   "a": "$-3$ tam sayıdır ama doğal sayı değildir; Ayşe yanlış. Her doğal sayı $\\dfrac{n}{1}$ biçiminde yazılabildiğinden rasyoneldir; Burak doğru. $\\dfrac12$ rasyoneldir ama tam sayı değildir; Cem yanlış.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0163",
+   "konu": "7.1.1",
+   "zorluk": 1,
+   "s": "Bir otoparkta zemin kat $0$ ile gösterilmiştir; yer altı katları negatif, üst katlar pozitif sayılarla yazılmıştır. Ayşe $-7$. katta, Deniz $+5$. kattadır. İkisinin zemin kata uzaklıklarının (kat sayısı olarak) toplamı kaçtır?",
+   "o": [
+    "$-2$",
+    "$7$",
+    "$2$",
+    "$12$"
+   ],
+   "c": 3,
+   "a": "Uzaklık mutlak değerdir: $|-7|=7$ ve $|+5|=5$. Toplam $7+5=12$ kattır.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0164",
+   "konu": "7.1.1",
+   "zorluk": 2,
+   "s": "Bir gece dört kentte ölçülen sıcaklıklar şöyledir: A kentinde $-4{,}5^\\circ$C, B kentinde $+3{,}8^\\circ$C, C kentinde $-3{,}9^\\circ$C, D kentinde $+4{,}1^\\circ$C. Sıcaklığı $0^\\circ$C'ye en yakın olan kent hangisidir?",
+   "o": [
+    "A kenti",
+    "C kenti",
+    "B kenti",
+    "D kenti"
+   ],
+   "c": 2,
+   "a": "$0$'a uzaklık mutlak değerdir: $4{,}5$, $3{,}8$, $3{,}9$ ve $4{,}1$. En küçüğü $3{,}8$ olduğundan B kentinin sıcaklığı $0$'a en yakındır.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0165",
+   "konu": "7.1.1",
+   "zorluk": 2,
+   "s": "Şekildeki sayı doğrusunda her tam sayı aralığı eş parçalara bölünmüştür. $K$ ile $L$ noktaları arasındaki uzaklık kaç birimdir?",
+   "o": [
+    "$2{,}25$",
+    "$2{,}75$",
+    "$3$",
+    "$0{,}25$"
+   ],
+   "c": 1,
+   "a": "$K=-1{,}25$ ve $L=1{,}5$ okunur. Noktalar $0$'ın iki yanında olduğundan uzaklık $1{,}25+1{,}5=2{,}75$ birimdir.",
+   "sekil": "<svg viewBox=\"0 0 300 68\"><line x1=\"6\" y1=\"40\" x2=\"294\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"35\" x2=\"20\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"20\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-3</text><line x1=\"72\" y1=\"35\" x2=\"72\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"72\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-2</text><line x1=\"124\" y1=\"35\" x2=\"124\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"124\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-1</text><line x1=\"176\" y1=\"35\" x2=\"176\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"176\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"228\" y1=\"35\" x2=\"228\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"228\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"280\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"33\" y1=\"37\" x2=\"33\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"46\" y1=\"37\" x2=\"46\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"59\" y1=\"37\" x2=\"59\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"85\" y1=\"37\" x2=\"85\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98\" y1=\"37\" x2=\"98\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"111\" y1=\"37\" x2=\"111\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"137\" y1=\"37\" x2=\"137\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"150\" y1=\"37\" x2=\"150\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"163\" y1=\"37\" x2=\"163\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"189\" y1=\"37\" x2=\"189\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"202\" y1=\"37\" x2=\"202\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"37\" x2=\"215\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"241\" y1=\"37\" x2=\"241\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"254\" y1=\"37\" x2=\"254\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"267\" y1=\"37\" x2=\"267\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><circle cx=\"111\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"111\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text><circle cx=\"254\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"254\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">L</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0166",
+   "konu": "7.1.1",
+   "zorluk": 2,
+   "s": "Şekildeki sayı doğrusunda her tam sayı aralığı iki eş parçaya bölünmüştür. $A$ ve $B$ noktalarına eşit uzaklıktaki noktaya karşılık gelen sayı kaçtır?",
+   "o": [
+    "$0{,}5$",
+    "$-0{,}5$",
+    "$1$",
+    "$2$"
+   ],
+   "c": 0,
+   "a": "$A=-1{,}5$ ve $B=2{,}5$ olduğundan aradaki uzaklık $4$ birimdir. $A$'dan $2$ birim sağa gidilir: $-1{,}5+2=0{,}5$. Aynı sonuç $\\dfrac{-1{,}5+2{,}5}{2}$ ile de bulunur.",
+   "sekil": "<svg viewBox=\"0 0 300 68\"><line x1=\"6\" y1=\"40\" x2=\"294\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"35\" x2=\"20\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"20\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-2</text><line x1=\"72\" y1=\"35\" x2=\"72\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"72\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-1</text><line x1=\"124\" y1=\"35\" x2=\"124\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"124\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"176\" y1=\"35\" x2=\"176\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"176\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"228\" y1=\"35\" x2=\"228\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"228\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"280\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"46\" y1=\"37\" x2=\"46\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98\" y1=\"37\" x2=\"98\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"150\" y1=\"37\" x2=\"150\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"202\" y1=\"37\" x2=\"202\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"254\" y1=\"37\" x2=\"254\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><circle cx=\"46\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"46\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"254\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"254\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0167",
+   "konu": "7.1.1",
+   "zorluk": 1,
+   "s": "Bir şirket ocak ayında $8{,}5$ bin TL kâr, şubat ayında $12$ bin TL zarar etmiştir. Kâr pozitif, zarar negatif sayıyla gösterilirse iki ayın toplam durumu hangi sayıyla gösterilir?",
+   "o": [
+    "$-20{,}5$ bin TL",
+    "$3{,}5$ bin TL",
+    "$-3{,}5$ bin TL",
+    "$20{,}5$ bin TL"
+   ],
+   "c": 2,
+   "a": "Ocak $+8{,}5$, şubat $-12$ ile gösterilir. Toplam $8{,}5+(-12)=-3{,}5$ bin TL'dir; şirket iki ayda zarar etmiştir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0168",
+   "konu": "7.1.1",
+   "zorluk": 3,
+   "s": "Greenwich saatine göre $A$ kentinin saat farkı $+9$, $B$ kentinin saat farkı $-5$ saattir (artı: Greenwich'ten ileri, eksi: geri). $A$ kentinde saat 07.00 iken $B$ kentinde saat kaçtır?",
+   "o": [
+    "Bir önceki gün 17.00",
+    "Bir önceki gün 22.00",
+    "Aynı gün 21.00",
+    "Aynı gün 03.00"
+   ],
+   "c": 0,
+   "a": "$A$'da saat 07.00 iken Greenwich saati $7-9=-2$, yani bir önceki gün 22.00'dir. $B$'de saat bundan $5$ saat geridedir: bir önceki gün 17.00. ($A$ ile $B$ arasındaki fark $9-(-5)=14$ saattir.)",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0169",
+   "konu": "7.1.1",
+   "zorluk": 2,
+   "s": "Sayı doğrusunda $x$, $y$ ve $z$ noktaları soldan sağa doğru bu sırayla yer almaktadır. $0$ noktası $x$ ile $y$ noktaları arasındadır. Aşağıdakilerden hangisi her zaman doğrudur?",
+   "o": [
+    "$x\\cdot y>0$",
+    "$y-x<0$",
+    "$x+y<0$",
+    "$x\\cdot z<0$"
+   ],
+   "c": 3,
+   "a": "Sıralama $x<0<y<z$ biçimindedir. $x$ negatif, $z$ pozitif olduğundan çarpımları negatiftir. $x+y$ işareti $|x|$ ile $y$'ye bağlıdır; $y-x=y+|x|>0$ ve $x\\cdot y<0$'dır.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0170",
+   "konu": "7.1.1",
+   "zorluk": 3,
+   "s": "$b<0<a$ ve $|a|<|b|$ olduğuna göre aşağıdaki sayılardan hangisi en küçüktür?",
+   "o": [
+    "$a+b$",
+    "$b-a$",
+    "$a-b$",
+    "$b$"
+   ],
+   "c": 1,
+   "a": "$b<0$ olduğundan $b-a$, $b$'den $a$ kadar daha soldadır: $b-a<b$. $a+b$ ise $b$'den $a$ kadar sağdadır. $a-b=a+|b|$ pozitiftir. Sıralama $b-a<b<a+b<a-b$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0171",
+   "konu": "7.1.2",
+   "zorluk": 1,
+   "s": "$7$ sayısı $15$'e bölünerek $\\dfrac{7}{15}$ kesri ondalık gösterime çevriliyor. Virgülden sonraki ilk basamak $4$, ikinci basamak $6$ bulunuyor ve ikinci adımdaki kalan, birinci adımdaki kalan olan $10$ ile aynı çıkıyor. Bu kesrin ondalık gösterimi hangisidir?",
+   "o": [
+    "$0{,}4\\overline{6}$",
+    "$0{,}\\overline{46}$",
+    "$0{,}\\overline{6}$",
+    "$0{,}46$"
+   ],
+   "c": 0,
+   "a": "İlk adımda $70\\div15=4$ kalan $10$; ikinci adımda $100\\div15=6$ kalan $10$. Kalan tekrar ettiği için $6$ sürekli yinelenir: $\\dfrac{7}{15}=0{,}4\\overline{6}$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0172",
+   "konu": "7.1.2",
+   "zorluk": 1,
+   "s": "Boyu $47$ m olan bir halat $8$ eş parçaya kesiliyor. Her parçanın uzunluğu kaç m'dir?",
+   "o": [
+    "$58{,}75$",
+    "$5{,}7$",
+    "$5{,}875$",
+    "$5{,}87$"
+   ],
+   "c": 2,
+   "a": "$47\\div8$: $47=8\\cdot5+7$; $70\\div8=8$ kalan $6$; $60\\div8=7$ kalan $4$; $40\\div8=5$ kalan $0$. Bölüm $5{,}875$ m'dir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0173",
+   "konu": "7.1.2",
+   "zorluk": 2,
+   "s": "$n$ pozitif bir tam sayı olmak üzere $\\dfrac{n}{42}$ rasyonel sayısının ondalık gösterimi sonludur. $n$ en az kaçtır?",
+   "o": [
+    "$21$",
+    "$42$",
+    "$7$",
+    "$3$"
+   ],
+   "c": 0,
+   "a": "$42=2\\cdot3\\cdot7$. Sadeleşmiş paydada $3$ ve $7$ kalmamalıdır; bu yüzden $n$, $3\\cdot7=21$'in katı olmalıdır. En küçük $n=21$ ve $\\dfrac{21}{42}=\\dfrac12=0{,}5$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0174",
+   "konu": "7.1.2",
+   "zorluk": 2,
+   "s": "Paydası $20$ ile $30$ arasında olan (bu sayılar dahil değil) ve payı $9$ olan $\\dfrac{9}{k}$ kesirlerinden kaç tanesinin ondalık gösterimi sonludur? ($k$ tam sayıdır; kesirler sadeleştirilebilir.)",
+   "o": [
+    "$1$",
+    "$6$",
+    "$2$",
+    "$5$"
+   ],
+   "c": 2,
+   "a": "$k=21,22,\\dots,29$ için sadeleştirelim: $\\dfrac{9}{24}=\\dfrac38$ ve $\\dfrac{9}{25}$ sonludur. $\\dfrac9{21}=\\dfrac37$, $\\dfrac9{27}=\\dfrac13$ ve paydasında $7$, $11$, $13$, $23$ ya da $29$ çarpanı kalanlar devirlidir. Toplam $2$ tane.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0175",
+   "konu": "7.1.2",
+   "zorluk": 1,
+   "s": "Bir hesap makinesinde $2\\div3$ işlemi yapıldığında ekranda $0{,}66666667$ görünüyor. Bu ekran görüntüsüyle ilgili aşağıdakilerden hangisi doğrudur?",
+   "o": [
+    "Makine son basamağı yuvarlamıştır; gerçek değer $0{,}\\overline{6}$'dır.",
+    "Devirli sayılar rasyonel olmadığından makine yaklaşık değer göstermiştir.",
+    "$\\dfrac23=0{,}\\overline{67}$'dir; makine devri doğru göstermiştir.",
+    "$\\dfrac23$ tam olarak ekrandaki sayıya eşittir; çünkü ondalık gösterimi sonludur."
+   ],
+   "c": 0,
+   "a": "Ekran sınırlı basamak gösterir; son basamak $6$ yerine $7$ yazılmıştır, yani yuvarlanmıştır. $\\dfrac23=0{,}666\\ldots=0{,}\\overline{6}$ ve devirli sayılar rasyoneldir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0176",
+   "konu": "7.1.2",
+   "zorluk": 2,
+   "s": "$0{,}\\overline{36}+0{,}\\overline{6}$ işleminin sonucu aşağıdakilerden hangisine eşittir?",
+   "o": [
+    "$\\dfrac{14}{33}$",
+    "$\\dfrac{53}{55}$",
+    "$\\dfrac{34}{33}$",
+    "$\\dfrac{77}{75}$"
+   ],
+   "c": 2,
+   "a": "$0{,}\\overline{36}=\\dfrac{36}{99}=\\dfrac{4}{11}$ ve $0{,}\\overline{6}=\\dfrac69=\\dfrac23$. Toplam $\\dfrac{12}{33}+\\dfrac{22}{33}=\\dfrac{34}{33}$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0177",
+   "konu": "7.1.2",
+   "zorluk": 2,
+   "s": "$0{,}1\\overline{27}$ ondalık gösteriminde virgülden sonra yazılan $2$ rakamlarından $10.$ olanı virgülden sonraki kaçıncı basamakta bulunur?",
+   "o": [
+    "$21$",
+    "$30$",
+    "$20$",
+    "$19$"
+   ],
+   "c": 2,
+   "a": "Basamaklar $1,2,7,2,7,\\ldots$ biçimindedir. $2$ rakamı $2.$, $4.$, $6.$, ... çift basamaklarda yer alır; $10.$ olanı $2\\cdot10=20.$ basamaktadır.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0178",
+   "konu": "7.1.2",
+   "zorluk": 3,
+   "s": "Bir kenarı $\\dfrac13$ m olan kare biçimindeki bir bahçenin çevresi hesaplanırken $\\dfrac13$ yerine $0{,}33$ alınıyor. Gerçek çevre ile hesaplanan çevre arasındaki fark kaç m'dir?",
+   "o": [
+    "$0{,}00\\overline{3}$",
+    "$0{,}04$",
+    "$0{,}01\\overline{3}$",
+    "$0{,}012$"
+   ],
+   "c": 2,
+   "a": "Gerçek çevre $4\\cdot\\dfrac13=1{,}\\overline{3}$ m; hesaplanan çevre $4\\cdot0{,}33=1{,}32$ m. Fark $1{,}333\\ldots-1{,}32=0{,}01\\overline{3}$ m'dir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0179",
+   "konu": "7.1.3",
+   "zorluk": 1,
+   "s": "Bir kentte dün gece sıcaklık $-0{,}4^\\circ$C, bu gece $-0{,}45^\\circ$C ölçülmüştür. Aşağıdakilerden hangisi doğrudur?",
+   "o": [
+    "Bu gece daha soğuktur; fark $0{,}41^\\circ$C'dir.",
+    "Bu gece daha soğuktur; fark $0{,}85^\\circ$C'dir.",
+    "Bu gece daha soğuktur; fark $0{,}05^\\circ$C'dir.",
+    "Dün gece daha soğuktur; fark $0{,}05^\\circ$C'dir."
+   ],
+   "c": 2,
+   "a": "$-0{,}45<-0{,}4$ olduğundan bu gece daha soğuktur. Fark $0{,}45-0{,}40=0{,}05^\\circ$C'dir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0180",
+   "konu": "7.1.3",
+   "zorluk": 1,
+   "s": "Ali bir ödevde $-\\dfrac54$ ile $-1{,}3$ sayılarını karşılaştırıyor. Aşağıdakilerden hangisi doğrudur?",
+   "o": [
+    "$-\\dfrac54=-1{,}3$",
+    "Karşılaştırma yapılamaz",
+    "$-\\dfrac54<-1{,}3$",
+    "$-\\dfrac54>-1{,}3$"
+   ],
+   "c": 3,
+   "a": "$\\dfrac54=1{,}25$ olduğundan $-\\dfrac54=-1{,}25$ olur. Sayı doğrusunda $-1{,}25$, $-1{,}3$'ün sağındadır; yani $-\\dfrac54>-1{,}3$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0181",
+   "konu": "7.1.3",
+   "zorluk": 2,
+   "s": "$\\dfrac{17}{36}$, $0{,}52$, $\\dfrac{9}{20}$ ve $\\dfrac{5}{9}$ sayıları küçükten büyüğe doğru nasıl sıralanır?",
+   "o": [
+    "$\\dfrac{9}{20}<\\dfrac{17}{36}<0{,}52<\\dfrac{5}{9}$",
+    "$\\dfrac{9}{20}<\\dfrac{17}{36}<\\dfrac{5}{9}<0{,}52$",
+    "$0{,}52<\\dfrac{9}{20}<\\dfrac{17}{36}<\\dfrac{5}{9}$",
+    "$\\dfrac{17}{36}<\\dfrac{9}{20}<0{,}52<\\dfrac{5}{9}$"
+   ],
+   "c": 0,
+   "a": "$\\dfrac12$ ile kıyaslayalım: $\\dfrac{9}{20}=0{,}45$ ve $\\dfrac{17}{36}<\\dfrac12$ ($0{,}47$); $0{,}52$ ve $\\dfrac59\\approx0{,}56$ yarımdan büyüktür. Yarımdan küçükler arasında $0{,}45<0{,}47$, büyükler arasında $0{,}52<0{,}56$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0182",
+   "konu": "7.1.3",
+   "zorluk": 2,
+   "s": "Aşağıdaki sayılardan hangisi $1$'e en yakındır?",
+   "o": [
+    "$\\dfrac{13}{15}$",
+    "$0{,}87$",
+    "$\\dfrac78$",
+    "$\\dfrac{19}{22}$"
+   ],
+   "c": 2,
+   "a": "Sayıların $1$'e uzaklığı: $1-\\dfrac78=0{,}125$; $1-0{,}87=0{,}13$; $1-\\dfrac{13}{15}=\\dfrac{2}{15}\\approx0{,}133$; $1-\\dfrac{19}{22}=\\dfrac3{22}\\approx0{,}136$. En küçük uzaklık $\\dfrac78$'dedir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0183",
+   "konu": "7.1.3",
+   "zorluk": 2,
+   "s": "$-\\dfrac{7}{3}<\\square<-\\dfrac{3}{4}$ sıralamasında $\\square$ yerine yazılabilecek tüm tam sayıların toplamı kaçtır?",
+   "o": [
+    "$-2$",
+    "$-3$",
+    "$3$",
+    "$-6$"
+   ],
+   "c": 1,
+   "a": "$-\\dfrac73=-2{,}33\\ldots$ ve $-\\dfrac34=-0{,}75$. Bu iki sayı arasındaki tam sayılar $-2$ ve $-1$'dir. Toplam $-3$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0184",
+   "konu": "7.1.3",
+   "zorluk": 2,
+   "s": "$0{,}\\overline{1}<\\dfrac{a}{5}<0{,}\\overline{8}$ eşitsizliğini sağlayan kaç tane $a$ tam sayısı vardır?",
+   "o": [
+    "$2$",
+    "$4$",
+    "$3$",
+    "$5$"
+   ],
+   "c": 1,
+   "a": "$0{,}\\overline{1}=\\dfrac19$ ve $0{,}\\overline{8}=\\dfrac89$. $\\dfrac19<\\dfrac a5<\\dfrac89$ için $0{,}55<a<4{,}45$ olmalıdır. Bu aralıktaki tam sayılar $1$, $2$, $3$ ve $4$'tür; toplam $4$ tane.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0185",
+   "konu": "7.1.3",
+   "zorluk": 3,
+   "s": "$\\dfrac{5}{9}$ kesrinin payına bir doğal sayı eklenip paydasından aynı sayı çıkarılıyor. Elde edilen kesrin $1$'den büyük olması için eklenen doğal sayı en az kaç olmalıdır?",
+   "o": [
+    "$2$",
+    "$5$",
+    "$3$",
+    "$4$"
+   ],
+   "c": 2,
+   "a": "Eklenen sayıya sırayla bakalım: $1$ için $\\dfrac68$, $2$ için $\\dfrac77=1$, $3$ için $\\dfrac86=\\dfrac43>1$. İlk $1$'den büyük olan değer $3$'tür.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0186",
+   "konu": "7.1.3",
+   "zorluk": 3,
+   "s": "$y<0$ olmak üzere $x=\\dfrac34\\,y$ ve $z=2x$ olduğuna göre $x$, $y$ ve $z$ sayıları küçükten büyüğe doğru nasıl sıralanır?",
+   "o": [
+    "$y<x<z$",
+    "$z<x<y$",
+    "$x<y<z$",
+    "$z<y<x$"
+   ],
+   "c": 3,
+   "a": "$y=-4$ alınırsa $x=-3$ ve $z=-6$ olur (her $y<0$ için aynı durum geçerlidir). Negatif sayıyı $\\dfrac34$ ile çarpmak sayıyı $0$'a yaklaştırır: $y<x$; $2$ ile çarpmak $0$'dan uzaklaştırır: $z<y$. Sıralama $z<y<x$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0187",
+   "konu": "7.1.4",
+   "zorluk": 1,
+   "s": "$\\left(-\\dfrac{3}{4}\\right)\\cdot\\left(-\\dfrac{2}{9}\\right)+\\dfrac{1}{6}$ işleminin sonucu kaçtır?",
+   "o": [
+    "$\\dfrac13$",
+    "$0$",
+    "$\\dfrac16$",
+    "$\\dfrac{1}{24}$"
+   ],
+   "c": 0,
+   "a": "Önce çarpma: $\\left(-\\dfrac34\\right)\\cdot\\left(-\\dfrac29\\right)=\\dfrac{6}{36}=\\dfrac16$. Sonra $\\dfrac16+\\dfrac16=\\dfrac13$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0188",
+   "konu": "7.1.4",
+   "zorluk": 1,
+   "s": "Bir lokantanın kasasında pazartesi $+120{,}5$ TL kâr, salı $85{,}25$ TL zarar, çarşamba $60{,}75$ TL zarar yazılmıştır. Üç günün toplam durumu kaç TL'dir? ($+$ kâr, $-$ zarar)",
+   "o": [
+    "$25{,}5$",
+    "$-266{,}5$",
+    "$-25{,}5$",
+    "$96$"
+   ],
+   "c": 2,
+   "a": "Toplam $120{,}5-85{,}25-60{,}75=120{,}5-146=-25{,}5$ TL'dir; lokanta üç günde zarar etmiştir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0189",
+   "konu": "7.1.4",
+   "zorluk": 1,
+   "s": "$\\left(-\\dfrac{7}{12}+\\dfrac{1}{3}\\right):\\left(-\\dfrac{5}{8}\\right)$ işleminin sonucu kaçtır?",
+   "o": [
+    "$-\\dfrac25$",
+    "$-\\dfrac{67}{60}$",
+    "$\\dfrac{5}{32}$",
+    "$\\dfrac25$"
+   ],
+   "c": 3,
+   "a": "Parantez içi: $-\\dfrac{7}{12}+\\dfrac{4}{12}=-\\dfrac14$. Sonra $-\\dfrac14:\\left(-\\dfrac58\\right)=-\\dfrac14\\cdot\\left(-\\dfrac85\\right)=\\dfrac{2}{5}$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0190",
+   "konu": "7.1.4",
+   "zorluk": 2,
+   "s": "Bir tarif için $1\\dfrac{1}{2}$ bardak un gerekiyor. Ela tarifi $2\\dfrac{1}{2}$ katı kadar yapacak ve elinde $5$ bardak un var. Tarif için gereken unu kullandıktan sonra Ela'nın elinde kaç bardak un kalır?",
+   "o": [
+    "$1\\dfrac14$",
+    "$3\\dfrac34$",
+    "$4\\dfrac25$",
+    "$1$"
+   ],
+   "c": 0,
+   "a": "Gereken un $\\dfrac32\\cdot\\dfrac52=\\dfrac{15}{4}=3\\dfrac34$ bardaktır. Kalan $5-3\\dfrac34=1\\dfrac14$ bardak.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0191",
+   "konu": "7.1.4",
+   "zorluk": 2,
+   "s": "Bir sürücü $420$ km'lik yolun ilk bölümünü saatte $84$ km hızla $2\\dfrac{1}{2}$ saatte, ikinci bölümünü saatte $60$ km hızla $1\\dfrac{1}{2}$ saatte gidiyor. Gidilecek kaç km yol kalmıştır?",
+   "o": [
+    "$300$",
+    "$138$",
+    "$132$",
+    "$120$"
+   ],
+   "c": 3,
+   "a": "İlk bölüm $84\\cdot\\dfrac52=210$ km, ikinci bölüm $60\\cdot\\dfrac32=90$ km; toplam $300$ km. Kalan $420-300=120$ km.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0192",
+   "konu": "7.1.4",
+   "zorluk": 2,
+   "s": "Kilogramı $24{,}5$ TL olan elmadan $2{,}5$ kg, kilogramı $18$ TL olan portakaldan $1\\dfrac{1}{2}$ kg alan Seda kasiyere $100$ TL veriyor. Kasiyer kaç TL para üstü vermelidir?",
+   "o": [
+    "$11{,}75$",
+    "$17{,}15$",
+    "$38{,}75$",
+    "$88{,}25$"
+   ],
+   "c": 0,
+   "a": "Elma: $24{,}5\\cdot2{,}5=61{,}25$ TL. Portakal: $18\\cdot1{,}5=27$ TL. Toplam $88{,}25$ TL. Para üstü $100-88{,}25=11{,}75$ TL.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0193",
+   "konu": "7.1.4",
+   "zorluk": 2,
+   "s": "Bir okuldaki öğrencilerin $\\dfrac{5}{8}$'i kızdır. Kız öğrencilerin $\\dfrac{2}{5}$'i gözlük kullanmaktadır. Gözlük kullanan kız öğrenci sayısı $36$ olduğuna göre okuldaki erkek öğrenci sayısı kaçtır?",
+   "o": [
+    "$90$",
+    "$54$",
+    "$108$",
+    "$144$"
+   ],
+   "c": 1,
+   "a": "Gözlüklü kızlar tüm öğrencilerin $\\dfrac58\\cdot\\dfrac25=\\dfrac14$'üdür. $36$ öğrenci $\\dfrac14$ ise okulda $144$ öğrenci vardır. Erkekler $\\dfrac38\\cdot144=54$ kişidir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0194",
+   "konu": "7.1.4",
+   "zorluk": 2,
+   "s": "Bir sayı $\\dfrac{3}{4}$ ile çarpılıyor, çıkan sonuçtan $\\dfrac{7}{2}$ çıkarılıyor ve $-\\dfrac{1}{2}$ elde ediliyor. Başlangıçtaki sayı kaçtır?",
+   "o": [
+    "$\\dfrac94$",
+    "$\\dfrac{17}{6}$",
+    "$-\\dfrac{16}{3}$",
+    "$4$"
+   ],
+   "c": 3,
+   "a": "İşlemleri tersten yapalım. Önce $\\dfrac72$ eklenir: $-\\dfrac12+\\dfrac72=3$. Sonra $\\dfrac34$'e bölünür: $3:\\dfrac34=4$. Kontrol: $4\\cdot\\dfrac34-\\dfrac72=3-\\dfrac72=-\\dfrac12$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0195",
+   "konu": "7.1.4",
+   "zorluk": 3,
+   "s": "Bir havuzun $\\dfrac{2}{5}$'i doludur. Havuza $36$ m$^3$ su eklenince havuzun $\\dfrac{7}{10}$'u dolu oluyor. Bunun ardından havuzdaki suyun $\\dfrac{1}{7}$'i boşaltılıyor. Havuzda kaç m$^3$ su kalır?",
+   "o": [
+    "$12$",
+    "$108$",
+    "$72$",
+    "$84$"
+   ],
+   "c": 2,
+   "a": "Eklenen su havuzun $\\dfrac7{10}-\\dfrac25=\\dfrac3{10}$'udur. $\\dfrac3{10}$'u $36$ m$^3$ ise $\\dfrac1{10}$'u $12$ m$^3$, havuz $120$ m$^3$'tür. Eklemeden sonra $84$ m$^3$ su vardır; $\\dfrac17$'i $12$ m$^3$ boşalır. Kalan $84-12=72$ m$^3$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0196",
+   "konu": "7.1.4",
+   "zorluk": 2,
+   "s": "Deniz, $\\dfrac12-\\dfrac34\\cdot\\dfrac23$ işlemini şöyle çözmüştür. 1. adım: $\\dfrac12-\\dfrac34=-\\dfrac14$. 2. adım: $-\\dfrac14\\cdot\\dfrac23=-\\dfrac16$. Deniz'in çözümüyle ilgili aşağıdakilerden hangisi doğrudur?",
+   "o": [
+    "Hata 1. adımdadır; işlem önceliğine göre önce çarpma yapılmalıdır.",
+    "Hata 1. adımdadır; $\\dfrac12-\\dfrac34$ işleminin sonucu $-\\dfrac14$ değildir.",
+    "Hata 2. adımdadır; $-\\dfrac14\\cdot\\dfrac23$ işleminin sonucu $-\\dfrac16$ değildir.",
+    "Çözümde hata yoktur; sonuç $-\\dfrac16$'dır."
+   ],
+   "c": 0,
+   "a": "Çarpma, çıkarmadan önce yapılmalıdır: $\\dfrac34\\cdot\\dfrac23=\\dfrac12$ ve $\\dfrac12-\\dfrac12=0$. Deniz çıkarmayı önce yaptığı için 1. adımda öncelik hatası yapmıştır; her iki adımın hesabı kendi içinde doğrudur.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0197",
+   "konu": "7.1.4",
+   "zorluk": 3,
+   "s": "$\\dfrac{5}{6}-\\dfrac{1}{2}+\\dfrac{1}{3}:\\dfrac{1}{6}$ ifadesine tek bir parantez çifti yerleştirilerek aşağıdaki dört işlem elde ediliyor. Hangisinin sonucu en büyüktür?",
+   "o": [
+    "$\\dfrac56-\\left(\\dfrac12+\\dfrac13:\\dfrac16\\right)$",
+    "$\\left(\\dfrac56-\\dfrac12+\\dfrac13\\right):\\dfrac16$",
+    "$\\dfrac56-\\left(\\dfrac12+\\dfrac13\\right):\\dfrac16$",
+    "$\\dfrac56-\\dfrac12+\\left(\\dfrac13:\\dfrac16\\right)$"
+   ],
+   "c": 1,
+   "a": "Sonuçlar: $\\left(\\dfrac56-\\dfrac12+\\dfrac13\\right):\\dfrac16=\\dfrac23\\cdot6=4$; ikincisi $\\dfrac13+2=\\dfrac73$; üçüncüsü $\\dfrac56-\\dfrac56\\cdot6=-\\dfrac{25}{6}$; dördüncüsü $\\dfrac56-\\dfrac52=-\\dfrac53$. En büyük $4$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0198",
+   "konu": "7.1.4",
+   "zorluk": 3,
+   "s": "$\\dfrac{1}{2}$, $-\\dfrac{3}{4}$, $\\dfrac{2}{3}$ ve $-\\dfrac{5}{6}$ sayılarından farklı ikisi seçilip birincisi ikincisine bölünüyor. Bu bölümün alabileceği en küçük değer kaçtır?",
+   "o": [
+    "$-\\dfrac35$",
+    "$-\\dfrac53$",
+    "$-\\dfrac32$",
+    "$-\\dfrac89$"
+   ],
+   "c": 1,
+   "a": "Sonuç negatif ve mutlak değerce en büyük olmalı. Bunun için bölünen mutlak değerce en büyük ($-\\dfrac56$), bölen mutlak değerce en küçük ve pozitif ($\\dfrac12$) seçilir: $-\\dfrac56:\\dfrac12=-\\dfrac56\\cdot2=-\\dfrac53$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0199",
+   "konu": "7.2.1",
+   "zorluk": 1,
+   "s": "Şekilde eş küplerden oluşturulmuş bir yapı görülmektedir. Bu yapıda toplam kaç küp vardır? (Her küpün altı doludur; arkada görünmeyen başka sütun yoktur.)",
+   "o": [
+    "$5$",
+    "$10$",
+    "$4$",
+    "$6$"
+   ],
+   "c": 1,
+   "a": "Arka sırada $3+2+1=6$, ön sırada $2+1+1=4$ küp vardır. Toplam $6+4=10$ küp bulunur.",
+   "sekil": "<svg viewBox=\"0 0 150 115.8\"><polygon points=\"25,87.9 47,87.9 47,65.9 25,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,87.9 58,80 58,58 47,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,65.9 47,65.9 58,58 36,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,65.9 47,65.9 47,43.9 25,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 58,58 58,36 47,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,43.9 47,43.9 58,36 36,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,43.9 47,43.9 47,21.9 25,21.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,43.9 58,36 58,14 47,21.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,21.9 47,21.9 58,14 36,14\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,87.9 69,87.9 69,65.9 47,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,87.9 80,80 80,58 69,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 69,65.9 80,58 58,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 69,65.9 69,43.9 47,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 80,58 80,36 69,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,43.9 69,43.9 80,36 58,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,87.9 91,87.9 91,65.9 69,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"91,87.9 102,80 102,58 91,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 91,65.9 102,58 80,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,95.8 36,95.8 36,73.8 14,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,95.8 47,87.9 47,65.9 36,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,73.8 36,73.8 47,65.9 25,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,73.8 36,73.8 36,51.8 14,51.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 47,65.9 47,43.9 36,51.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,51.8 36,51.8 47,43.9 25,43.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,95.8 58,95.8 58,73.8 36,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,95.8 69,87.9 69,65.9 58,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 58,73.8 69,65.9 47,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,95.8 80,95.8 80,73.8 58,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"80,95.8 91,87.9 91,65.9 80,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,73.8 80,73.8 91,65.9 69,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47\" y=\"109.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0200",
+   "konu": "7.2.1",
+   "zorluk": 1,
+   "s": "Şekil, eş küplerden yapılmış bir yapının üstten görünümüdür; karelerdeki sayılar o sütundaki küp sayısını gösterir. Her sütun $3$ küp yüksekliğinde olacak biçimde yapı tamamlanacaktır. Yapıya kaç küp eklenmelidir?",
+   "o": [
+    "$6$",
+    "$12$",
+    "$18$",
+    "$4$"
+   ],
+   "c": 0,
+   "a": "Tamamlanmış yapıda $6\\times3=18$ küp olur. Şimdi $2+3+1+1+3+2=12$ küp vardır. Eklenecek küp sayısı $18-12=6$'dır.",
+   "sekil": "<svg viewBox=\"0 0 150 78\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"38\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"62\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"62\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"50\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0201",
+   "konu": "7.2.1",
+   "zorluk": 2,
+   "s": "Şekildeki yapı eş küplerden oluşmaktadır. Yapıya sağdan bakıldığında kaç birim kare görünür? (Her küpün altı doludur; arkada görünmeyen başka sütun yoktur.)",
+   "o": [
+    "$7$",
+    "$12$",
+    "$5$",
+    "$6$"
+   ],
+   "c": 2,
+   "a": "Sağdan bakınca her sıranın en yüksek sütunu görünür. Arka sırada en yüksek sütun $3$, ön sırada $2$ küptür. Görünüm $3+2=5$ birim karedir.",
+   "sekil": "<svg viewBox=\"0 0 150 115.8\"><polygon points=\"25,87.9 47,87.9 47,65.9 25,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,87.9 58,80 58,58 47,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,65.9 47,65.9 58,58 36,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,65.9 47,65.9 47,43.9 25,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 58,58 58,36 47,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,43.9 47,43.9 58,36 36,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,43.9 47,43.9 47,21.9 25,21.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,43.9 58,36 58,14 47,21.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,21.9 47,21.9 58,14 36,14\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,87.9 69,87.9 69,65.9 47,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,87.9 80,80 80,58 69,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 69,65.9 80,58 58,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 69,65.9 69,43.9 47,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 80,58 80,36 69,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,43.9 69,43.9 80,36 58,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,87.9 91,87.9 91,65.9 69,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"91,87.9 102,80 102,58 91,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 91,65.9 102,58 80,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 91,65.9 91,43.9 69,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"91,65.9 102,58 102,36 91,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,43.9 91,43.9 102,36 80,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,95.8 36,95.8 36,73.8 14,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,95.8 47,87.9 47,65.9 36,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,73.8 36,73.8 47,65.9 25,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,73.8 36,73.8 36,51.8 14,51.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 47,65.9 47,43.9 36,51.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,51.8 36,51.8 47,43.9 25,43.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,95.8 58,95.8 58,73.8 36,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,95.8 69,87.9 69,65.9 58,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 58,73.8 69,65.9 47,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 58,73.8 58,51.8 36,51.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,73.8 69,65.9 69,43.9 58,51.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,51.8 58,51.8 69,43.9 47,43.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,95.8 80,95.8 80,73.8 58,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"80,95.8 91,87.9 91,65.9 80,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,73.8 80,73.8 91,65.9 69,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47\" y=\"109.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0202",
+   "konu": "7.2.1",
+   "zorluk": 2,
+   "s": "Şekil, eş küplerden yapılmış bir yapının üstten görünümüdür; sayılar sütunlardaki küp sayısını gösterir. Bu yapının önden görünümündeki birim kare sayısı, sağdan görünümündekinden kaç fazladır?",
+   "o": [
+    "$8$",
+    "$4$",
+    "$6$",
+    "$2$"
+   ],
+   "c": 3,
+   "a": "Önden görünümde sütunların en yüksekleri $3,\\ 3$ ve $2$ olduğundan $8$ kare görünür. Sağdan görünümde iki sıranın en yüksekleri $3$ ve $3$ olduğundan $6$ kare görünür. Fark $8-6=2$'dir.",
+   "sekil": "<svg viewBox=\"0 0 150 78\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"38\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"62\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"62\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"50\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0203",
+   "konu": "7.2.1",
+   "zorluk": 2,
+   "s": "Şekil, eş küplerden yapılmış bir yapının üstten görünümüdür; sayılar sütunlardaki küp sayısını gösterir. Aşağıdaki yön çiftlerinden hangisinde yapının görünümleri birbirinin aynısıdır?",
+   "o": [
+    "Önden ve sağdan",
+    "Soldan ve arkadan",
+    "Sağdan ve soldan",
+    "Önden ve arkadan"
+   ],
+   "c": 3,
+   "a": "Önden ve arkadan bakınca iki sütun da $3$ kare yüksekliğinde görünür; görünümler aynıdır. Sağdan bakınca ön sıra ($3$) solda, arka sıra ($1$) sağda; soldan bakınca ters olur. Bu iki görünüm birbirinin aynısı değildir.",
+   "sekil": "<svg viewBox=\"0 0 150 78\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"38\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"38\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0204",
+   "konu": "7.2.1",
+   "zorluk": 2,
+   "s": "Şekilde, eş küplerden yapılmış bir yapının önden ve sağdan görünümleri verilmiştir. Bu yapı en çok kaç küpten oluşabilir?",
+   "o": [
+    "$8$",
+    "$11$",
+    "$7$",
+    "$10$"
+   ],
+   "c": 3,
+   "a": "Sağdan görünüme göre bir sıranın en yüksek sütunu $3$, diğerinin $1$ küptür. Önden görünüme göre sütunlar en çok $3,\\ 2,\\ 2$ küp olabilir. En çok durumda yüksekliği $3$ olan sırada $3+2+2=7$, diğer sırada $1+1+1=3$ küp bulunur. Toplam $10$ küp olur.",
+   "sekil": "<svg viewBox=\"0 0 174 102\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"62\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"14\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"38\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"62\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Önden</text><rect x=\"112\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"112\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"112\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"136\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Sağdan</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0205",
+   "konu": "7.2.1",
+   "zorluk": 3,
+   "s": "Şekilde, eş küplerden yapılmış bir yapının önden ve sağdan görünümleri verilmiştir. Bu yapı en az kaç küpten oluşabilir?",
+   "o": [
+    "$9$",
+    "$14$",
+    "$6$",
+    "$8$"
+   ],
+   "c": 0,
+   "a": "Sağdan görünümde yüksekliği $3$ olan iki sıra vardır; önden görünümde yüksekliği $3$ olan tek sütun olduğundan bu iki sıranın $3$'lük küpleri aynı sütunda, arka arkaya olmalıdır ($3+3$). Yüksekliği $2$ olan sıra için $2$ küplük sütun, kalan $1$ küplük sütun için de en az $1$ küp gerekir. Toplam $3+3+2+1=9$ küp.",
+   "sekil": "<svg viewBox=\"0 0 198 102\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"14\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"38\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"62\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Önden</text><rect x=\"112\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"112\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"112\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"148\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Sağdan</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0206",
+   "konu": "7.2.1",
+   "zorluk": 3,
+   "s": "Şekilde, eş küplerden yapılmış bir yapının önden, sağdan ve üstten görünümleri verilmiştir. Bu yapı kaç küpten oluşur?",
+   "o": [
+    "$15$",
+    "$6$",
+    "$10$",
+    "$7$"
+   ],
+   "c": 2,
+   "a": "Üstten görünümde $5$ sütun vardır. Önden görünüme göre sütunlar en çok $3,\\ 2,\\ 1$ yüksekliğindedir; sağdan görünüme göre ise ön sıra $1$, orta ve arka sıra $3$ küptür. Ön sıradaki iki sütun $1$'er küp, orta sıradaki iki sütun $3$ ve $2$ olmak zorundadır. Arka sıra tek sütun olup $3$ küptür. Toplam $1+1+3+2+3=10$.",
+   "sekil": "<svg viewBox=\"0 0 296 102\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"14\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"38\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"62\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Önden</text><rect x=\"136\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"112\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"148\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Sağdan</text><rect x=\"210\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"210\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"234\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"210\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"258\" y=\"56\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"246\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Üstten</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0207",
+   "konu": "7.2.1",
+   "zorluk": 1,
+   "s": "Şekil, eş küplerden yapılmış bir yapının üstten görünümüdür; sayılar sütunlardaki küp sayısını gösterir. Ön sıradaki sağ sütunun üzerine bir küp daha konuyor. Bu işlemle ilgili aşağıdakilerden hangisi doğrudur?",
+   "o": [
+    "İki görünüm de değişmez.",
+    "Önden görünüm değişir, sağdan görünüm değişmez.",
+    "Önden görünüm değişmez, sağdan görünüm değişir.",
+    "İki görünüm de değişir."
+   ],
+   "c": 2,
+   "a": "Sağ sütunun arkasında $3$ küplük sütun vardır; önden bakınca bu sütunun yüksekliği $3$ kalır, önden görünüm değişmez. Ön sıranın en yüksek sütunu $2$ iken $3$ olur; sağdan görünümde ön sıra yükselir.",
+   "sekil": "<svg viewBox=\"0 0 150 78\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"38\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"38\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0208",
+   "konu": "7.2.2",
+   "zorluk": 1,
+   "s": "Şekilde bir dikdörtgenler prizmasının açınımı verilmiştir. Bu prizmanın alt ve üst yüzü hariç, diğer dört yüzünün alanları toplamı kaç cm$^2$'dir?",
+   "o": [
+    "$100$",
+    "$25$",
+    "$50$",
+    "$142$"
+   ],
+   "c": 0,
+   "a": "Yan yüzler karşılıklı ikişer eş yüzdür: $2\\cdot(7\\cdot5)+2\\cdot(3\\cdot5)=70+30=100$ cm$^2$. Aynı sonuç, taban çevresi ile yüksekliğin çarpımıdır: $20\\cdot5=100$.",
+   "sekil": "<svg viewBox=\"0 0 302 146.5\"><rect x=\"24\" y=\"44.5\" width=\"80.5\" height=\"57.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"104.5\" y=\"44.5\" width=\"34.5\" height=\"57.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"139\" y=\"44.5\" width=\"80.5\" height=\"57.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"219.5\" y=\"44.5\" width=\"34.5\" height=\"57.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"24\" y=\"10\" width=\"80.5\" height=\"34.5\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"24\" y=\"102\" width=\"80.5\" height=\"34.5\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"64.2\" y=\"58.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7 cm</text><text x=\"121.8\" y=\"58.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3 cm</text><text x=\"259\" y=\"77.2\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">5 cm</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0209",
+   "konu": "7.2.2",
+   "zorluk": 1,
+   "s": "Şekildeki açınım katlanınca bir dikdörtgenler prizması oluşuyor. Bu prizmanın en büyük alanlı yüzünün alanı ile en küçük alanlı yüzünün alanı arasındaki fark kaç cm$^2$'dir?",
+   "o": [
+    "$5$",
+    "$32$",
+    "$3$",
+    "$8$"
+   ],
+   "c": 3,
+   "a": "Yüzlerin alanları $5\\cdot3=15$, $5\\cdot4=20$ ve $3\\cdot4=12$ cm$^2$'dir. En büyük $20$, en küçük $12$ olduğundan fark $20-12=8$ cm$^2$'dir.",
+   "sekil": "<svg viewBox=\"0 0 280 150\"><rect x=\"24\" y=\"49\" width=\"65\" height=\"52\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"89\" y=\"49\" width=\"39\" height=\"52\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"128\" y=\"49\" width=\"65\" height=\"52\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"193\" y=\"49\" width=\"39\" height=\"52\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"24\" y=\"10\" width=\"65\" height=\"39\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"24\" y=\"101\" width=\"65\" height=\"39\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"56.5\" y=\"63\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5 cm</text><text x=\"108.5\" y=\"63\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3 cm</text><text x=\"237\" y=\"79\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">4 cm</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0210",
+   "konu": "7.2.2",
+   "zorluk": 2,
+   "s": "Şekildeki dikdörtgenler prizmasının üst yüzüne ayrıtı $2$ cm olan bir küp, bir yüzü üst yüzün içinde kalacak biçimde yapıştırılıyor. Oluşan cismin yüzey alanı, prizmanın yüzey alanından kaç cm$^2$ fazladır?",
+   "o": [
+    "$20$",
+    "$16$",
+    "$4$",
+    "$24$"
+   ],
+   "c": 1,
+   "a": "Küpün alt yüzü prizmanın üst yüzünün bir kısmını kapatır; kapanan alan $4$ cm$^2$ kadardır. Küpün açıkta kalan beş yüzü $5\\cdot4=20$ cm$^2$ ekler. Artış $20-4=16$ cm$^2$'dir.",
+   "sekil": "<svg viewBox=\"0 0 252 124.6\"><rect x=\"50\" y=\"44.9\" width=\"115.4\" height=\"57.7\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"44.9\" x2=\"84.6\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"165.4\" y1=\"44.9\" x2=\"200\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"165.4\" y1=\"102.6\" x2=\"200\" y2=\"75.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"84.6\" y1=\"18\" x2=\"200\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"18\" x2=\"200\" y2=\"75.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"102.6\" x2=\"84.6\" y2=\"75.7\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"84.6\" y1=\"75.7\" x2=\"200\" y2=\"75.7\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"84.6\" y1=\"75.7\" x2=\"84.6\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"107.7\" y=\"117.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">6 cm</text><text x=\"188.7\" y=\"99.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">4 cm</text><text x=\"44\" y=\"77.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">3 cm</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0211",
+   "konu": "7.2.2",
+   "zorluk": 2,
+   "s": "Şekildeki dikdörtgenler prizması, en küçük alanlı yüzlerine paralel olan ve prizmayı iki eş parçaya ayıran bir düzlemle kesiliyor. İki parçanın yüzey alanları toplamı, kesmeden önceki prizmanın yüzey alanından kaç cm$^2$ fazladır?",
+   "o": [
+    "$40$",
+    "$60$",
+    "$48$",
+    "$20$"
+   ],
+   "c": 0,
+   "a": "Prizmanın yüzlerinin alanları $30,\\ 24$ ve $20$ cm$^2$'dir; en küçüğü $5\\cdot4=20$ cm$^2$'dir. Kesince bu ölçüde iki yeni yüz oluşur: $2\\cdot20=40$ cm$^2$. Dış yüzler yalnızca bölündüğü için alanları değişmez.",
+   "sekil": "<svg viewBox=\"0 0 245.5 140\"><rect x=\"50\" y=\"48.4\" width=\"104.3\" height=\"69.6\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"48.4\" x2=\"89.1\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"154.3\" y1=\"48.4\" x2=\"193.5\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"154.3\" y1=\"118\" x2=\"193.5\" y2=\"87.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"89.1\" y1=\"18\" x2=\"193.5\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"193.5\" y1=\"18\" x2=\"193.5\" y2=\"87.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"118\" x2=\"89.1\" y2=\"87.6\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"89.1\" y1=\"87.6\" x2=\"193.5\" y2=\"87.6\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"89.1\" y1=\"87.6\" x2=\"89.1\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"102.2\" y=\"133\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">6 cm</text><text x=\"179.9\" y=\"112.8\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">5 cm</text><text x=\"44\" y=\"87.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">4 cm</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0212",
+   "konu": "7.2.2",
+   "zorluk": 3,
+   "s": "Ayrıtı $4$ cm olan küp biçimindeki bir ahşap blokun dış yüzeyinin tamamı boyanıyor. Sonra blok, ayrıtı $1$ cm olan küçük küplere ayrılıyor. Bu küçük küplerin boyasız yüzlerinin alanları toplamı kaç cm$^2$'dir?",
+   "o": [
+    "$192$",
+    "$288$",
+    "$96$",
+    "$384$"
+   ],
+   "c": 1,
+   "a": "Küçük küplerin sayısı $4\\cdot4\\cdot4=64$, her birinin yüzey alanı $6$ cm$^2$ olduğundan toplam yüzey $64\\cdot6=384$ cm$^2$'dir. Boyalı kısım büyük küpün yüzeyidir: $6\\cdot16=96$ cm$^2$. Boyasız yüzeyler $384-96=288$ cm$^2$'dir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0213",
+   "konu": "7.2.2",
+   "zorluk": 2,
+   "s": "Bir dikdörtgenler prizmasının bir köşesinde birleşen üç yüzünün alanları $20$ cm$^2$, $28$ cm$^2$ ve $35$ cm$^2$'dir. Bu prizmanın yüzey alanı kaç cm$^2$'dir?",
+   "o": [
+    "$83$",
+    "$332$",
+    "$166$",
+    "$131$"
+   ],
+   "c": 2,
+   "a": "Prizmanın karşılıklı yüzleri eştir; her yüz alanından ikişer tane vardır. Yüzey alanı $2\\cdot(20+28+35)=2\\cdot83=166$ cm$^2$'dir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0214",
+   "konu": "7.2.2",
+   "zorluk": 3,
+   "s": "Bir dikdörtgenler prizmasının bir köşesinde birleşen üç yüzünün alanları $12$ cm$^2$, $15$ cm$^2$ ve $20$ cm$^2$'dir. Ayrıtları birer doğal sayı olan bu prizmanın $12$ ayrıtının uzunlukları toplamı kaç cm'dir?",
+   "o": [
+    "$94$",
+    "$12$",
+    "$48$",
+    "$24$"
+   ],
+   "c": 2,
+   "a": "Ayrıtlar $a,\\ b,\\ c$ olsun. Çarpımları $12,\\ 15,\\ 20$ olan üçlü yüzler için ayrıtlar $3,\\ 4$ ve $5$ cm olur ($3\\cdot4=12$, $3\\cdot5=15$, $4\\cdot5=20$). Her ayrıttan $4$ tane vardır: $4\\cdot(3+4+5)=48$ cm.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0215",
+   "konu": "7.2.3",
+   "zorluk": 1,
+   "s": "Bir kutu, her katında $4\\times3$ küp bulunan $5$ katlı bir küp yığınıyla doldurulacaktır. İlk iki kat tamamen, üçüncü katın yarısı yerleştirilmiştir. Kutuyu doldurmak için kaç küp daha gerekir?",
+   "o": [
+    "$36$",
+    "$24$",
+    "$6$",
+    "$30$"
+   ],
+   "c": 3,
+   "a": "Kutuda toplam $12\\cdot5=60$ küp olmalıdır. Yerleştirilen küp sayısı $2\\cdot12+6=30$'dur. Eksik küp sayısı $60-30=30$'dur.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0216",
+   "konu": "7.2.3",
+   "zorluk": 1,
+   "s": "Her katı $5\\times4$ küpten oluşan bir küp yığınının en üstteki iki katı alınınca geriye $60$ küp kalıyor. Yığında başlangıçta kaç küp vardı?",
+   "o": [
+    "$40$",
+    "$60$",
+    "$80$",
+    "$100$"
+   ],
+   "c": 3,
+   "a": "Bir katta $5\\cdot4=20$ küp vardır. Kalan $60$ küp $60\\div20=3$ kattır. Alınan $2$ kat ile başlangıçta $5$ kat vardı: $5\\cdot20=100$ küp.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0217",
+   "konu": "7.2.3",
+   "zorluk": 2,
+   "s": "Bir kutu, ayrıtı $2$ cm olan $108$ küple boşluk kalmadan tamamen doluyor. Aynı kutu, ayrıtı $3$ cm olan küplerle boşluk kalmadan doldurulsaydı kaç küp gerekirdi?",
+   "o": [
+    "$48$",
+    "$32$",
+    "$162$",
+    "$72$"
+   ],
+   "c": 1,
+   "a": "Kutunun hacmi $108\\cdot8=864$ cm$^3$'tür. Ayrıtı $3$ cm olan bir küpün hacmi $27$ cm$^3$ olduğundan $864\\div27=32$ küp gerekir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0218",
+   "konu": "7.2.3",
+   "zorluk": 2,
+   "s": "Bir koli, boyutları $6$ cm, $4$ cm ve $3$ cm olan $20$ sabun kalıbıyla boşluk kalmadan doluyor. Aynı koli, ayrıtı $2$ cm olan küp biçimindeki kalıplarla boşluk kalmadan doldurulursa kaç kalıp gerekir?",
+   "o": [
+    "$720$",
+    "$360$",
+    "$1\\,440$",
+    "$180$"
+   ],
+   "c": 3,
+   "a": "Bir sabun kalıbının hacmi $6\\cdot4\\cdot3=72$ cm$^3$'tür; kolinin hacmi $20\\cdot72=1\\,440$ cm$^3$'tür. Küp kalıbın hacmi $2\\cdot2\\cdot2=8$ cm$^3$ olduğundan $1\\,440\\div8=180$ kalıp gerekir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0219",
+   "konu": "7.2.3",
+   "zorluk": 3,
+   "s": "Şekildeki dikdörtgenler prizması biçimindeki boş bir kutuya, boyutları $6$ cm, $4$ cm ve $3$ cm olan tuğlalar yerleştirilecektir. Tuğlaların hepsi aynı yönde olacak ve ayrıtları kutunun ayrıtlarına paralel duracaktır. Kutuya en çok kaç tuğla yerleştirilebilir?",
+   "o": [
+    "$26$",
+    "$18$",
+    "$20$",
+    "$24$"
+   ],
+   "c": 3,
+   "a": "Tuğlanın $4$ cm'lik ayrıtını $16$ cm boyunca, $6$ cm'lik ayrıtını $12$ cm boyunca, $3$ cm'lik ayrıtını $10$ cm boyunca koyarsak sırasıyla $4,\\ 2$ ve $3$ tuğla sığar: $4\\cdot2\\cdot3=24$. Diğer yönlerde en çok $20$ tuğla sığar; hacim sınırı ($1\\,920\\div72$) ise $26$'dır ve ulaşılamaz.",
+   "sekil": "<svg viewBox=\"0 0 252 139.5\"><rect x=\"50\" y=\"47.4\" width=\"112.1\" height=\"70.1\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"47.4\" x2=\"87.9\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"162.1\" y1=\"47.4\" x2=\"200\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"162.1\" y1=\"117.5\" x2=\"200\" y2=\"88.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"87.9\" y1=\"18\" x2=\"200\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"18\" x2=\"200\" y2=\"88.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"117.5\" x2=\"87.9\" y2=\"88.1\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"87.9\" y1=\"88.1\" x2=\"200\" y2=\"88.1\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"87.9\" y1=\"88.1\" x2=\"87.9\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"106.1\" y=\"132.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">16 cm</text><text x=\"187.1\" y=\"112.8\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">12 cm</text><text x=\"44\" y=\"86.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">10 cm</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0220",
+   "konu": "7.2.4",
+   "zorluk": 1,
+   "s": "Şekildeki dikdörtgenler prizmasının hacmi $84$ cm$^3$'tür. Şekilde $?$ ile gösterilen ayrıtın uzunluğu kaç cm'dir?",
+   "o": [
+    "$4$",
+    "$12$",
+    "$28$",
+    "$21$"
+   ],
+   "c": 0,
+   "a": "Hacim ayrıtların çarpımıdır: $7\\cdot?\\cdot3=84$. Buradan $21\\cdot?=84$ ve $?=84\\div21=4$ cm bulunur.",
+   "sekil": "<svg viewBox=\"0 0 252 115\"><rect x=\"50\" y=\"41.9\" width=\"119.3\" height=\"51.1\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"41.9\" x2=\"80.7\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"169.3\" y1=\"41.9\" x2=\"200\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"169.3\" y1=\"93\" x2=\"200\" y2=\"69.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"80.7\" y1=\"18\" x2=\"200\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"18\" x2=\"200\" y2=\"69.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"93\" x2=\"80.7\" y2=\"69.1\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"80.7\" y1=\"69.1\" x2=\"200\" y2=\"69.1\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"80.7\" y1=\"69.1\" x2=\"80.7\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"109.7\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">7 cm</text><text x=\"190.7\" y=\"91.1\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">?</text><text x=\"44\" y=\"71.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">3 cm</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0221",
+   "konu": "7.2.4",
+   "zorluk": 1,
+   "s": "Bir dikdörtgenler prizmasının hacmi $150$ cm$^3$, ön yüzünün alanı $30$ cm$^2$'dir. Ön yüze dik olan ayrıtının uzunluğu kaç cm'dir?",
+   "o": [
+    "$\\dfrac{1}{5}$",
+    "$5$",
+    "$120$",
+    "$180$"
+   ],
+   "c": 1,
+   "a": "Ön yüzün alanı, ön yüze dik ayrıt ile çarpılınca hacmi verir: $30\\cdot x=150$. Ayrıt $x=150\\div30=5$ cm'dir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0222",
+   "konu": "7.2.4",
+   "zorluk": 2,
+   "s": "Tabanı kare olan bir dikdörtgenler prizmasının taban kenarı $6$ cm, yüksekliği $10$ cm'dir. Taban kenarı $2$ cm kısaltılıp yükseklik $3$ cm uzatılırsa prizmanın hacmi nasıl değişir?",
+   "o": [
+    "$48$ cm$^3$ azalır",
+    "$152$ cm$^3$ azalır",
+    "$200$ cm$^3$ azalır",
+    "$108$ cm$^3$ artar"
+   ],
+   "c": 1,
+   "a": "İlk hacim $6\\cdot6\\cdot10=360$ cm$^3$'tür. Yeni prizmanın tabanı kenarı $4$ cm olan kare, yüksekliği $13$ cm'dir: $4\\cdot4\\cdot13=208$ cm$^3$. Hacim $360-208=152$ cm$^3$ azalır.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0223",
+   "konu": "7.2.4",
+   "zorluk": 2,
+   "s": "Şekildeki kare tabanlı prizma ile taban kenarı $4$ cm olan kare tabanlı bir prizmanın hacimleri eşittir. İkinci prizmanın yüksekliği kaç cm'dir?",
+   "o": [
+    "$8$",
+    "$10$",
+    "$12$",
+    "$18$"
+   ],
+   "c": 3,
+   "a": "Şekildeki prizmanın hacmi $6\\cdot6\\cdot8=288$ cm$^3$'tür. İkinci prizmanın taban alanı $4\\cdot4=16$ cm$^2$ olduğundan yüksekliği $288\\div16=18$ cm'dir.",
+   "sekil": "<svg viewBox=\"0 0 188.1 140\"><rect x=\"50\" y=\"38.8\" width=\"59.4\" height=\"79.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"38.8\" x2=\"76.7\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"109.4\" y1=\"38.8\" x2=\"136.1\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"109.4\" y1=\"118\" x2=\"136.1\" y2=\"97.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"76.7\" y1=\"18\" x2=\"136.1\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136.1\" y1=\"18\" x2=\"136.1\" y2=\"97.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"118\" x2=\"76.7\" y2=\"97.2\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"76.7\" y1=\"97.2\" x2=\"136.1\" y2=\"97.2\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"76.7\" y1=\"97.2\" x2=\"76.7\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"79.7\" y=\"133\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">6 cm</text><text x=\"128.8\" y=\"117.6\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">6 cm</text><text x=\"44\" y=\"82.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">8 cm</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0224",
+   "konu": "7.2.4",
+   "zorluk": 2,
+   "s": "Tabanı kare olan bir dikdörtgenler prizmasının taban kenarı $3$ katına, yüksekliği $2$ katına çıkarılırsa hacmi kaç katına çıkar?",
+   "o": [
+    "$9$",
+    "$18$",
+    "$6$",
+    "$5$"
+   ],
+   "c": 1,
+   "a": "Taban alanı kenarın karesiyle orantılıdır: $3\\cdot3=9$ katına çıkar. Yükseklik $2$ katına çıktığı için hacim $9\\cdot2=18$ katına çıkar.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0225",
+   "konu": "7.2.4",
+   "zorluk": 2,
+   "s": "Tabanı kare olan bir dikdörtgenler prizmasının taban alanı $25$ cm$^2$, yan yüzlerinden birinin alanı $40$ cm$^2$'dir. Bu prizmanın hacmi kaç cm$^3$'tür?",
+   "o": [
+    "$65$",
+    "$1\\,000$",
+    "$125$",
+    "$200$"
+   ],
+   "c": 3,
+   "a": "Taban kare ve alanı $25$ cm$^2$ olduğundan taban kenarı $5$ cm'dir. Yan yüz $5$ cm $\\times$ yükseklik olup alanı $40$ cm$^2$'dir; yükseklik $40\\div5=8$ cm bulunur. Hacim $25\\cdot8=200$ cm$^3$'tür.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0226",
+   "konu": "7.2.4",
+   "zorluk": 3,
+   "s": "Şekildeki açınım, yüzey alanı $184$ cm$^2$ olan bir dikdörtgenler prizmasına aittir. Bu prizmanın hacmi kaç cm$^3$'tür?",
+   "o": [
+    "$160$",
+    "$20$",
+    "$5$",
+    "$320$"
+   ],
+   "c": 0,
+   "a": "Alt ve üst yüzlerin alanı $2\\cdot8\\cdot4=64$ cm$^2$, yan yüzlerinki $184-64=120$ cm$^2$'dir. Yan yüzlerin alanı, taban çevresi ($24$ cm) ile yüksekliğin çarpımıdır; yükseklik $120\\div24=5$ cm. Hacim $8\\cdot4\\cdot5=160$ cm$^3$'tür.",
+   "sekil": "<svg viewBox=\"0 0 302 144.6\"><rect x=\"24\" y=\"48.3\" width=\"76.7\" height=\"47.9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"100.7\" y=\"48.3\" width=\"38.3\" height=\"47.9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"139\" y=\"48.3\" width=\"76.7\" height=\"47.9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"215.7\" y=\"48.3\" width=\"38.3\" height=\"47.9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"24\" y=\"10\" width=\"76.7\" height=\"38.3\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"24\" y=\"96.2\" width=\"76.7\" height=\"38.3\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"62.3\" y=\"62.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8 cm</text><text x=\"119.8\" y=\"62.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4 cm</text><text x=\"259\" y=\"76.3\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">?</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0227",
+   "konu": "7.2.5",
+   "zorluk": 1,
+   "s": "Bir sınıfın içindeki havanın hacmi için aşağıdaki ölçülerden hangisi en uygundur?",
+   "o": [
+    "$1\\,500$ m$^3$",
+    "$150$ m$^3$",
+    "$150$ dm$^3$",
+    "$15$ cm$^3$"
+   ],
+   "c": 1,
+   "a": "Bir sınıf yaklaşık $8$ m $\\times$ $6$ m $\\times$ $3$ m olduğundan hacmi yaklaşık $144$ m$^3$'tür. Bu değere en yakın ölçü $150$ m$^3$'tür.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0228",
+   "konu": "7.2.5",
+   "zorluk": 1,
+   "s": "Ayrıtı $20$ cm olan küp biçimindeki bir kabın hacmi kaç litredir?",
+   "o": [
+    "$80$",
+    "$800$",
+    "$8\\,000$",
+    "$8$"
+   ],
+   "c": 3,
+   "a": "Hacim $20\\cdot20\\cdot20=8\\,000$ cm$^3$'tür. $1$ litre $1\\,000$ cm$^3$ olduğundan kabın hacmi $8\\,000\\div1\\,000=8$ litredir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0229",
+   "konu": "7.2.5",
+   "zorluk": 1,
+   "s": "Bir sürahide $1{,}2$ litre su vardır. Sürahiye $350$ mL su daha ekleniyor. Sürahideki suyun hacmi kaç cm$^3$ olur?",
+   "o": [
+    "$12\\,350$",
+    "$470$",
+    "$351{,}2$",
+    "$1\\,550$"
+   ],
+   "c": 3,
+   "a": "$1{,}2$ litre $1\\,200$ cm$^3$'tür. $1$ mL $1$ cm$^3$ olduğundan $350$ mL $=350$ cm$^3$'tür. Toplam $1\\,200+350=1\\,550$ cm$^3$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0230",
+   "konu": "7.2.5",
+   "zorluk": 2,
+   "s": "Tabloda üç kabın hacmi verilmiştir. Kapların hacimleri küçükten büyüğe doğru nasıl sıralanır?",
+   "o": [
+    "L, M, K",
+    "K, L, M",
+    "M, K, L",
+    "K, M, L"
+   ],
+   "c": 2,
+   "a": "Hepsini mL (cm$^3$) olarak yazalım: K $=2\\,350$, L $=2\\,400$, M $=2\\,300$. Sıralama M $<$ K $<$ L olur.",
+   "sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kap</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Hacim</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2 dm³ 350 cm³</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2,4 L</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">M</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2 300 mL</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0231",
+   "konu": "7.2.5",
+   "zorluk": 2,
+   "s": "Bir kapta $2$ L $400$ mL su vardır. Kaptan $1\\,200$ cm$^3$ su alınıyor, kalan su $4$ eş bardağa paylaştırılıyor. Her bardakta kaç mL su olur?",
+   "o": [
+    "$600$",
+    "$300$",
+    "$2\\,100$",
+    "$1\\,200$"
+   ],
+   "c": 1,
+   "a": "Kapta $2\\,400$ mL su vardır. $1\\,200$ cm$^3=1\\,200$ mL alınınca $1\\,200$ mL kalır. Dört bardağa paylaştırınca her birinde $1\\,200\\div4=300$ mL olur.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0232",
+   "konu": "7.2.5",
+   "zorluk": 2,
+   "s": "Bozuk bir musluk her saniye $1$ damla su damlatmaktadır. $20$ damla suyun hacmi $1$ mL olduğuna göre bu musluktan bir günde kaç litre su boşa akar?",
+   "o": [
+    "$4\\,320$",
+    "$432$",
+    "$4{,}32$",
+    "$43{,}2$"
+   ],
+   "c": 2,
+   "a": "Bir günde $24\\cdot60\\cdot60=86\\,400$ damla akar. $86\\,400\\div20=4\\,320$ mL su eder. $1$ litre $1\\,000$ mL olduğundan $4\\,320$ mL $=4{,}32$ litredir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0233",
+   "konu": "7.2.5",
+   "zorluk": 2,
+   "s": "Şekildeki dikdörtgenler prizması biçimindeki boş bir depo, $20$ litrelik bidonlarla taşınan suyla ağzına kadar doldurulacaktır. Bunun için kaç bidon su gerekir? ($1$ dm$^3=1$ litredir.)",
+   "o": [
+    "$45$",
+    "$9\\,000$",
+    "$450$",
+    "$4\\,500$"
+   ],
+   "c": 2,
+   "a": "Depo hacmi $3\\cdot2\\cdot1{,}5=9$ m$^3$'tür. $1$ m$^3=1\\,000$ dm$^3=1\\,000$ litre olduğundan depoya $9\\,000$ litre sığar. Bidon sayısı $9\\,000\\div20=450$'dir.",
+   "sekil": "<svg viewBox=\"0 0 252 124.6\"><rect x=\"50\" y=\"44.9\" width=\"115.4\" height=\"57.7\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"44.9\" x2=\"84.6\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"165.4\" y1=\"44.9\" x2=\"200\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"165.4\" y1=\"102.6\" x2=\"200\" y2=\"75.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"84.6\" y1=\"18\" x2=\"200\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"18\" x2=\"200\" y2=\"75.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"102.6\" x2=\"84.6\" y2=\"75.7\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"84.6\" y1=\"75.7\" x2=\"200\" y2=\"75.7\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"84.6\" y1=\"75.7\" x2=\"84.6\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"107.7\" y=\"117.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3 m</text><text x=\"188.7\" y=\"99.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">2 m</text><text x=\"44\" y=\"77.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">1,5 m</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0234",
+   "konu": "7.2.5",
+   "zorluk": 3,
+   "s": "Tabanı $8$ m $\\times$ $5$ m olan dikdörtgenler prizması biçimindeki bir havuzda su yüksekliği $90$ cm'dir. Havuzdaki su yüksekliğini $1{,}5$ m'ye çıkarmak için dakikada $400$ litre su akıtan bir pompa kullanılıyor. Pompa kaç dakika çalışmalıdır?",
+   "o": [
+    "$150$",
+    "$60$",
+    "$6$",
+    "$600$"
+   ],
+   "c": 1,
+   "a": "Yükselmesi gereken su yüksekliği $150-90=60$ cm $=0{,}6$ m'dir. Eklenecek su $8\\cdot5\\cdot0{,}6=24$ m$^3=24\\,000$ litredir. Süre $24\\,000\\div400=60$ dakikadır.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0235",
+   "konu": "7.2.6",
+   "zorluk": 1,
+   "s": "Ayrıtı $5$ dm olan küp biçimindeki kapalı bir sandığın içine kum doldurulacak ve dış yüzeyi boyanacaktır. Sandığa sığacak kum miktarı ile boyanacak yüzeyin büyüklüğü sırasıyla aşağıdakilerden hangisidir?",
+   "o": [
+    "$125$ dm$^3$ ve $75$ dm$^2$",
+    "$125$ dm$^3$ ve $150$ dm$^2$",
+    "$25$ dm$^3$ ve $150$ dm$^2$",
+    "$150$ dm$^3$ ve $125$ dm$^2$"
+   ],
+   "c": 1,
+   "a": "Kum, sandığın içini doldurduğu için hacme bağlıdır: $5\\cdot5\\cdot5=125$ dm$^3$. Boya yüzeye sürüldüğü için yüzey alanı gerekir: $6\\cdot25=150$ dm$^2$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0236",
+   "konu": "7.2.6",
+   "zorluk": 2,
+   "s": "A kutusunun ayrıtları $6$ cm, $4$ cm ve $2$ cm; B kutusunun ayrıtları $4$ cm, $4$ cm ve $3$ cm'dir. Kutulara sığacak eşya miktarı ve dış yüzeylerinin kaplanması için gereken kâğıt miktarı karşılaştırılıyor. Aşağıdakilerden hangisi doğrudur?",
+   "o": [
+    "A'nın hacmi ve yüzey alanı daha büyüktür.",
+    "Kutuların hacimleri eşit olduğundan yüzey alanları da eşittir.",
+    "Kutuların hacimleri eşittir; B'nin yüzey alanı $8$ cm$^2$ fazladır.",
+    "Kutuların hacimleri eşittir; A'nın yüzey alanı $8$ cm$^2$ fazladır."
+   ],
+   "c": 3,
+   "a": "Hacimler $6\\cdot4\\cdot2=48$ ve $4\\cdot4\\cdot3=48$ cm$^3$ olup eşittir. Yüzey alanları $2(24+8+12)=88$ cm$^2$ ve $2(16+12+12)=80$ cm$^2$'dir. A'nınki $8$ cm$^2$ fazladır.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0237",
+   "konu": "7.2.6",
+   "zorluk": 2,
+   "s": "Tabloda üç kutunun iç ölçüleri verilmiştir. Bu kutulardan en çok ürün alabileni kartondan yapılacaktır. Kutu için kaç cm$^2$ karton gerekir? (Kartonun kalınlığı ve birleştirme payı önemsenmeyecektir.)",
+   "o": [
+    "$222$",
+    "$262$",
+    "$248$",
+    "$280$"
+   ],
+   "c": 1,
+   "a": "Alabileceği ürün miktarı hacme bağlıdır: K $=240$, L $=280$, M $=180$ cm$^3$. En büyük hacim L'dedir. L'nin yüzey alanı $2(8\\cdot5+5\\cdot7+8\\cdot7)=2(40+35+56)=262$ cm$^2$'dir.",
+   "sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kutu</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Boy (cm)</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">En (cm)</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yük. (cm)</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><text x=\"40\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">M</text><text x=\"110\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"180\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"250\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0238",
+   "konu": "7.2.6",
+   "zorluk": 2,
+   "s": "Şekildeki dikdörtgenler prizması biçimindeki kabın yüksekliğinin $\\dfrac35$'i kadarı su doludur. Kabı ağzına kadar doldurmak için kaç litre su daha eklenmelidir?",
+   "o": [
+    "$15$",
+    "$6$",
+    "$60$",
+    "$9$"
+   ],
+   "c": 1,
+   "a": "Kabın yüksekliği $25$ cm olduğundan su yüksekliği $\\dfrac35\\cdot25=15$ cm'dir; $10$ cm'lik boşluk kalır. Boşluğun hacmi $30\\cdot20\\cdot10=6\\,000$ cm$^3=6$ litredir.",
+   "sekil": "<svg viewBox=\"0 0 223.9 140\"><rect x=\"50\" y=\"71.1\" width=\"93.8\" height=\"46.9\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"143.8,118 171.9,96.1 171.9,49.2 143.8,71.1\" fill=\"#9AA3C7\" stroke=\"none\"/><rect x=\"50\" y=\"39.9\" width=\"93.8\" height=\"78.1\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"39.9\" x2=\"78.1\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"143.8\" y1=\"39.9\" x2=\"171.9\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"143.8\" y1=\"118\" x2=\"171.9\" y2=\"96.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"78.1\" y1=\"18\" x2=\"171.9\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171.9\" y1=\"18\" x2=\"171.9\" y2=\"96.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"118\" x2=\"78.1\" y2=\"96.1\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"78.1\" y1=\"96.1\" x2=\"171.9\" y2=\"96.1\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"78.1\" y1=\"96.1\" x2=\"78.1\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"96.9\" y=\"133\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">30 cm</text><text x=\"163.8\" y=\"117.1\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">20 cm</text><text x=\"44\" y=\"82.9\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">25 cm</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0239",
+   "konu": "7.2.6",
+   "zorluk": 2,
+   "s": "Tabanı $30$ cm $\\times$ $20$ cm olan dikdörtgenler prizması biçimindeki A kabında $12$ cm yüksekliğinde su vardır. Tabanı $20$ cm $\\times$ $20$ cm olan boş B kabı yanına konuyor ve A kabındaki suyun bir kısmı B kabına aktarılarak iki kaptaki su yüksekliği eşitleniyor. Eşitlenen su yüksekliği kaç cm olur?",
+   "o": [
+    "$12$",
+    "$6$",
+    "$18$",
+    "$7{,}2$"
+   ],
+   "c": 3,
+   "a": "Suyun hacmi $30\\cdot20\\cdot12=7\\,200$ cm$^3$'tür. Su iki kaba da aynı yükseklikte yayılınca toplam taban alanı $600+400=1\\,000$ cm$^2$ olur. Yükseklik $7\\,200\\div1\\,000=7{,}2$ cm'dir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0240",
+   "konu": "7.2.6",
+   "zorluk": 3,
+   "s": "Şekildeki dikdörtgenler prizması biçimindeki kabın $\\dfrac35$'ü su doludur. Kap, en büyük alanlı yüzü zemine gelecek biçimde çevriliyor. Kabın içindeki su yüksekliği kaç cm olur?",
+   "o": [
+    "$12$",
+    "$9$",
+    "$15$",
+    "$14{,}4$"
+   ],
+   "c": 1,
+   "a": "Su hacmi $24\\cdot15\\cdot12=4\\,320$ cm$^3$'tür. En büyük alanlı yüz $24\\cdot20=480$ cm$^2$'dir; kap bu yüzü üzerine çevrilince taban alanı $480$ cm$^2$ olur. Su yüksekliği $4\\,320\\div480=9$ cm'dir.",
+   "sekil": "<svg viewBox=\"0 0 223.8 140\"><rect x=\"50\" y=\"70.5\" width=\"95\" height=\"47.5\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"145,118 171.8,97.2 171.8,49.7 145,70.5\" fill=\"#9AA3C7\" stroke=\"none\"/><rect x=\"50\" y=\"38.8\" width=\"95\" height=\"79.2\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"38.8\" x2=\"76.7\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"38.8\" x2=\"171.8\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"118\" x2=\"171.8\" y2=\"97.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"76.7\" y1=\"18\" x2=\"171.8\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171.8\" y1=\"18\" x2=\"171.8\" y2=\"97.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"118\" x2=\"76.7\" y2=\"97.2\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"76.7\" y1=\"97.2\" x2=\"171.8\" y2=\"97.2\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"76.7\" y1=\"97.2\" x2=\"76.7\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"97.5\" y=\"133\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">24 cm</text><text x=\"164.4\" y=\"117.6\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">15 cm</text><text x=\"44\" y=\"82.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">20 cm</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0241",
+   "konu": "7.2.6",
+   "zorluk": 2,
+   "s": "Şekil, ayrıtı $2$ cm olan eş küplerle yapılmış L biçimli bir yapının üstten görünümüdür. Karelerdeki sayılar o sütundaki küp sayısını gösterir. Bu yapının tüm dış yüzeyinin (alt yüz dâhil) alanı kaç cm$^2$'dir?",
+   "o": [
+    "$96$",
+    "$28$",
+    "$112$",
+    "$80$"
+   ],
+   "c": 2,
+   "a": "Alt ve üst yüzler $4$'er kareden toplam $8$ kare yapar. Yan yüzlerde tabanın çevresi $10$ birim, yükseklik $2$ küp olduğundan $20$ kare vardır. Toplam $28$ kare; her karenin alanı $2\\cdot2=4$ cm$^2$ olduğundan alan $28\\cdot4=112$ cm$^2$'dir.",
+   "sekil": "<svg viewBox=\"0 0 150 78\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"62\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"50\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0242",
+   "konu": "7.2.6",
+   "zorluk": 2,
+   "s": "Şekildeki kapalı kutunun alt ve üst yüzü kalın kartondan ($1$ cm$^2$'si $3$ kuruş), dört yan yüzü ince kartondan ($1$ cm$^2$'si $1$ kuruş) yapılacaktır. Kutunun karton maliyeti kaç TL'dir? ($1$ TL $=100$ kuruş)",
+   "o": [
+    "$22$",
+    "$46$",
+    "$66$",
+    "$42$"
+   ],
+   "c": 1,
+   "a": "Alt ve üst yüzlerin alanı $2\\cdot30\\cdot20=1\\,200$ cm$^2$; maliyeti $1\\,200\\cdot3=3\\,600$ kuruştur. Yan yüzlerin alanı $2\\cdot(30+20)\\cdot10=1\\,000$ cm$^2$; maliyeti $1\\,000$ kuruştur. Toplam $4\\,600$ kuruş $=46$ TL.",
+   "sekil": "<svg viewBox=\"0 0 252 105.4\"><rect x=\"50\" y=\"44.9\" width=\"115.4\" height=\"38.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"44.9\" x2=\"84.6\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"165.4\" y1=\"44.9\" x2=\"200\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"165.4\" y1=\"83.4\" x2=\"200\" y2=\"56.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"84.6\" y1=\"18\" x2=\"200\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"18\" x2=\"200\" y2=\"56.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"83.4\" x2=\"84.6\" y2=\"56.5\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"84.6\" y1=\"56.5\" x2=\"200\" y2=\"56.5\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"84.6\" y1=\"56.5\" x2=\"84.6\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"107.7\" y=\"98.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">30 cm</text><text x=\"188.7\" y=\"79.9\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">20 cm</text><text x=\"44\" y=\"68.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">10 cm</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0243",
+   "konu": "7.2.6",
+   "zorluk": 3,
+   "s": "Hacmi $36$ cm$^3$ olan, ayrıtları birer doğal sayı olan kapalı bir dikdörtgenler prizması biçiminde kutu yapılacaktır. Kutu için en az kaç cm$^2$ karton gerekir? (Birleştirme payı yoktur.)",
+   "o": [
+    "$66$",
+    "$96$",
+    "$72$",
+    "$80$"
+   ],
+   "c": 0,
+   "a": "Ayrıtlar birbirine ne kadar yakınsa yüzey alanı o kadar küçük olur. Örneğin $(2,3,6)$ için $72$, $(2,2,9)$ için $80$, $(1,6,6)$ için $96$ cm$^2$ gerekir. En az karton, ayrıtları $3,\\ 3$ ve $4$ cm olan kutu için gerekir: $2(9+12+12)=66$ cm$^2$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0244",
+   "konu": "7.3.1",
+   "zorluk": 1,
+   "s": "Grafik, $10$ öğrencinin bir ayda okuduğu kitap sayısını göstermektedir. Bu ayda en az $3$ kitap okuyan kaç öğrenci vardır?",
+   "o": [
+    "$8$",
+    "$5$",
+    "$3$",
+    "$12$"
+   ],
+   "c": 1,
+   "a": "$3$ kitap okuyan $3$, $4$ kitap okuyan $1$, $5$ kitap okuyan $1$ öğrenci vardır. En az $3$ kitap okuyan $3+1+1=5$ öğrencidir.",
+   "sekil": "<svg viewBox=\"0 0 300 75\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Okunan kitap sayısı</text><line x1=\"8\" y1=\"53\" x2=\"292\" y2=\"53\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"50\" x2=\"20\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"63.3\" y1=\"50\" x2=\"63.3\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63.3\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><circle cx=\"63.3\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"63.3\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"106.7\" y1=\"50\" x2=\"106.7\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"106.7\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"106.7\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"106.7\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"106.7\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"150\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"150\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"150\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"193.3\" y1=\"50\" x2=\"193.3\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193.3\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><circle cx=\"193.3\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"236.7\" y1=\"50\" x2=\"236.7\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"236.7\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><circle cx=\"236.7\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"280\" y1=\"50\" x2=\"280\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0245",
+   "konu": "7.3.1",
+   "zorluk": 1,
+   "s": "Grafik, $8$ öğrencinin bir ayda sinemaya gitme sayısını göstermektedir. Bu verinin ortancası kaçtır?",
+   "o": [
+    "$4$",
+    "$5$",
+    "$3{,}75$",
+    "$3$"
+   ],
+   "c": 0,
+   "a": "Veri sıralanınca $1,2,2,3,5,5,5,7$ olur. Ortadaki $4.$ ve $5.$ değerler $3$ ve $5$'tir; ortanca $\\dfrac{3+5}{2}=4$'tür.",
+   "sekil": "<svg viewBox=\"0 0 300 75\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sinemaya gitme sayısı</text><line x1=\"8\" y1=\"53\" x2=\"292\" y2=\"53\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"50\" x2=\"20\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"52.5\" y1=\"50\" x2=\"52.5\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"52.5\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><circle cx=\"52.5\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"85\" y1=\"50\" x2=\"85\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"85\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"85\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"85\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"117.5\" y1=\"50\" x2=\"117.5\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"117.5\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"117.5\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"182.5\" y1=\"50\" x2=\"182.5\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"182.5\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><circle cx=\"182.5\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"182.5\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"182.5\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"215\" y1=\"50\" x2=\"215\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"215\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><line x1=\"247.5\" y1=\"50\" x2=\"247.5\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"247.5\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><circle cx=\"247.5\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"280\" y1=\"50\" x2=\"280\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0246",
+   "konu": "7.3.1",
+   "zorluk": 2,
+   "s": "Grafik, $12$ öğrencinin haftalık kitap okuma süresini (saat) göstermektedir. Süresi aritmetik ortalamadan kısa olan kaç öğrenci vardır?",
+   "o": [
+    "$8$",
+    "$4$",
+    "$3$",
+    "$5$"
+   ],
+   "c": 0,
+   "a": "Toplam süre $6+6+12+12+16=52$, ortalama $52\\div12\\approx4{,}3$ saattir. Süresi bundan kısa olanlar $2$ saatlik $3$, $3$ saatlik $2$, $4$ saatlik $3$ öğrenci: $8$ öğrenci.",
+   "sekil": "<svg viewBox=\"0 0 300 75\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Okuma süresi (saat)</text><line x1=\"8\" y1=\"53\" x2=\"292\" y2=\"53\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"50\" x2=\"20\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"48.9\" y1=\"50\" x2=\"48.9\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"48.9\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"77.8\" y1=\"50\" x2=\"77.8\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"77.8\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"77.8\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"77.8\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"77.8\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"106.7\" y1=\"50\" x2=\"106.7\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"106.7\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"106.7\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"106.7\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"135.6\" y1=\"50\" x2=\"135.6\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"135.6\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><circle cx=\"135.6\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"135.6\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"135.6\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"164.4\" y1=\"50\" x2=\"164.4\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"164.4\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><line x1=\"193.3\" y1=\"50\" x2=\"193.3\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193.3\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><circle cx=\"193.3\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"193.3\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"222.2\" y1=\"50\" x2=\"222.2\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"222.2\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7</text><line x1=\"251.1\" y1=\"50\" x2=\"251.1\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"251.1\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8</text><circle cx=\"251.1\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"251.1\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"280\" y1=\"50\" x2=\"280\" y2=\"56\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">9</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0247",
+   "konu": "7.3.1",
+   "zorluk": 1,
+   "s": "Bir çalışma grubundaki $5$ öğrencinin çözdüğü soru sayıları $3,5,9,11$ ve $12$'dir. Gruba katılan altıncı öğrenci kaç soru çözerse grubun aritmetik ortalaması değişmez?",
+   "o": [
+    "$8$",
+    "$9$",
+    "$3$",
+    "$12$"
+   ],
+   "c": 0,
+   "a": "Ortalama $\\dfrac{3+5+9+11+12}{5}=8$'dir. Yeni değer ortalamaya eşit olursa toplam ve sayı aynı oranda arttığından ortalama değişmez; altıncı öğrenci $8$ soru çözmelidir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0248",
+   "konu": "7.3.1",
+   "zorluk": 2,
+   "s": "Tabloda bir basketbolcunun beş maçta attığı sayılar verilmiştir. En yüksek sayıyı attığı maç verilerden çıkarılırsa aritmetik ortalama kaç azalır?",
+   "o": [
+    "$0{,}5$",
+    "$6$",
+    "$5$",
+    "$1{,}5$"
+   ],
+   "c": 3,
+   "a": "İlk ortalama $\\dfrac{80}{5}=16$'dır. $22$ çıkarılınca kalan dört sayının toplamı $58$, ortalama $14{,}5$ olur. Azalma $16-14{,}5=1{,}5$'tir.",
+   "sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Maç</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sayı</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">15</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">17</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">22</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0249",
+   "konu": "7.3.1",
+   "zorluk": 2,
+   "s": "$4,6,8,10,12$ verisinin her değerine $3$ eklenerek yeni bir veri elde ediliyor. Yeni verinin ortalama mutlak sapması için hangisi doğrudur?",
+   "o": [
+    "Değişmez, $2{,}4$ olarak kalır.",
+    "$7{,}2$ olur.",
+    "$5{,}4$ olur.",
+    "$0$ olur."
+   ],
+   "c": 0,
+   "a": "İlk ortalama $8$, sapmalar $4,2,0,2,4$; OMS $\\dfrac{12}{5}=2{,}4$. Her değere $3$ eklenince ortalama $11$ olur, her değerin ortalamadan uzaklığı aynı kalır; OMS $2{,}4$'tür.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0250",
+   "konu": "7.3.1",
+   "zorluk": 2,
+   "s": "Bir okulda her öğrencinin okula geliş şekli (yürüyerek, servis, bisiklet, özel araç) sorulacaktır. Öğrenci sayısını geliş şekline göre karşılaştırmak için hangi araç ve gerekçe uygundur?",
+   "o": [
+    "Sütun grafiği; veri kategoriktir, her kategorinin sayısı karşılaştırılır.",
+    "Aritmetik ortalama; geliş şekillerinin ortalaması bulunur.",
+    "Ortanca; geliş şekilleri küçükten büyüğe sıralanır.",
+    "Çizgi grafiği; her geliş şeklinin zamanla değişimi gösterilir."
+   ],
+   "c": 0,
+   "a": "Geliş şekli kategorik bir veridir; her kategoriye düşen öğrenci sayısı karşılaştırılacağından sütun grafiği uygundur. Kategorilerin ortalaması ya da ortancası anlamlı değildir; zamana bağlı değişim de sorulmamaktadır.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0251",
+   "konu": "7.3.1",
+   "zorluk": 3,
+   "s": "Bir belediye dört parkta sabah $08.00$'den akşam $20.00$'ye kadar her saat ziyaretçi sayısını sayacak; her parkın gün içindeki yoğunluk değişimini görüp parkları karşılaştırmak istiyor. Hangi gösterim bu amaca en uygundur?",
+   "o": [
+    "Her parkın günlük ortalama ziyaretçisini gösteren sütun grafiği",
+    "Her parkın tepe değerini gösteren tablo",
+    "Aynı eksende, her park için ayrı çizgi çizilen çizgi grafiği",
+    "Her parkın toplam ziyaretçi payını gösteren tek bir daire grafiği"
+   ],
+   "c": 2,
+   "a": "Amaç hem zamana bağlı değişimi hem de parkların karşılaştırmasını görmektir. Aynı eksendeki dört çizgi her parkın saatlere göre değişimini ve parkların birbirine göre durumunu birlikte gösterir; daire, ortalama ya da tepe değer zaman bilgisini kaybettirir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0252",
+   "konu": "7.3.1",
+   "zorluk": 2,
+   "s": "Tabloda, uzunluğu $50$ mm olması gereken parçaları üreten iki makinenin $20$ parçalık ölçüm sonuçlarının özetleri (mm) verilmiştir. Üretimin hedefe daha tutarlı yakın olması için hangisi tercih edilmeli ve neden?",
+   "o": [
+    "B makinesi; OMS'si büyük olduğundan ölçümler daha çeşitlidir.",
+    "İkisi aynıdır; ortalama ve ortancaları eşittir.",
+    "A makinesi; OMS'si küçük olduğundan ölçümler ortalamaya daha yakındır.",
+    "A makinesi; OMS'si küçük olduğundan ortalaması daha küçüktür."
+   ],
+   "c": 2,
+   "a": "İki makinenin ortalaması ve ortancası $50$ mm'dir; fark yayılımdadır. OMS küçük olan A'da ölçümler ortalamaya daha yakındır, bu da daha tutarlı üretimdir.",
+   "sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Makine</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ortalama</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Ortanca</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">OMS</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0,8</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2,5</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0253",
+   "konu": "7.3.1",
+   "zorluk": 3,
+   "s": "İki satranç takımının son beş turda aldığı puanlar şöyledir. X takımı: $12,14,15,16,18$; Y takımı: $6,10,15,20,24$. Okul, puanları birbirine daha yakın olan (istikrarlı) takımı seçecektir. Seçilen takım ve onun ortalama mutlak sapması hangisidir?",
+   "o": [
+    "X takımı, $1{,}6$",
+    "Y takımı, $5{,}6$",
+    "X takımı, $0$",
+    "X takımı, $8$"
+   ],
+   "c": 0,
+   "a": "İki takımın da ortalaması $15$'tir. X için mutlak sapmalar $3,1,0,1,3$; OMS $\\dfrac{8}{5}=1{,}6$. Y için $9,5,0,5,9$; OMS $\\dfrac{28}{5}=5{,}6$. OMS küçük olan X daha istikrarlıdır.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0254",
+   "konu": "7.3.2",
+   "zorluk": 1,
+   "s": "Bir marka, iki ürünün müşteri puanını gösteren sütun grafiğinin dikey eksenini $80$'den başlatmıştır. A ürününün puanı $84$, B ürününün puanı $88$'dir ve grafikte B'nin sütunu A'nınkinin iki katı yüksekliktedir. Bu grafikle ilgili hangisi doğrudur?",
+   "o": [
+    "B'nin puanı A'nın puanının iki katıdır.",
+    "İki ürünün puanları arasındaki fark $8$'dir.",
+    "B'nin puanı A'nınkinin iki katı değildir; eksen farkı büyütmüştür.",
+    "Eksenin nereden başladığı sütunların oranını değiştirmez."
+   ],
+   "c": 2,
+   "a": "Sütun yükseklikleri $84-80=4$ ve $88-80=8$ birimdir; bu yüzden oran $2$ görünür. Gerçek puanlar $84$ ve $88$'dir; $88\\div84\\approx1{,}05$, yani B'nin puanı A'nın iki katı değildir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-25"
+  },
+  {
+   "id": "7-0255",
+   "konu": "7.3.2",
+   "zorluk": 2,
+   "s": "Bir mağazanın satışlarını gösteren çizgi grafiğinde yatay eksende Ocak, Şubat, Mart, Eylül, Ekim ayları eşit aralıklarla gösterilmiştir. Satışlar sırasıyla $40,45,50,80,85$ bin TL'dir. Mart-Eylül arası çizgi çok diktir. Hangisi doğrudur?",
+   "o": [
+    "Aylık artış her dönemde $5$ bin TL'dir; dik görünüm eşit olmayan zaman aralıklarının eşit çizilmesinden gelir.",
+    "Mart-Eylül arasında aylık artış $30$ bin TL'dir.",
+    "En hızlı artış Mart-Eylül arasındadır; çünkü çizgi en diktir.",
+    "Ocak-Şubat arasındaki aylık artış diğerlerinden fazladır."
+   ],
+   "c": 0,
+   "a": "Mart-Eylül arası $6$ aydır ve satış $30$ bin TL artmıştır: aylık $5$ bin TL. Ocak-Şubat ve Eylül-Ekim aylık $5$ bin TL'dir. Artış hızı hep aynıdır; dik görünüm aralıkların eşit çizilmesindendir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-25"
+  },
+  {
+   "id": "7-0256",
+   "konu": "7.3.2",
+   "zorluk": 2,
+   "s": "Bir sütun grafiğinde dikey eksen $40$'tan başlıyor. B sütunu $44$ değerini göstermektedir ve A sütununun çizilen yüksekliği B sütununun yüksekliğinin $3$ katıdır. A'nın gerçek değeri, B'ninkinin yaklaşık kaç katıdır?",
+   "o": [
+    "$1{,}1$",
+    "$1{,}2$",
+    "$0{,}3$",
+    "$3$"
+   ],
+   "c": 1,
+   "a": "B'nin sütun yüksekliği $44-40=4$ birimdir; A'nın yüksekliği $12$ birimdir, yani A'nın değeri $40+12=52$'dir. Oran $52\\div44\\approx1{,}2$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-25"
+  },
+  {
+   "id": "7-0257",
+   "konu": "7.3.2",
+   "zorluk": 1,
+   "s": "Bir okul, kütüphanenin okul genelinde ne kadar sevildiğini anlamak için bir anket yapacaktır. Aşağıdaki yöntemlerden hangisiyle elde edilen sonuç tüm öğrencileri temsil ETMEZ?",
+   "o": [
+    "Tüm öğrencilere aynı soruların sorulması",
+    "Cevapların isimsiz alınması",
+    "Her sınıftan rastgele $5$ öğrencinin seçilmesi",
+    "Anketin yalnızca kütüphanede bulunan öğrencilere yapılması"
+   ],
+   "c": 3,
+   "a": "Kütüphanede bulunan öğrenciler kütüphaneyi zaten kullanan kişilerdir; sonuç kütüphaneyi sevenler lehine taraflı olur. Diğer yöntemler tüm öğrencilere eşit ulaşır.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-25"
+  },
+  {
+   "id": "7-0258",
+   "konu": "7.3.2",
+   "zorluk": 2,
+   "s": "Bir belediye, yeni bisiklet yolu için halkın görüşünü ölçecektir. Hangi anket sorusu cevapları bir yöne yönlendirmediği için en uygundur?",
+   "o": [
+    "Çevreyi koruyan bisiklet yoluna karşı çıkanlar var; siz de karşı mısınız?",
+    "Trafiği azaltacak bisiklet yolunun yapılmasını destekliyorsunuz, değil mi?",
+    "Bisiklet yolu yapımı için ayrılan paranın boşa gideceğini kabul ediyor musunuz?",
+    "Şehrimize yeni bir bisiklet yolu yapılmasını nasıl değerlendirirsiniz? (Olumlu, Olumsuz, Kararsız)"
+   ],
+   "c": 3,
+   "a": "Tarafsız soru, cevabı etkileyecek övgü ya da yergi içermeyen ve tüm seçenekleri sunan sorudur. Diğer sorularda 'trafiği azaltan', 'çevreyi koruyan', 'boşa gidecek' ifadeleri cevabı bir yöne çeker.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-25"
+  },
+  {
+   "id": "7-0259",
+   "konu": "7.3.2",
+   "zorluk": 2,
+   "s": "Tabloda beş öğrencinin matematik sınavı puanları verilmiştir. Ece, 'Sınıftaki öğrencilerin yarısından fazlası ortalamanın üzerinde puan almıştır' diyor. Ece'nin iddiası için hangisi doğrudur?",
+   "o": [
+    "Yanlıştır; ortalama $60$'tır ve yalnızca $1$ öğrenci bunun üzerindedir.",
+    "Yanlıştır; ortalama $52$'dir ve hiç öğrenci bunun üzerinde değildir.",
+    "Doğrudur; ortalama $60$'tır ve $3$ öğrenci bunun üzerindedir.",
+    "Doğrudur; ortanca ortalamadan büyüktür."
+   ],
+   "c": 0,
+   "a": "Ortalama $\\dfrac{48+50+52+54+96}{5}=60$'tır. Ortalamadan yüksek puan yalnızca $96$'dır; $5$ öğrencinin yarısından fazlası değil, yalnız $1$'i ortalamanın üzerindedir. İddia yanlıştır.",
+   "sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Öğrenci</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Puan</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">48</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">50</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">52</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">54</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">96</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-25"
+  },
+  {
+   "id": "7-0260",
+   "konu": "7.3.2",
+   "zorluk": 3,
+   "s": "Tabloda Kerem'in beş sınavdan aldığı notlar verilmiştir. Kerem, 'Ortalamam $80$ olduğuna göre her sınavdan en az $70$ aldım' diyor. Kerem'in iddiası için hangisi doğrudur?",
+   "o": [
+    "Doğrudur; açıklık $55$ olduğundan notlar $80$'e yakındır.",
+    "Doğrudur; ortalaması $80$ olan verinin hiçbir değeri $70$'in altında kalamaz.",
+    "Yanlıştır; çünkü ortanca $90$'dır.",
+    "Yanlıştır; ortalama tek başına en düşük notu belirlemez, en düşük not $45$'tir."
+   ],
+   "c": 3,
+   "a": "Notların toplamı $400$, ortalaması $80$'dir. Ancak en düşük not $45$'tir; ortalama bir yayılım ölçüsü değildir ve tek tek değerler hakkında garanti vermez. İddia yanlıştır.",
+   "sekil": "<svg viewBox=\"0 0 290 130\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"105\" x2=\"285\" y2=\"105\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"125\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Sınav</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Not</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">100</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">95</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">90</text><text x=\"75\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"215\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">70</text><text x=\"75\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"215\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">45</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-25"
+  },
+  {
+   "id": "7-0261",
+   "konu": "7.3.2",
+   "zorluk": 2,
+   "s": "Daire grafiği, bir okuldaki öğrencilerin en çok sevdiği spor dalının dağılımını göstermektedir. Aşağıdakilerden hangisi bu grafikten ÇIKARILAMAZ?",
+   "o": [
+    "Futbolu seçen öğrenci sayısı $75$'ten fazladır.",
+    "Voleybolu seçen öğrenci sayısı yüzmeyi seçenlerden fazladır.",
+    "Basketbolu seçenler öğrencilerin dörtte biridir.",
+    "Futbolu seçenler öğrencilerin yarısından azdır."
+   ],
+   "c": 0,
+   "a": "Daire grafiği oranları verir, toplam öğrenci sayısı bilinmediğinden kişi sayısı bulunamaz. Diğerleri açılardan çıkar: $150^\\circ<180^\\circ$, $72^\\circ>48^\\circ$, $90^\\circ=\\dfrac{360^\\circ}{4}$.",
+   "sekil": "<svg viewBox=\"0 0 290 150\"><path d=\"M 75 75 L 75 13 A 62 62 0 0 1 106 128.7 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"34\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"43\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Futbol 150°</text><path d=\"M 75 75 L 106 128.7 A 62 62 0 0 1 21.3 106 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"56\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"65\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Basketbol 90°</text><path d=\"M 75 75 L 21.3 106 A 62 62 0 0 1 28.9 33.5 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"78\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"87\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Voleybol 72°</text><path d=\"M 75 75 L 28.9 33.5 A 62 62 0 0 1 75 13 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"100\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"109\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Yüzme 48°</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-25"
+  },
+  {
+   "id": "7-0262",
+   "konu": "7.4.1",
+   "zorluk": 1,
+   "s": "Kareli zeminde her karenin bir kenarı $1$ birimdir. A noktasının d doğrusuna göre yansıması A' ise $|AA'|$ kaç birimdir?",
+   "o": [
+    "$6$",
+    "$4$",
+    "$10$",
+    "$8$"
+   ],
+   "c": 3,
+   "a": "A, d doğrusuna $4$ birim uzaktadır. Yansıma doğruya uzaklığı korur; A' doğrunun diğer tarafında $4$ birim uzaktadır. $|AA'|=4+4=8$ birim.",
+   "sekil": "<svg viewBox=\"0 0 294 174\"><line x1=\"10\" y1=\"164\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"32\" y1=\"164\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"54\" y1=\"164\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"76\" y1=\"164\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"98\" y1=\"164\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"120\" y1=\"164\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"142\" y1=\"164\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"164\" y1=\"164\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"186\" y1=\"164\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"208\" y1=\"164\" x2=\"208\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"230\" y1=\"164\" x2=\"230\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"252\" y1=\"164\" x2=\"252\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"274\" y1=\"164\" x2=\"274\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"164\" x2=\"274\" y2=\"164\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"142\" x2=\"274\" y2=\"142\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"120\" x2=\"274\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"98\" x2=\"274\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"76\" x2=\"274\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"54\" x2=\"274\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"32\" x2=\"274\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"10\" x2=\"274\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"142\" y1=\"164\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"150\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text><circle cx=\"54\" cy=\"98\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"59\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">A</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-01"
+  },
+  {
+   "id": "7-0263",
+   "konu": "7.4.1",
+   "zorluk": 1,
+   "s": "Kareli zeminde her karenin bir kenarı $1$ birimdir. B noktasının d doğrusuna göre yansıması B' ise B' noktası zeminin alt kenarına kaç birim uzaktadır?",
+   "o": [
+    "$7$",
+    "$2$",
+    "$1$",
+    "$5$"
+   ],
+   "c": 2,
+   "a": "B, d doğrusunun $2$ birim üstündedir. Görüntüsü doğrunun $2$ birim altındadır. d doğrusu alt kenara $3$ birim uzak olduğundan B' alt kenara $3-2=1$ birim uzaktadır.",
+   "sekil": "<svg viewBox=\"0 0 294 174\"><line x1=\"10\" y1=\"164\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"32\" y1=\"164\" x2=\"32\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"54\" y1=\"164\" x2=\"54\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"76\" y1=\"164\" x2=\"76\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"98\" y1=\"164\" x2=\"98\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"120\" y1=\"164\" x2=\"120\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"142\" y1=\"164\" x2=\"142\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"164\" y1=\"164\" x2=\"164\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"186\" y1=\"164\" x2=\"186\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"208\" y1=\"164\" x2=\"208\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"230\" y1=\"164\" x2=\"230\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"252\" y1=\"164\" x2=\"252\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"274\" y1=\"164\" x2=\"274\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"164\" x2=\"274\" y2=\"164\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"142\" x2=\"274\" y2=\"142\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"120\" x2=\"274\" y2=\"120\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"98\" x2=\"274\" y2=\"98\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"76\" x2=\"274\" y2=\"76\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"54\" x2=\"274\" y2=\"54\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"32\" x2=\"274\" y2=\"32\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"10\" x2=\"274\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"98\" x2=\"274\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"282\" y=\"108\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text><circle cx=\"76\" cy=\"54\" r=\"3.2\" fill=\"#141B3F\"/><text x=\"81\" y=\"49\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">B</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-01"
+  },
+  {
+   "id": "7-0264",
+   "konu": "7.4.1",
+   "zorluk": 1,
+   "s": "ABC üçgeninin bir d doğrusuna göre yansıması A'B'C' üçgenidir. Aşağıdakilerden hangisi YANLIŞTIR?",
+   "o": [
+    "Karşılıklı açıların ölçüleri eşittir.",
+    "Karşılıklı kenarların uzunlukları eşittir.",
+    "A'B'C' üçgeninin çevresi ABC üçgeninin çevresinden farklıdır.",
+    "İki üçgenin alanları eşittir."
+   ],
+   "c": 2,
+   "a": "Yansıma, şeklin biçimini ve boyutunu korur: kenar uzunlukları, açılar, çevre ve alan değişmez. Çevrenin farklı olduğunu söyleyen ifade yanlıştır.",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-01"
+  },
+  {
+   "id": "7-0265",
+   "konu": "7.4.1",
+   "zorluk": 2,
+   "s": "ABC üçgeninin d doğrusuna göre yansıması A'B'C' üçgenidir. $|AB|=9$ cm, $|A'C'|=12$ cm ve ABC üçgeninin çevresi $34$ cm olduğuna göre $|B'C'|$ kaç cm'dir?",
+   "o": [
+    "$13$",
+    "$22$",
+    "$21$",
+    "$25$"
+   ],
+   "c": 0,
+   "a": "Yansımada uzunluklar korunur: $|AB|=9$, $|AC|=|A'C'|=12$. $|BC|=34-9-12=13$ ve $|B'C'|=|BC|=13$ cm.",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-01"
+  },
+  {
+   "id": "7-0266",
+   "konu": "7.4.1",
+   "zorluk": 2,
+   "s": "Kareli zeminde her karenin bir kenarı $1$ birimdir. Şekildeki dik üçgenin d doğrusuna göre yansıması çizilirse görüntünün alanı kaç birimkare olur?",
+   "o": [
+    "$6$",
+    "$7$",
+    "$24$",
+    "$12$"
+   ],
+   "c": 0,
+   "a": "Üçgenin dik kenarları $4$ ve $3$ birimdir; alan $\\dfrac{4\\cdot3}{2}=6$ birimkaredir. Yansıma alanı korur; görüntünün alanı $6$ birimkaredir.",
+   "sekil": "<svg viewBox=\"0 0 330 148.6\"><line x1=\"10\" y1=\"138.6\" x2=\"10\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"31.4\" y1=\"138.6\" x2=\"31.4\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"52.9\" y1=\"138.6\" x2=\"52.9\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"74.3\" y1=\"138.6\" x2=\"74.3\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"95.7\" y1=\"138.6\" x2=\"95.7\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"117.1\" y1=\"138.6\" x2=\"117.1\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"138.6\" y1=\"138.6\" x2=\"138.6\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"160\" y1=\"138.6\" x2=\"160\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"181.4\" y1=\"138.6\" x2=\"181.4\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"202.9\" y1=\"138.6\" x2=\"202.9\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"224.3\" y1=\"138.6\" x2=\"224.3\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"245.7\" y1=\"138.6\" x2=\"245.7\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"267.1\" y1=\"138.6\" x2=\"267.1\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"288.6\" y1=\"138.6\" x2=\"288.6\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"310\" y1=\"138.6\" x2=\"310\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"138.6\" x2=\"310\" y2=\"138.6\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"117.1\" x2=\"310\" y2=\"117.1\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"95.7\" x2=\"310\" y2=\"95.7\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"74.3\" x2=\"310\" y2=\"74.3\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"52.9\" x2=\"310\" y2=\"52.9\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"31.4\" x2=\"310\" y2=\"31.4\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><line x1=\"10\" y1=\"10\" x2=\"310\" y2=\"10\" stroke=\"#9AA3C7\" stroke-width=\"0.6\"/><polygon points=\"31.4,117.1 117.1,117.1 117.1,52.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"181.4\" y1=\"138.6\" x2=\"181.4\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"2\"/><text x=\"189.4\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"#141B3F\" font-weight=\"bold\">d</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-01"
+  },
+  {
+   "id": "7-0267",
+   "konu": "7.4.1",
+   "zorluk": 2,
+   "s": "Aşağıdaki şekillerden hangisinin simetri doğrusu sayısı en fazladır?",
+   "o": [
+    "Kare",
+    "Düzgün altıgen",
+    "Eşkenar üçgen",
+    "Dikdörtgen (kare değil)"
+   ],
+   "c": 1,
+   "a": "Düzgün çokgenin simetri doğrusu sayısı kenar sayısına eşittir: altıgen $6$, kare $4$, eşkenar üçgen $3$. Kare olmayan dikdörtgenin $2$ simetri doğrusu vardır (köşegenler değil).",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-01"
+  },
+  {
+   "id": "7-0268",
+   "konu": "7.4.1",
+   "zorluk": 2,
+   "s": "Şekilde A ve B noktaları d doğrusuna göre birbirinin yansımasıdır; AB doğru parçası d'yi M'de keser. C noktası d üzerindedir. $|AM|=6{,}5$ cm ve $|AC|=9$ cm olduğuna göre ABC üçgeninin çevresi kaç cm'dir?",
+   "o": [
+    "$22$",
+    "$31$",
+    "$15{,}5$",
+    "$24{,}5$"
+   ],
+   "c": 1,
+   "a": "Yansımada doğruya uzaklıklar eşittir: $|AB|=2\\cdot6{,}5=13$ cm. C, d üzerinde olduğu için yansıması kendisidir; bu yüzden $|BC|=|AC|=9$ cm. Çevre $13+9+9=31$ cm.",
+   "sekil": "<svg viewBox=\"0 0 230 186\"><line x1=\"24\" y1=\"134\" x2=\"206\" y2=\"134\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"115\" y1=\"22\" x2=\"115\" y2=\"162\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"134\" x2=\"115\" y2=\"47.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"206\" y1=\"134\" x2=\"115\" y2=\"47.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"206\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"216\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"115\" cy=\"134\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"105\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"115\" cy=\"47.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"105\" y=\"42.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"115\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"115\" cy=\"162\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"124.8\" y=\"27.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-01"
+  },
+  {
+   "id": "7-0269",
+   "konu": "7.4.1",
+   "zorluk": 3,
+   "s": "Şekilde d$_1$ ve d$_2$ paralel doğrulardır ve aralarındaki uzaklık $7$ cm'dir. A noktası d$_1$'e $3$ cm uzaklıktadır. A önce d$_1$'e göre, elde edilen A' noktası sonra d$_2$'ye göre yansıtılıp A'' bulunuyor. $|AA''|$ kaç cm'dir?",
+   "o": [
+    "$10$",
+    "$7$",
+    "$14$",
+    "$11$"
+   ],
+   "c": 2,
+   "a": "A', d$_1$'in öbür tarafında $3$ cm uzaktadır; d$_2$'ye $7-3=4$ cm kalır. A'' d$_2$'nin ötesinde $4$ cm uzaktadır. $|AA''|=3+7+4=14$ cm.",
+   "sekil": "<svg viewBox=\"0 0 199.2 130\"><line x1=\"66\" y1=\"106\" x2=\"66\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"106\" x2=\"164\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"66\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"66\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"164\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"164\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"24\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><text x=\"77.2\" y=\"29\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d₁</text><text x=\"175.2\" y=\"29\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d₂</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-01"
+  },
+  {
+   "id": "7-0270",
+   "konu": "7.4.2",
+   "zorluk": 1,
+   "s": "Şekilde AB doğru parçasının orta dikmesi çiziliyor: A ve B merkezli yaylar çizilip kesişim noktaları C ve D birleştiriliyor. Pergel açıklığıyla ilgili hangisi doğrudur?",
+   "o": [
+    "Açıklık $|AB|$'nin yarısından küçük olmalıdır.",
+    "Açıklık tam olarak $|AB|$'nin yarısı olmalıdır.",
+    "Yaylar için farklı açıklıklar kullanılabilir.",
+    "Açıklık $|AB|$'nin yarısından büyük olmalı ve iki yayda aynı kalmalıdır."
+   ],
+   "c": 3,
+   "a": "Yaylar kesişmeli; bunun için açıklık $|AB|$'nin yarısından büyük olmalıdır. C ve D, A ile B'ye eşit uzaklıkta olacağından iki yayın yarıçapı da eşit alınır.",
+   "sekil": "<svg viewBox=\"0 0 188 138.4\"><line x1=\"24\" y1=\"68.2\" x2=\"164\" y2=\"68.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"114.4\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><path d=\"M 78 132.5 A 84 84 0 0 0 78 3.9\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><path d=\"M 110 3.9 A 84 84 0 0 0 110 132.5\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><circle cx=\"24\" cy=\"68.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"63.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"164\" cy=\"68.2\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"174\" y=\"63.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"94\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"104\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"94\" cy=\"114.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"104\" y=\"128.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-01"
+  },
+  {
+   "id": "7-0271",
+   "konu": "7.4.2",
+   "zorluk": 2,
+   "s": "Şekilde A köşeli açının açıortayı çiziliyor: A merkezli yay kolları D ve E'de kesiyor, ardından D ve E merkezli yaylar kesiştirilip F bulunuyor. Hangi durumda F noktası bulunamaz?",
+   "o": [
+    "D ve E merkezli yaylar eşit açıklıkla çizilirse",
+    "D ve E merkezli yaylar $|DE|$'den büyük açıklıkla çizilirse",
+    "D ve E merkezli yaylar $|DE|$'nin yarısından küçük açıklıkla çizilirse",
+    "A merkezli yay daha büyük açıklıkla çizilirse"
+   ],
+   "c": 2,
+   "a": "F, D ve E merkezli yayların kesişimidir. Açıklık $|DE|$'nin yarısından küçükse iki yay birbirine ulaşmaz ve kesişmez. Diğer durumlarda yaylar kesişir ve AF açıortay olur.",
+   "sekil": "<svg viewBox=\"0 0 216 191.5\"><line x1=\"24\" y1=\"167.5\" x2=\"192\" y2=\"167.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"167.5\" x2=\"108\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><path d=\"M 94 167.5 A 70 70 0 0 0 59 106.8\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><circle cx=\"24\" cy=\"167.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"181.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"192\" cy=\"167.5\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"108\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"94\" cy=\"167.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"181.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"59\" cy=\"106.8\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"49\" y=\"101.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-01"
+  },
+  {
+   "id": "7-0272",
+   "konu": "7.4.2",
+   "zorluk": 2,
+   "s": "Şekilde P ve R noktaları AB doğru parçasının orta dikmesi üzerindedir. $|PA|=17$ cm ve $|RB|=10$ cm olduğuna göre PARB dörtgeninin çevresi kaç cm'dir?",
+   "o": [
+    "$37$",
+    "$27$",
+    "$44$",
+    "$54$"
+   ],
+   "c": 3,
+   "a": "Orta dikme üzerindeki her nokta, doğru parçasının uçlarına eşit uzaklıktadır. $|PB|=|PA|=17$ cm ve $|RA|=|RB|=10$ cm'dir. Çevre $2\\cdot(17+10)=54$ cm.",
+   "sekil": "<svg viewBox=\"0 0 182.4 222.4\"><line x1=\"91.2\" y1=\"22\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"91.2\" y1=\"22\" x2=\"158.4\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"91.2\" y1=\"198.4\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"91.2\" y1=\"198.4\" x2=\"158.4\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"148\" x2=\"158.4\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"91.2\" y1=\"22\" x2=\"91.2\" y2=\"198.4\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"158.4\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"168.4\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"91.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"101.2\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text><circle cx=\"91.2\" cy=\"198.4\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"101.2\" y=\"212.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">R</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-01"
+  },
+  {
+   "id": "7-0273",
+   "konu": "7.4.2",
+   "zorluk": 3,
+   "s": "Şekilde BD, ABC açısının açıortayıdır; BE de DBC açısının açıortayıdır. $m(\\widehat{ABE})=42^\\circ$ olduğuna göre $m(\\widehat{ABC})$ kaç derecedir?",
+   "o": [
+    "$63^\\circ$",
+    "$56^\\circ$",
+    "$84^\\circ$",
+    "$28^\\circ$"
+   ],
+   "c": 1,
+   "a": "DBE ve EBC açıları eşittir; ABD açısı bunların her birinin $2$ katıdır. ABE açısı böyle $3$ eş parçadan oluşur: bir parça $42\\div3=14^\\circ$. ABC açısında $4$ parça vardır: $4\\cdot14=56^\\circ$.",
+   "sekil": "<svg viewBox=\"0 0 216 185.3\"><line x1=\"24\" y1=\"161.3\" x2=\"117.9\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"161.3\" x2=\"172.4\" y2=\"82.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"161.3\" x2=\"187\" y2=\"120.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"161.3\" x2=\"192\" y2=\"161.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"161.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"175.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"117.9\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"107.9\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"172.4\" cy=\"82.5\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"182.4\" y=\"77.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"187\" cy=\"120.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"197\" y=\"134.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text><circle cx=\"192\" cy=\"161.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"175.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-01"
+  },
+  {
+   "id": "7-0274",
+   "konu": "7.1.1",
+   "zorluk": 1,
+   "s": "Sayı doğrusunda $A$, $B$, $C$ ve $D$ noktaları gösterilmiştir. Bu noktalardan hangisinin mutlak değeri en büyüktür?",
+   "o": [
+    "$D$",
+    "$A$",
+    "$C$",
+    "$B$"
+   ],
+   "c": 1,
+   "a": "Mutlak değer, sayının sıfıra uzaklığıdır. Uzaklıklar: $|A|=\\dfrac94$, $|B|=\\dfrac34$, $|C|=\\dfrac54$, $|D|=\\dfrac74$. En büyüğü $A$'dır.",
+   "sekil": "<svg viewBox=\"0 0 300 68\"><line x1=\"6\" y1=\"40\" x2=\"294\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"35\" x2=\"20\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"20\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-3</text><line x1=\"72\" y1=\"35\" x2=\"72\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"72\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-2</text><line x1=\"124\" y1=\"35\" x2=\"124\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"124\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">-1</text><line x1=\"176\" y1=\"35\" x2=\"176\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"176\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"228\" y1=\"35\" x2=\"228\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"228\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"280\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"33\" y1=\"37\" x2=\"33\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"46\" y1=\"37\" x2=\"46\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"59\" y1=\"37\" x2=\"59\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"85\" y1=\"37\" x2=\"85\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98\" y1=\"37\" x2=\"98\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"111\" y1=\"37\" x2=\"111\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"137\" y1=\"37\" x2=\"137\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"150\" y1=\"37\" x2=\"150\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"163\" y1=\"37\" x2=\"163\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"189\" y1=\"37\" x2=\"189\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"202\" y1=\"37\" x2=\"202\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"37\" x2=\"215\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"241\" y1=\"37\" x2=\"241\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"254\" y1=\"37\" x2=\"254\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"267\" y1=\"37\" x2=\"267\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><circle cx=\"59\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"59\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"137\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"137\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"111\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"111\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"267\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"267\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0275",
+   "konu": "7.1.1",
+   "zorluk": 2,
+   "s": "$a<0<b$, $|a|=\\dfrac34$ ve $|b|=\\dfrac52$ olduğuna göre $b-a$ kaçtır?",
+   "o": [
+    "$-\\dfrac{13}{4}$",
+    "$\\dfrac{15}{8}$",
+    "$\\dfrac{7}{4}$",
+    "$\\dfrac{13}{4}$"
+   ],
+   "c": 3,
+   "a": "$a<0$ olduğundan $a=-\\dfrac34$; $b>0$ olduğundan $b=\\dfrac52$. $b-a=\\dfrac52-\\left(-\\dfrac34\\right)=\\dfrac{10}{4}+\\dfrac34=\\dfrac{13}{4}$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0276",
+   "konu": "7.1.2",
+   "zorluk": 1,
+   "s": "Aşağıdaki sayılardan hangisi $0{,}\\overline{6}$'dan büyük, $0{,}7$'den küçüktür?",
+   "o": [
+    "$0{,}\\overline{7}$",
+    "$0{,}66$",
+    "$0{,}6\\overline{5}$",
+    "$0{,}\\overline{69}$"
+   ],
+   "c": 3,
+   "a": "$0{,}\\overline{6}=0{,}6666\\ldots$ ve $0{,}7=0{,}7000\\ldots$ Seçenekler: $0{,}6\\overline{5}=0{,}6555\\ldots<0{,}6666\\ldots$; $0{,}\\overline{7}=0{,}7777\\ldots>0{,}7$; $0{,}\\overline{69}=0{,}6969\\ldots$ ise $0{,}6666\\ldots$ ile $0{,}7$ arasındadır.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0277",
+   "konu": "7.1.2",
+   "zorluk": 2,
+   "s": "$a=-0{,}\\overline{6}$ ve $b=1{,}\\overline{3}$ olduğuna göre $|a|+|b|$ kaçtır?",
+   "o": [
+    "$\\dfrac23$",
+    "$1{,}9$",
+    "$2$",
+    "$\\dfrac89$"
+   ],
+   "c": 2,
+   "a": "$0{,}\\overline{6}=\\dfrac69=\\dfrac23$ ve $1{,}\\overline{3}=1+\\dfrac13=\\dfrac43$. $|a|+|b|=\\dfrac23+\\dfrac43=2$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0278",
+   "konu": "7.1.3",
+   "zorluk": 2,
+   "s": "$a=-\\dfrac34$, $b=-0{,}8$, $c=\\left|-0{,}7\\right|$ ve $d=-\\dfrac58$ sayılarının küçükten büyüğe doğru sıralaması aşağıdakilerden hangisidir?",
+   "o": [
+    "$d<a<b<c$",
+    "$c<d<a<b$",
+    "$a<b<d<c$",
+    "$b<a<d<c$"
+   ],
+   "c": 3,
+   "a": "$a=-0{,}75$, $b=-0{,}8$, $c=0{,}7$, $d=-0{,}625$. Negatiflerde mutlak değeri büyük olan daha küçüktür: $-0{,}8<-0{,}75<-0{,}625<0{,}7$. Yani $b<a<d<c$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0279",
+   "konu": "7.1.3",
+   "zorluk": 3,
+   "s": "$A=-\\dfrac79$, $B=-0{,}7\\overline{8}$ ve $C=-0{,}\\overline{78}$ sayılarının büyükten küçüğe doğru sıralaması aşağıdakilerden hangisidir?",
+   "o": [
+    "$A>B>C$",
+    "$C>B>A$",
+    "$A>C>B$",
+    "$B>C>A$"
+   ],
+   "c": 2,
+   "a": "$A=-0{,}7777\\ldots$, $B=-0{,}7888\\ldots$, $C=-0{,}7878\\ldots$ Mutlak değerleri $0{,}7777<0{,}7878<0{,}7888$ olduğundan negatiflerde sıra $-0{,}7777>-0{,}7878>-0{,}7888$, yani $A>C>B$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0280",
+   "konu": "7.1.3",
+   "zorluk": 1,
+   "s": "Aynı uzunlukta üç ipten Ali birinin $\\dfrac38$'ünü, Ece $0{,}35$'ini, Can $\\dfrac25$'ini kullanıyor. En çok kullanan ile en az kullanan arasındaki fark, bir ipin uzunluğunun kaçta kaçıdır?",
+   "o": [
+    "$\\dfrac{1}{40}$",
+    "$\\dfrac{3}{4}$",
+    "$\\dfrac{1}{10}$",
+    "$\\dfrac{1}{20}$"
+   ],
+   "c": 3,
+   "a": "Ondalık yazalım: $\\dfrac38=0{,}375$, Ece $0{,}35$, $\\dfrac25=0{,}4$. En çok Can, en az Ece kullanmıştır. Fark $0{,}4-0{,}35=0{,}05=\\dfrac{1}{20}$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0281",
+   "konu": "7.1.4",
+   "zorluk": 2,
+   "s": "Bir kentte sabah hava sıcaklığı $-3{,}5^\\circ$C'tir. Öğlene kadar sıcaklık $\\dfrac92$ derece artmış, akşama kadar da $6{,}25$ derece düşmüştür. Akşamki sıcaklık kaç derecedir?",
+   "o": [
+    "$7{,}25$",
+    "$-14{,}25$",
+    "$5{,}25$",
+    "$-5{,}25$"
+   ],
+   "c": 3,
+   "a": "Sıcaklık: $-3{,}5+4{,}5=1$ derece olur, sonra $1-6{,}25=-5{,}25$ derece.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0282",
+   "konu": "7.1.4",
+   "zorluk": 1,
+   "s": "Bir öğrenci dört gün boyunca sırasıyla $\\dfrac34$, $1{,}5$, $2\\dfrac34$ ve $3$ saat kitap okumuştur. Günlük ortalama okuma süresi kaç saattir?",
+   "o": [
+    "$8$",
+    "$2{,}125$",
+    "$2$",
+    "$4$"
+   ],
+   "c": 2,
+   "a": "Toplam: $0{,}75+1{,}5+2{,}75+3=8$ saat. Dört güne bölünürse ortalama $8\\div4=2$ saat.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0283",
+   "konu": "7.1.4",
+   "zorluk": 2,
+   "s": "Grafikte bir ailenin aylık $7\\,200$ TL'lik bütçesinin dağılımı merkez açılarıyla gösterilmiştir. Kira ve yiyecek dışında kalan paranın $\\dfrac38$'i ulaşıma ayrılırsa ulaşım için kaç TL ayrılmış olur?",
+   "o": [
+    "900",
+    "2700",
+    "1800",
+    "1500"
+   ],
+   "c": 0,
+   "a": "Kira ve yiyecek: $150^\\circ+90^\\circ=240^\\circ$; kalan $120^\\circ$, yani gelirin $\\dfrac{120}{360}=\\dfrac13$'ü: $7\\,200\\div3=2\\,400$ TL. Ulaşım: $2\\,400\\cdot\\dfrac38=900$ TL.",
+   "sekil": "<svg viewBox=\"0 0 290 150\"><path d=\"M 75 75 L 75 13 A 62 62 0 0 1 106 128.7 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"34\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"43\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Kira 150°</text><path d=\"M 75 75 L 106 128.7 A 62 62 0 0 1 21.3 106 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"56\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"65\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Yiyecek 90°</text><path d=\"M 75 75 L 21.3 106 A 62 62 0 0 1 21.3 44 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"78\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"87\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Fatura 60°</text><path d=\"M 75 75 L 21.3 44 A 62 62 0 0 1 75 13 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"100\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"109\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Diğer 60°</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0284",
+   "konu": "7.1.4",
+   "zorluk": 2,
+   "s": "Elif'in $144$ TL parası vardır. Önce parasının $0{,}\\overline{3}$'ü ile bir kitap, sonra kalan parasının $\\dfrac38$'i ile bir defter alıyor. Elif'in geriye kaç TL parası kalır?",
+   "o": [
+    "36",
+    "60",
+    "96",
+    "42"
+   ],
+   "c": 1,
+   "a": "$0{,}\\overline{3}=\\dfrac13$; kitap $144\\div3=48$ TL, kalan $96$ TL. Defter $96\\cdot\\dfrac38=36$ TL. Geriye $96-36=60$ TL kalır.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0285",
+   "konu": "7.2.4",
+   "zorluk": 2,
+   "s": "Taban ayrıtları $2{,}5$ cm ve $4$ cm, yüksekliği $6$ cm olan bir dikdörtgenler prizması ile taban ayrıtları $5$ cm ve $1{,}5$ cm olan bir başka dikdörtgenler prizmasının hacimleri eşittir. İkinci prizmanın yüksekliği kaç cm'dir?",
+   "o": [
+    "$450$",
+    "$8$",
+    "$6$",
+    "$12$"
+   ],
+   "c": 1,
+   "a": "Birinci prizmanın hacmi $2{,}5\\cdot4\\cdot6=60$ cm$^3$'tür. İkincinin taban alanı $5\\cdot1{,}5=7{,}5$ cm$^2$ olduğundan yüksekliği $60\\div7{,}5=8$ cm'dir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0286",
+   "konu": "7.2.5",
+   "zorluk": 1,
+   "s": "Şekildeki dikdörtgenler prizması biçimindeki akvaryumun yarısı su doludur. Boş kısım, $1{,}5$ litrelik bir sürahi her defasında tam doldurularak suyla doldurulacaktır. Sürahi kaç kez boşaltılmalıdır?",
+   "o": [
+    "$40$",
+    "$60$",
+    "$80$",
+    "$90$"
+   ],
+   "c": 0,
+   "a": "Akvaryumun hacmi $60\\cdot40\\cdot50=120\\,000$ cm$^3$ $=120$ litredir. Boş kısım $60$ litredir. $60\\div1{,}5=40$ kez boşaltılır.",
+   "sekil": "<svg viewBox=\"0 0 223.9 140\"><rect x=\"50\" y=\"78.9\" width=\"93.8\" height=\"39.1\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"143.8,118 171.9,96.1 171.9,57.1 143.8,78.9\" fill=\"#9AA3C7\" stroke=\"none\"/><rect x=\"50\" y=\"39.9\" width=\"93.8\" height=\"78.1\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"39.9\" x2=\"78.1\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"143.8\" y1=\"39.9\" x2=\"171.9\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"143.8\" y1=\"118\" x2=\"171.9\" y2=\"96.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"78.1\" y1=\"18\" x2=\"171.9\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"171.9\" y1=\"18\" x2=\"171.9\" y2=\"96.1\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"118\" x2=\"78.1\" y2=\"96.1\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"78.1\" y1=\"96.1\" x2=\"171.9\" y2=\"96.1\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"78.1\" y1=\"96.1\" x2=\"78.1\" y2=\"18\" stroke=\"#141B3F\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"96.9\" y=\"133\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">60 cm</text><text x=\"163.8\" y=\"117.1\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">40 cm</text><text x=\"44\" y=\"82.9\" font-size=\"12\" text-anchor=\"end\" fill=\"#141B3F\">50 cm</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0287",
+   "konu": "7.2.2",
+   "zorluk": 2,
+   "s": "Açınımı verilen kapalı dikdörtgenler prizması biçimindeki kutunun bütün yüzeyine her $1$ cm$^2$ için $0{,}3$ gram boya sürülecektir. Bu kutu için toplam kaç gram boya gerekir?",
+   "o": [
+    "$47{,}4$",
+    "$23{,}7$",
+    "$36$",
+    "$35{,}4$"
+   ],
+   "c": 0,
+   "a": "Yüzey alanı $2(8\\cdot5+8\\cdot3+5\\cdot3)=2\\cdot79=158$ cm$^2$. Boya: $158\\cdot0{,}3=47{,}4$ gram.",
+   "sekil": "<svg viewBox=\"0 0 302 135\"><rect x=\"24\" y=\"54.2\" width=\"70.8\" height=\"26.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"94.8\" y=\"54.2\" width=\"44.2\" height=\"26.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"139\" y=\"54.2\" width=\"70.8\" height=\"26.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"209.8\" y=\"54.2\" width=\"44.2\" height=\"26.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"24\" y=\"10\" width=\"70.8\" height=\"44.2\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><rect x=\"24\" y=\"80.8\" width=\"70.8\" height=\"44.2\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><text x=\"59.4\" y=\"68.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8 cm</text><text x=\"116.9\" y=\"68.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5 cm</text><text x=\"259\" y=\"71.5\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">3 cm</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0288",
+   "konu": "7.2.1",
+   "zorluk": 2,
+   "s": "Şekildeki yapı, ayrıtı $3$ cm olan eş küplerden oluşmuştur. Bu yapının hacmi kaç cm$^3$'tür? (Her küpün altı doludur; arkada görünmeyen başka sütun yoktur.)",
+   "o": [
+    "108",
+    "324",
+    "189",
+    "36"
+   ],
+   "c": 1,
+   "a": "Arka sıra: $3+2+2=7$ küp, ön sıra: $2+2+1=5$ küp; toplam $12$ küp. Bir küpün hacmi $3\\cdot3\\cdot3=27$ cm$^3$ olduğundan yapının hacmi $12\\cdot27=324$ cm$^3$.",
+   "sekil": "<svg viewBox=\"0 0 150 115.8\"><polygon points=\"25,87.9 47,87.9 47,65.9 25,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,87.9 58,80 58,58 47,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,65.9 47,65.9 58,58 36,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,65.9 47,65.9 47,43.9 25,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 58,58 58,36 47,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,43.9 47,43.9 58,36 36,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,43.9 47,43.9 47,21.9 25,21.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,43.9 58,36 58,14 47,21.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"25,21.9 47,21.9 58,14 36,14\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,87.9 69,87.9 69,65.9 47,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,87.9 80,80 80,58 69,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 69,65.9 80,58 58,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,65.9 69,65.9 69,43.9 47,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 80,58 80,36 69,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"47,43.9 69,43.9 80,36 58,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,87.9 91,87.9 91,65.9 69,65.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"91,87.9 102,80 102,58 91,65.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 91,65.9 102,58 80,58\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,65.9 91,65.9 91,43.9 69,43.9\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"91,65.9 102,58 102,36 91,43.9\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"69,43.9 91,43.9 102,36 80,36\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,95.8 36,95.8 36,73.8 14,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,95.8 47,87.9 47,65.9 36,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,73.8 36,73.8 47,65.9 25,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,73.8 36,73.8 36,51.8 14,51.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 47,65.9 47,43.9 36,51.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"14,51.8 36,51.8 47,43.9 25,43.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,95.8 58,95.8 58,73.8 36,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,95.8 69,87.9 69,65.9 58,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 58,73.8 69,65.9 47,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,73.8 58,73.8 58,51.8 36,51.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,73.8 69,65.9 69,43.9 58,51.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"36,51.8 58,51.8 69,43.9 47,43.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,95.8 80,95.8 80,73.8 58,73.8\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"80,95.8 91,87.9 91,65.9 80,73.8\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1\"/><polygon points=\"58,73.8 80,73.8 91,65.9 69,65.9\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"47\" y=\"109.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0289",
+   "konu": "7.2.1",
+   "zorluk": 3,
+   "s": "Üstten görünümü verilen yapı, ayrıtı $2$ cm olan $10$ eş küpten oluşmuştur. Kareler üzerindeki sayılar, o sütundaki küp sayısını göstermektedir. Zemine değen yüzler dahil, yapının bütün dış yüzeyinin alanı kaç santimetrekaredir?",
+   "o": [
+    "112",
+    "34",
+    "136",
+    "240"
+   ],
+   "c": 2,
+   "a": "Üstten ve alttan $6$'şar kare görünür: $12$ yüz. Dört yandan görünen yüzler, komşu sütunlarla yükseklik farkları toplanarak bulunur: $22$ yüz. Toplam $34$ yüz vardır. Her yüz $2\\cdot2=4$ cm$^2$ olduğundan alan $34\\cdot4=136$ cm$^2$.",
+   "sekil": "<svg viewBox=\"0 0 150 78\"><rect x=\"14\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"38\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"62\" y=\"8\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"14\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"26\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"38\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"50\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><rect x=\"62\" y=\"32\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"74\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><text x=\"50\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">Ön</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0290",
+   "konu": "7.2.6",
+   "zorluk": 3,
+   "s": "Ayrıtı $24$ cm olan küp biçimindeki bir kap, yüksekliğinin $\\dfrac34$'üne kadar su ile doludur. Bu su, tabanı $36$ cm $\\times$ $32$ cm olan dikdörtgenler prizması biçimindeki boş bir kaba boşaltılıyor. İkinci kapta suyun yüksekliği kaç santimetre olur?",
+   "o": [
+    "16",
+    "9",
+    "18",
+    "12"
+   ],
+   "c": 1,
+   "a": "Küpteki su: $24\\cdot24\\cdot18=10\\,368$ cm$^3$. İkinci kabın taban alanı $36\\cdot32=1\\,152$ cm$^2$. Yükseklik $10\\,368\\div1\\,152=9$ cm.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0291",
+   "konu": "7.2.6",
+   "zorluk": 2,
+   "s": "Ayrıtı $6$ cm olan bir küp, bir yüzüne paralel iki kesikle $3$ eş dikdörtgenler prizmasına ayrılıyor. Parçaların yüzey alanları toplamı, küpün yüzey alanından kaç cm$^2$ fazladır?",
+   "o": [
+    "$144$",
+    "$72$",
+    "$108$",
+    "$216$"
+   ],
+   "c": 0,
+   "a": "Her kesik, iki yanındaki parçalarda birer yeni yüz oluşturur. İki kesikte $4$ yeni yüz olur; her biri $6\\cdot6=36$ cm$^2$'dir. Artış $4\\cdot36=144$ cm$^2$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0292",
+   "konu": "7.3.1",
+   "zorluk": 2,
+   "s": "Grafikte $10$ öğrencinin bir ayda okuduğu kitap sayıları gösterilmiştir. Bu verilerin aritmetik ortalaması ile ortancası arasındaki fark kaçtır?",
+   "o": [
+    "$0{,}6$",
+    "$1{,}1$",
+    "$1{,}9$",
+    "$0{,}1$"
+   ],
+   "c": 0,
+   "a": "Toplam: $1\\cdot2+2\\cdot3+3+5\\cdot4=31$; ortalama $3{,}1$. Sıralı veride $5.$ ve $6.$ değerler $2$ ve $3$: ortanca $2{,}5$. Fark $3{,}1-2{,}5=0{,}6$.",
+   "sekil": "<svg viewBox=\"0 0 300 86\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Okunan kitap sayısı</text><line x1=\"8\" y1=\"64\" x2=\"292\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"61\" x2=\"20\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"20\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"63.3\" y1=\"61\" x2=\"63.3\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"63.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><circle cx=\"63.3\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"63.3\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"106.7\" y1=\"61\" x2=\"106.7\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"106.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><circle cx=\"106.7\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"106.7\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"106.7\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"150\" y1=\"61\" x2=\"150\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"150\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><circle cx=\"150\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"193.3\" y1=\"61\" x2=\"193.3\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"193.3\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"236.7\" y1=\"61\" x2=\"236.7\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"236.7\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><circle cx=\"236.7\" cy=\"55\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"236.7\" cy=\"44\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"236.7\" cy=\"33\" r=\"4\" fill=\"#1E3BD6\"/><circle cx=\"236.7\" cy=\"22\" r=\"4\" fill=\"#1E3BD6\"/><line x1=\"280\" y1=\"61\" x2=\"280\" y2=\"67\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"280\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
+  },
+  {
+   "id": "7-0293",
+   "konu": "7.3.1",
+   "zorluk": 3,
+   "s": "Grafikte bir öğrencinin beş gün boyunca ders çalıştığı süreler saat olarak gösterilmiştir. Bu verilerin ortalama mutlak sapması kaç saattir?",
+   "o": [
+    "$0$",
+    "$4$",
+    "$1{,}2$",
+    "$6$"
+   ],
+   "c": 2,
+   "a": "Ortalama: $(2+4{,}5+6+3+4{,}5)\\div5=4$. Mutlak sapmalar: $2,\\ 0{,}5,\\ 2,\\ 1,\\ 0{,}5$; toplamları $6$. Ortalama mutlak sapma $6\\div5=1{,}2$.",
+   "sekil": "<svg viewBox=\"0 0 300 168\"><text x=\"150\" y=\"11\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Çalışma süresi (saat)</text><rect x=\"29\" y=\"112\" width=\"26\" height=\"38\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"42\" y=\"109\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><rect x=\"85\" y=\"64.5\" width=\"26\" height=\"85.5\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"98\" y=\"61.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4,5</text><rect x=\"141\" y=\"36\" width=\"26\" height=\"114\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"154\" y=\"33\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">6</text><rect x=\"197\" y=\"93\" width=\"26\" height=\"57\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"210\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><rect x=\"253\" y=\"64.5\" width=\"26\" height=\"85.5\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"266\" y=\"61.5\" font-size=\"9\" text-anchor=\"middle\" fill=\"#141B3F\">4,5</text><line x1=\"14\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"14\" y1=\"150\" x2=\"14\" y2=\"30\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"42\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Pzt</text><text x=\"98\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Sal</text><text x=\"154\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Çar</text><text x=\"210\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Per</text><text x=\"266\" y=\"163\" font-size=\"10\" text-anchor=\"middle\" fill=\"#141B3F\">Cum</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-01-04"
   }
- ]
+ ],
+ "min_surum": 2
 }

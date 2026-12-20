@@ -23,9 +23,18 @@
     var acik=false;try{acik=localStorage.getItem('mf-iz-onizle')==='1';if(acik){localStorage.removeItem('mf-iz-onizle');localStorage.removeItem('mf-olcum');}else{localStorage.setItem('mf-iz-onizle','1');localStorage.setItem('mf-olcum','1');}}catch(x){}
     // aynı hareket performans ölçümünü de açar/kapatır (js/32-olcum.js; rapor düğmesi sürüm yazısının altında görünür)
     try{window.dispatchEvent(new Event('mf-olcum-degisti'));}catch(x){}
-    var eski=e.textContent;e.textContent=acik?'Önizleme ve ölçüm kapandı':'Önizleme açık: tüm duraklar · ölçüm açık';setTimeout(function(){e.textContent=eski;},2500);
+    var eski=e.textContent;e.textContent=acik?'Önizleme ve ölçüm kapandı':'Önizleme açık: tüm duraklar · ölçüm açık';e.classList.add('goster');setTimeout(function(){e.textContent=eski;e.classList.remove('goster');},2500);
     window.dispatchEvent(new Event('mf-sinif-degisti'));});})();
   $('ay-tamam').addEventListener('click',kapatTikla);
+  // Uygulamayı paylaş: telefonun paylaşma ekranı; yoksa bağlantı panoya kopyalanır
+  (function(){var b=$('ay-paylas'),y=b&&b.querySelector('span');if(!b)return;
+    var M='MF Odak: YKS ve LGS için çalışma arkadaşın',L='https://play.google.com/store/apps/details?id=com.mustafaktoriyel.odak',eski=y.textContent,t=0;
+    function de(s){y.textContent=s;clearTimeout(t);t=setTimeout(function(){y.textContent=eski;},2500);}
+    function kopya(){var p;try{p=navigator.clipboard.writeText(M+' '+L);}catch(e){p=Promise.reject(e);}p.then(function(){de('Bağlantı kopyalandı');},function(){de('Paylaşılamadı');});}
+    b.addEventListener('click',function(){
+      if(!navigator.share){kopya();return;}
+      var p;try{p=navigator.share({title:'MF Odak',text:M,url:L});}catch(e){kopya();return;}
+      p.then(null,function(e){if(!(e&&e.name==='AbortError'))kopya();});});})();
   p.addEventListener('click',function(e){if(e.target===p)kapatTikla();});
   // sınıf: mevcut sınıf seçim sayfasını aç (07-sinif-sinav.js); kapanınca etiketi tazele
   $('ay-sinif').addEventListener('click',function(){var d=$('sn-deg');if(d)d.click();});

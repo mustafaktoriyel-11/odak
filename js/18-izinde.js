@@ -24,7 +24,7 @@
   function yerelJson(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(u);return r.json();});}
   // Android uygulaması: soru/müfredat/durak verisi siteden güncellenir (mağaza sürümü gerekmez).
   // Önce telefondaki son kopya (yoksa uygulamanın içindeki) anında kullanılır; site arkada kontrol edilir, yenisi bir sonraki açılışta gelir.
-  var UZAK='https://odak.mustafaktoriyel.com/',VERI_SURUM=1,UK='mf-veri-uzak',tazelendi={};
+  var UZAK='https://odak.mustafaktoriyel.com/',VERI_SURUM=2,UK='mf-veri-uzak',tazelendi={};
   function yerli(){try{return !!(window.Capacitor&&(window.Capacitor.isNativePlatform?window.Capacitor.isNativePlatform():window.Capacitor.platform!=='web'));}catch(e){return false;}}
   function gecerli(u,d){
     if(!d||typeof d!=='object')return false;
@@ -152,8 +152,8 @@
       if(r&&r.ids&&r.ids.length!==NS&&!r.bit&&r.cev&&r.cev.every(function(x){return x===null||x===undefined;})){delete v.g[gun];yaz(v);r=null;}
       if(r&&r.s===s&&r.ids&&r.ids.length)ids=r.ids;
       else{var S=window.IZINDE_SECIM;ids=(S?S.gununSeti(havuz,V.muf,s,gun,NS):[]).map(function(q){return q.id;});
-        // havuz boşluğu: daha önce çıkmış soru yerine (en çok 2) mantık sorusu
-        if(S&&S.gorulmus&&V.mn&&V.mn.length){var gor=S.gorulmus(gun),k=0;ids=ids.map(function(id){if(gor[id]&&k<MN_EN_FAZLA){var m=mnSoru(gun,k++);if(m)return m.id;}return id;});}
+        // havuz boşluğu: daha önce çıkmış soru yerine (en çok 2) mantık sorusu; bilerek konan genel tekrar (4+1, sömestr) değişmez
+        if(S&&S.gorulmus&&V.mn&&V.mn.length){var gor=S.gorulmus(gun),bil=S.bilincliTekrar?S.bilincliTekrar(gun):{},k=0;ids=ids.map(function(id){if(gor[id]&&!bil[id]&&k<MN_EN_FAZLA){var m=mnSoru(gun,k++);if(m)return m.id;}return id;});}
         if(dondur&&ids.length){v.g[gun]={s:s,ids:ids,cev:ids.map(function(){return null;})};yaz(v);}}
       var by={};havuz.forEach(function(q){by[q.id]=q;});(V.mn||[]).forEach(function(q){by[q.id]=q;});
       return ids.map(function(id){return by[id];}).filter(Boolean);
