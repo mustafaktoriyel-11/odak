@@ -17,6 +17,7 @@ def ceza(G):
     for i,g in enumerate(G):
         k=[x['_k'] for x in g]; z=sorted(x['soru']['zorluk'] for x in g)
         t+=30*(4-len(set(k)))+6*abs(sum(z)-8)+(8 if len(set(z))<2 else 0)+(5 if z[0]==3 or z.count(3)>2 else 0)
+        t+=0 if any(a[:3] in('M.2','M.4') for a in k) else 60  # günde en az bir geometri
         for a in set(k):
             if a!='M.2.7' and a in son: t+=max(0,5-(i-son[a]))**2
             son[a]=i
