@@ -2659,7 +2659,9 @@ html.mf-gece :is(#sq-defterler,.nd-ani-ctx) .sq-df.bos .df-sayfa{box-shadow:1px 
 .ay-paylas .ic{width:18px;height:18px}
 
 /* v359: koç kodunu kaldırma (Ayarlar › Koç takibi) */
-.ay-koc-kaldir{color:#C0392B}html.mf-gece .ay-koc-kaldir{color:#FFB3AB}
+.ay-koc{text-align:center;margin:2px 0 0}.ay-koc[hidden]{display:none}
+.ay-koc-kaldir{border:0;background:none;padding:6px 10px;font:inherit;font-size:11.5px;font-weight:400;color:var(--z-7a8099);opacity:.55;cursor:pointer}
+html.mf-gece .ay-koc-kaldir{color:var(--m-d3d9ee);opacity:.4}
 .kk-gir{display:block;width:100%;box-sizing:border-box;min-height:46px;padding:10px 14px;border:1px solid var(--m-b8c5ff);border-radius:12px;background:#fff;color:var(--z-27325e);font:inherit;font-size:16px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
 html.mf-gece .kk-gir{background:var(--z-141a40);border-color:var(--z-2f3970);color:var(--m-e6eafa)}
 #kk-kod{white-space:nowrap;user-select:all;-webkit-user-select:all}
