@@ -117,6 +117,14 @@ var zil=null,saat=$('pm-saat');
 if(saat){zil=document.createElement('button');zil.type='button';zil.id='bl-zil';zil.className='bl-zil';zil.hidden=true;zil.setAttribute('aria-label','Bildirim ayarları');
  zil.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1z"/></svg>';
  saat.appendChild(zil);zil.addEventListener('click',function(){satir.click();});}
+// Sayaç çalışırken satır sayaç sayfasında katlanmış olabilir (js/14-sayac-katla.js); Ayarlar'a taşınınca katlama orada açılmaz, burada kaldırılır
+function katlamaCoz(e){
+ e._oeTok=(e._oeTok||0)+1;   // süren geçişin bitir zamanlayıcısı artık yazmasın
+ if(e._flO){try{e._flO.cancel();}catch(_){}e._flO=null;}
+ e._oeK=0;e._oeH2=null;e.inert=false;e.removeAttribute('aria-hidden');
+ e.classList.remove('oe-kt','oe-kapan','seans-gizli');
+ e.style.height='';e.style.overflow='';e.style.boxSizing='';
+}
 function satirGuncelle(){
  var a=oku(),et=$('bl-et'),kutu=satir.parentNode;
  if(!HAZIR){if(kutu)kutu.hidden=true;return;}
@@ -125,7 +133,7 @@ function satirGuncelle(){
   if(!kutu._yer){kutu._yer=document.createComment('bl');kutu.parentNode.insertBefore(kutu._yer,kutu);}
   // Bildirim açılana kadar sıkı modun üstünde uyarı olarak durur (öncelik öğrenciye açtırmak); açılınca Ayarlar'a taşınır
   var ayBl=$('ay-bl'),sik=$('pm-sik-k'),ayara=(acikMi||desteksiz)&&ayBl;
-  if(ayara){if(kutu.parentNode!==ayBl)ayBl.appendChild(kutu);ayBl.hidden=false;kutu.classList.remove('bl-uyar','bl-alt');}
+  if(ayara){if(kutu.parentNode!==ayBl){ayBl.appendChild(kutu);katlamaCoz(kutu);}ayBl.hidden=false;kutu.classList.remove('bl-uyar','bl-alt');}
   else if(sik){if(kutu.nextSibling!==sik)sik.parentNode.insertBefore(kutu,sik);if(ayBl)ayBl.hidden=true;kutu.classList.add('bl-uyar');kutu.classList.remove('bl-alt');}
   kutu.hidden=false;
  }
