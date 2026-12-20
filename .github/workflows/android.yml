@@ -168,7 +168,7 @@ jobs:
       - name: Hata olursa ML Kit paket adlarını yaz
         if: failure()
         run: |
-          for a in $(find ~/.gradle/caches -name 'digital-ink-recognition*.aar' | sort -u); do echo "== $a"; mkdir -p /tmp/ml && unzip -qo "$a" classes.jar -d /tmp/ml && unzip -l /tmp/ml/classes.jar | grep -o 'com/google/mlkit/vision/digitalink/.*class' | grep -v '\$\|/internal/' ; done
+          for a in $(find ~/.gradle/caches -name 'digital-ink*.aar' | sort -u); do echo "== $a"; mkdir -p /tmp/ml && unzip -qo "$a" classes.jar -d /tmp/ml && unzip -l /tmp/ml/classes.jar | grep -o 'com/google/mlkit/vision/digitalink/.*class' | grep -v '\$\|/internal/' ; done
 
       - name: 16 KB bellek sayfası denetimi (64 bit yerel kitaplıklar)
         run: |

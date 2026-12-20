@@ -15,9 +15,9 @@ import com.google.mlkit.vision.digitalink.recognition.DigitalInkRecognitionModel
 import com.google.mlkit.vision.digitalink.recognition.DigitalInkRecognizer;
 import com.google.mlkit.vision.digitalink.recognition.DigitalInkRecognizerOptions;
 import com.google.mlkit.vision.digitalink.recognition.Ink;
-import com.google.mlkit.vision.digitalink.recognition.RecognitionCandidate;
+import com.google.mlkit.vision.digitalink.common.RecognitionCandidate;
 import com.google.mlkit.vision.digitalink.recognition.RecognitionContext;
-import com.google.mlkit.vision.digitalink.recognition.RecognitionResult;
+import com.google.mlkit.vision.digitalink.common.RecognitionResult;
 import com.google.mlkit.vision.digitalink.recognition.WritingArea;
 import org.json.JSONArray;
 import org.json.JSONException;
