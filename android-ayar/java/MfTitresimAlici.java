@@ -9,7 +9,7 @@ import android.content.Intent;
  * Titreşim "alarm" olarak işaretlenir: telefon sessizde, kilitli ya da uçak modunda olsa da titrer
  * (bildirim kanalının titreşimi sessiz modda Android tarafından kapatılıyor).
  * Uygulama açıkken kendi alarmı zaten titreştiriyorsa (son 5 sn) ikinci kez titretmez.
- * v359: arkadayken / kilitliyken π Çanı'nı da çalar (MfKilitPlugin.zilCal; v364'ten beri zil modundan bağımsız, alarm sesiyle).
+ * v359: arkadayken / kilitliyken π Çanı'nı da çalar (MfKilitPlugin.zilCal; telefon sessiz/titreşimdeyse yalnız titreşim).
  */
 public class MfTitresimAlici extends BroadcastReceiver {
     @Override

@@ -352,7 +352,8 @@
   }
   function alarmDurdur(yeniden){
     clearInterval(alarmT);clearInterval(alarmN);alarmT=alarmN=null;if(!yeniden)zilTak();
-    if(navigator.vibrate)navigator.vibrate(0);if(window.MF_TITRET_DUR)window.MF_TITRET_DUR();
+    // v365: yeniden=true alarm ekranı açılırken çağrılır: telefonun başlattığı yerel zil (MfTitresimAlici) susturulmaz; yalnız gerçek durdurmada (Tamam) susar
+    if(navigator.vibrate)navigator.vibrate(0);if(window.MF_TITRET_DUR)window.MF_TITRET_DUR(yeniden);
     if(zilA&&!zilA.muted){try{zilA.pause();}catch(e){}}zilWaDur();
     var a=$('alarm');if(a)a.classList.remove('acik','sakin');
     try{if(navigator.serviceWorker&&!window.Capacitor)navigator.serviceWorker.ready.then(function(r){r.getNotifications({tag:'mf-odak'}).then(function(ns){ns.forEach(function(n){n.close();});});});}catch(e){}

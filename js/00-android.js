@@ -135,7 +135,7 @@
     // alarm titreşimi (yerel): sessiz, kilitli ya da uçak modunda da bitişte titrer
     function titresimKur(s){try{if(s&&s.calisiyor&&!s.serbest&&s.zaman>Date.now()+3000)KL.titresimKur({zaman:s.zaman}).catch(function(){});else KL.titresimIptal().catch(function(){});}catch(e){}}
     window.MF_TITRET=function(){try{KL.titret().catch(function(){});}catch(e){}};
-    window.MF_TITRET_DUR=function(){try{KL.titretDur().catch(function(){});}catch(e){}try{KL.zilSustur().catch(function(){});}catch(e){}};   // v359: yerel zil de susar
+    window.MF_TITRET_DUR=function(yeniden){try{KL.titretDur().catch(function(){});}catch(e){}if(!yeniden){try{KL.zilSustur().catch(function(){});}catch(e){}}};   // v359: yerel zil de susar; v365: alarm ekranı açılırken değil
     function sureBildirim(s){titresimKur(s);if(!LNp)return;
       LNp.cancel({notifications:[{id:7100}]}).catch(function(){}).then(function(){
         if(!(s&&s.calisiyor&&!s.serbest&&s.zaman>Date.now()+3000))return;
