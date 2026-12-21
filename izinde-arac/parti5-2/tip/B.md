@@ -1,0 +1,24 @@
+# Tip listesi B: 5. sınıf, 56 soru, konu "5.1.4". "z" sütunundaki her sayı bir soru demektir. En az 20'sinde şekil ("dogru", "serit", "yuzluk", "pay", "tablo") olsun.
+SINIR (hepsi): kesirlerle ve ondalıklarla toplama, çıkarma, çarpma, bölme YOK (kökte de çözümde de); "geriye kalan" yalnız eş parça ya da yüzlük kart kare sayısıyla bulunur. İçler dışlar çarpımı, EKOK/EBOB, oran-orantı, devirli ondalık, yuvarlama, basamak adı (onda birler, yüzde birler), negatif sayı, %100'den büyük yüzde, indirim/KDV hesabı YOK.
+Ondalık gösterim en çok 2 basamak. Ondalık/yüzdeye çevrilen kesrin paydası 2, 4, 5, 10, 20, 25, 50 ya da 100; yol: paydayı 10 ya da 100 yapan denk kesir. Doğal sayılarla dört işlem serbest. Harfli denklem yok (boş kutu olur).
+Şekiller çizilen kesri doğrudan yazmasın; şekli bakınca cevap yazılı olarak görünmesin. En çok 3 soru "Kim yanlış yapmıştır / hangi öğrenci" kalıbında olsun. Aynı sayı çiftleri (3/4=0,75=%75, 2/5=0,4) iki sorudan çok kullanılmasın. Kesirlerle kurulan bağlamlar çeşitli olsun: pizza/pasta en çok 2.
+Karşılaştırma yolları: eşit payda, eşit pay, yarıma/bütüne yakınlık, denk kesir (biri diğerinin katı olan ya da 10/100'e tamamlanan paydalar), ondalık/yüzdeye çevirme, sayı doğrusu, model. Bunlarla çözülemeyen ikili (ör. 5/7 ile 8/11) sorma. Yalnız gösterim çevirten soru yazma (başka yazar yazıyor); her soru büyüklük karşılaştırsın.
+## 5.1.4 Farklı gösterimlerle verilen kesirleri karşılaştırma ve sıralama
+Hatalar: paydası büyük olanı büyük sanma; pay ve payda farkına bakma (5/6 ile 7/8'i eşit sanma); 0,35 > 0,4 sanma (basamak sayısı); 0,5 ile %5'i eşit sanma; farklı büyüklükteki bütünleri kesirle karşılaştırma; tam kısma bakmama; sıralamayı ters yazma; "en erken/en hızlı"da küçük olanı seçmeyi unutma.
+- B1 | z 1,1,1,1,2,2 | Eşit paydalı, eşit paylı kesirler, birim kesir; neden büyük olduğunun gerekçesi.
+- B2 | z 1,1,2,2,2,3 | Yarıma ve bütüne göre yer; "yarımdan büyük" olanlar; bütüne eksik kalan parça (1/6 mı 1/8 mi).
+- B3 | z 1,1,2,2,2,3 | Denk kesirle karşılaştırma; tam sayılı-bileşik; iki model.
+- B4 | z 1,1,1,2,2,2,3 | Ondalık gösterimleri karşılaştırma (2,3 ile 2,30 ile 2,28 gibi); süre, uzunluk, kütle ölçümleri.
+- B5 | z 1,1,2,2,2,3 | İki farklı gösterim (kesir-yüzde, yüzde-ondalık, tam sayılı-ondalık).
+- B6 | z 1,1,2,2,2,2,3 | Üç-dört değeri sıralama; ortadaki, ikinci büyük; sembolle sıralama.
+- B7 | z 1,1,2,2,2,3,3 | Sayı doğrusunda yer; iki değer arasında olan; hangisi verilen değere daha yakın (birim parça sayarak); yakınlaştırılmış aralık ("yazi" ile uç).
+- B8 | z 2,2,2,3,3 | Eksik pay, payda ya da rakam; koşula uyan kaç doğal sayı var.
+- B9 | z 2,2,3 | Gerçek yaşam kararı: farklı gösterimlerle yazılmış veriler, tablo; bütünler farklıysa yalnız kesirle karar verilemez.
+- B10 | z 2,2,3 | Genelleme: "her zaman doğru mu", karşı örnek, iddiayı sayı doğrusu ya da modelle çürütme.
+
+## ZATEN VAR (bunlara benzer yazma)
+
+## Onaylanan ölçü (düzeyi, dili, hata yazımını örnek al; konusu farklı olabilir)
+{"s": "$A$ makinesi her $12$ dakikada, $B$ makinesi her $18$ dakikada bir sinyal verir. Belirli bir anda $A$'nın son sinyalinin üzerinden $4$ dakika, $B$'nin son sinyalinin üzerinden $10$ dakika geçmiştir. Bu andan itibaren $100$ dakika içinde ($100.$ dakika dahil) iki makine kaç kez aynı anda sinyal verir?", "o": ["4", "3", "2", "5"], "dogru": "3", "hata": ["$100\\div36$ sonucunu yukarı yuvarlayıp ($3$) başlangıç anını da ekleyerek $4$ bulur.", "DOĞRU", "İlk ortak sinyali ($8.$ dakika) atlar, yalnız $36$'nın katlarını ($36$ ve $72$) sayar.", "Yalnız $B$ makinesine bakar ($100\\div18$ işleminin tam kısmı $5$)."], "a": "$A$ $12-4=8$, $B$ $18-10=8$ dakika sonra sinyal verir; ilk ortak sinyal $8.$ dakikadadır. Sonra ortak sinyaller $12$ ve $18$'in en küçük ortak katı olan $36$ dakikada bir gelir: $8,\\ 44,\\ 80$ ($116>100$). Toplam $3$ kez."}
+{"s": "Bir torbada yalnızca sarı, yeşil ve kırmızı toplam 12 top vardır. Her renkten en az bir top vardır. Sarı top sayısı yeşil top sayısından, yeşil top sayısı kırmızı top sayısından fazladır. Torbada en çok kaç sarı top olabilir?", "o": ["11", "10", "8", "9"], "dogru": "9", "hata": ["Yeşil topun hiç olmayabileceğini düşünmüş.", "Yeşilin kırmızıdan fazla olması koşulunu atlayıp ikisini 1 almış.", "Yeşili kırmızıdan 2 fazla alarak gereğinden fazla top ayırmış.", "DOĞRU"], "a": "Sarı en çok olsun diye diğerleri en az olmalı: kırmızı 1, yeşil 2. Sarı $12-1-2=9$ olur; $9>2>1$ koşulu sağlanır."}
+{"s": "Bozuk bir musluk her saniye $1$ damla su damlatmaktadır. $20$ damla suyun hacmi $1$ mL olduğuna göre bu musluktan bir günde kaç litre su boşa akar?", "o": ["$4\\,320$", "$432$", "$4{,}32$", "$43{,}2$"], "dogru": "$4{,}32$", "hata": ["Sonucu mL olarak bırakır, litreye çevirmez.", "$1$ litreyi $10$ mL sanır.", "DOĞRU", "$1$ litreyi $100$ mL sanır."], "a": "Bir günde $24\\cdot60\\cdot60=86\\,400$ damla akar. $86\\,400\\div20=4\\,320$ mL su eder. $1$ litre $1\\,000$ mL olduğundan $4\\,320$ mL $=4{,}32$ litredir."}
