@@ -168,7 +168,7 @@ public class MfKilitPlugin extends Plugin {
     // ---------- v359: yerel π Çanı (arkadayken / kilitliyken) ----------
     // Sıkı modda tur kararı uygulamaya dönünce verildiği için web zili kilitliyken hiç çalmıyordu; bildirim sesi de izin isterdi.
     // Bitişte AlarmManager -> MfTitresimAlici -> zilCal: 30 sn boyunca π Çanı döngüde, uygulama açılınca / Tamam'da susar.
-    // Telefon sessiz ya da titreşimdeyse ses çalmaz (yalnız titreşim): sınıfta sessizdeki telefon ötmesin.
+    // v364: zil modundan bağımsız çalar (alarm sesi); titreşim ayrıca MfTitresimAlici'de.
     static final long ZIL_MS = 30000;
     private static MediaPlayer zilMp;
     private static Runnable zilBitti;
@@ -178,8 +178,8 @@ public class MfKilitPlugin extends Plugin {
         zilDur();
         try {
             if (onde) { if (sonra != null) sonra.run(); return; }
-            AudioManager am = c.getSystemService(AudioManager.class);
-            if (am == null || am.getRingerMode() != AudioManager.RINGER_MODE_NORMAL) { if (sonra != null) sonra.run(); return; }
+            // v364: telefonun zil modu (sessiz / titreşim) artık engel değil. Mustafa'nın telefonu hep titreşimde; v363'te bu yüzden hiç zil yoktu
+            // (web zili de arkadayken susturulmuştu). v358'deki gibi çalar; alarm sesi (USAGE_ALARM) çalar saatler gibi zil modundan bağımsızdır.
             int id = c.getResources().getIdentifier("mf_alarm", "raw", c.getPackageName());
             if (id == 0) { if (sonra != null) sonra.run(); return; }
             MediaPlayer mp = new MediaPlayer();
