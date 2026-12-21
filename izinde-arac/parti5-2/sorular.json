@@ -17,8 +17,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A1",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
   "hata": [
    "Son dairede boyalı yerine boyasız dilim sayısını pay yazar.",
    "DOĞRU",
@@ -44,8 +44,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A1",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
   "hata": [
    "Tam boyalı şeridi tek parça sayıp diğer $2$ parçayı ekler.",
    "Boyasız parçalar dahil iki şeridin bütün parçalarını sayar.",
@@ -71,8 +71,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A1",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
   "hata": [
    "Boyalı kare sayısı ile paydayı toplar.",
    "DOĞRU",
@@ -98,8 +98,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A1",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
   "hata": [
    "$4$ bütündeki tüm parçaları sayar, boyalı olanları çıkarmaz.",
    "Zaten boyalı olan parça sayısını yazar.",
@@ -124,8 +124,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A1",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
   "hata": [
    "Tam kısım ile payı çarpmakla yetinir.",
    "Tam kısmı payla çarpıp paydayı ekler.",
@@ -151,8 +151,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A2",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
   "hata": [
    "DOĞRU",
    "Paydaya iki sayı arasındaki ara çizgilerin sayısını yazar.",
@@ -178,8 +178,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A2",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
   "hata": [
    "Ara çizgilerin sayısını payda sanır.",
    "$3$'ü geçtiğini fark etmez, tam kısmı $2$ olarak bırakır.",
@@ -205,8 +205,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A2",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
   "hata": [
    "Tam kısmı bir eksik alır.",
    "$8$ içinde $3$'ün sayısını $3$ alıp kalanı $2$ yazar.",
@@ -232,8 +232,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A2",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
   "hata": [
    "$0$ ile $3$ arasının tamamını bir bütün sayar.",
    "Uçlar dahil çizgileri sayıp paydaya yazar.",
@@ -259,8 +259,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A2",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
   "hata": [
    "DOĞRU",
    "$3$'ü doğru bulur ama kalan parçayı $\\dfrac{1}{8}$ birim sanır.",
@@ -285,8 +285,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A3",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
   "hata": [
    "Yalnız artan gözlemeden düşen payı yazar.",
    "Kişi sayısını gözleme sayısına böler.",
@@ -311,8 +311,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A3",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
   "hata": [
    "Yalnız $2$ tam metreden çıkan parçaları sayar.",
    "Tam kısım ile payı toplar.",
@@ -338,8 +338,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A3",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
   "hata": [
    "Üçüncü kabı da tam dolu sayar.",
    "Üçüncü kaptaki $2$ parçayı $2$ bardak sayar.",
@@ -364,8 +364,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A3",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
   "hata": [
    "DOĞRU",
    "Kalanı değil kâselere konulan miktarı yazar.",
@@ -390,8 +390,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A4",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
   "hata": [
    "Yalnız payı $4$ ile genişletir.",
    "Payı $4$, paydayı $3$ ile çarpar.",
@@ -416,8 +416,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A4",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
   "hata": [
    "Payı $4$'e, paydayı $5$'e böler.",
    "DOĞRU",
@@ -443,8 +443,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A4",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
   "hata": [
    "Paydaya eklenen $9$'u paya da ekler.",
    "DOĞRU",
@@ -470,8 +470,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A4",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
   "hata": [
    "Yalnız en boyunca bakar: $6$ sütunun $3$'ü.",
    "DOĞRU",
@@ -496,8 +496,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A4",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
   "hata": [
    "Paydaya eklediği $18$'i paya da ekler.",
    "Paydanın $30$'dan küçük olması koşulunu gözden kaçırır.",
@@ -522,8 +522,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A4",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
   "hata": [
    "Kesri sadeleştirip bulduğu payı yazar.",
    "$25$'i $10$'un $2$ katı sayıp payı $2$ ile çarpar.",
@@ -548,8 +548,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A4",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
   "hata": [
    "$40$'ı payda sanıp bu paydalı denk kesrin payını bulur.",
    "Paydayı değil payı yazar.",
@@ -575,8 +575,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A5",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
   "hata": [
    "$\\dfrac{7}{100}$ kesrini $0{,}7$ yazar.",
    "Boyasız kısmı yazar.",
@@ -601,8 +601,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A5",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
   "hata": [
    "Payı ve paydayı virgülle yan yana yazar.",
    "$1$ tamı doğru bulur ama $\\dfrac{3}{10}$'u $0{,}03$ yazar.",
@@ -627,8 +627,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A5",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
   "hata": [
    "$0{,}6$'yı $6$ kare sanır.",
    "DOĞRU",
@@ -654,8 +654,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A5",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
   "hata": [
    "Tam boyalı kartı hesaba katmaz.",
    "Paydayı $10$ sanır.",
@@ -680,8 +680,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A5",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
   "hata": [
    "Deniz gibi, $\\dfrac{5}{100}$ ile $0{,}5$'i eşit sanır.",
    "DOĞRU",
@@ -707,8 +707,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A5",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
   "hata": [
    "DOĞRU",
    "$2{,}3$'teki çizgiyi de bir parça sayar.",
@@ -733,8 +733,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A5",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
   "hata": [
    "$2{,}08$'i $2{,}8$ sanıp boyasız kareleri sayar.",
    "DOĞRU",
@@ -759,8 +759,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A6",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
   "hata": [
    "Pay ve paydayı virgülden sonra yan yana yazar.",
    "DOĞRU",
@@ -785,8 +785,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A6",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
   "hata": [
    "$0{,}45$'i $\\dfrac{45}{10}$ olarak yazar.",
    "Payı $5$'e, paydayı $4$'e böler.",
@@ -811,8 +811,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A6",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
   "hata": [
    "Kilometre sayısını kare sayısı sanır.",
    "Yürünmeyen kısmın karelerini yazar.",
@@ -837,8 +837,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A6",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
   "hata": [
    "DOĞRU",
    "Paydası $50$ olduğu için iki basamak gerektiğini sanır, kesri sadeleştirmez.",
@@ -863,8 +863,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A6",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
   "hata": [
    "Toplam yerine paydadan payı çıkarır.",
    "Yalnız $2$ ile bir kez sadeleştirip bırakır.",
@@ -1393,8 +1393,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A10",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
   "hata": [
    "Dilim sayıları $25$ içermediği için daireyi yanlış sanır.",
    "Yüzlük kartta $0{,}25$'in $25$ kare olduğunu bilmez.",
@@ -1420,8 +1420,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A10",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
   "hata": [
    "Boyalı dilimlerle boyasız dilimleri karıştırır.",
    "Kesri, boyalının boyasıza oranı olarak okur.",
@@ -1447,8 +1447,8 @@
    "kaynak": "ozgun"
   },
   "tip": "A10",
-  "hafta": "2027-03-01",
-  "ilk": "2027-03-15",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
   "hata": [
    "$2\\dfrac{1}{4}$'te tam kısmı payla çarpıp paydayı ekler.",
    "$0{,}25=\\dfrac{1}{4}$'ün payındaki $1$'i dilim sayısı sanır.",
