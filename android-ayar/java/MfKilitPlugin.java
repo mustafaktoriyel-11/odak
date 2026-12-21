@@ -3,11 +3,6 @@ package com.mustafaktoriyel.odak;
 import android.Manifest;
 import android.app.AlarmManager;
 import android.media.AudioAttributes;
-import android.media.AudioManager;
-import android.media.MediaPlayer;
-import android.content.res.AssetFileDescriptor;
-import android.os.Handler;
-import android.os.Looper;
 import android.os.VibrationAttributes;
 import android.os.VibrationEffect;
 import android.os.Vibrator;
@@ -75,13 +70,6 @@ public class MfKilitPlugin extends Plugin {
         };
         ContextCompat.registerReceiver(c, alici, new IntentFilter(EYLEM), ContextCompat.RECEIVER_NOT_EXPORTED);
     }
-
-    // v359: uygulama önde mi (önteyken bitişi web tarafı çalar; arkadayken / kilitliyken yerel zil)
-    static volatile boolean onde = false;
-    @Override
-    protected void handleOnResume() { onde = true; zilDur(); }
-    @Override
-    protected void handleOnPause() { onde = false; }
 
     @Override
     protected void handleOnDestroy() {
@@ -164,51 +152,6 @@ public class MfKilitPlugin extends Plugin {
         NotificationManagerCompat.from(getContext()).cancel(NO);
         call.resolve();
     }
-
-    // ---------- v359: yerel π Çanı (arkadayken / kilitliyken) ----------
-    // Sıkı modda tur kararı uygulamaya dönünce verildiği için web zili kilitliyken hiç çalmıyordu; bildirim sesi de izin isterdi.
-    // Bitişte AlarmManager -> MfTitresimAlici -> zilCal: 30 sn boyunca π Çanı döngüde, uygulama açılınca / Tamam'da susar.
-    // Telefon sessiz ya da titreşimdeyse ses çalmaz (yalnız titreşim); zil modu normalse alarm sesiyle (USAGE_ALARM) çalar.
-    static final long ZIL_MS = 30000;
-    private static MediaPlayer zilMp;
-    private static Runnable zilBitti;
-    private static final Handler ana = new Handler(Looper.getMainLooper());
-
-    static synchronized void zilCal(Context c, Runnable sonra) {
-        zilDur();
-        try {
-            if (onde) { if (sonra != null) sonra.run(); return; }
-            // v365 (Mustafa): telefon sessiz ya da titreşimdeyse ses yok, yalnız titreşim (MfTitresimAlici zaten titretir); zil modu normalse π Çanı.
-            AudioManager am = c.getSystemService(AudioManager.class);
-            if (am == null || am.getRingerMode() != AudioManager.RINGER_MODE_NORMAL) { if (sonra != null) sonra.run(); return; }
-            int id = c.getResources().getIdentifier("mf_alarm", "raw", c.getPackageName());
-            if (id == 0) { if (sonra != null) sonra.run(); return; }
-            MediaPlayer mp = new MediaPlayer();
-            mp.setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_ALARM)
-                .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION).build());
-            AssetFileDescriptor f = c.getResources().openRawResourceFd(id);
-            mp.setDataSource(f.getFileDescriptor(), f.getStartOffset(), f.getLength());
-            f.close();
-            mp.setLooping(true);
-            mp.prepare();
-            mp.start();
-            zilMp = mp;
-            zilBitti = sonra;
-            ana.postDelayed(MfKilitPlugin::zilDur, ZIL_MS);
-        } catch (Exception e) { zilDur(); if (sonra != null) sonra.run(); }
-    }
-
-    static synchronized void zilDur() {
-        ana.removeCallbacksAndMessages(null);
-        MediaPlayer mp = zilMp; zilMp = null;
-        if (mp != null) { try { mp.stop(); } catch (Exception e) { } try { mp.release(); } catch (Exception e) { } }
-        Runnable r = zilBitti; zilBitti = null;
-        if (r != null) { try { r.run(); } catch (Exception e) { } }
-    }
-
-    /** Tamam'a basılınca / tur iptalinde yerel zili sustur */
-    @PluginMethod
-    public void zilSustur(PluginCall call) { zilDur(); call.resolve(); }
 
     // ---------- Alarm titreşimi (sessiz modda da çalışır) ----------
     /** Kilitli / arka planda bitişte: ~7 sn (0,7 sn titre, 0,5 sn dur) */

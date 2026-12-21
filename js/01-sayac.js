@@ -326,6 +326,7 @@
   }
   var alarmT=null,alarmN=null,alarmBit=0,zilSon=0;   // zilSon: zilin gerçekten çaldığı son an
   function alarmBaslat(odakti,uzun,ozelB,ozelM){
+    var sessiz=!!sikCaldi&&!document.hidden&&Date.now()-sikCaldi<6*3600000;sikCaldi=0;   // v366: sıkı mod uyarısı dışarıdayken çaldı; dönüşte ikinci kez çalmasın
     alarmDurdur(true);$('alarm').classList.remove('sakin');
     var B=ozelB||(odakti?T.bitOdak:T.bitMola),M=ozelM||(odakti?(uzun?T.bitOdakU:T.bitOdakM):T.bitMolaM);
     $('alarm-b').textContent=B;$('alarm-p').textContent=M;$('alarm-pr').hidden=true;
@@ -338,6 +339,7 @@
       else if(navigator.vibrate)navigator.vibrate([300,150,300,150,300,150,300,150,300,150,300,150,300]);
     }
     if(!document.hidden&&window.MF_SURE_GORULDU)window.MF_SURE_GORULDU();
+    if(sessiz){tutGuncelle();return;}
     zilSon=0;tur();alarmT=setInterval(tur,3000);tutGuncelle();
     // bildirim bir kez gelir; yalnız zil duyulamıyorsa (tarayıcı arka planda sesi engellediyse) 2 sn'de bir yinelenir: iki alarm üst üste çalmasın
     bildir(B,M);alarmN=setInterval(function(){if(document.hidden&&Date.now()-zilSon>4500)bildir(B,M);},2000);
@@ -352,8 +354,7 @@
   }
   function alarmDurdur(yeniden){
     clearInterval(alarmT);clearInterval(alarmN);alarmT=alarmN=null;if(!yeniden)zilTak();
-    // v365: yeniden=true alarm ekranı açılırken çağrılır: telefonun başlattığı yerel zil (MfTitresimAlici) susturulmaz; yalnız gerçek durdurmada (Tamam) susar
-    if(navigator.vibrate)navigator.vibrate(0);if(window.MF_TITRET_DUR)window.MF_TITRET_DUR(yeniden);
+    if(navigator.vibrate)navigator.vibrate(0);if(window.MF_TITRET_DUR)window.MF_TITRET_DUR();
     if(zilA&&!zilA.muted){try{zilA.pause();}catch(e){}}zilWaDur();
     var a=$('alarm');if(a)a.classList.remove('acik','sakin');
     try{if(navigator.serviceWorker&&!window.Capacitor)navigator.serviceWorker.ready.then(function(r){r.getNotifications({tag:'mf-odak'}).then(function(ns){ns.forEach(function(n){n.close();});});});}catch(e){}
@@ -361,7 +362,6 @@
   }
   $('alarm-tamam').addEventListener('click',function(){alarmDurdur();setTimeout(function(){try{if(window.MF_IZIN&&!sikiAktif())window.MF_IZIN.sor();}catch(e){}},700);});   // sakin an: bitiş ekranı kapanınca izin kartı (3 tur sonra)
   function zil(){
-    if(window.MF_YEREL_ZIL&&document.hidden)return;   // v359: Android'de arkadayken / kilitliyken zili telefon çalar (MfTitresimAlici)
     try{zilHazir();zilA.muted=false;zilA.currentTime=0;var p=zilA.play();if(p&&p.then)p.then(function(){zilSon=Date.now();},zilEski);}catch(e){zilEski();}
   }
   function acKapat(c){try{if(c&&c.state!=='closed'){var p=c.close();if(p&&p.catch)p.catch(function(){});}}catch(e){}}
@@ -444,7 +444,7 @@
     ciz();
   }
   function basla(){   // Başla hiçbir izin sormaz (izinler birkaç tur sonra, 00-android.js › MF_IZIN)
-    zilHazir();waHazir();if(d.mod==='odak'&&d.kalan===d.toplam)d.serbest=$('pm-odak').value==='serbest';d.calisiyor=true;d.bitis=Date.now()+d.kalan;if(d.mod==='odak'&&!d.ders)d.ders=$('pm-ders').value;kaydet();sesGuncelle();ciz();}
+    sikCaldi=0;zilHazir();waHazir();if(d.mod==='odak'&&d.kalan===d.toplam)d.serbest=$('pm-odak').value==='serbest';d.calisiyor=true;d.bitis=Date.now()+d.kalan;if(d.mod==='odak'&&!d.ders)d.ders=$('pm-ders').value;kaydet();sesGuncelle();ciz();}
   // --- dugme incelikleri: titresim, cift dokunma korumasi, basili tutarak bitir ---
   function titre(ms){try{if(navigator.vibrate)navigator.vibrate(ms);}catch(e){}}
   var sonBas=0,tutSon=0,tutOk=false,tutT=null,ipT=null,sf=$('pm-sifir');
@@ -573,6 +573,7 @@
     else if(!gerek&&wl){try{wl.release();}catch(e){}wl=null;}
   }
   function curut(cikis){
+    sikCaldi=0;   // v366: tur sayılmadı, bitiş zili yok; sonraki tur normal çalsın
     var basla=d.bitis-d.toplam,dk=Math.max(0,(cikis-basla)/60000),ders=d.mod==='deneme'?SINAV[sinavKod()].ad+' Deneme':(d.ders||$('pm-ders').value);
     kayitEkle(dk,ders,false,d.mod==='deneme');
     var k=oku(KAYIT_K,{}),g=gun(Date.now());if(!k[g])k[g]={dk:0,p:0,d:{}};k[g].c=(k[g].c||0)+1;yaz(KAYIT_K,k);
@@ -619,13 +620,16 @@
     $('sik-sor-p').textContent='Sıkı moddayken '+(dk>=1?dk+' dakika':Math.round(uzak/1000)+' saniye')+' uygulamanın dışındaydın. Telefonu kilitleyip bıraktıysan turun '+(kalanMs()<=0?'sayılır.':'devam eder.');
     sikSorC=c;$('sik-sor').classList.add('acik');
   }
-  var sikSorC=0,sikZilB=0;
-  // v359: sıkı modda tur dışarıdayken biterse kayıt kararı dönüşe kadar bekler ama zil beklemez (web; Android'de zili telefon çalar)
+  var sikSorC=0,sikZilB=0,sikCaldi=0;
+  // v366 (Mustafa): sıkı modda tur dışarıdayken (kilitli ya da başka uygulamada) biterse uyarı dönüşü BEKLEMEZ: normal moddaki uyarının aynısı
+  // (alarmBaslat: zil + MF_TITRET, aynı ses/titreşim kuralı) hemen başlar. Turun sayılıp sayılmayacağı yine dönüşte, aslanın sorusuyla.
+  // Dönünce uyarı susar (sikDonus); karardan sonraki bitiş ekranı ikinci kez çalmaz (alarmBaslat, sikCaldi).
   function sikZil(){
-    if(window.MF_YEREL_ZIL||sikZilB===d.bitis)return;sikZilB=d.bitis;
-    var n=0;(function tek(){if(!d.calisiyor||!document.hidden||n++>=5)return;zil();if(navigator.vibrate)navigator.vibrate([300,150,300,150,300]);setTimeout(tek,3000);})();
-    bildir(T.bitOdak,T.bitOdakM);
+    if(sikZilB===d.bitis)return;sikZilB=d.bitis;
+    alarmBaslat(true,false,T.bitOdak,'Süre doldu. Uygulamaya dön: turunun sayılıp sayılmayacağını soracağız.');
+    sikCaldi=Date.now();
   }
+  function sikDonus(){if(sikCaldi&&alarmT)alarmDurdur();}
   // Sıkı mod kuralı: odak turu, öğrenci uygulamanın dışındayken (telefon kilitli değilken) biterse sayılmaz.
   // Bu yüzden tur dışarıdayken biterse karar dönüşe kadar bekler: cikisKontrol ya çürütür ya da (kilitliydiyse) tur normal biter.
   function sikBekliyor(){
@@ -639,7 +643,7 @@
   $('sik-sor-baktim').addEventListener('click',function(){$('sik-sor').classList.remove('acik');var c=sikSorC;sikSorC=0;if(c&&sikiAktif())curut(c);});
   document.addEventListener('visibilitychange',function(){
     if(document.hidden){if(sikiMi()&&sikiAktif()&&!window.MF_AYARDA){d.cikis=Date.now();kilitTop=0;kaydet();}}
-    else{cikisKontrol();ekranAcik();}
+    else{sikDonus();cikisKontrol();ekranAcik();}
   });
   $('pm-curu-tamam').addEventListener('click',function(){$('pm-curu').classList.remove('acik');});
   $('pm-siki').checked=!!ayar.siki;
