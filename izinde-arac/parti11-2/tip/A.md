@@ -1,0 +1,286 @@
+# Tip listesi A: 11. sınıf, 56 soru; 1. dönem konularının İKİNCİ turu. "z" sütunundaki her sayı bir soru demektir. En az 32 soruda şekil ("geo", "koor", "tablo") olsun.
+SINIR (hepsi): 11. sınıf 1. dönem. Bu dosyada adı geçen bilgi ile 5-10. sınıf bilgisi (dar açı trigonometrisi, $30^\circ,45^\circ,60^\circ,120^\circ,135^\circ,150^\circ$, sinüs ve kosinüs teoremi, $\frac12ab\sin C$, benzerlik, açıortay, kenarortay, parabolün tepe noktası) kullanılır. Radyan, trigonometrik fonksiyon grafiği, çember açıları/teğet, kirişler dörtgeni, vektör, analitik uzaklık formülü, koordinatla alan formülü, türev, olasılık YOK.
+Bu sorular şubatta sorulacak; ilk iki tur ZATEN VAR'da (218 soru). Aynı numaraya, aynı sayılara ya da aynı kurguya dayanan soru yazma: yeni bağlam ve yeni soru YAPISI bul. Yazmaya başlamadan her tip için ZATEN VAR'ı tara. Düz formül sorusu YAZMA.
+Şekillerde koordinatı hesapla, çizim verilen ölçülerle orantılı olsun. Paralel denilen kenar şekilde paralel, dik denilen dik çıksın. Verilen uzunluk, açı ve alan MÜMKÜN olsun (üçgen eşitsizliği, alan $\le\frac12ab$). Kökte verilen değeri şekilde yineleme; şekil cevabı göstermesin. 3-4-5 ve 5-12-13 üçlülerini toplam en çok 5 kez kullan.
+## 11.1.1 İki nicel değişkenli veriler (6 soru; en az 4'ünde grafik ya da tablo)
+Var: serpme diyagramı, ilişkinin yönü/gücü, aykırı değer, BSO, korelasyon katsayısı $r$'nin YORUMU ($|r|<0{,}30$ zayıf, $0{,}30\le|r|<0{,}70$ orta, $|r|\ge0{,}70$ güçlü). BSO kullanan her soruda kökte kısaca tanımla: $x$ ve $y$ ortalamalarından geçen doğrular grafiği dört bölgeye ayırır; BSO $=\dfrac{n_1+n_3-n_2-n_4}{n}$, $n_1$-$n_4$ sırasıyla I-IV. bölgedeki nokta sayısı. Ortalama doğruları `kesik`; üstünde nokta olmasın, ortalamaları Python'la doğrula. Gösterilen noktalar için yazılan $r$ hesaplanmış gerçek değer olsun.
+YOK: eğilim doğrusu (sözü bile geçmesin), regresyon, $r$'nin formülle hesabı, standart sapma.
+- C1 | z 1,1 | Grafikten tek kavram (yön, güç, eksen seçimi, bir noktanın bağlamdaki anlamı).
+- C2 | z 2,2,2 | BSO'nun değişkenlerin yer değiştirmesi, birinin işaretinin değişmesi ya da ölçek değişimiyle durumu; tablodaki hatalı satır; iki veri kümesini birleştirme (ortalama doğruları aynı verilerek).
+- C3 | z 3 | Nokta sayıları bilinmeyenli: BSO ile ek koşuldan en az/en çok nokta sayısı.
+## 11.1.2 Başkalarının sonuçlarını tartışma (4 soru, 3'ünde grafik ya da tablo)
+Var: ilişki-neden farkı, ortak değişken, genelleme, veri aralığı dışına çıkarım, yanıltıcı eksen. Sağlık iddiası uydurma. Doğru şık en uzun şık OLMASIN.
+- C4 | z 1,2,2,3 | Karar, grafikte SAYARAK ya da hesaplayarak verilsin.
+## 11.2.1 Dörtgenlerin özellikleri (9 soru)
+Var: genel dörtgen, yamuk, paralelkenar, eşkenar dörtgen, dikdörtgen, kare, deltoid; açı, kenar, köşegen, alan, simetri. YOK: orta taban adı/formülü, kirişler dörtgeni, orta noktalar dörtgeni, paralelkenar köşegen-kenar kareleri formülü.
+- C5 | z 1,1,1 | Tek özellik, yeni bir durumda (ör. köşegenin ayırdığı ikizkenar üçgende açı).
+- C6 | z 2,2,2,2 | İki adım; farklı dörtgenler.
+- C7 | z 3,3 | Yardımcı doğru ya da alan zinciri.
+## 11.2.2 Özel dörtgenler arasındaki ilişkiler (4 soru)
+Yamuğun tanımına bağlı soru YAZMA.
+- C8 | z 1,2,2,3 | Bir özelliği eklemek/çıkarmak; doğru-yanlış ispat adımı; "yeterli mi, gerekli mi"; koordinat kullanmadan şekille karşı örnek.
+## 11.2.3 Çokgenlerin sınıflandırılması (3 soru)
+- C9 | z 1,2,3 | İçbükey/dışbükey ölçütü şekil üzerinde; içbükey çokgende açı; parçalayarak dışbükey çokgenlere ayırma. Köşe koordinatı listesi YOK.
+## 11.2.4 Dışbükey çokgenlerin özellikleri (5 soru)
+- C10 | z 1,2,2,2,3 | Düzgün çokgende köşegenler ve açılar (yedigen, dokuzgen, ongen de kullan), dönme/simetri, iki düzgün çokgenin yan yana gelmesi, köşegen sayısındaki değişim. YOK: çevre açı.
+## 11.2.5 Çokgen problemleri (5 soru)
+- C11 | z 1,2,2,3,3 | Gerçek yaşam bağlamı (bankadakilerden farklı: afiş, pencere, bayrak, çatı, oyun alanı, kesim planı, karton kutu değil yalnız düzlem); parçalama, oran, değişkenle kurulan alanın en büyük değeri.
+## HARMAN (1. dönem genel tekrar): 20 soru
+Her biri EN AZ İKİ konuyu tek kısa soruda birleştirir; ikinci bilgi birincisi olmadan kullanılamasın. `konu` asıl konu, ayrıca `konular`: kullanılan bütün konu kimlikleri listesi (metin listesi, ilki `konu` ile aynı). Yalnız yukarıdaki 7 konu. ZATEN VAR'daki harmanlar (altıgende ABDE, ABCE deltoidi; sekizgende ACEG; beşgenin üstüne/içine kare ya da eşkenar dörtgen; kenar sayısı-iç açılar toplamı verisi; bahçe direkleri) YİNELENMEZ.
+- H1 | z 1,1,1,1,1 | Kısa iki adım: 11.2.1+11.2.2, 11.2.4+11.2.1, 11.2.3+11.2.4, 11.2.5+11.2.4, 11.1.1+11.2.1.
+- H2 | z 2,2,2,2 | 11.2.4 + 11.2.1: düzgün çokgenin köşegenleriyle oluşan yamuk, dikdörtgen, eşkenar dörtgen, deltoid (onikigen, ongen, sekizgen, altıgen; açı ve alan).
+- H3 | z 2,2,2 | 11.2.5 + 11.2.1 ya da 11.2.2: problem içinde dörtgen türünü önce belirleme.
+- H4 | z 2,2 | 11.1.1 + 11.2.5 ya da 11.2.4: ölçülerden oluşan veri (ör. çevresi sabit dikdörtgenlerde kenar-kenar, kenar sayısı-dış açı) ve ilişkinin yönü/gücü/biçimi.
+- H5 | z 2,2 | 11.2.3 + 11.2.1 ya da 11.2.5: içbükey şekli dörtgenlere ayırma.
+- H6 | z 3,3,3,3 | Zincirleme; dördü de ayrı ikili/üçlü.
+
+## ZATEN VAR (bunlara benzer yazma)
+- Şekildeki saçılım grafiğine göre $x$ ile $y$ değişkenleri arasındaki ilişki için aşağıdakilerden hangisi söylenebilir?
+- Aşağıdaki değişken çiftlerinden hangisi için negatif yönlü bir ilişki beklenir?
+- Bir öğrencinin 5 gün boyunca çözdüğü soru sayısı $x$ (yüz), doğru sayısı $y$ (yüz) olmak üzere veriler $(1,2),(2,4),(3,5),(4,7),(5,7)$ noktalarıdır. En küçük kareler yönt
+- Bir saçılım grafiğinde çizilen eğilim doğrusu $A(1,12)$ ve $B(9,44)$ noktalarından geçmektedir. Bu doğruya göre $x=6$ için $y$ değeri kaçtır?
+- Bir araştırmada $x$ değerleri $10$ ile $30$ arasında alınmış ve eğilim doğrusu $y=0{,}5x+3$ bulunmuştur. Bu doğruyla ilgili aşağıdakilerden hangisi doğrudur?
+- Bir veri kümesinde $x$ değerlerinin aritmetik ortalaması $4$, $y$ değerlerinin aritmetik ortalaması $10$'dur. Eğilim doğrusu $y=3x+b$ biçiminde olup ortalama noktasından 
+- $(1,2),(2,3),(3,4),(4,5),(5,6)$ ve $(6,20)$ noktalarından oluşan verinin ilk beş noktasına göre eğilim doğrusu $y=x+1$'dir. Altıncı noktanın bu doğruya göre dikey uzaklığ
+- Bir şehirde yaz aylarında dondurma satışları ile denizde boğulma vakaları arasında pozitif yönlü bir ilişki bulunmuştur. Bu sonuç için en uygun yorum aşağıdakilerden hang
+- Bir araştırmacı, öğrencilerin ders çalışma süresi ile başarısı arasındaki ilişkiyi incelemek için yalnızca okul kütüphanesinde bulunan $20$ öğrenciyle görüşmüştür. Bu ara
+- Bir çalışmada haftalık çalışma süresi $x$ (saat), deneme neti $y$ olmak üzere eğilim doğrusu $y=0{,}8x+12$ bulunmuştur. Bu doğruya göre çalışma süresi $5$ saat artarsa ne
+- Bir araştırmacı, şekildeki saçılım grafiğine dayanarak "$x$ değişkeni $y$ değişkenini belirler" sonucuna varmıştır. Bu sonuç için aşağıdakilerden hangisi söylenebilir?
+- Bir araştırmada A grubu için eğilim doğrusunun eğimi $1{,}2$, B grubu için $0{,}4$ bulunmuştur. Her iki grupta da $x$ ve $y$ aynı birimlerle ölçüldüğüne göre aşağıdakiler
+- Bir yayında, kesik bir $y$ ekseni kullanılarak ($y$ ekseni $90$'dan başlatılarak) iki sütunun yükseklikleri $92$ ve $96$ gösterilmiştir. Sütunların görünümü ne gibi bir y
+- Bir çalışmada $y=-1{,}5x+60$ eğilim doğrusu bulunmuş ve verilerdeki $x$ değerleri $10$ ile $25$ arasında kalmıştır. Bu çalışmayla ilgili aşağıdakilerden hangisi doğru bir
+- Bir dörtgenin üç iç açısı $85^\circ$, $100^\circ$ ve $70^\circ$'dir. Dördüncü iç açı kaç derecedir?
+- $ABCD$ paralelkenarında $m(\widehat{A})=(2x+10)^\circ$ ve $m(\widehat{B})=(3x-20)^\circ$ olduğuna göre $x$ kaçtır?
+- Bir dikdörtgenin köşegen uzunluğu $26$ cm, kısa kenarı $10$ cm'dir. Bu dikdörtgenin alanı kaç $\text{cm}^2$'dir?
+- Köşegen uzunlukları $12$ cm ve $16$ cm olan bir eşkenar dörtgenin çevresi kaç cm'dir?
+- Tabanları $14$ cm ve $22$ cm olan bir yamuğun orta taban uzunluğu kaç cm'dir?
+- Tabanları $20$ cm ve $8$ cm, yan kenarları $10$ cm olan ikizkenar yamuğun alanı kaç $\text{cm}^2$'dir?
+- $ABCD$ paralelkenarında $|AB|=8$ cm, $|AD|=12$ cm'dir. $A$ açısının açıortayı $[BC]$ kenarını $E$ noktasında kestiğine göre $|EC|$ kaç cm'dir?
+- Köşegenleri birbirine dik olan $ABCD$ dörtgeninde $|AB|=6$ cm, $|BC|=7$ cm, $|CD|=8$ cm'dir. $|AD|$ kaç cm'dir?
+- Aşağıdaki ifadelerden hangisi her zaman doğrudur?
+- Köşegenleri eş olup birbirini ortalayan dörtgen aşağıdakilerden hangisidir?
+- Köşegen uzunluğu $8\sqrt{2}$ cm olan bir karenin alanı kaç $\text{cm}^2$'dir?
+- Bir iç açısı $90^\circ$ olan bir eşkenar dörtgen aşağıdakilerden hangisidir?
+- Aşağıdaki dörtgenlerden hangisinde köşegenler birbirini ortalar fakat her zaman dik kesişmez?
+- Kenar uzunluğu $6$ cm ve bir iç açısı $60^\circ$ olan eşkenar dörtgenin alanı kaç $\text{cm}^2$'dir?
+- Aşağıdakilerden hangisi hem dikdörtgenin hem de eşkenar dörtgenin ortak özelliğidir?
+- Kenar uzunlukları $10$ cm ve $24$ cm olan bir dikdörtgenin kenarlarının orta noktaları sırayla birleştirilerek bir dörtgen elde ediliyor. Elde edilen dörtgenin çevresi ka
+- Şekildeki dörtgen için aşağıdakilerden hangisi doğrudur?
+- Aşağıdakilerden hangisi dışbükey çokgenin tanımına uygundur?
+- Köşeleri sırasıyla verilen çokgenlerden hangisi içbükeydir?
+- Bir içbükey dörtgenin iç açılarından biri $230^\circ$, ikisi $35^\circ$ ve $45^\circ$'dir. Dördüncü açı kaç derecedir?
+- Kenar sayısı $8$ olan bir içbükey çokgenin $180^\circ$'den büyük en çok kaç iç açısı olabilir?
+- Bir doğru, dışbükey bir çokgenin sınırını (kenarları üzerinde bir doğru parçası oluşturmayacak biçimde) en çok kaç noktada kesebilir?
+- Aşağıdakilerden hangisi her zaman dışbükey bir çokgendir?
+- Dışbükey bir altıgenin iç açıları toplamı kaç derecedir?
+- Düzgün on iki kenarlı çokgenin bir iç açısı kaç derecedir?
+- Dışbükey bir çokgenin köşegen sayısı $27$'dir. Bu çokgenin kenar sayısı kaçtır?
+- Düzgün bir çokgenin bir dış açısı $18^\circ$'dir. Bu çokgenin köşegen sayısı kaçtır?
+- İç açıları toplamı $1980^\circ$ olan dışbükey çokgenin kenar sayısı kaçtır?
+- Dışbükey $11$ kenarlı bir çokgenin bir köşesinden çizilen köşegenler çokgeni kaç üçgene ayırır?
+- Dışbükey bir çokgenin bir iç açısı dışındaki iç açılarının toplamı $1700^\circ$'dir. Bu çokgenin kenar sayısı kaçtır?
+- Dışbükey bir çokgenin köşegen sayısı, kenar sayısının $4$ katıdır. Bu çokgenin kenar sayısı kaçtır?
+- $ABCDEFGH$ düzgün sekizgeninde $m(\widehat{ACE})$ kaç derecedir?
+- Düzgün bir çokgenin bir iç açısı, bir dış açısının $5$ katıdır. Bu çokgenin kenar sayısı kaçtır?
+- Düzgün beşgenin bir iç açısı kaç derecedir?
+- Kenar uzunluğu $6$ cm olan düzgün altıgenin alanı kaç $\text{cm}^2$'dir?
+- Düzgün altıgenin kenar uzunluğu $4$ cm'dir. Altıgenin en kısa köşegeni kaç cm'dir?
+- Çevresi $56$ cm, alanı $192$ $\text{cm}^2$ olan bir dikdörtgenin köşegeni kaç cm'dir?
+- Kenar uzunlukları $10$ cm ve $14$ cm, bu kenarlar arasındaki açı $30^\circ$ olan paralelkenarın alanı kaç $\text{cm}^2$'dir?
+- Tabanları $9$ cm ve $15$ cm, yüksekliği $8$ cm olan yamuğun alanı kaç $\text{cm}^2$'dir?
+- Kenarı $12$ cm olan bir kareden, dört köşesinden kenarı $3$ cm olan birer kare kesiliyor. Kalan şeklin alanı kaç $\text{cm}^2$'dir?
+- Kenar uzunluğu $10$ cm olan bir karenin dört köşesinden eş ikizkenar dik üçgenler kesilerek düzgün bir sekizgen elde ediliyor. Kesilen her üçgenin dik kenarı kaç cm'dir?
+- Koordinat düzleminde köşeleri $A(0,0)$, $B(6,0)$, $C(8,5)$, $D(2,7)$ olan $ABCD$ dörtgeninin alanı kaç birimkaredir?
+- Tabanları $10$ cm ve $20$ cm, yan kenarları $13$ cm olan ikizkenar yamuğun alanı kaç $\text{cm}^2$'dir?
+- Kenar uzunlukları $7$ cm ve $11$ cm olan bir paralelkenarın köşegenlerinden biri $12$ cm ise diğer köşegen kaç cm'dir?
+- Çevresi $72$ cm olan düzgün çokgenin bir iç açısı $135^\circ$'dir. Bu çokgenin bir kenarı kaç cm'dir?
+- Tabanları $7$ cm ve $19$ cm olan dik yamuğun dik olmayan yan kenarı $13$ cm'dir. Bu yamuğun alanı kaç $\text{cm}^2$'dir?
+- Aşağıdaki korelasyon katsayısı ($r$) değerlerinden hangisi, iki nicel değişken arasındaki en güçlü negatif yönlü doğrusal ilişkiyi gösterir?
+- $(2,5),(4,9),(6,13),(8,17)$ noktalarının hepsi bir doğru üzerindedir. Bu doğru eğilim doğrusu olarak kullanılırsa $x=10$ için tahmin edilen $y$ değeri kaçtır?
+- Aşağıdaki araştırma sorularından hangisi iki nicel değişken arasındaki ilişkiyi incelemeye uygundur?
+- Bir veri kümesinde $x$ değerlerinin ortalaması $6$, $y$ değerlerinin ortalaması $20$ ve eğilim doğrusunun eğimi $2{,}5$'tir. Bu doğruya göre $x=10$ için tahmin kaçtır?
+- Bir lisede devamsızlık gün sayısı $x$ ve deneme neti $y$ olmak üzere eğilim doğrusu $y=-1{,}5x+48$ bulunmuştur. Bu doğrunun eğimiyle ilgili hangi yorum doğrudur?
+- $(1,3),(2,5),(3,4),(4,7),(5,6)$ noktalarına en küçük kareler yöntemiyle uydurulan eğilim doğrusu $y=0{,}8x+2{,}6$'dır. Bu doğruya göre $x=6$ için tahmin kaçtır?
+- Bir eğilim doğrusunun eğimi $0$ olarak bulunmuştur. Bu durum için aşağıdakilerden hangisi söylenebilir?
+- Şekildeki saçılım grafiğine çizilecek eğilim doğrusu için aşağıdakilerden hangisi doğrudur?
+- Bir veri kümesinde $x$ değerlerinin ortalaması $5$, $y$ değerlerinin ortalaması $12$'dir. Eğilim doğrusu $x=9$ için $20$ tahminini verdiğine göre $x=2$ için tahmin kaçtır
+- Bir yürüyüşçünün aldığı yol $y$ (km), süre $x$ (dakika) olmak üzere eğilim doğrusu $y=0{,}5x+2$'dir. Süre saat cinsinden $t$ ile ölçülürse ($x=60t$) doğrunun eğimi kaç ol
+- Bir saçılım grafiğinde noktalar "U" harfine benzer biçimde dağılmaktadır. Bu grafik için aşağıdakilerden hangisi söylenebilir?
+- Bir eğilim doğrusu $y=0{,}6x+4$ olup verilerdeki $x$ değerleri $20$ ile $60$ arasındadır. Aşağıdaki $x$ değerlerinden hangisi için yapılan tahmin en güvenilirdir?
+- Bir ilkokulda ayakkabı numarası büyük olan çocukların okuma testi puanlarının da yüksek olduğu görülmüştür. Bu sonuç için en uygun açıklama hangisidir?
+- Bir araştırmada iki değişken arasında güçlü bir ilişki bulunmuştur. Aşağıdaki yorumlardan hangisi doğrudur?
+- Bir araştırmacı "gençlerin günlük internet kullanım süresi" üzerine anketi yalnızca sosyal medya hesabı olan gençlere uygulamıştır. Bu çalışmanın temel zayıflığı aşağıdak
+- Bir raporda, $20$ noktalık veride yalnızca bir noktanın diğerlerinden çok uzakta olduğu ve eğilim doğrusunun eğiminin bu nokta yüzünden belirgin biçimde değiştiği belirti
+- Bir araştırmada günlük okuma süresi $x$ (dakika) ve okunan sayfa sayısı $y$ için eğilim doğrusu $y=2x+10$ bulunmuştur. Bu doğrunun yorumuyla ilgili aşağıdakilerden hangis
+- Bir araştırmada A ve B gruplarının her birinde $x$ ile $y$ arasında pozitif yönlü ilişki bulunmuştur. Ancak iki grup birleştirildiğinde ilişki negatif yönlü görünmektedir
+- Bir yazar "reklam harcaması iki katına çıkınca satışlar da iki katına çıkar" demiştir. Eğilim doğrusu $y=0{,}5x+40$ ($x$: harcama, $y$: satış) olduğuna göre harcama $10$'
+- Bir ankette "Bu kadar pahalı ve gereksiz olan kantin ürünlerinden memnun musunuz?" sorusu sorulmuştur. Bu sorunun sakıncası nedir?
+- A çalışması $5$ kişiyle, B çalışması $500$ kişiyle yapılmış ve ikisinde de iki değişken arasında benzer ilişki bulunmuştur. Aşağıdaki yorumlardan hangisi daha uygundur?
+- Bir haberde "çok spor yapan kişiler daha mutludur" sonucuna ulaşılmış ve "spor yapmak mutluluğu artırır" denilmiştir. Bu çıkarım için aşağıdakilerden hangisi söylenebilir
+- Bir veri kümesinde $x$ değerlerinin ortalaması $6$, $y$ değerlerinin ortalaması $20$'dir. Aşağıdaki doğrulardan hangisi bu verinin eğilim doğrusu OLAMAZ?
+- Bir gazetede aynı verileri gösteren grafiğin $x$ ekseninde $0-10$ aralığı ile $10-100$ aralığı eşit uzunlukta çizilmiştir. Bu grafik için en uygun yorum hangisidir?
+- Bir grafikte $y$ ekseni $30$'dan başlatılarak değerleri $40$ ve $50$ olan iki sütun çizilmiştir. Sütunlar $30$ çizgisinden itibaren çizildiğine göre uzun sütun kısa sütun
+- İki araştırmacı aynı veriye $y=2x+1$ ve $y=2{,}5x-1$ doğrularını eğilim doğrusu olarak önermiştir. Bu iki doğrunun aynı tahmini verdiği $x$ değeri kaçtır?
+- Şekildeki saçılım grafiğinde sağ alttaki tek nokta, diğer noktaların oluşturduğu örüntüden çok uzaktadır. Bu nokta veri kümesinden çıkarılırsa aşağıdakilerden hangisi olu
+- $ABCD$ paralelkenarında $m(\widehat{A})=3\cdot m(\widehat{B})$ olduğuna göre $m(\widehat{A})$ kaç derecedir?
+- $[AB]\parallel[DC]$ olan $ABCD$ yamuğunda $m(\widehat{A})=70^\circ$ ve $m(\widehat{B})=65^\circ$ olduğuna göre $m(\widehat{C})+m(\widehat{D})$ kaç derecedir?
+- Çevresi $56$ cm olan bir dikdörtgenin kenar uzunlukları $3:4$ oranındadır. Bu dikdörtgenin alanı kaç $\text{cm}^2$'dir?
+- Çevresi $52$ cm olan bir eşkenar dörtgenin bir köşegeni $24$ cm'dir. Bu eşkenar dörtgenin alanı kaç $\text{cm}^2$'dir?
+- Kenar uzunlukları $10$ cm ve $14$ cm olan bir paralelkenarın bu kenarları arasındaki açı $30^\circ$'dir. Paralelkenarın alanı kaç $\text{cm}^2$'dir?
+- Tabanları $9$ cm ve $15$ cm, yüksekliği $8$ cm olan bir yamuğun alanı kaç $\text{cm}^2$'dir?
+- Köşegenlerinin uzunlukları $8$ cm ve $10$ cm olan bir dörtgenin köşegenleri arasındaki açı $30^\circ$'dir. Bu dörtgenin alanı kaç $\text{cm}^2$'dir?
+- $ABCD$ paralelkenarında $E$ noktası $[BC]$ kenarının orta noktasıdır. $A(ABE)=12\ \text{cm}^2$ olduğuna göre paralelkenarın alanı kaç $\text{cm}^2$'dir?
+- Tabanları $6$ cm ve $14$ cm, yan kenarları $5$ cm olan ikizkenar yamuğun köşegen uzunluğu kaç cm'dir?
+- Aşağıdaki dörtgenlerden hangisinin genel durumda hiç simetri ekseni yoktur?
+- Köşegen uzunlukları $10$ cm ve $16$ cm olan bir deltoidin köşegenleri birbirine diktir. Bu deltoidin alanı kaç $\text{cm}^2$'dir?
+- $[AB]\parallel[DC]$, $|AB|=4$ cm, $|DC|=10$ cm olan $ABCD$ yamuğunda köşegenler $O$ noktasında kesişiyor. $|AC|=21$ cm ise $|AO|$ kaç cm'dir?
+- Tabanları $18$ cm ve $8$ cm olan bir yamukta orta taban, köşegenleri $P$ ve $Q$ noktalarında kesmektedir. $|PQ|$ kaç cm'dir?
+- Köşegen uzunluğu $30$ cm olan bir dikdörtgenin kenar uzunlukları $3:4$ oranındadır. Bu dikdörtgenin alanı kaç $\text{cm}^2$'dir?
+- Karşılıklı kenarları paralel olan, köşegenleri hem eş hem de birbirine dik olan dörtgen aşağıdakilerden hangisidir?
+- Köşegenleri birbirine dik ve uzunlukları $12$ cm ile $18$ cm olan bir dörtgenin kenarlarının orta noktaları sırayla birleştirilerek yeni bir dörtgen elde ediliyor. Elde e
+- Şekildeki çokgenin $180^\circ$'den büyük kaç iç açısı vardır?
+- Köşeleri sırasıyla verilen çokgenlerden hangisi dışbükeydir?
+- Bir çokgenin köşegenlerinden en az biri çokgenin dışında kalıyorsa bu çokgen için aşağıdakilerden hangisi söylenebilir?
+- Tam olarak $2$ simetri ekseni olan ve köşegenleri eş olmayan dörtgen aşağıdakilerden hangisidir?
+- Şekildeki $ABCD$ dörtgeninde köşegenler $O$ noktasında kesişmektedir ve $|AO|=|BO|=|CO|=|DO|=5$ cm'dir. Dörtgen hakkında başka bilgi verilmediğine göre bu dörtgen en gene
+- Aşağıdakilerden hangisi bir paralelkenarın dikdörtgen olması için yeterli DEĞİLDİR?
+- Karşılıklı kenarları eşit uzunlukta $30$ cm ve $40$ cm olan dört çubuk, köşelerinden menteşelenerek dikdörtgen biçimli bir çerçeve oluşturuyor. Çerçeve, köşelerindeki men
+- Ali, "Köşegenleri birbirine dik olan her dörtgen eşkenar dörtgendir." diyor. Aşağıdakilerden hangisi Ali'nin iddiasına karşı örnek olur?
+- Şekildeki $ABCD$ dikdörtgeninin köşegenleri $O$ noktasında kesişmekte, $m(\widehat{AOB})=60^\circ$ ve $|AC|=12$ cm'dir. Bu dikdörtgenin alanı kaç $\text{cm}^2$'dir?
+- Yamuk, ikizkenar yamuk, paralelkenar, dikdörtgen, eşkenar dörtgen, deltoid ve kare şeklindeki genel durumdaki yedi dörtgenden kaç tanesinde köşegenler birbirini ortalar v
+- Şekildeki $ABCD$ paralelkenarında $|AB|=(3x-2)$ cm, $|BC|=(x+10)$ cm, $|AC|=16$ cm'dir ve köşegenler birbirine diktir. $|BD|$ kaç cm'dir?
+- Şekilde numaralanmış üç çokgen verilmiştir. Bunlardan hangileri dışbükeydir?
+- Aşağıdakilerden hangisi içbükey bir çokgenin özelliği DEĞİLDİR?
+- Aşağıdaki çokgenlerden hangisinin içbükey olan bir örneği yoktur?
+- Şekildeki $ABCDE$ beşgeninin köşegenlerinden kaç tanesi çokgenin dışında kalır?
+- Bir içbükey beşgenin iç açılarının ölçüleri $40^\circ$, $70^\circ$, $x$, $2x$ ve $220^\circ$'dir. $x$ kaçtır?
+- Köşeleri $A(0,0)$, $B(10,0)$, $C(10,8)$, $D(5,k)$ ve $E(0,8)$ olan $ABCDE$ beşgeni dışbükey olacağına göre $k$'nın alabileceği en küçük tam sayı değeri kaçtır?
+- Şekildeki $ABCDEF$ çokgeninin köşegenlerinden kaç tanesi (uç noktaları dışında) tamamen çokgenin içinde kalır?
+- I. Dışbükey bir çokgenin bütün iç açıları $180^\circ$'den küçüktür.
+II. İki iç açısı $180^\circ$'den büyük olan bir dörtgen çizilebilir.
+III. Üç iç açısı $180^\circ$'den 
+- Şekildeki dışbükey $ABCDEF$ altıgeninde beş iç açının ölçüsü verilmiştir. $x$ kaç derecedir?
+- Dışbükey bir üçgenin ve dışbükey bir yirmigenin dış açılarının (her köşede bir dış açı alınarak) toplamları arasındaki fark kaç derecedir?
+- Düzgün sekizgenin kaç simetri ekseni vardır?
+- Bir robot başladığı noktadan $2$ m ilerleyip sola $24^\circ$ dönüyor ve bu işlemi tekrar tekrar yapıyor. Robot başladığı noktaya ve başladığı yöne ilk kez döndüğünde topl
+- Bir dışbükey çokgenin köşegen sayısı $35$'tir. Bu çokgenin iç açıları toplamı kaç derecedir?
+- Dışbükey bir beşgenin dış açılarının ölçüleri $1:2:3:4:5$ oranındadır. Bu beşgenin en büyük iç açısı kaç derecedir?
+- Şekildeki $ABCDEF$ düzgün altıgeninin bir kenarı $4$ cm'dir. $A$, $C$ ve $E$ köşeleri birleştirilerek $ACE$ üçgeni elde ediliyor. Bu üçgenin alanı kaç $\text{cm}^2$'dir?
+- $ABCDE$ düzgün beşgeninde $[AC]$ ile $[BE]$ köşegenleri $P$ noktasında kesişiyor. $m(\widehat{APB})$ kaç derecedir?
+- Şekildeki serpme diyagramına aşağıdaki noktalardan hangisi eklenirse iki değişken arasındaki doğrusal ilişkinin gücü en çok azalır?
+- Şekildeki noktalar için hesaplanan korelasyon katsayısı $r$ aşağıdakilerden hangisine en yakındır?
+- Bir kantin sahibi $30$ gün boyunca her gün satılan simit sayısı ile o günkü hava sıcaklığı arasındaki ilişkiyi incelemek için her günün değerlerini kaydediyor. Bu araştır
+- Ali'nin verisinde korelasyon katsayısı $r=0{,}60$, Bora'nın verisinde $r=-0{,}75$ bulunmuştur. Bu iki veri için aşağıdakilerden hangisi doğrudur?
+- Şekilde harflerle işaretlenen noktalardan hangisi, diğer noktaların oluşturduğu örüntüden uzak olan aykırı değerdir?
+- Şekildeki kesik çizgiler, verinin $x$ ve $y$ ortalamalarından geçen doğrulardır ve serpme diyagramını dört bölgeye ayırır. BSO $=\dfrac{n_1+n_3-n_2-n_4}{n}$ olup $n_1,n_2
+- Tabloda bir veri kümesinin beş noktası verilmiştir. $x$ ve $y$ ortalamalarından geçen doğrular düzlemi dört bölgeye ayırır. BSO $=\dfrac{n_1+n_3-n_2-n_4}{n}$ olduğuna gör
+- $12$ noktalı bir veri kümesinin serpme diyagramında ortalama doğrularının üzerinde nokta yoktur. BSO $=\dfrac{n_1+n_3-n_2-n_4}{n}$ ($n_1,n_2,n_3,n_4$: I, II, III, IV. böl
+- Bir araştırmada $x$ değerleri $1,2,3,4,5,6$ ve bunlara karşılık gelen $y$ değerleri sırasıyla $3,5,4,7,8,9$ olarak kaydedilmiştir. Bu veri için çizilen serpme diyagramı ş
+- Bir sınıftaki öğrencilerin boy uzunlukları santimetre ($x$), kütleleri kilogram ($y$) olarak ölçülmüş ve $r=0{,}78$ bulunmuştur. Boylar metreye çevrilip ($x\div100$) $r$ 
+- Şekildeki serpme diyagramında $9$ nokta vardır. BSO $=\dfrac{n_1+n_3-n_2-n_4}{n}$ ($n_1,n_2,n_3,n_4$: I, II, III, IV. bölgedeki nokta sayıları) olarak tanımlanır. Sağ alt
+- Şekildeki serpme diyagramındaki $7$ nokta için korelasyon katsayısı $r=0$ bulunmuştur. Ayşe "$r=0$ olduğuna göre bu iki değişken arasında hiçbir ilişki yoktur" demiştir. 
+- Bir öğretmen, günlük kitap okuma süresi ile Türkçe deneme puanı arasındaki ilişkiyi incelemek için sınıfındaki yalnızca puanı $90$'ın üzerinde olan $8$ öğrencinin verisin
+- Üç grubun serpme diyagramlarında ortalama doğrularıyla ayrılan bölgelerdeki nokta sayıları tabloda verilmiştir. BSO $=\dfrac{n_1+n_3-n_2-n_4}{n}$ ($n_1,n_2,n_3,n_4$: I, I
+- Şekildeki serpme diyagramında $8$ nokta ve bu verinin ortalama doğruları (kesik çizgiler) gösterilmiştir. Bu veriye $(10,8)$ ve $(11,10)$ noktaları ekleniyor. BSO $=\dfra
+- $24$ noktalı bir serpme diyagramında ortalama doğrularının üzerinde nokta yoktur ve BSO $=\dfrac{n_1+n_3-n_2-n_4}{n}$ ($n_1,n_2,n_3,n_4$: I, II, III, IV. bölgedeki nokta 
+- Altı noktalı bir verinin $x$ ortalaması $4{,}5$, $y$ ortalaması $5{,}5$'tir. Noktalardan beşi tabloda verilmiştir; altıncı noktanın koordinatları bu ortalamalardan buluna
+- Tabloda aynı büyüklükte ($n=20$ nokta) iki veri grubunun BSO ve korelasyon katsayısı değerleri verilmiştir. BSO $=\dfrac{n_1+n_3-n_2-n_4}{n}$ ($n_1,n_2,n_3,n_4$: I, II, I
+- Fatma, bir veride $r=0{,}8$ bulunca "noktaların yüzde $80$'i bir doğru üzerindedir" yorumunu yapmıştır. Bu yorumun hatası aşağıdakilerden hangisidir?
+- Sezgi, öğrencilerin tuttuğu takımın rengi ($x$) ile attıkları gol sayısı ($y$) arasında "$r=0{,}4$" hesaplamıştır. Bu çalışmadaki hata aşağıdakilerden hangisidir?
+- Bir okulda $12$ öğrencinin haftalık ders çalışma süresi $x$ (saat) ve deneme neti $y$ şekildeki serpme diyagramında gösterilmiştir. Aşağıdaki ifadelerden hangisi bu veril
+- Bir bahçıvan, bahçesindeki bitkilerden sık sulananların daha uzun olduğunu görmüş ve "sık sulamak boyu uzatır" demiştir. Bu iddiayı değerlendirmek için aşağıdaki ek bilgi
+- Kemal, bir kütüphanede $10$ günlük veride ($x$: gün sırası, $y$: ödünç alınan kitap sayısı) şekildeki noktaların yalnızca ilk üçüne bakıp "ödünç alınan kitap sayısı zaman
+- $25$ noktalı bir verinin ortalama doğrularıyla ayrılan I ve III. bölgelerinde toplam $15$, II ve IV. bölgelerinde toplam $10$ nokta vardır. Bir dergi bu $10$ noktayı sili
+- Bir okul bahçesinde beş haftalık veri tabloda verilmiştir (her satır bir hafta). Aşağıdaki ifadelerden hangisi tablodaki verilerle desteklenir?
+- Şekildeki serpme diyagramında $11$ nokta vardır ve ortalama doğrularının üzerinde nokta yoktur. BSO $=\dfrac{n_1+n_3-n_2-n_4}{n}$ olarak tanımlanır ($n_1,n_2,n_3,n_4$: I,
+- İki sınıfın verisi, aynı ortalama doğrularıyla tek serpme diyagramında gösterilmiştir. A sınıfının $12$ noktası için BSO $=0{,}5$, B sınıfının $8$ noktası için BSO $=0{,}
+- Şekildeki $ABCDE$ beşgeninin iç bölgesinde $K$ ve $L$ noktaları işaretlenmiştir. Bu şekle bakılarak aşağıdakilerden hangisi söylenebilir?
+- Aşağıdaki dörtgen iç açı ölçülerinden hangisi bir içbükey dörtgene ait olabilir?
+- Bir altıgenin beş iç açısı $90^\circ$, $100^\circ$, $110^\circ$, $50^\circ$ ve $120^\circ$'dir. Bu altıgen için aşağıdakilerden hangisi doğrudur?
+- Şekildeki $ABCD$ ok başı biçimindeki dörtgende $m(\widehat{A})=25^\circ$, $m(\widehat{C})=35^\circ$ ve $D$ köşesinde çokgenin dışında kalan $\widehat{ADC}$ açısı $115^\ci
+- Şekildeki $ABCDEF$ çokgeninin her kenarını içeren doğru çizilirse, bu doğrulardan kaç tanesi çokgenin iç bölgesinden geçer?
+- Aşağıdaki sınıflandırmalardan hangisi YANLIŞTIR?
+- Bir dörtgenin iç açılarının ölçüleri $50^\circ$, $40^\circ$, $x$ ve $270^\circ-x$ olup $x$ bir tam sayıdır. Dörtgenin dışbükey olmasını sağlayan kaç farklı $x$ değeri var
+- Aşağıdaki ölçü gruplarından hangisi bir dışbükey beşgenin dış açılarının ölçüleri olabilir (her köşede bir dış açı alınır)?
+- Kenar sayısı tek olan düzgün çokgenlerin her simetri ekseni bir köşeden ve bu köşenin karşısındaki kenarın orta noktasından geçer. Buna göre düzgün onbirgenin kaç simetri
+- Bir dışbükey çokgenin kenar sayısı $1$ artırılırsa iç açıları toplamı ve dış açıları toplamı (her köşede bir dış açı) için aşağıdakilerden hangisi doğru olur?
+- Düzgün bir altıgenin köşegenleri arasında uzunluğu en büyük olan köşegenlerin sayısı kaçtır?
+- Bir dışbükey çokgenin bütün iç açılarının ölçüleri toplamı ile bütün dış açılarının (her köşede bir dış açı) ölçüleri toplamı $900^\circ$'dir. Bu çokgenin kenar sayısı ka
+- İki dışbükey çokgenden birinin iç açıları toplamı $1260^\circ$'dir. Diğer çokgenin kenar sayısı bunun kenar sayısından $5$ fazladır. Kenar sayısı fazla olan çokgenin köşe
+- Şekilde kenar uzunlukları eşit bir düzgün altıgen ile bir düzgün beşgen $[AB]$ ortak kenarıyla birleştirilmiştir. $A$ köşesinde iki çokgenin dışında kalan ve şekilde $?$ 
+- Şekilde $ABCDEFGHI$ düzgün dokuzgeninin köşegenlerinden $[BD]$ çizilmiştir. $m(\widehat{ABD})$ kaç derecedir?
+- Şekildeki $ABCDE$ düzgün beşgeninde $[AB]$ ve $[DC]$ kenarlarının uzantıları $P$ noktasında kesişmektedir. $m(\widehat{BPC})$ kaç derecedir?
+- Bir düzlemde bir noktanın çevresi, iki düzgün sekizgen ve bir düzgün $n$ kenarlı çokgenle boşluk ve çakışma kalmadan, bu noktada üç çokgenin köşeleri birleşecek biçimde k
+- Düzgün bir çokgenin simetri eksenlerinden tam $9$ tanesi hiçbir köşeden geçmemektedir. Bu çokgenin bir dış açısı kaç derecedir?
+- Şekildeki $ABCDEF$ düzgün altıgeninde $[AD]$ köşegeninin uzunluğu $12$ cm'dir. $ABC$ üçgeninin alanı kaç cm$^2$'dir?
+- Yuvarlak bir masanın etrafında $12$ kişi oturmaktadır. Yan yana oturanlar dışında her kişi, diğer kişilerin her biriyle birer kez tokalaşıyor. Toplam kaç tokalaşma olur?
+- Dışbükey bir onikigenin en çok kaç iç açısı $100^\circ$'den küçük olabilir?
+- İki düzgün çokgenden birinin dış açısı diğerinin dış açısının $2$ katıdır. Bu çokgenlerin kenar sayıları toplamı $18$ olduğuna göre, dış açısı daha küçük olan çokgenin bi
+- Şekildeki düzgün onikigenin köşeleri $O$ merkezine $6$ cm uzaklıktadır. $O$ noktası, $A$ ve $B$ komşu köşeleriyle birleştirilmiştir. Onikigenin alanı kaç cm$^2$'dir? ($\s
+- Bir öğrenci dışbükey bir çokgenin iç açılarını toplarken bir açıyı iki kez yazmış ve $1590^\circ$ bulmuştur. İki kez yazılan açı kaç derecedir?
+- Şekildeki $ABCDEF$ düzgün altıgeninin bir kenarı $6$ cm'dir. $A$, $B$, $D$ ve $E$ köşeleri birleştirilerek $ABDE$ dörtgeni elde ediliyor. Bu dörtgenin alanı kaç cm$^2$'di
+- Şekildeki $ABCDEF$ düzgün altıgeninin bir kenarı $4$ cm'dir. $ABCE$ deltoidinin alanı kaç cm$^2$'dir?
+- Tabloda dışbükey çokgenlerin kenar sayısı ($x$) ve iç açıları toplamı ($y$, derece) verilmiştir. Bu veri için korelasyon katsayısı $r$ ve dışbükey dokuzgenin iç açıları t
+- Bir altıgenin iç açılarından dördü $50^\circ$, $60^\circ$, $70^\circ$ ve $90^\circ$'dir. Diğer iki iç açıdan biri diğerinin $2$ katıdır. Bu altıgenin en büyük iç açısı ka
+- Şekildeki $ABCDEFGH$ düzgün sekizgeninin $A$, $C$, $E$ ve $G$ köşeleri birleştirilince $ACEG$ karesi elde ediliyor. Karenin alanı $32$ cm$^2$ ise sekizgenin alanı kaç cm$
+- $ABCD$ dışbükey dörtgeninde $m(\widehat{C})=118^\circ$ ve $m(\widehat{D})=64^\circ$'dir. $A$ ve $B$ iç açılarının açıortayları $P$ noktasında kesiştiğine göre $m(\widehat
+- $ABCD$ paralelkenarının köşegenleri $O$ noktasında kesişmektedir. $|AC|=14$ cm, $|BD|=10$ cm ve $|AB|=9$ cm olduğuna göre $AOB$ üçgeninin çevresi kaç cm'dir?
+- $ABCD$ eşkenar dörtgeninin köşegenleri $O$ noktasında kesişmektedir. $m(\widehat{OAB})=28^\circ$ olduğuna göre $m(\widehat{OBA})$ kaç derecedir?
+- $ABCD$ dikdörtgeninin köşegenleri $O$ noktasında kesişmektedir. $|AO|=(3x-4)$ cm ve $|BD|=(4x+6)$ cm olduğuna göre $|AC|$ kaç cm'dir?
+- $ABCD$ karesinin köşegenleri $O$ noktasında kesişmektedir. $|AC|=10$ cm olduğuna göre $AOB$ üçgeninin alanı kaç cm$^2$'dir?
+- $[AB]\parallel[DC]$ olan $ABCD$ yamuğunun köşegenleri $O$ noktasında kesişiyor. $A(ADC)=30$ cm$^2$ ve $A(DOC)=18$ cm$^2$ olduğuna göre $A(BOC)$ kaç cm$^2$'dir?
+- $ABCD$ deltoidinde $|AB|=|AD|$, $|CB|=|CD|$, $m(\widehat{A})=64^\circ$ ve $m(\widehat{B})=112^\circ$'dir. $m(\widehat{C})$ kaç derecedir?
+- $ABCD$ dörtgeninin köşegenleri $O$ noktasında kesişiyor. $A(AOB)=6$ cm$^2$, $A(BOC)=9$ cm$^2$ ve $A(COD)=24$ cm$^2$ olduğuna göre $A(AOD)$ kaç cm$^2$'dir?
+- Genel durumdaki dikdörtgen, ikizkenar yamuk ve deltoidin (kare, eşkenar dörtgen olmayan) simetri ekseni sayıları toplamı kaçtır?
+- $ABCD$ paralelkenarında $|AB|=7$ cm ve $|BC|=10$ cm'dir. $A$ açısının açıortayı $[BC]$ kenarını $E$ noktasında, $D$ açısının açıortayı $[BC]$ kenarını $F$ noktasında kesi
+- $[AB]\parallel[DC]$ olan $ABCD$ yamuğunda $|AB|=9$ cm, $|AD|=6$ cm, $|BC|=8$ cm'dir. $m(\widehat{D})+m(\widehat{C})=90^\circ$ olduğuna göre yamuğun alanı kaç cm$^2$'dir?
+- $[AB]\parallel[DC]$ olan $ABCD$ yamuğunda $|AB|=6$ cm ve $|DC|=10$ cm'dir. Köşegenler $O$ noktasında kesişiyor ve yamuğun alanı $128$ cm$^2$'dir. $A(AOB)$ kaç cm$^2$'dir?
+- $ABCD$ paralelkenarının alanı $96$ cm$^2$'dir. $E$ noktası $[BC]$ kenarının, $F$ noktası $[CD]$ kenarının orta noktasıdır. $A(AEF)$ kaç cm$^2$'dir?
+- $ABCD$ dikdörtgen biçimli bir kâğıtta $|AB|=6$ cm ve $|BC|=8$ cm'dir. Kâğıt, $A$ köşesi $C$ köşesinin üzerine gelecek biçimde katlanıyor. Katlama izi $[AD]$ ve $[BC]$ ken
+- $ABCD$ dışbükey deltoidinde $|AB|=|AD|=13$ cm, $|CB|=|CD|=15$ cm ve $|BD|=24$ cm'dir. Bu deltoidin alanı kaç cm$^2$'dir?
+- $ABCD$ karesinin $[BC]$ kenarı üzerinde $E$, $[CD]$ kenarı üzerinde $F$ noktası, $AEF$ üçgeni eşkenar olacak biçimde alınıyor. $m(\widehat{AEB})$ kaç derecedir?
+- $[AB]\parallel[DC]$ olan $ABCD$ yamuğunda $A$ ve $B$ iç açılarının açıortayları $[DC]$ üzerindeki bir $E$ noktasında kesişiyor. $|AD|=7$ cm, $|BC|=9$ cm ve yamuğun çevres
+- $ABCD$ eşkenar dörtgeninde $E$ noktası $[BC]$ kenarının orta noktasıdır ve $[AE]\perp[BC]$'dir. $m(\widehat{BAD})$ kaç derecedir?
+- $ABCD$ paralelkenarında $[AC]\perp[AB]$, $|AB|=6$ cm ve $|AC|=8$ cm'dir. $|BD|$ kaç cm'dir?
+- $ABCD$ karesinin kenar uzunluğu $8$ cm'dir. $E$ noktası $[BC]$ üzerinde $|BE|=2$ cm olacak biçimde, $F$ noktası $[CD]$ üzerinde $[AE]\perp[EF]$ olacak biçimde alınıyor. $
+- $ABCD$ deltoidinde $|AB|=|AD|$, $|CB|=|CD|$'dir. $ABD$ üçgeni eşkenar üçgendir ve $m(\widehat{BCD})=40^\circ$'dir. $m(\widehat{ABC})$ kaç derecedir?
+- $ABCD$ paralelkenarında $|AB|=8$ cm ve $|BC|=9$ cm'dir. $[AB]$ kenarı $B$ yönünde uzatılarak $|BE|=4$ cm olacak biçimde $E$ noktası alınıyor. $[DE]$ doğru parçası $[BC]$ 
+- $[AB]\parallel[DC]$, $|AB|=6$ cm ve $|DC|=9$ cm olan $ABCD$ yamuğunda $[DA]$ ve $[CB]$ doğru parçalarının uzantıları $P$ noktasında kesişiyor. $A(PAB)=36$ cm$^2$ olduğuna
+- $ABCD$ dikdörtgeninde $A$ köşesinden $[BD]$ köşegenine çizilen dikme $[BD]$'yi $E$ noktasında kesiyor. $|BE|=4$ cm ve $|ED|=9$ cm olduğuna göre dikdörtgenin alanı kaç cm$
+- $[AB]\parallel[DC]$ olan $ABCD$ yamuğunun alanı $150$ cm$^2$ ve $|AB|:|DC|=2:3$'tür. Köşegenler $O$ noktasında kesişiyor, $M$ noktası $[BC]$ kenarının orta noktasıdır. $A
+- $ABCD$ dik yamuğunda $[AD]\perp[DC]$, $[AB]\parallel[DC]$ ve $[BD]\perp[BC]$'dir. $m(\widehat{BCD})=45^\circ$ ve $|BC|=8\sqrt{2}$ cm olduğuna göre yamuğun alanı kaç cm$^2
+- $ABCD$ paralelkenarının alanı $48$ cm$^2$, $|AB|=12$ cm ve $|AD|=8$ cm'dir. $A$ ve $B$ açılarının açıortayları $P$ noktasında kesişiyor. $A(ABP)$ kaç cm$^2$'dir?
+- Aşağıdaki kanıt “Köşegenleri eş olan paralelkenar dikdörtgendir” iddiasına aittir. (1) Paralelkenarda $|AD|=|BC|$. (2) $|AC|=|BD|$ (verilen). (3) $[AB]$ ortak olduğundan 
+- $[AB]\parallel[DC]$ olan $ABCD$ ikizkenar yamuğunda $|AB|=6$ cm, $|DC|=14$ cm ve köşegenler birbirine diktir. Bu yamuğun alanı kaç cm$^2$'dir?
+- Bir kenarı $12$ cm, alanı $72\sqrt{3}$ cm$^2$ olan eşkenar dörtgenin uzun köşegeni kaç cm'dir?
+- Köşegenleri birbirini ortalayan her dörtgen aynı zamanda aşağıdakilerden hangisidir?
+- Aşağıdaki özelliklerden hangisi kare ve dikdörtgenin ikisinde de vardır, ancak eşkenar dörtgende her zaman bulunmaz?
+- Aşağıdaki dörtgenlerden hangisi aynı zamanda deltoid sayılır?
+- Aşağıdaki önermelerden hangisinin tersi de doğrudur?
+- Tabloda $P$, $R$ ve $S$ dörtgenlerinin paralel kenar çifti sayısı ile köşegenlerinin birbirini ortalama, eş olma ve dik olma durumu verilmiştir. Bu dörtgenler sırasıyla a
+- Karşılıklı kenarları paralel ve köşegenleri birbirine dik olan $ABCD$ dörtgeninin kare olması için aşağıdaki koşullardan hangisi eklenmelidir?
+- “Karşılıklı iki kenarı paralel ve diğer iki kenarı eşit olan her dörtgen paralelkenardır.” iddiası için aşağıdakilerden hangisi karşı örnektir?
+- Şema: (1) Köşegenler ortalanıyor mu? Hayır: Başka; Evet: (2). (2) Köşegenler eş mi? Evet: (3); Hayır: (4). (3) Dik mi? Evet: Kare; Hayır: Dikdörtgen. (4) Dik mi? Evet: Eş
+- Bir dörtgen için şu koşullar veriliyor: I. Köşegenleri eştir. II. Köşegenleri birbirine diktir. III. Karşılıklı kenarları paraleldir. IV. Dört kenarı eştir. Bu koşullarda
+- Boyutları $4$ m ve $3$ m olan dikdörtgen biçimli bir odanın zemini, kenar uzunluğu $50$ cm olan kare biçimli fayanslarla kırpmadan kaplanacaktır. Kaç fayans gerekir?
+- Kenar uzunlukları $24$ m ve $16$ m olan dikdörtgen biçimli bir arsa, $16$ m'lik kenarlara paralel bir çitle alanları oranı $3:5$ olan iki parçaya ayrılıyor. Küçük parçanı
+- Dış boyutları $10$ m ve $8$ m olan dikdörtgen biçimli bir salonun köşesinden $4$ m $\times$ $4$ m'lik kare biçimli bir bölüm ayrılarak L biçimli bir salon elde ediliyor. 
+- Boyutları $18$ cm $\times$ $12$ cm olan dikdörtgen biçimli bir fotoğrafın dört kenarına, genişliği $20$ mm olan bir çerçeve yapılıyor. Çerçevenin alanı kaç cm$^2$'dir?
+- Kenarı $12$ cm olan $ABCD$ kare biçimli bir kâğıt, $A$ köşesi karenin merkezine gelecek biçimde katlanıyor. Katlanmış kâğıdın kapladığı alan kaç cm$^2$'dir?
+- Tabanları $30$ m ve $18$ m, dik kenarı $16$ m olan dik yamuk biçimli bir arsanın çevresine, $4$ m'lik kapı payı bırakılarak tel çit çekilecektir. Çitin $1$ m'si $45$ TL i
+- Köşegenleri birbirine dik olan ve uzunlukları $80$ cm ile $50$ cm olan deltoid biçiminde $6$ uçurtma yapılacaktır. Kâğıdın $1$ m$^2$'si $30$ TL ise bu uçurtmaların kâğıt 
+- Boyutları $30$ m $\times$ $20$ m olan dikdörtgen biçimli bir parkın içinden, kenarlara paralel ve genişlikleri $2$ m olan, birbirine dik iki yol geçiyor. Yollar hariç par
+- Bir kenarı duvar olan dikdörtgen biçimli bir bahçenin duvar olmayan üç kenarına $36$ m tel çekilecektir. Bahçenin alanı en çok kaç m$^2$ olabilir?
+- Çevresi $56$ m olan, kenar uzunlukları metre cinsinden tam sayı ve köşegeni en az $22$ m olan dikdörtgen biçimli bir bahçenin alanı en çok kaç m$^2$ olabilir?
+- Dik kenarları $12$ m ve $16$ m olan dik üçgen biçimli bir arsanın içine, bir köşesi dik köşede, kenarları dik kenarlar üzerinde ve karşı köşesi hipotenüs üzerinde olan bi
+- Çevresi $60$ cm olan üç tel şu şekillere bükülüyor: kenarları $3:2$ oranında olan bir dikdörtgen, bir kare ve bir iç açısı $30^\circ$ olan bir eşkenar dörtgen. En büyük a
+- Bir eşkenar dörtgenin bir iç açısı, düzgün beşgenin bir dış açısına eşittir. Bu eşkenar dörtgende bir kenar ile köşegenler arasındaki açılardan küçük olanı kaç derecedir?
+- $ABCDE$ düzgün beşgeninin içinde bir $F$ noktası, $ABCF$ eşkenar dörtgen olacak biçimde alınıyor. $m(\widehat{AEF})$ kaç derecedir?
+- Kenar uzunluğu $12$ cm olan eşkenar dörtgen biçimli bir karonun köşegen uzunlukları eşittir. Alanı $2{,}88$ m$^2$ olan bir zemin bu karolarla kırpmadan kaplanacaktır. Kaç
+- Köşegen sayısı $35$ olan düzgün çokgen biçimli bir bahçenin çevresi $140$ m'dir. Bahçenin çevresine, her köşede bir direk bulunacak ve ardışık direkler arası $7$ m olacak
+- $ABCDE$ düzgün beşgeninin $[BC]$ kenarı üzerine, beşgenin dışında kalacak biçimde $BCFG$ karesi çiziliyor. $m(\widehat{AGF})$ kaç derecedir?
+
+## Onaylanan ölçü (düzeyi, dili, hata yazımını örnek al; konusu farklı olabilir)
+{"s": "$a$ bir tam sayı olmak üzere $f(x)=(a-3)^{-x}-a$ fonksiyonu azalandır ve grafiğinin yatay asimptotu $y=-7$ doğrusunun üstünde ya da üzerindedir. Buna göre $a$'nın kaç farklı değeri vardır?", "o": ["$4$", "$3$", "$2$", "$5$", "$0$"], "dogru": "$3$", "hata": ["Taban $1$ olan $a=4$ değerini de sayar.", "DOĞRU", "$a=7$ değerini dışarıda bırakır.", "$a-3\\ge0$ alır ($a=3,4,5,6,7$).", "$(a-3)^{-x}$ için $0<a-3<1$ alır."], "a": "$(a-3)^{-x}=\\left(\\dfrac{1}{a-3}\\right)^{x}$ azalan olmalı: $0<\\dfrac1{a-3}<1$, yani $a>4$. Asimptot $y=-a\\ge-7$ ise $a\\le7$. $a=5,6,7$ olmak üzere $3$ değer vardır."}
+{"s": "Şekildeki örüntü eş kibrit çöpleriyle oluşturulmuştur; her adımda şekle sağdan iki kareli bir sütun ekleniyor. $190$ kibrit çöpüyle bu örüntünün en çok kaçıncı şekli tek başına yapılabilir?", "o": ["$38$", "$63$", "$46$", "$37$", "$23$"], "dogru": "$37$", "hata": ["Genel terimi $5n$ alır, $2$ çöpü unutur.", "Şekilleri tek sıra kareler sanıp $3n+1$ kullanır.", "Her adımda $5$ yerine $4$ çöp eklendiğini sanır ($4n+3$).", "DOĞRU", "Her kareyi ayrı $4$ çöple sayar ($8n$)."], "a": "$n.$ şekilde $3n$ yatay ve $2(n+1)$ dikey çöp vardır: $a_{n}=5n+2$. $5n+2\\le190$ ise $n\\le37{,}6$. En çok $37.$ şekil yapılabilir."}
+{"s": "$[AB]\\parallel[DC]$ olan $ABCD$ yamuğunun alanı $150$ cm$^2$ ve $|AB|:|DC|=2:3$'tür. Köşegenler $O$ noktasında kesişiyor, $M$ noktası $[BC]$ kenarının orta noktasıdır. $A(OMC)$ kaç cm$^2$'dir?", "o": ["$36$", "$18$", "$12$", "$75$", "$27$"], "dogru": "$18$", "hata": ["$M$'nin orta nokta olduğunu kullanmaz, $A(BOC)$ alanını verir.", "DOĞRU", "$A(AOB)$ alanının yarısını alır.", "Yamuğun alanının yarısını alır.", "$A(DOC)$ alanının yarısını alır."], "a": "$AOB\\sim COD$ ve oran $\\dfrac23$ olduğundan alanlar $4k$, $9k$ ve $A(AOD)=A(BOC)=6k$'dir. $25k=150$, $k=6$ ve $A(BOC)=36$ cm$^2$. $M$ orta nokta olduğundan $A(OMC)=\\dfrac{36}{2}=18$ cm$^2$'dir."}
