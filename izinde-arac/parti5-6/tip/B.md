@@ -1,0 +1,36 @@
+# Tip listesi B: 5. sınıf, 66 soru. "z" sütunundaki her sayı bir soru demektir. En az 42'sinde şekil olsun ("oruntu" en az 13, "tablo" en çok 9, "akis" ve "kod" toplam en az 9, "torba", "cark", "spektrum" toplam en az 7).
+Her soru başka bir düşünme yolu istesin: yalnız sayıları ya da bağlamı değişmiş ikiz soru yazma. "Kim yanlış yapmıştır" kalıbı dosyada en çok 4. Bağlamlar ve kişi adları çeşitli olsun. Şekildeki bilgi soru için GEREKLİ olsun (süs şekil yok); şekil cevabı yazılı göstermesin.
+HARFLE GÖSTERİM YOK: $n$, $x$, $a$ gibi değişken, "denklem", "genel terim" yok. Bilinmeyen sayı için boş kutu $\square$ ya da eş ağırlıklı kutular kullanılır. Negatif sayı, ortalama, oran-orantı, EKOK/EBOB, kesirle işlem YOK. İşlemler doğal sayılarla; sonuçlar doğal sayı çıksın, bölmeler kalansız olsun.
+## O tipleri: konu "5.2.3", sayı ve şekil örüntüleri (34 soru)
+SINIR: yalnız SABİT artışlı (ya da sabit azalan) örüntüler. Kural sözle ya da "adım sayısı" ile yazılır: "adım sayısının $3$ katının $1$ fazlası", $(3\times \text{adım})+1$ yerine düz sözle; $n$ harfi yok. Yakın ve uzak adım (50. adım) sorulabilir. Çarpılarak büyüyen, kare sayı, Fibonacci örüntüsü sorulmaz (yalnız "sabit artışlı değildir" diye ayırt ettirilebilir). İşlem önceliği işlendi, parantez kullanılabilir.
+Hatalar: 50. adımı 5. adımın 10 katı sanma; artışı doğrudan adımla çarpıp başlangıcı unutma; $49$ yerine $50$ artış sayma; ilk terimi artış sanma; adım sayısı ile terimi karıştırma; ortak kenarı iki kez sayma (kibrit çöpü); azalanda ekleme.
+- O1 | z 1,1,1,2,2 | Sayı örüntüsü: eksik terim (baştan, ortadan), hatalı terim, azalan örüntü, geriye doğru ilk terim.
+- O2 | z 1,1,2,2,2,2 | Kural: verilen örüntünün kuralı hangisi; kurala uyan örüntü; iki öğrencinin iki farklı ama eşdeğer kuralı; kuralın yalnız ilk terimde tutması.
+- O3 | z 1,1,1,2,2,2,3 | Şekil örüntüsü (kare, daire): sonraki adımdaki parça, kurala bağlama, her adımda DEĞİŞMEYEN parça, hangi şekil kurala uyar.
+- O4 | z 1,2,2,3 | Kibrit çöpü örüntüsü ("cop"): çöp sayısı, eldeki çöple kaçıncı adım, artan çöp.
+- O5 | z 2,2,2,3,3 | Uzak adım ve tersi: 40. adım, hangi adımda $97$, verilen sayı örüntüde var mı, iki terimden artışı bulma.
+- O6 | z 1,2,2,3 | Tablo ve günlük durum: birikim, masa-sandalye, basamak, koltuk sırası; iki örüntünün aynı değere geldiği adım.
+- O7 | z 2,3,3 | Muhakeme: "her zaman/bazen", yanlış varsayımı çürüten adım, iki örüntünün toplamı da sabit artışlı mı.
+## OH tipleri: konu "5.2.3", harman (12 soru), `konular` alanına köşeli ayraçtaki kimlik
+- OH1 | z 1,2,2,3 | ["5.4.1"] (iki soru) ve ["5.4.2"] (iki soru): büyüyen dikdörtgenlerin çevresi/alanı (kareli, oruntu; alan sabit artmalı).
+- OH2 | z 1,2,2,3 | ["5.2.2"] kuralın parantezli/parantezsiz yazımı, hangi ifade 10. adımı verir.
+- OH3 | z 1,2 | ["5.5.1"] sütun grafiğinde günlere göre sabit artış.
+- OH4 | z 2,3 | ["5.1.2"] iki tarifeyi, iki birikimi karşılaştırma.
+## A tipleri: konu "5.2.4", algoritmalar (10 soru)
+SINIR: doğal dil, sözde kod (başla, gir, hesapla, yazdır, bitir) ve akış şeması; tek karar kutusu ve tekrarlı olay (geri dönüş) olabilir. "Değişken", "döngü", "koşul" sözcükleri ve harfli atama ($A=A+1$) YOK. Adımlar aritmetik işleme, tabloya ya da sözlü ifadeye çevrilir. Karar kutusundaki soru ve tekrarın nerede bittiği tartışmasız olsun.
+Hatalar: işlem sırasını ters çalıştırma; bir adımı atlama; tekrarı bir eksik/bir fazla yapma; başlangıç sayısını kullanma; çıkan sayı yerine tekrar sayısını (ya da tersini) verme.
+- A1 | z 1,1,2 | Algoritmanın çıktısı ("kod" ya da doğrusal "akis"); hangi işlem ifadesine eşit.
+- A2 | z 1,2,2 | Boş/eksik adım, hatalı adım, adımların sırası değişince sonuç, çıktıdan girilen sayıya dönme.
+- A3 | z 2,2,3,3 | Tekrarlı çıkarma ile bölme, tekrarlı toplama, örüntü üreten akış şeması; tablo temsili; kaçıncı tekrarda biter.
+## S tipleri: konu "5.6.1", olasılık spektrumu (10 soru)
+SINIR: ÖZNEL olasılık. İstenen/tüm durum formülü ve kesin olasılık HESABI YOK. Bir olayın olasılığı 0 (imkânsız, $\%0$) ile 1 (kesin, $\%100$) arasındadır; tahmin kesir, ondalık ya da yüzdeyle yazılır ve gösterimler birbirine çevrilir; olaylar spektrumda yerleştirilir. "Eşit olasılıklı" yerine "olma ve olmama olasılığı aynı" de. Yalnız cevabı tartışmasız olaylar kullan (torba, çark, zar, takvim, sayı); "yarın yağmur yağar mı" gibi kişiye bağlı olayı ancak verilen yüzdeyle sor.
+Hatalar: %100'den büyük olasılık; $0{,}9$ ile $\%9$'u karıştırma; olası olayı kesin sanma; az olasılıklıyı imkânsız sanma; top sayısının çokluğuna bakma, içindeki paya bakmama.
+- S1 | z 1,1,1,2 | İmkânsız/kesin olay seçme; torba ya da çarkta hangi olay kesin; olasılık olarak yazılAMAYACAK sayı.
+- S2 | z 1,2,2 | Spektrumda nokta: hangi olay hangi noktaya uyar; farklı gösterimlerle verilen üç tahmini sıraya koyma; hangi nokta kesine daha yakın.
+- S3 | z 2,3,3 | Değişiklik: torbaya hangi top eklenirse olay kesin olur/olasılığı artar; koşulları sağlayan torba/çark; hatalı yorumu bulma.
+
+## Onaylanan ölçü (düzeyi, dili, hata yazımını örnek al)
+{"s": "$5$ eş gözleme, $4$ arkadaşa hiç artmayacak biçimde eşit olarak paylaştırılıyor. Her birine ne kadar gözleme düşer?", "o": ["$\\dfrac{1}{4}$", "$\\dfrac{4}{5}$", "$\\dfrac{5}{9}$", "$1\\dfrac{1}{4}$"], "dogru": "$1\\dfrac{1}{4}$", "hata": ["Yalnız artan gözlemeden düşen payı yazar.", "Kişi sayısını gözleme sayısına böler.", "Paydaya gözleme ile kişi sayılarının toplamını yazar.", "DOĞRU"], "a": "Herkese önce $1$ gözleme verilir. Kalan $1$ gözleme $4$ eş parçaya ayrılır. Her birine $1\\dfrac{1}{4}$ gözleme düşer."}
+{"s": "$\\dfrac{1}{2}<\\dfrac{5}{\\square}<1$ ifadesinde $\\square$ yerine kaç farklı doğal sayı yazılabilir?", "o": ["6", "9", "5", "4"], "dogru": "4", "hata": ["$5$ ve $10$ sayılarını da sayar.", "Yalnız $\\dfrac{1}{2}$'den büyük olma koşulunu uygular.", "$\\dfrac{1}{2}$'ye eşit olan $\\dfrac{5}{10}$'u da sayar.", "DOĞRU"], "a": "$1$'den küçük olması için $\\square>5$, $\\dfrac{1}{2}=\\dfrac{5}{10}$'dan büyük olması için $\\square<10$ olmalıdır: $6$, $7$, $8$, $9$."}
+{"s": "“Payı $6$ olan ve $1$'den küçük bir kesir, yarımdan büyüktür.” ifadesi için hangisi doğrudur?", "o": ["Her zaman doğrudur: $\\dfrac{6}{7}$ ve $\\dfrac{6}{11}$ yarımdan büyüktür.", "Bazen doğrudur: $\\dfrac{6}{12}$ yarımdan büyük, $\\dfrac{6}{7}$ küçüktür.", "Bazen doğrudur: $\\dfrac{6}{11}$ yarımdan büyük, $\\dfrac{6}{13}$ küçüktür.", "Hiçbir zaman doğru değildir: $6$, paydanın yarısından küçüktür."], "dogru": "Bazen doğrudur: $\\dfrac{6}{11}$ yarımdan büyük, $\\dfrac{6}{13}$ küçüktür.", "hata": ["İki örnek tutunca ifadenin her zaman doğru olduğunu sanır.", "Yarıma eşit kesri büyük, $1$'e yakın kesri yarımdan küçük sanır.", "DOĞRU", "$6$'nın her paydanın yarısından küçük kaldığını sanır."], "a": "Payda $7$ ile $11$ arasındaysa kesir yarımdan büyüktür. Payda $12$ olursa yarıma eşit, $12$'den büyük olursa yarımdan küçüktür."}
+{"s": "Grafik bir sınıfta okunan kitapların türlerini gösteriyor. Toplam $45$ kitap okunduğuna göre gezi türünde kaç kitap okunmuştur?", "o": ["$36$", "$9$", "$29$", "$25$"], "dogru": "$9$", "hata": ["Bilinen sütunların toplamını cevap sanır.", "DOĞRU", "Toplamdan yalnız en uzun sütunu çıkarır.", "Toplamdan roman sayısını çıkarmayı unutur."], "a": "Bilinen sütunlar $16+12+8=36$ eder. Gezi $45-36=9$."}
