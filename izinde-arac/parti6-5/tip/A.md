@@ -1,0 +1,254 @@
+# Tip listesi A: 6. sınıf, 56 soru. "z" sütunundaki her sayı bir soru demektir. En az 26'sında şekil/tablo/grafik olsun.
+SINIR (hepsi): negatif sayı, üslü gösterim ($n^2$ dahil), karekök YOK. DENKLEM kurma/çözme YOK: "denklem" sözcüğü, $x+8=20$ gibi harfli eşitlik ve iki tarafa işlem yapma ne kökte ne çözümde geçer; bilinmeyen sayı ters işlemle, tabloyla ya da deneyerek bulunur ("kural 3 katının 1 fazlası ise 40'tan 1 çıkar, 3'e böl"). Benzer terimleri toplama/çıkarma ($2x+3x$, $5n-2n$) ve parantez açma işlemi YOK (7. sınıf); yalnız $a+a+a=3a$ ve aynı durumu anlatan iki ifadeyi sayı vererek karşılaştırma olabilir. "Terim, katsayı, sabit terim, benzer terim, algoritma, akış şeması, sözde kod" sözcükleri YOK (mayısta işleniyor). Eşitsizlik, oran-orantı, paralelkenar/üçgen/yamuk ALANI, çember YOK. Şıklarda birbirine DENK iki cebirsel ifade bulunmaz: bütün şıkları değişkene en az üç değer vererek Python'la karşılaştır.
+Harfin NEYİ gösterdiği kökte açıkça yazılır ("kalem sayısı $k$"; harf nesnenin kendisi değil, SAYISI ya da FİYATIDIR). Çarpma $3x$, $3(x+2)$; bölme $\dfrac{x}{4}$ biçiminde.
+
+## 6.5.1 Bilinmeyen nicelikler, değişken, cebirsel ifade (34 soru, `konu` "6.5.1")
+Kazanım: nicelikleri belirleme (hangisi değişir, hangisi sabit kalır); tabloyla ilişki; sözel durumu cebirsel ifadeye, cebirsel ifadeyi söze/duruma çevirme; değişkene değer verme; varsayımı sayılarla sınama; aynı ilişkiyi ters yönden yazma (Ali $x$ ise Ece $x+8$; Ece $y$ ise Ali $y-8$). İki değişkenli ifade ($9m+5n$) ve parantezli ifade ($4(3x+1)$, $\dfrac{x+6}{2}$) var.
+Hatalar: "3 katının 5 fazlası" ile "5 fazlasının 3 katı"nı karıştırma; $3x$'te $x=4$ için 34 yazma; harfi nesnenin adı sanma; "eksiği"ni ters sırayla yazma ($8-x$); parantezi yok sayma; işlem önceliğini bozma; toplamsal ilişkiyi çarpımsal sanma; sabit ücreti de miktarla çarpma; ters yönde aynı işlemi kullanma.
+- A1 | z 1,1,1,1,1,1,1 | Sözden ifadeye (tek/iki işlem); ifadeden söze; değişen/değişmeyen nicelik ayırma; ifadeye uyan günlük durum; $a+a+a+a$ biçiminin karşılığı; hangi ifade verilen değerde istenen sayıyı verir.
+- A2 | z 1,1,1,1,1 | Değer verme: tek değişkenli, kesirli ($\dfrac{x}{4}$), ondalıklı değer, iki değişkenli; bir kutu-harf eşlemesinde yanlış olanı bulma.
+- A3 | z 2,2,2,2,2,2 | Tablodan ilişki bulup ifade yazma (tablo grafiği kullan; iki satır yetmeyecek biçimde: ilk sütuna uyan ama ikinciye uymayan çeldiriciler); eksik hücre; tabloyu veren durum hangisi.
+- A4 | z 2,2,2,2,2,2 | Gerçek durum: sabit ücret + birim ücret, bütçeden kalan para, kişi başı bölüşme, paketleme, yaş (yıl geçince fark değişmez), bir şeridin/telin parçaları; "bu ifadedeki 4 neyi anlatır"; ters yönden yazma.
+- A5 | z 2,2,2,2 | Hatayı bulma ve sınama: öğrencinin iddiası hangi değer için bozulur; aynı durumu anlatan iki yazım (bahçe çevresi: $2(a+b)$ ile $a+a+b+b$), değer vererek hangisi hep aynı sonucu verir.
+- A6 | z 3,3,3,3,3,3 | Çok adımlı: ifadenin değerinden geriye ters işlemle değişkenin değeri; iki tarifeyi birkaç değerde karşılaştırma (tablo); biri artarken toplamı sabit iki nicelik; zincir ilişki (Can Ada'nın 2 katı, Ece Can'ın 5 eksiği; Ada'ya göre Ece); parça parça şekilden çevre ifadesi.
+## Cebir harmanı (10 soru): asıl `konu` "6.5.1", ayrıca `konular`: ["6.5.1", ikinci konu, ...]
+İkinci konu 6.1.* (bölünebilme, asal, ortak kat/bölen: "$3n+1$ ifadesinin değeri hangi $n$ için 5'e bölünür"), 6.2.3 (ortalama), 6.4.* (kesir, yüzde, birim dönüştürme), 6.6.* (açı, çevre) içinden; her ikinci konu en çok 2 kez. İkinci bilgi birincisi olmadan kullanılamasın.
+- A7 | z 1,1,2,2,2,2,2,2,3,3 | yukarıdaki gibi.
+## Geometri tekrarı (12 soru): CEBİRSEL İFADE YOK, harf yalnız açının/uzunluğun adı
+Üçgenin iç açıları $180^\circ$, dış açı; paralel doğrular ve kesen (yöndeş, iç ters, dış ters); yamuk, paralelkenar, eşkenar dörtgen, dikdörtgen, karede kenar, açı, köşegen. İkizkenar/eşkenar üçgen açısı, "karşı durumlu", köşegenin açıortay olması, yamuğun tanım tartışması YOK. Uzunluk ölçüsünü köke yaz ($AO=7$ cm), şekle değil. Şekil gerçek ölçülü olsun ve cevabı ele vermesin. ZATEN VAR listesinde 150'den çok geometri sorusu var: gerçekten YENİ kurgu bul, aynı şekil + aynı soru atılır.
+- A8 | z 1,2,2,3 | `konu` 6.6.2 (2), 6.6.1 (2); `konular` alanı koyma.
+- A9 | z 1,1,2,2,2,2,3,3 | `konu` 6.6.3 (4) ve 6.6.4 (4), her biri 1. dönem konusundan biriyle birleşir: `konular` ["6.6.3","6.2.2"] gibi (6.1.*, 6.2.*, 6.3.2, 6.4.*). `kazanim` alanı koyma.
+
+## ZATEN VAR (bunlara benzer yazma)
+- Şekilde $d \parallel l$ olup $k$ doğrusu bu doğruları kesmektedir. Aşağıdaki numaralı açı çiftlerind
+- Şekilde $d \parallel l$ ve $k$ kesendir. $3$ ve $5$ numaralı açılar hangi tür açı çiftidir?
+- Şekilde $d \parallel l$ olduğuna göre $x$ açısı kaç derecedir?
+- Birbirine paralel $d$ ve $l$ doğrularını bir $k$ doğrusu kesiyor. $d$ üzerinde oluşan dar açılardan 
+- Şekilde $d \parallel l$ ve $k$ kesendir. $2$ numaralı açının dış ters açısı kaç numaralı açıdır?
+- Şekilde $d \parallel l$'dir. Oluşan $8$ açı içinde, ölçüsü yazılı açının kendisi DIŞINDA, ona eş kaç
+- $d$ ve $l$ doğruları paraleldir. Bunları kesen $k$ doğrusu $d$ doğrusuna diktir. $k$ ile bu iki doğr
+- Şekildeki $d$ ve $l$ doğruları birbirine paraleldir. $x$ kaç derecedir?
+- Şekilde $d \parallel l$'dir. $x$ ile $y$ açılarının ölçüleri arasındaki fark kaç derecedir?
+- $d \parallel l$ olan iki doğruyu $k$ doğrusu kesiyor. $d$ üzerinde oluşan açılardan biri $108^\circ$
+- Birbirine paralel iki tren rayını düz bir yol kesiyor. Yolun birinci rayla yaptığı komşu iki açıdan 
+- Bir otoparkta park çizgileri birbirine paraleldir ve düz kaldırım kenarı hepsini keser. Bir çizginin
+- Şekilde paralel iki caddeyi ($d$ ve $l$) iki düz sokak ($k$ ve $m$) kesiyor. $x+y$ kaç derecedir?
+- Bir merdivenin basamakları birbirine paraleldir, düz yan kolu hepsini keser. Bir basamakla kol arası
+- Şekilde $d \parallel l$'dir. Can, “Yazılı açı ile $x$ iç ters açılardır. İç ters açıların toplamı $1
+- Bir $k$ doğrusu $a$, $b$ ve $c$ doğrularını kesiyor. Kesişimlerde $a$ için sağ üstteki açı $73^\circ
+- Şekilde $d \parallel l$'dir. $APB$ açısının ölçüsü olan $x$ kaç derecedir?
+- Şekilde $d \parallel l$'dir. $BP$ doğru parçasının $l$ doğrusuyla yaptığı $x$ açısı kaç derecedir?
+- Şekilde $d$, $e$ ve $f$ doğruları paraleldir. $k$ ve $m$ doğruları $e$ üzerindeki $P$ noktasında kes
+- Şekilde $d \parallel l$ olup $A$ ile $B$ noktaları $P$ ve $Q$ köşelerinden geçen kırık bir çizgiyle 
+- Şekildeki $ABC$ üçgeninde $x$ açısı kaç derecedir?
+- Şekildeki dik üçgende $x$ açısı kaç derecedir?
+- Şekilde $A$, $B$ ve $D$ noktaları doğrusaldır. $x$ açısı kaç derecedir?
+- Aşağıdaki açı ölçüsü üçlülerinden hangisi bir üçgenin iç açıları olabilir?
+- Bir üçgenin bir köşesindeki iç açısı $83^\circ$'dir. Aynı köşedeki dış açısı kaç derecedir?
+- Bir üçgenin ikinci açısı birinci açısının $2$ katı, üçüncü açısı birinci açısının $3$ katıdır. Bu üç
+- Şekildeki $ABC$ üçgeninde $A$ açısı $B$ açısından $14^\circ$ büyüktür. $x$ açısı kaç derecedir?
+- Şekilde $A$, $B$ ve $D$ doğrusaldır. $ABC$ üçgeninde $C$ açısı $x$ açısının $2$ katıdır. $x$ kaç der
+- Bir üçgenin iki köşesindeki dış açıları $143^\circ$ ve $127^\circ$'dir. Bu üçgen açılarına göre hang
+- Şekilde $C$ noktasından geçen $d$ doğrusu $AB$'ye paraleldir. $x$ açısı kaç derecedir?
+- Şekilde $AD$ ve $BE$ doğru parçaları $C$ noktasında kesişiyor. $x$ açısı kaç derecedir?
+- Şekilde $ABC$ üçgeninin her köşesinde birer dış açı gösterilmiştir. $x$ açısı kaç derecedir?
+- Şekilde $d \parallel l$; $B$ ve $C$ noktaları $l$ üzerinde, $A$ noktası $d$ üzerindedir. $x$ açısı k
+- Şekilde $d \parallel l$'dir. $AD$ ve $BC$ doğru parçaları $P$ noktasında kesişiyor. $x$ açısı kaç de
+- Şekilde $D$ noktası $BC$ kenarı üzerindedir. $x$ açısı kaç derecedir?
+- Bir üçgenin bir açısı, diğer iki açısının toplamına eşittir. Açılarından biri $34^\circ$ olduğuna gö
+- $ABC$ üçgeni biçimindeki kâğıt $DE$ boyunca katlanınca $A$ köşesi $A'$ noktasına geliyor. Kesikli çi
+- Karşılıklı kenarları paralel, dört kenarı eş ve bir açısı $70^\circ$ olan şekil hangisidir?
+- Şekildeki $ABCD$ paralelkenarında $x$ açısı kaç derecedir?
+- Çevresi $52$ cm olan bir eşkenar dörtgenin bir kenarı kaç cm'dir?
+- Şekildeki $ABCD$ paralelkenarının çevresi kaç cm'dir?
+- Şekildeki $ABCD$ yamuğunda $AB \parallel DC$'dir. $x$ açısı kaç derecedir?
+- Dörtgenlerle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?
+- Çevresi $46$ cm olan bir paralelkenarın uzun kenarı, kısa kenarından $5$ cm uzundur. Uzun kenar kaç 
+- Bir eşkenar dörtgende ardışık iki açıdan birinin ölçüsü diğerinin $5$ katıdır. Küçük açı kaç dereced
+- Şekildeki $ABCD$ yamuğunda $AB \parallel DC$'dir. $C$ açısı, $B$ açısının $3$ katından $20^\circ$ ek
+- Şekildeki $ABCD$ dikdörtgeninde $E$ noktası $DC$ kenarı üzerindedir. $x$ açısı kaç derecedir?
+- Şekildeki $ABCD$ paralelkenarında $E$ noktası $DC$ kenarı üzerindedir. $x$ açısı kaç derecedir?
+- Bir zemin süsünde bir kare karo ile üç eşkenar dörtgen karo bir noktada boşluksuz ve üst üste binmed
+- Üst tabla kenarları sırasıyla $60$ cm (kısa paralel kenar), $120$ cm (uzun paralel kenar), $60$ cm v
+- Şekildeki paralelkenar biçimli kâğıttan $ADH$ üçgeni $DH$ boyunca kesiliyor ve $AD$ kenarı $BC$ ile 
+- Bir paralelkenarın kare olduğunu kesin söylemek için aşağıdaki bilgilerden hangisi yeterlidir?
+- Şekildeki $ABCD$ yamuğunda $AB \parallel DC$'dir. $AB$ üzerindeki $E$ noktası için $CE \parallel AD$
+- $ABCD$ dikdörtgeni biçimindeki kâğıdın $B$ köşesi $EF$ boyunca katlanınca $B'$ noktasına geliyor. Ke
+- Aşağıdaki dörtgenlerden hangisinin köşegenleri birbirini her zaman ortalar, uzunlukları ise farklı o
+- Şekildeki $ABCD$ paralelkenarında köşegenler $O$ noktasında kesişiyor. $AO=7$ cm ve $BO=4$ cm olduğu
+- Şekildeki $ABCD$ dikdörtgeninde köşegenler $O$ noktasında kesişiyor. $AO=6$ cm olduğuna göre $BD$ kö
+- Bir $ABCD$ dörtgeninin köşegenleri $O$ noktasında kesişiyor. Yapılan ölçümler tabloda verilmiştir. B
+- Şekildeki iki çubuk, orta noktalarından birbirine dik olacak biçimde tutturuluyor. Uçları birleştiri
+- Şekildeki $ABCD$ paralelkenarında $AC=18$ cm, $BD=12$ cm'dir ve köşegenler $O$ noktasında kesişiyor.
+- Şekildeki $ABCD$ dikdörtgeninde köşegenler $O$ noktasında kesişiyor. $AOD$ üçgeninin çevresi $31$ cm
+- Şekildeki gibi iki ip orta noktalarından birbirine bağlanıp gergin tutuluyor ve uçları sırayla birle
+- Kareli zeminde $A$, $B$, $C$ noktaları veriliyor. Köşeleri sırasıyla $A$, $B$, $C$, $D$ olan dörtgen
+- $ABCD$ paralelkenarında köşegenler $O$ noktasında kesişiyor ve uzunlukları toplamı $28$ cm'dir. $AOB
+- Bir paralelkenarın köşegenleri için I. Uzunlukları eşittir. II. Dik kesişirler. III. Birbirini ortal
+- Dikdörtgen biçimindeki bir bahçenin köşeden köşeye uzanan iki düz yolu birbirini dik kesiyor. Bahçen
+- Şekildeki $ABCD$ eşkenar dörtgeninde köşegenler $O$ noktasında kesişiyor. Buna göre $x$ ile gösteril
+- Şekildeki $ABCD$ yamuğunda $AB$ kenarı $DC$ kenarına paraleldir. Verilenlere göre $x$ ile gösterilen
+- Şekildeki $ABCD$ paralelkenarında $DH$ doğru parçası $AB$ kenarına diktir. $x$ ile gösterilen $ABC$ 
+- Şekildeki $ABCD$ paralelkenarında $A$, $E$, $F$ noktaları ile $B$, $C$, $F$ noktaları doğrusaldır. $
+- Şekildeki $ABCD$ paralelkenarında $E$ noktası $DC$ kenarı üzerindedir. Verilenlere göre $x$ ile göst
+- Şekildeki $ABCD$ eşkenar dörtgeninde köşegenler $O$ noktasında kesişiyor ve $E$ noktası $OB$ üzerind
+- Şekildeki N harfinde soldaki ve sağdaki düz çizgiler birbirine paraleldir, eğik çizgi bu ikisini kes
+- İki paralel doğruyu bir kesen kesiyor. Farklı kesişim noktalarındaki iki açının ikisi de paralel doğ
+- Şekilde $d \parallel l$ ve $k$ kesendir. Aşağıdaki açı çiftlerinden üçü aynı türdendir. Türü diğerle
+- Şekilde $a$, $b$ ve $c$ doğruları birbirine paraleldir, $k$ doğrusu üçünü de kesmektedir. Buna göre 
+- Birbirine paralel iki doğruyu bir kesen kesiyor. İç ters konumlu iki dar açının ölçüleri toplamı $12
+- İki doğruyu bir kesen kesiyor ve açılardan ikisi ölçülüyor. Aşağıdaki ölçümlerden hangisi bu iki doğ
+- Şekildeki makaslı asansörde platform zemine paraleldir ve kollar düzdür. Bir kolun zeminle yaptığı a
+- Bir çitte birbirine paralel iki yatay tahtayı çapraz bir çıta kesiyor. Çıta, alt tahtayla $48^\circ$
+- Şekilde birbirine paralel iki ayna arasında bir ışın yansıyor. Işın bir aynaya hangi açıyla gelirse 
+- Şekilde $d \parallel l$'dir. $A$ noktası $d$, $B$ noktası $l$ üzerinde, $P$ noktası ise paralel doğr
+- Bir kâğıt üçgenin üç köşesi yırtılıp tepeleri aynı noktaya gelecek biçimde yan yana konuyor. Parçala
+- Bir üçgenin bir köşesindeki dış açı $74^\circ$'dir. Bu üçgen açılarına göre hangi türdendir?
+- Bir üçgenin açılarından en az kaç tanesi dar açı olmak zorundadır?
+- Dört öğrenci birer üçgen çizip açılarını ölçmüş, sonuçları tabloya yazmıştır. Buna göre hangi öğrenc
+- Bir $ABC$ üçgeninde $B$ açısının ölçüsü, $A$ açısının ölçüsünün $\dfrac{3}{4}$'ü; $C$ açısının ölçüs
+- Bir üçgenin iki köşesindeki dış açıların ölçüleri $112^\circ$ ve $135^\circ$'dir. Bu üçgenin en küçü
+- Şekildeki çatı makasında $CH$ dikmesi $AB$ tabanına diktir. $CH$ dikmesinin sol ve sağ kirişlerle ya
+- $30^\circ$, $60^\circ$, $90^\circ$ açılı bir gönyenin $30^\circ$'lik köşesi $A$'ya, $45^\circ$, $45^
+- Mert, iki iç açısı $35^\circ$ ve $85^\circ$ olan üçgende üçüncü köşedeki dış açıyı $180^\circ-(35^\c
+- Açılarının ölçüleri birbirinden farklı birer tam sayı olan bir üçgenin en büyük açısı $96^\circ$'dir
+- Şekilde $B$, $C$ ve $D$ noktaları doğrusaldır. Buna göre $x$ ile gösterilen $ACE$ açısı kaç derecedi
+- Şekilde $P$ noktası $ABC$ üçgeninin içindedir. Buna göre $x$ ile gösterilen $BPC$ açısı kaç derecedi
+- Şekildeki beş köşeli yıldız, beş doğru parçasıyla çizilmiştir. Dört uçtaki açıların ölçüleri verildi
+- Bir açısı $100^\circ$ olan üçgenin diğer iki açısının ölçüleri birbirinden farklıdır ve her biri $5$
+- Şekildeki $ABCD$ dörtgeninde $x$ açısı kaç derecedir?
+- Kare olmayan bir eşkenar dörtgen ile kare olmayan bir dikdörtgenin ikisinde de bulunan özellik aşağı
+- Şekildeki $ABCD$ paralelkenarının çevresi $58$ cm'dir. Buna göre $x$ ile gösterilen kenar kaç cm'dir
+- Aşağıda dörtgenlerin açıları köşe sırasıyla verilmiştir. Hangisi bir paralelkenarın açıları olabilir
+- Uzunlukları $4$, $4$, $7$, $7$, $10$ ve $13$ cm olan altı çubuktan dördü uç uca eklenerek bir parale
+- Kenar uzunlukları şekilde verilen iki eş paralelkenar, kısa kenarlarından yapıştırılarak yan yana ko
+- Şekilde $ABCD$ bir kare, $BEFC$ ise bir eşkenar dörtgendir. Karenin çevresi $28$ cm olduğuna göre $A
+- Kare, kare olmayan bir dikdörtgen, kare olmayan bir eşkenar dörtgen ve ne dik açısı ne de dört eş ke
+- I. Her kare bir eşkenar dörtgendir. II. Her eşkenar dörtgen bir karedir. III. Her dikdörtgende karşı
+- Dört çıta köşelerinden birer vidayla tutturulup dikdörtgen bir çerçeve yapılıyor. Vidalar gevşek old
+- Şekildeki $ABCD$ yamuğunda $AB \parallel DC$'dir. $C$ açısının ölçüsü, $A$ açısının ölçüsünden kaç d
+- Kareli zemindeki $A$, $B$, $C$ noktaları bir paralelkenarın üç köşesidir; köşelerin sırası verilmemi
+- Kenarı $4$ cm olan eş eşkenar dörtgenler, komşu ikisi birer kenarını paylaşacak biçimde yan yana diz
+- Uzun kenarı $15$ cm, kısa kenarı $8$ cm olan paralelkenarın içine, kısa kenara paralel iki ve uzun k
+- Selin, “Köşegenleri dik kesişen her paralelkenar karedir.” diyor. Aşağıdakilerden hangisi Selin'in i
+- Tabloda köşegenlerin hangi özellikleri her zaman taşıdığı gösterilmek istenmiş, ancak bir hücre yanl
+- Şekildeki $ABCD$ paralelkenarında köşegenler $O$ noktasında kesişiyor. Köşegenlerin birbirini ortala
+- Bir usta, paralelkenar biçiminde olduğunu bildiği pencere boşluğunun köşelerinin dik olup olmadığını
+- Şekildeki $ABCD$ dikdörtgeninin çevresi $68$ cm, $AC$ köşegeni $26$ cm'dir. $ABC$ üçgeninin çevresi 
+- Şekildeki $ABCD$ paralelkenarında köşegenler $O$ noktasında kesişiyor. $AC$ köşegeni $BD$ köşegenind
+- Çevresi $44$ cm olan $ABCD$ paralelkenarında köşegenler $O$ noktasında kesişiyor. $AOB$ üçgeninin çe
+- Şekildeki $ABCD$ dikdörtgeninde $AC$ köşegeni çizilmiştir. $x$ açısı kaç derecedir?
+- Şekildeki $ABCD$ paralelkenarında $AB$ kenarı $E$ noktasına doğru uzatılmıştır. Buna göre $x$ ile gö
+- Şekildeki ev çiziminde $ABCD$ bir karedir ve $DEC$ üçgeni çatıyı oluşturur. Buna göre $x$ ile göster
+- Bir köprü ayağının yandan görünüşü $AB \parallel DC$ olan $ABCD$ yamuğudur. Üstteki $C$ köşesinden, 
+- Bir vitrin süsünde $ABCD$ dikdörtgeninin üstüne $DCEF$ paralelkenarı $DC$ kenarı ortak olacak biçimd
+- Kenarları paralel bir kâğıt şerit, şekildeki kat çizgisi boyunca katlanıyor; kesikli çizgiler kâğıdı
+- Şekildeki bayrak, $ABCD$ dikdörtgeni biçimindeki kumaşın sağ yanından $BEC$ üçgeni kesilerek yapılmı
+- Paralelkenar biçimindeki bir pencere kepengine, $D$ köşesinden $AB$ kenarına $DE$ çıtası çakılmıştır
+- Şekildeki $ABCD$ paralelkenarında $A$ açısı $110^\circ$'dir. $A$ ve $B$ köşelerinden çizilen doğru p
+- Şekilde $ABCD$ dikdörtgeni yalnız $A$ köşesi yere değecek biçimde eğik durmaktadır. $CB$ kenarının u
+- Şekildeki gibi kenarları paralel iki kâğıt şerit üst üste gelerek ortada bir dörtgen oluşturuyor. Ve
+- (harman) $0{,}42$ m uzunluğundaki bir şerit, her biri santimetre cinsinden doğal sayı olan eş parçalara ayrılacaktır. Parça uzunluğu $5$ cm
+- (harman) $30$ sayısının bütün pozitif çarpanlarından oluşan veri grubunun ortancası kaçtır?
+- (harman) Üzerinde sayı yazılı kartların bulunduğu bir torbadan $10$ kez kart çekiliyor. Gelen sayılar $117$, $234$, $315$, $402$, $513$, $6
+- (harman) Kök-yaprak gösteriminde bir grup oyuncunun puanları verilmiştir. $6$ ile kalansız bölünebilen puanların açıklığı kaçtır?
+- (harman) $14$, $17$, $20$, $23$ ve iki basamaklı $\overline{2A}$ sayıları veriliyor. $\overline{2A}$ sayısı $3$ ile, beş sayının toplamı is
+- (harman) $30$ ile $45$ arasındaki bütün asal sayıların aritmetik ortalaması kaçtır?
+- (harman) Nokta grafiği, öğrencilerin yaz tatilinde okuduğu kitap sayılarını göstermektedir. Okuduğu kitap sayısı asal sayı olan kaç öğrenci
+- (harman) Bir baba ile çocuğu aynı çizgiden, aynı ayakla yürümeye başlıyor. Babanın her adımı $60$ cm, çocuğun her adımı $45$ cm'dir. İkisin
+- (harman) Grafik dört şubedeki kız ve erkek öğrenci sayılarını göstermektedir. Hangi şubenin kız ve erkek öğrenci sayıları aralarında asaldı
+- (harman) Bir mağaza, sırayla gelen her $4$. müşteriye kalem, her $10$. müşteriye defter veriyor. İlk $200$ müşterinin yüzde kaçı yalnız kal
+- (harman) Tabloda dört futbolcunun bilgileri verilmiştir. Nicel kesikli veri içeren sütundaki verilerin açıklığı kaçtır?
+- (harman) Can, üç arkadaşının doğduğu illerin plaka kodları olan $6$, $34$ ve $35$ sayılarının ortalamasını $25$ buluyor ve “Ortalama doğum 
+- (harman) Sıklık tablosu, bir gruptaki öğrencilerin seçtiği kulüpleri göstermektedir. Her öğrenci bir kulüp seçtiğine göre müzik kulübünü se
+- (harman) Nokta grafiği, $15$ öğrencinin bir haftada evde yemek yapımına yardım ettiği gün sayılarını göstermektedir. Bu verinin ortancası k
+- (harman) Grafik, Sude'nin dört günde koştuğu yolu metre olarak göstermektedir. Sude beş günde toplam $5{,}5$ km koşmak istiyorsa beşinci gü
+- (harman) Bir sporcunun beş koşudaki süreleri (saniye) $9{,}8$; $9{,}75$; $9{,}805$; $9{,}07$ ve $9{,}9$ olarak ölçülmüştür. Bu verinin orta
+- (harman) Dört öğrencinin boyları $1{,}43$ m, $138$ cm, $15$ dm ve $1330$ mm olarak yazılmıştır. Bu öğrencilerin boy ortalaması kaç santimet
+- (harman) Derya her biri $25$ soruluk dört testin ilk üçünde $18$, $21$ ve $17$ doğru yapmıştır. Dört testteki doğru sayısı ortalamasının bi
+- (harman) Beş doğal sayının ortalaması $16$, ortancası $15$, tek tepe değeri $12$'dir. En büyük sayı $3$ ile kalansız bölünebildiğine göre e
+- (harman) Kök-yaprak gösteriminde $10$ öğrencinin aldığı puanlar verilmiştir. Puanı $70$ ve üzerinde olan öğrenciler grubun yüzde kaçıdır?
+- (harman) Kök-yaprak gösteriminde uzun atlama denemelerinin uzunlukları santimetre olarak verilmiştir. Bu verinin açıklığı kaç metredir?
+- (harman) Kök-yaprak gösteriminde $10$ kişinin bir ayda yaptığı gönüllü çalışma saatleri verilmiştir. Aşağıdakilerden hangisi doğrudur?
+- (harman) Tabloda iki dükkânın satışları verilmiştir. A dükkânının sahibi “Artış yüzdemiz daha büyük, demek ki satışımız B'den çok arttı.” d
+- (harman) Bir sinema, tablodaki oylamaya dayanarak “İzleyicilerimiz filme orta düzeyde, $3$ puan verdi.” diyor. Bu açıklama için hangisi doğ
+- (harman) Grafikte bir kırtasiyenin ocak ayındaki ve şubat-nisan arasındaki üç ayın toplam defter satışı verilmiştir. “Şubat-nisan döneminde
+- (harman) Ece halka atma oyununda $11$ atışın $4$'ünde halkayı geçirmiştir. Halkayı geçirmenin deneysel olasılığının ondalık gösterimi aşağı
+- (harman) Grafik, bir çark çevrildiğinde okun dört bölgede kaç kez durduğunu göstermektedir. Okun B bölgesinde DURMAMASININ deneysel olasılı
+- (harman) Bir kargo şirketi incelediği $80$ paketin $6$'sının hasarlı olduğunu görüyor ve her hasarlı paket için $15$ TL ödüyor. Aynı göreli
+- (harman) İki arkadaş aynı raptiyeyle yaptıkları denemelerde raptiyenin dik düşme göreli sıklığını tablodaki gibi buluyor. Sonuçlar birleşti
+- (harman) Bir torbadan top çekme deneyinde beyaz top gelmesinin göreli sıklığı tam olarak $\%15$ bulunmuştur. Bu deneyde yapılan çekiliş say
+- (harman) Beraberliğin olmadığı bir oyunda Mert'in oynadığı bütün oyunlardaki kazanma göreli sıklığı $0{,}\overline{4}$'tür. Buna göre kaybe
+- (harman) $2$ km'lik bir yürüyüş yolunun $\%40$'ı asfalt, $\dfrac{1}{4}$'ü toprak, geri kalanı çakıldır. Çakıl bölüm kaç metredir?
+- (harman) Mevcudu $40$ ile $60$ arasında olan bir izci grubunun $\dfrac{3}{8}$'i çadır, $\dfrac{1}{6}$'sı ateş görevindedir. Her izcinin en 
+- (harman) Tabloda üç ürünün fiyatı verilmiştir. Çantada $\%20$, diğer ikisinde $\%10$ indirim vardır. Üç üründen birer tane alan Ali $250$ T
+- (harman) $120$ litrelik bir bidonun $\dfrac{5}{8}$'i şerbet doludur. Şerbetin $\%40$'ı dağıtıldıktan sonra kalanı $\dfrac{3}{4}$ litrelik ş
+- (harman) Bir kalasın uzunluğu $3+4\cdot\dfrac{1}{10}+7\cdot\dfrac{1}{1000}$ metredir. Bu uzunluk kaç milimetredir?
+- (harman) Üç öğrenci aynı bulmacayı $12$, $14$ ve $15$ dakikada çözmüştür. Sürelerin aritmetik ortalamasının ondalık gösterimi hangisidir?
+- (harman) $\dfrac{\overline{5A}}{6}$ kesrinde pay iki basamaklı bir sayıdır. Bu kesrin ondalık gösteriminde devreden rakam olmaması için $A$
+- (harman) $\dfrac{3}{4}$ km uzunluğundaki bir bayrak yarışı parkuru $6$ koşucuya eşit paylaştırılıyor. Her koşucu kaç metre koşar?
+- (harman) Bir adımı $0{,}6$ m olan Zeynep, $1{,}5$ km'lik yolun $\%40$'ını yürüyor. Zeynep kaç adım atmıştır?
+- (harman) Rakamları $7$ ve $A$ olan iki basamaklı $\overline{7A}$ sayısı hem $6$ ile hem $9$ ile kalansız bölünebilmektedir. Bu sayı ile $60
+- (harman) Uzunluğu $3{,}6$ metre olan bir ipin $\dfrac{5}{12}$'i kesilip ayrılıyor. Geriye kalan parçanın $\%40$'ı boyanıyor. Boyanan kısım 
+- (harman) Bir torbadaki toplardan rastgele biri çekilip rengi not edildikten sonra torbaya geri atılıyor. İlk $40$ çekilişte kırmızı topun g
+- (harman) Şekilde $d \parallel l$'dir. $x$ açısının derece cinsinden ölçüsünün birbirinden farklı asal çarpanlarının toplamı kaçtır?
+- (harman) Şekilde $d \parallel l$'dir. $k$ keseninin bu doğrularla oluşturduğu $8$ açının ölçüleri bir veri grubu yapılıyor. Bu veri grubunu
+- (harman) Şekilde $d \parallel l$'dir. $x$ açısının ölçüsü, yazılı açının ölçüsünden yüzde kaç daha küçüktür?
+- (harman) Şekilde $d \parallel l$'dir. $x$ dar, $y$ geniş açıdır. $y$'nin derece cinsinden ölçüsü $7$'nin katı, $x$'inki ise asal sayıdır. B
+- (harman) Şekilde $d \parallel l$'dir. $k$ ve $m$ kesenlerinin oluşturduğu toplam $16$ açının ölçüleri bir veri grubu yapılıyor. Bu grubun a
+- (harman) Şekildeki $ABC$ üçgeninde $B$ açısının ölçüsü, $A$ açısının ölçüsünün $\dfrac{3}{4}$'ü kadardır. $x$ kaç derecedir?
+- (harman) Şekildeki $ABC$ üçgeninde $x$ açısının derece cinsinden ölçüsünün asal çarpanlarının çarpımı biçiminde yazılışı hangisidir?
+- (harman) Şekilde $A$, $C$ ve $D$ noktaları doğrusaldır. $x$ açısının derece cinsinden ölçüsünün çözümlenmiş hâli aşağıdakilerden hangisidir
+- (harman) Şekilde $B$, $C$ ve $D$ doğrusaldır. $ABC$ üçgeninin üç iç açısı ile $y$ dış açısının ölçülerinden oluşan dört verinin aritmetik o
+- (harman) Her kartta bir üçgenin iki iç açısı yazıyor. Kartlardan biri çekilip geri konuluyor. $40$ çekilişin sonuçları tablodadır. Geniş aç
+- (harman) Şekildeki üçgenin her iç açısı, köşesinden çizilen ışınlarla eş küçük açılara ayrılacaktır. Üç köşedeki küçük açıların hepsi birbi
+- (harman) Bir üçgenin iç açılarının derece cinsinden ölçüleri birbirinden farklı üç asal sayıdır. Bu üçgenin en büyük iç açısı olabildiğince
+- (harman) Şekildeki $ABC$ üçgeninde $D$ noktası $BC$ üzerindedir. $BAD$ açısının ölçüsü, $DAC$ açısının ölçüsünün $\dfrac{2}{3}$'üdür. $x$ k
+- (harman) Şekildeki $ABCD$ dikdörtgeninin çevresi kaç santimetredir?
+- (harman) Şekildeki $ABCD$ paralelkenarının dört iç açısının ölçülerinden oluşan veri grubunun açıklığı kaçtır?
+- (harman) Şekildeki $ABCD$ eşkenar dörtgeninin bir kenarı $\dfrac{5}{9}$ m'dir. Bu dörtgenin çevresinin metre cinsinden ondalık gösterimi ha
+- (harman) Kenar uzunlukları santimetre cinsinden doğal sayı ve çevresi $40$ cm olan paralelkenarlar çiziliyor. Komşu iki kenar uzunluğu aral
+- (harman) $4{,}32$ m uzunluğundaki bir süslemede üst sıraya özdeş dikdörtgenler, alt sıraya özdeş kareler şekildeki gibi sol uçtan başlayara
+- (harman) Şekildeki $ABCD$ paralelkenarının yalnız kısa kenarları, kendi uzunluğunun $\%25$'i kadar uzatılınca bir eşkenar dörtgen elde edil
+- (harman) Grafik, bir kutudaki dörtgen kartlarının sayılarını göstermektedir. Her kart, şeklinin en özel adıyla bir kez sayılmıştır. Kartlar
+- (harman) Şekildeki $ABCD$ yamuğunda $AB \parallel DC$'dir. Yamuğun çevresi $1{,}9$ m olduğuna göre $x$ uzunluğu kaç santimetredir?
+- (harman) Şekildeki $ABCD$ paralelkenarında $A$ açısının ölçüsü, $B$ açısının ölçüsünün $\%80$'idir. $E$ noktası $DC$ üzerindedir ve $AE$, $
+- (harman) Çevresi $2{,}4$ m olan dikdörtgenlerin kenar uzunlukları santimetre cinsinden doğal sayıdır. Uzun kenar kısa kenardan farklı ve on
+- (harman) Şekildeki $ABCD$ paralelkenarında köşegenler $O$ noktasında kesişiyor. $AO=4{,}35$ cm'dir. $AC$ uzunluğunun santimetre cinsinden ç
+- (harman) Dikdörtgen biçimindeki bir tören alanında, köşeden köşeye iki köşegen boyunca süs ipi çekiliyor. Köşegenlerden biri $0{,}15$ km ol
+- (harman) Şekildeki paralelkenarda $AC=36$ cm, $BD=48$ cm'dir. $OA$, $OB$, $OC$ ve $OD$ parçaları, hiç artmayacak biçimde, birbirine eş ve o
+- (harman) Ece, bir $ABCD$ dikdörtgeninin $AC$ köşegenini beş kez ölçüp sonuçları tabloya yazıyor. Köşegenler $O$ noktasında kesişiyor. $AC$ 
+- (harman) Şekildeki $ABCD$ eşkenar dörtgeninde köşegenler $O$ noktasında kesişiyor. $AC=4{,}5$ dm'dir ve $BD$ köşegeni $AC$'nin $\dfrac{3}{5
+- (harman) Şekildeki $ABCD$ paralelkenarında $AO$ ve $BO$ uzunlukları santimetre cinsinden birbirinden farklı iki asal sayıdır. $AC+BD=36$ cm
+- (harman) Şekildeki $ABCD$ paralelkenarında $AB=1{,}2$ dm ve $AOB$ üçgeninin çevresi $36$ cm'dir. $BD$ köşegeni $AC$ köşegeninin $\dfrac{3}{
+- (harman) Aşağıdaki sayılardan hangisinin pozitif çarpanlarının sayısı bir asal sayıdır?
+- (harman) Bir doğal sayının ardışık beş katından oluşan veri grubunun aritmetik ortalaması $63$, açıklığı $36$'dır. Bu gruptaki en büyük say
+- (harman) Tabloda dört şubenin öğrenci sayıları verilmiştir. İki şube birleştirilip hiç kimse açıkta kalmadan $6$ kişilik takımlar kurulacak
+- (harman) Bir öğrencinin dört sınav puanı $72$, $85$, $64$ ve $90$'dır. Beşinci puan $0$ ile $100$ arasında (ikisi de dahil) bir doğal sayıd
+- (harman) $3{,}15$ m uzunluğundaki bir ipin uzunluğu santimetre cinsinden yazılıyor. Elde edilen sayının asal çarpanlarının çarpımı biçimind
+- (harman) Grafikteki kitaplar raflara dizilecektir. Her rafta tek tür kitap bulunacak, bütün raflarda eşit sayıda kitap olacak ve hiç kitap 
+- (harman) $1{,}08$ km'lik düz bir yolun başından sonuna (iki uç da dahil) $18$ m'de bir fidan, $24$ m'de bir lamba yerleştiriliyor. İkisinin
+- (harman) Aşağıdaki veri gruplarından hangisinde tepe değer bulunabilir ama aritmetik ortalama hesaplanamaz?
+- (harman) Nokta grafiği, öğrencilerin bir günde içtiği su bardağı sayılarını göstermektedir. Günde en az $6$ bardak su içenler grubun kaçta 
+- (harman) Grafik, bir kütüphaneye üye olan öğrenci sayılarının iki yıldaki durumunu sınıf düzeylerine göre göstermektedir. Üye sayısı ilk yı
+- (harman) $5{,}7$ ; $5{,}07$ ; $5+7\cdot\dfrac{1}{100}$ ; $5{,}070$ ; $5{,}007$ sayılarından oluşan veri grubunun tepe değeri kaçtır?
+- (harman) Nokta grafiği, bir oyuncak kurbağanın sıçrayış uzunluklarını desimetre olarak göstermektedir. Sıçrayış uzunluklarının aritmetik or
+- (harman) Birbirinden farklı beş sayının her biri $36$'nın pozitif çarpanıdır. Bu sayılardan oluşan veri grubunun ortancası $9$ olduğuna gör
+- (harman) Kök-yaprak gösterimi bir oyundaki puanları vermektedir. Asal sayı olan puanlardan oluşan veri grubunun ortancası kaçtır?
+- (harman) Kök-yaprak gösteriminde verilen sayıların tepe değeri ile en büyüğünün en küçük ortak katı kaçtır?
+- (harman) Tabloda iki okçunun beş atıştaki puanları verilmiştir. Mert, “Ortalamaları eşit olduğuna göre ikisinin puanları aynı ölçüde değişm
+- (harman) Bir muhtar $200$ kişiye “Parkı istiyor musunuz?” diye soruyor. Yalnız $50$ kişi yanıtlıyor, $35$'i “evet” diyor. Muhtar “Bu $200$ 
+- (harman) Bir kâğıt bardak havaya atılıp nasıl düştüğü kaydedilmiş ve tablo oluşturulmuştur. Bu deneye göre bardağın yan durmasının deneysel
+- (harman) Yüzlerinde $1$, $2$, $3$ ve $4$ yazan bir topaç defalarca çevrilmiş, sonuçlar grafikte gösterilmiştir. $3$ gelmesinin göreli sıklı
+- (harman) Bir köprüden geçen araçlar gözleniyor. Gözlem sonunda kamyonların göreli sıklığı $0{,}24$ bulunuyor ve $30$ kamyon sayıldığı bilin
+- (harman) Bir olayın gerçekleşme olasılığı $0{,}\overline{6}$'dır. Bu olayla ilgili aşağıdakilerden hangisi doğrudur?
+- (harman) Grafik, Selin'in dört ayda kumbarasına attığı paraları göstermektedir. Selin biriken paranın $\%35$'ini kitaba, sonra kalan paranı
+- (harman) Bir makaradaki ipin önce $\dfrac{1}{4}$'i, sonra kalan ipin $\%40$'ı kullanılıyor. Makarada $5{,}4$ m ip kaldığına göre başlangıçt
+- (harman) Uzunluğu $1475$ mm olan bir masanın metre cinsinden uzunluğunun çözümlenmiş hâli hangisidir?
+- (harman) Tablodaki bölme işlemlerinin sonuçlarından bir veri grubu oluşturuluyor. Bu veri grubunun açıklığının ondalık gösterimi hangisidir
+- (harman) Aşağıdaki uzunluklardan hangisinin santimetre cinsinden değeri $8$'in katıdır?
+
+## Onaylanan ölçü (düzeyi, dili, hata yazımını örnek al; konusu farklı olabilir)
+{"s": "$A$ makinesi her $12$ dakikada, $B$ makinesi her $18$ dakikada bir sinyal verir. Belirli bir anda $A$'nın son sinyalinin üzerinden $4$ dakika, $B$'nin son sinyalinin üzerinden $10$ dakika geçmiştir. Bu andan itibaren $100$ dakika içinde ($100.$ dakika dahil) iki makine kaç kez aynı anda sinyal verir?", "o": ["4", "3", "2", "5"], "dogru": "3", "hata": ["$100\\div36$ sonucunu yukarı yuvarlayıp ($3$) başlangıç anını da ekleyerek $4$ bulur.", "DOĞRU", "İlk ortak sinyali ($8.$ dakika) atlar, yalnız $36$'nın katlarını ($36$ ve $72$) sayar.", "Yalnız $B$ makinesine bakar ($100\\div18$ işleminin tam kısmı $5$)."], "a": "$A$ $12-4=8$, $B$ $18-10=8$ dakika sonra sinyal verir; ilk ortak sinyal $8.$ dakikadadır. Sonra ortak sinyaller $12$ ve $18$'in en küçük ortak katı olan $36$ dakikada bir gelir: $8,\\ 44,\\ 80$ ($116>100$). Toplam $3$ kez."}
+{"s": "Bir torbada yalnızca sarı, yeşil ve kırmızı toplam 12 top vardır. Her renkten en az bir top vardır. Sarı top sayısı yeşil top sayısından, yeşil top sayısı kırmızı top sayısından fazladır. Torbada en çok kaç sarı top olabilir?", "o": ["11", "10", "8", "9"], "dogru": "9", "hata": ["Yeşil topun hiç olmayabileceğini düşünmüş.", "Yeşilin kırmızıdan fazla olması koşulunu atlayıp ikisini 1 almış.", "Yeşili kırmızıdan 2 fazla alarak gereğinden fazla top ayırmış.", "DOĞRU"], "a": "Sarı en çok olsun diye diğerleri en az olmalı: kırmızı 1, yeşil 2. Sarı $12-1-2=9$ olur; $9>2>1$ koşulu sağlanır."}
+{"s": "Bozuk bir musluk her saniye $1$ damla su damlatmaktadır. $20$ damla suyun hacmi $1$ mL olduğuna göre bu musluktan bir günde kaç litre su boşa akar?", "o": ["$4\\,320$", "$432$", "$4{,}32$", "$43{,}2$"], "dogru": "$4{,}32$", "hata": ["Sonucu mL olarak bırakır, litreye çevirmez.", "$1$ litreyi $10$ mL sanır.", "DOĞRU", "$1$ litreyi $100$ mL sanır."], "a": "Bir günde $24\\cdot60\\cdot60=86\\,400$ damla akar. $86\\,400\\div20=4\\,320$ mL su eder. $1$ litre $1\\,000$ mL olduğundan $4\\,320$ mL $=4{,}32$ litredir."}

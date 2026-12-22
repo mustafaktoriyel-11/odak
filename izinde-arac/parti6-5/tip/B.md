@@ -1,0 +1,439 @@
+# Tip listesi B: 6. sınıf, 56 soru. "z" sütunundaki her sayı bir soru demektir. En az 30'unda şekil/tablo/grafik olsun.
+SINIR (hepsi): negatif sayı, üslü gösterim ($n^2$ dahil), karekök YOK. DENKLEM kurma/çözme YOK: "denklem" sözcüğü, $x+8=20$ gibi harfli eşitlik ve iki tarafa işlem yapma ne kökte ne çözümde geçer; bilinmeyen sayı ters işlemle, tabloyla ya da deneyerek bulunur ("kural 3 katının 1 fazlası ise 40'tan 1 çıkar, 3'e böl"). Benzer terimleri toplama/çıkarma ($2x+3x$, $5n-2n$) ve parantez açma işlemi YOK (7. sınıf); yalnız $a+a+a=3a$ ve aynı durumu anlatan iki ifadeyi sayı vererek karşılaştırma olabilir. "Terim, katsayı, sabit terim, benzer terim, algoritma, akış şeması, sözde kod" sözcükleri YOK (mayısta işleniyor). Eşitsizlik, oran-orantı, paralelkenar/üçgen/yamuk ALANI, çember YOK. Şıklarda birbirine DENK iki cebirsel ifade bulunmaz: bütün şıkları değişkene en az üç değer vererek Python'la karşılaştır.
+Harfin NEYİ gösterdiği kökte açıkça yazılır ("kalem sayısı $k$"; harf nesnenin kendisi değil, SAYISI ya da FİYATIDIR). Çarpma $3x$, $3(x+2)$; bölme $\dfrac{x}{4}$ biçiminde.
+
+## 6.5.2 Sayı ve şekil örüntüleri (24 soru, `konu` "6.5.2")
+Kazanım: örüntüdeki ilişkiyi tablo, grafik ve sözle anlatma; adım numarası ($n$) ile o adımdaki sayı arasındaki kuralı cebirsel yazma ($3n+1$); kuraldan istenen adımı bulma. "Adım", "adım numarası", "örüntünün kuralı" de; "genel terim", "dizi", "ortak fark" deme. Sabit artan ya da sabit azalan örüntüler (azalanda sayı negatife inmesin; kural $50-4n$). Kural adım numarasına göre yazılır.
+Hatalar: artış miktarını kurala toplama olarak yazma ($3,7,11$ için $n+4$); ilk sayıyı sabit sanma ($4n+3$); 10. adımı 5. adımın 2 katı sanma; adım sayısını bir fazla/eksik sayma; ortak kenarı/kibriti iki kez sayma; yalnız ilk adımda sınama; adım numarası ile adımdaki sayıyı karıştırma.
+- B1 | z 1,1,1,1,1 | Kuraldan adım bulma; artıştan sonraki adımlar; tablodaki eksik; kuralı verilen örüntünün ilk üç adımı; hangi sayı örüntüsü bu kurala uyar.
+- B2 | z 2,2,2,2,2,2 | Sayı örüntüsünün kuralı; azalan örüntü; başta olmayan iki adımdan (ör. 3. ve 7. adım) kural; grafikten kural ("koor" ile yalnız noktalar: x ekseni adım, y ekseni sayı; nokta adı boş, "izgara" açık); hatalı kural ve onu bozan adım.
+- B3 | z 1,1,1,2,2,2,2,2 | Şekil örüntüsü: kibrit çöpü, masa-sandalye, karo süsleme, boncuk, çit direği. İlk 3 adımı TEK şekilde yan yana çiz ("kareli" kare/dikdörtgenler, ya da "geo" noktasiz çizgiler; adımların altına "yazi" ile "1. adım"). Şekil ile yazılan sayı Python'la denetlensin.
+- B4 | z 2 | Çokgenlerde bir köşeden çizilen köşegenlerle oluşan üçgen sayısı ya da iç açılar toplamı örüntüsü (üçgen $180^\circ$, dörtgen $360^\circ$ tablosu).
+- B5 | z 3,3,3,3 | Verilen sayı örüntüde kaçıncı adımda/hiç var mı (kural üstünde ters işlem, kalan); toplam malzemeyle en çok kaçıncı adım yapılır; iki örüntünün aynı adımda aldığı değerler ya da farkı; iki renk karo (içtekiler, kenardakiler) ayrı kurallar.
+## Örüntü harmanı (8 soru): asıl `konu` "6.5.2", ayrıca `konular`: ["6.5.2", ikinci konu, ...]
+İkinci konu 6.5.1, 6.1.*, 6.2.3, 6.4.*, 6.6.3 (çevre) içinden, dağılsın.
+- B6 | z 1,2,2,2,2,2,3,3 | Ör. iki örüntünün ortak sayıları (ortak kat); ondalıklı/kesirli artan örüntü; adım değerlerinin ortalaması; adımdaki şeklin çevresi; örüntüde 9'a bölünen ilk sayı.
+## 1. dönem harmanı (24 soru): CEBİRSEL İFADE ve ÖRÜNTÜ YOK, geometri yok
+Her soruda `konu` ASIL konunun kimliği, `konular` kullanılan BÜTÜN kimlikler (asıl dahil, en az 2). İkinci bilgi birincisi olmadan kullanılamasın. Bağlamlar çeşitli; ZATEN VAR listesinde bu türden çok soru var, YENİ kurgu bul.
+"En büyük ortak bölen/en küçük ortak kat" açık adıyla; bölünebilme yalnız 2,3,4,5,6,9,10; iki olayın "ve/veya"sı yok; asal çarpanlar $2\cdot2\cdot3$ gibi. Olasılık YALNIZ yapılmış deneyin göreli sıklığıdır; kuramsal olasılık ("torbada 3 kırmızı var, olasılık kaç") YAZMA.
+6.1.1 çarpan-kat; 6.1.2 bölünebilme; 6.1.3 asal, asal çarpan; 6.1.4 ortak bölen/kat, aralarında asal; 6.2.1 kategorik/nicel kesikli veri; 6.2.2 araştırma, sıklık tablosu, sütun/nokta grafiği; 6.2.3 ortalama, ortanca, tepe değer, açıklık; 6.2.4 kök-yaprak; 6.2.5 hatalı/yanlı yorum; 6.3.1 deneysel olasılık; 6.3.2 göreli sıklık ve tahmin; 6.3.3 olasılık değerini yorumlama; 6.4.1 kesir-ondalık-yüzde problemi; 6.4.2 ondalık çözümleme; 6.4.3 kesir-bölme, devirli ondalık; 6.4.4 uzunluk birimleri.
+Asıl konuya göre: 6.1.1 (1), 6.1.2 (2), 6.1.3 (2), 6.1.4 (1), 6.2.1 (1), 6.2.2 (1), 6.2.3 (3), 6.2.4 (2), 6.2.5 (2), 6.3.1 (1), 6.3.2 (1), 6.3.3 (1), 6.4.1 (1), 6.4.2 (2), 6.4.3 (2), 6.4.4 (1).
+- B7 | z 1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3 | yukarıdaki sayılara göre; asıl konu başına kolay/orta/zor karışsın.
+
+## ZATEN VAR (bunlara benzer yazma)
+- $36$ sayısının kaç tane pozitif çarpanı vardır?
+- $12$ sayısının ilk beş katının toplamı kaçtır?
+- $23$ sayısının üç basamaklı en küçük katı kaçtır?
+- Tam $6$ tane pozitif çarpanı olan en küçük doğal sayı kaçtır?
+- Dört basamaklı $\overline{37A4}$ sayısı $3$ ile kalansız bölünebildiğine göre $A$ yerine kaç farklı 
+- $\overline{52B}$ üç basamaklı sayısı $6$ ile kalansız bölünebiliyorsa $B$'nin alabileceği değerlerin
+- Aşağıdaki sayılardan hangisi $9$ ile kalansız bölünür?
+- Rakamları birbirinden farklı olan, $5$ ile ve $9$ ile kalansız bölünebilen üç basamaklı en büyük say
+- $20$ ile $40$ arasında kaç tane asal sayı vardır?
+- Aşağıdaki sayılardan hangisi asal sayıdır?
+- $360$ sayısının birbirinden farklı asal çarpanlarının toplamı kaçtır?
+- Toplamı $50$ olan iki asal sayının farkı en az kaç olabilir?
+- $18$ ve $24$ sayılarının en büyük ortak böleni (OBEB) kaçtır?
+- Aşağıdaki sayı çiftlerinden hangisi aralarında asaldır?
+- Bir manav $48$ elma ile $72$ armudu, her kasada aynı sayıda elma ve aynı sayıda armut olacak şekilde
+- $4$, $6$ ve $9$ sayılarının üçüne de kalansız bölünebilen $100$'den küçük en büyük doğal sayı kaçtır
+- Aşağıdakilerden hangisi kategorik veri örneğidir?
+- Aşağıdakilerden hangisi nicel kesikli veri örneğidir?
+- Sütun grafiği, bir sınıftaki öğrencilerin en sevdiği meyveyi göstermektedir. Her öğrenci yalnızca bi
+- Bir sınıftaki $15$ öğrencinin kardeş sayıları şöyledir: $0,1,1,2,0,3,1,2,2,1,0,1,2,1,3$. Kardeşi ola
+- Aşağıdakilerden hangisi bir istatistiksel araştırma sorusu olabilir?
+- Bir çetele tablosunda mavi rengi için $3$ tane beşli demet ve ayrıca $2$ tane tek çizgi vardır. Mavi
+- Bir araştırmada I. Veriler toplanır, II. Araştırma sorusu belirlenir, III. Veriler grafikle gösteril
+- Sütun grafiği, bir sınıftaki öğrencilerin en sevdiği meyveyi göstermektedir. Her öğrenci yalnızca bi
+- $4,\ 7,\ 9,\ 12,\ 13$ veri grubunun aritmetik ortalaması kaçtır?
+- $4,\ 9,\ 6,\ 12,\ 8,\ 10$ veri grubunun ortancası (medyanı) kaçtır?
+- Beş sayının aritmetik ortalaması $14$'tür. Bu sayılardan dördü $10,\ 12,\ 15$ ve $18$ olduğuna göre 
+- Altı sayının aritmetik ortalaması $12$'dir. Bu gruba bir sayı eklenince ortalama $13$ oluyor. Eklene
+- Aşağıdaki kök-yaprak gösteriminde kaç veri vardır? Kök 1: yapraklar 2 5 8; Kök 2: yapraklar 0 3 3 9;
+- Kök 1: yapraklar 2 5 8; Kök 2: yapraklar 0 3 3 9; Kök 3: yapraklar 4 7. Bu kök-yaprak gösterimine gö
+- Kök 1: yapraklar 4 6 6 9; Kök 2: yapraklar 0 3 6 6 6; Kök 3: yapraklar 1 5. Bu verilerin tepe değeri
+- Kök 1: yapraklar 2 5 5 8; Kök 2: yapraklar 0 2 6; Kök 3: yapraklar 4 6. Bu verilerin aritmetik ortal
+- Beş kişilik bir grubun aylık harçlıkları $3,\ 4,\ 4,\ 5,\ 24$ (yüz TL) olarak verilmiştir. Aşağıdaki
+- Bir okulda yalnızca basketbol kulübündeki $30$ öğrenciye "En sevdiğin spor nedir?" diye sorulmuş ve 
+- Bir gazete, iki aya ait satış sayılarını $48$ ve $52$ olarak sütun grafiğiyle vermiş, dikey ekseni $
+- Bir sınıftaki $20$ öğrencinin $8$'i gözlüklüdür. Bu duruma göre hangi yorum doğrudur?
+- Bir madeni para $50$ kez atılıyor ve $27$ kez yazı geliyor. Kaç kez tura gelmiştir?
+- Bir madeni para ile bir zar birlikte atılıyor. Bu deneyin kaç farklı çıktısı vardır?
+- Bir torbadan $40$ kez top çekilip her seferinde geri atılmıştır. $14$ çekilişte kırmızı top gelmişti
+- İki zar birlikte atılıyor. Üste gelen sayıların çarpımının $12$ olduğu kaç farklı çıktı vardır?
+- Bir zar $60$ kez atıldığında $5$ sayısı $12$ kez gelmiştir. $5$'in göreli sıklığı kaçtır?
+- Bir torbadan $40$ çekilişte $12$ kez mavi top gelmiştir. Mavi topun göreli sıklığı ondalık olarak ka
+- Bir fabrikada rastgele seçilen $500$ üründen $15$'i kusurludur. Bu oranla $4000$ üretimde yaklaşık k
+- Bir madeni para $30$ kez atıldığında $12$ kez yazı gelmiştir. Bundan sonraki atışların hepsinde yazı
+- Bir olayın olasılığı $1$ ise bu olay için ne söylenebilir?
+- Aşağıdakilerden hangisi bir olasılık değeri OLAMAZ?
+- Bir torbada $3$ mavi, $5$ kırmızı ve $2$ sarı top vardır. Torbadan rastgele çekilen bir topun mavi v
+- Bir kutuda $12$ top vardır. Rastgele bir topun kırmızı olma olasılığı $\dfrac{1}{3}$, mavi olma olas
+- Bir kutuda $20$ bilyenin $6$'sı kırmızıdır. Kutuya yalnızca kırmızı bilye eklenerek kırmızı çekme ol
+- $\dfrac{3}{4}+\dfrac{5}{6}$ işleminin sonucu kaçtır?
+- $2\dfrac{1}{3}-1\dfrac{3}{4}$ işleminin sonucu kaçtır?
+- $3\dfrac{1}{2}$ metre uzunluğundaki bir kurdele, her biri $\dfrac{7}{10}$ metre olan parçalara bölün
+- $\dfrac{4}{9}:\dfrac{2}{3}\times\dfrac{3}{5}$ işleminin sonucu kaçtır?
+- Ali'nin $360$ TL'si vardır. Önce parasının $\dfrac{1}{3}$'i ile kitap, sonra kalan parasının $\dfrac
+- Seda bir kitabın ilk gün $\dfrac{2}{5}$'ini, ikinci gün kalan kısmın $\dfrac{1}{3}$'ünü okudu. Geriy
+- $4{,}305$ sayısında rakamı $3$ olan basamağın basamak değeri kaçtır?
+- $5{,}08$ sayısının çözümlenmiş hâli aşağıdakilerden hangisidir?
+- $3\cdot10+4\cdot\dfrac{1}{10}+7\cdot\dfrac{1}{1000}$ çözümlemesi hangi ondalık sayıya aittir?
+- $0{,}45$, $0{,}405$, $0{,}5$ ve $0{,}054$ sayıları büyükten küçüğe doğru sıralanırsa hangisi elde ed
+- $2,\ 4$ ve $7$ rakamları birer kez kullanılarak virgülden sonra iki basamaklı ondalık sayılar yazılı
+- $48$ sayısının pozitif çarpanlarının en büyüğü ile en küçüğünün toplamı kaçtır?
+- Aşağıdaki sayılardan hangisi $7$ sayısının katıdır?
+- $15$ sayısının pozitif çarpanlarının toplamı kaçtır?
+- Aşağıdaki sayılardan hangisinin pozitif çarpanlarının sayısı en fazladır?
+- $9$ ile $20$ arasında (bu sayılar dâhil değil) $4$'ün kaç tane katı vardır?
+- Bir sayının pozitif çarpanları $1,2,4,5,10,20$ ise bu sayı kaçtır?
+- Çarpımları $56$ olan ardışık iki doğal sayının toplamı kaçtır?
+- $72$ sayısının $12$'den büyük, $36$'dan küçük çarpanlarının toplamı kaçtır?
+- $4$'ün katı olan iki basamaklı kaç doğal sayı vardır?
+- Çarpanlarının sayısı tek olan bir doğal sayı aşağıdakilerden hangisi olabilir?
+- Aşağıdaki sayılardan hangisi $4$ ile kalansız bölünür?
+- Aşağıdaki sayılardan hangisi hem $2$ hem $5$ ile kalansız bölünür?
+- Aşağıdaki sayılardan hangisi $3$ ile kalansız bölünür?
+- Üç basamaklı $\overline{7A2}$ sayısı $9$ ile kalansız bölünebildiğine göre $A$'nın alabileceği değer
+- $\overline{3A4}$ üç basamaklı sayısı $6$ ile kalansız bölünüyorsa $A$ en çok kaç olabilir?
+- $\overline{2A3A}$ dört basamaklı sayısı $9$ ile kalansız bölünebildiğine göre $A$ kaçtır?
+- Bölünebilme kurallarıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?
+- Hem $4$ hem $9$ ile kalansız bölünebilen en küçük üç basamaklı doğal sayı kaçtır?
+- $3$ ile kalansız bölünen fakat $9$ ile kalansız bölünmeyen iki basamaklı kaç doğal sayı vardır?
+- $2,4,6$ rakamları birer kez kullanılarak yazılabilen üç basamaklı sayılardan kaç tanesi $4$ ile kala
+- Asal sayılarla ilgili aşağıdaki ifadelerden hangisi doğrudur?
+- $1$ ile $15$ arasındaki (bu sayılar dâhil değil) asal sayıların toplamı kaçtır?
+- $1$ sayısı için aşağıdakilerden hangisi doğrudur?
+- $84$ sayısının asal çarpanlarının çarpımı biçiminde yazılışı aşağıdakilerden hangisidir?
+- Aşağıdaki asal sayı çiftlerinden hangisinin farkı $2$'dir?
+- $50$'den küçük en büyük asal sayı kaçtır?
+- Çarpımları $91$ olan iki asal sayının toplamı kaçtır?
+- Asal çarpanları yalnızca $2$ ve $3$ olan, ikisini de çarpan olarak içeren üç basamaklı en küçük doğa
+- Toplamı $36$ olan ardışık iki asal sayının çarpımı kaçtır?
+- Ardışık üç tek sayının üçü de asal ise bu sayıların toplamı kaçtır?
+- $12$ ve $18$ sayılarının kaç tane ortak böleni vardır?
+- $6$ ve $8$ sayılarının en küçük ortak katı kaçtır?
+- Aralarında asal iki doğal sayının en büyük ortak böleni kaçtır?
+- $24$ ve $36$ sayılarının ortak bölenlerinin toplamı kaçtır?
+- Bir otogarda iki otobüs, birincisi $12$ dakikada bir, ikincisi $15$ dakikada bir hareket ediyor. Saa
+- $84$ m ve $120$ m uzunluğundaki iki şerit, artmayacak biçimde eşit uzunlukta en uzun parçalara ayrıl
+- Aşağıdaki sayılardan hangisi $16$ ve $24$ sayılarının ortak katı DEĞİLDİR?
+- Hem $8$ hem $12$ ile kalansız bölünebilen en küçük üç basamaklı doğal sayı kaçtır?
+- Dikdörtgen biçimindeki $36$ m $\times$ $48$ m'lik bir alan, kenarları alanın kenarlarına paralel, bi
+- Ayşe $6$ günde bir, Burak $8$ günde bir kütüphaneye gidiyor. İkisi $1$ Aralık günü birlikte gittiğin
+- Aşağıdakilerden hangisi kategorik veri DEĞİLDİR?
+- Aşağıdakilerden hangisi nicel kesikli veriye örnek olarak verilebilir?
+- Sütun grafiği, bir sınıftaki öğrencilerin en çok sevdiği spor dalını göstermektedir. Futbolu seçen ö
+- Bir sınıftaki $12$ öğrencinin geçen ay okuduğu kitap sayıları şöyledir: $2,0,1,3,2,2,1,0,4,2,1,3$. E
+- Bir çetele tablosunda yeşil için $2$ beşli demet ve $4$ tek çizgi, sarı için $1$ beşli demet ve $3$ 
+- Aşağıdaki sütun grafiği, bir kütüphaneye dört günde gelen ziyaretçi sayısını göstermektedir. En çok 
+- Okuldaki öğrencilerin okula hangi ulaşım aracıyla geldiğini öğrenmek isteyen Elif, aşağıdakilerden h
+- Bir sınıftaki $40$ öğrencinin sevdiği spor sütun grafiğinde gösterilmiştir: Futbol $14$, basketbol $
+- Bir zar atıldığında üst yüze gelen sayının çift olması istenen çıktılar kaç tanedir?
+- Üç madeni para aynı anda atılıyor. Bu deneyin kaç farklı çıktısı vardır?
+- Bir çark $80$ kez çevrilmiş ve $20$ kez kırmızı bölgede durmuştur. Çarkın kırmızı bölgede durmasının
+- $1,2,3$ numaralı üç kart bir torbadadır. Bir kart çekilip numarası yazıldıktan sonra torbaya geri at
+- Bir madeni para $10$ kez atılmış ve $7$ kez yazı gelmiştir. Bu sonuçla ilgili hangisi söylenebilir?
+- Bir zar $50$ kez atılmış ve sonuçlar şöyle kaydedilmiştir: $1$ için $6$, $2$ için $9$, $3$ için $8$,
+- Bir madeni para ile bir zar birlikte atılıyor. Paranın tura, zarın çift sayı gelmesi isteniyor. İste
+- Bir deneyde olayın deneysel olasılığı $0{,}35$ bulunmuştur. Deney $200$ kez tekrarlandığına göre ola
+- Bir torbadan geri koymak şartıyla $60$ çekilişte $12$ kez kırmızı top gelmiştir. Daha sonra $40$ çek
+- Üç madeni para aynı anda atılıyor. En az iki tanesinin yazı gelmesi için kaç farklı çıktı vardır?
+- Bir madeni para $80$ kez atıldığında $35$ kez yazı gelmiştir. Yazının göreli sıklığı kaçtır?
+- Bir torbadan geri koyarak $25$ kez top çekilmiş ve $5$ kez mavi top gelmiştir. Mavi topun göreli sık
+- Bir olayın göreli sıklığı $0{,}045$ ise bu değer yüzde olarak nasıl yazılır?
+- Bir okçu $50$ atışın $38$'inde hedefi vurmuştur. Aynı başarı oranıyla $200$ atışta yaklaşık kaç isab
+- Son $30$ günün $12$'sinde yağmur yağmıştır. Bu oran değişmezse $90$ günlük bir dönemde yaklaşık kaç 
+- Bir madeni para $10$ kez atıldığında $6$ yazı, $100$ kez atıldığında $52$ yazı gelmiştir. Bu iki son
+- Bir zar $60$ kez atılmış ve $1$ için $8$, $2$ için $11$, $3$ için $9$, $4$ için $12$, $5$ için $10$,
+- Bir torbadan $60$ çekilişte kırmızı topun göreli sıklığı $0{,}45$ bulunmuştur. Her çekilişte yalnızc
+- Bir deneyde dört olayın göreli sıklıkları $A:0{,}2$; $B:0{,}35$; $C:0{,}15$ olarak bulunmuş, $D$'nin
+- $20$ atışta $6$ kez tura gelen bir madeni para, yeni atışlarla toplam göreli sıklığı $0{,}4$ yapmak 
+- Olasılığı $0$ olan bir olay için aşağıdakilerden hangisi söylenebilir?
+- Aşağıdaki olaylardan hangisi kesin olaydır?
+- Bir torbada $4$ kırmızı ve $6$ mavi top vardır. Rastgele bir top çekilirse hangi renk gelme olasılığ
+- $A,B,C,D$ olaylarının olasılıkları sırasıyla $0{,}2$; $\dfrac{3}{4}$; $\dfrac{1}{2}$ ve $0{,}05$'tir
+- Bir zar $60$ kez atılıyor. Gelen sayıların kaç kez geldiği şöyledir: $1$: $9$, $2$: $11$, $3$: $10$,
+- $1$'den $20$'ye kadar numaralı kartlar bulunan bir torbadan, çekilen kart her seferinde geri atılara
+- Bir torbadan top çekilip her seferinde geri atılıyor. $90$ çekişin $30$'unda kırmızı top geliyor. Ay
+- Bir deneyde beyaz top çekmenin göreli sıklığı $0{,}4$ bulunmuştur. Deney $75$ kez yapıldığına göre k
+- Bir madeni para $40$ kez atılıyor ve $18$ kez yazı geliyor. Bu deneyde tura gelmesinin göreli sıklığ
+- $12{,}5+7{,}75-3{,}4$ işleminin sonucu kaçtır?
+- Fiyatı $240$ TL olan bir ayakkabıya $\%25$ indirim yapılıyor. İndirimli fiyat kaç TL'dir?
+- Bir bidonda $12{,}6$ litre su vardır. Suyun $\dfrac{2}{7}$'si kullanılırsa kaç litre su kullanılmış 
+- Bir sınıfta $25$ öğrenci vardır. Öğrencilerin $\dfrac{3}{5}$'i kızdır ve kızların $\%40$'ı gözlüklüd
+- Bir su deposunun $\dfrac{3}{8}$'i doludur. Depoya $60$ litre su daha eklenince deponun yarısı doluyo
+- $0{,}75+\dfrac{3}{5}-0{,}25$ işleminin sonucu kaçtır?
+- Bir yolun $\dfrac{2}{5}$'i birinci gün, kalan kısmının $\%50$'si ikinci gün yürünüyor. Geriye $36$ k
+- Fiyatı $200$ TL olan bir ürüne önce $\%20$ zam yapılıyor, sonra yeni fiyat üzerinden $\%10$ indirim 
+- $6{,}072$ sayısının çözümlenmiş hâli aşağıdakilerden hangisidir?
+- Aşağıdaki sayılardan hangisi $0{,}3$ ile $0{,}4$ arasındadır?
+- $25{,}308$ sayısı aşağıdakilerden hangisi gibi okunur?
+- $5+\dfrac{3}{100}+\dfrac{9}{1000}$ çözümlemesi hangi ondalık sayıya aittir?
+- $12{,}586$ sayısında $5$ rakamının basamak değeri ile $8$ rakamının basamak değeri arasındaki fark k
+- Birler basamağında $3$, onda birler basamağında $0$, yüzde birler basamağında $7$, binde birler basa
+- $0{,}7$ sayısına kaç yüzde bir ($\dfrac{1}{100}$) eklenirse $0{,}95$ sayısı elde edilir?
+- $0{,}35$ sayısında $5$ rakamının basamak değeri, $3$ rakamının basamak değerinin kaçta kaçıdır?
+- $a=3+\dfrac{4}{10}+\dfrac{5}{1000}$ ve $b=3{,}45$ sayıları veriliyor. $b-a$ farkı kaçtır?
+- $\dfrac{7}{8}$ kesrinin ondalık gösterimi aşağıdakilerden hangisidir?
+- Aşağıdaki kesirlerden hangisinin ondalık gösterimi sonludur?
+- $3$ pizza $4$ arkadaş arasında eşit paylaştırılıyor. Her arkadaşa düşen pizza miktarı hangi kesirle 
+- Aşağıdaki sayılardan hangisi $\dfrac{3}{5}$ kesrine eşit DEĞİLDİR?
+- $\dfrac{5}{6}$ kesrinin ondalık gösterimi aşağıdakilerden hangisidir?
+- $\dfrac{3}{8},\ 0{,}38,\ \dfrac{2}{5},\ \dfrac{7}{20}$ sayılarından en küçüğü hangisidir?
+- Aşağıdaki kesirlerden hangisinin ondalık gösterimi $0{,}\overline{4}$'tür?
+- $17$ litre süt, $4$ eş şişeye boşluk kalmayacak biçimde dolduruluyor. Her şişede kaç litre süt vardı
+- Bir kesir çizgisi (örneğin $\dfrac{a}{b}$ yazılışındaki çizgi) hangi işlemi gösterir?
+- $\dfrac{7}{9}$ kesrinin ondalık gösterimi aşağıdakilerden hangisidir?
+- $\dfrac{5}{11}$ kesrinin ondalık gösterimi $0{,}\overline{45}$'tir. Virgülden sonraki $21.$ basamakt
+- $\dfrac{a}{12}$ kesrinin ondalık gösterimi sonlu olacaksa $a$ aşağıdakilerden hangisi olabilir?
+- $\dfrac{4}{15}$ kesrinin ondalık gösterimi $0{,}2\overline{6}$'dır. Virgülden sonraki $30.$ basamakt
+- Hesap makinesinde $13:6$ işlemi yapıldığında $2{,}1666\dots$ sonucu görülüyor. $\dfrac{13}{6}$ kesri
+- $3{,}5$ km kaç metredir?
+- Aşağıdaki uzunlukları ölçmek için kullanılacak en uygun birim çiftlerinden hangisi doğrudur?
+- $4$ m $7$ cm uzunluğu kaç milimetredir?
+- $0{,}8$ km, $750$ m, $78\,000$ cm ve $7\,900$ dm uzunluklarından en uzunu hangisidir?
+- Uzunluğu $2{,}4$ m olan bir kurdele, her biri $15$ cm olan parçalara ayrılıyor. Kaç parça elde edili
+- $400$ m'lik bir koşu pistinde bir sporcu $6$ tur atıyor. Sporcu toplam kaç kilometre koşmuştur?
+- Çevresi $2{,}1$ m olan bir bisiklet tekerleği düz yolda tam $500$ tur atıyor. Bisiklet kaç kilometre
+- Bir cetvelle yapılan ölçümlerde $3{,}2$ dm, $45$ mm ve $0{,}06$ m uzunluğundaki üç doğru parçası uç 
+- Bir anket çalışmasında aşağıdaki sorulardan hangisinin yanıtları nicel kesikli veri oluşturur?
+- Aşağıdaki ifadelerden hangisi YANLIŞTIR?
+- $10$ öğrencinin okula geliş şekli sırasıyla şöyle kaydedilmiştir: Yürüyerek, Servis, Yürüyerek, Bisi
+- Sütun grafiği, bir sınıftaki öğrencilerin sahip olduğu evcil hayvan sayısını göstermektedir. Grafiğe
+- Bir araştırmada öğrencilere şu sorular soruluyor: I. Hangi dersi seviyorsun? II. Haftada kaç kitap o
+- Mehmet $20$ arkadaşına "Haftada kaç gün spor yapıyorsun?" ve "Hangi spor dalını seviyorsun?" sorular
+- Bir sınıftaki öğrencilerin kardeş sayısı şöyledir: $0$ kardeşi olan $5$, $1$ kardeşi olan $11$, $2$ 
+- Sütun grafiği, bir sınıftaki öğrencilerin en sevdiği film türünü göstermektedir. Her öğrenci yalnızc
+- Bir basketbolcunun son $7$ maçta attığı sayılar $12, 15, 9, 15, 10, 15, 12$'dir. Bu verinin tepe değ
+- Bir fırında altı gün boyunca satılan ekmek sayıları $48, 52, 45, 60, 55, 50$'dir. Bu verinin açıklığ
+- Okul kantininde hangi ürünün daha çok satıldığını öğrenmek isteyen Deniz'in veri toplamak için yapma
+- Bir yüzücünün sekiz antrenmanda yüzdüğü havuz sayıları $14, 18, 12, 20, 16, 18, 15, 13$'tür. Bu veri
+- Bir sınavda $10$ öğrencinin notları şöyledir: $60$ alan $2$, $70$ alan $3$, $80$ alan $4$, $90$ alan
+- Aşağıdaki kök-yaprak gösterimi, bir grup öğrencinin bir oyunda topladığı puanları göstermektedir. Bu
+- Beş sayının aritmetik ortalaması $15$'tir. Bu sayılardan dördü $11, 14, 19, 22$ olduğuna göre beşinc
+- Nokta grafiği, $10$ öğrencinin bir haftada okuduğu kitap sayısını göstermektedir. Bu verinin aritmet
+- Aşağıdaki eşitliklerden hangisi YANLIŞTIR?
+- Bir karıncanın boyu yaklaşık $5$ mm'dir. Bu karıncalardan $40$ tanesi baş başa uç uca sıralanırsa to
+- Aşağıdakilerden hangisi bir yetişkinin boyunun yaklaşık değeri olabilir?
+- Şekildeki cetvelin $2$ cm çizgisine hizalanan kalemin diğer ucu $9{,}5$ cm çizgisine gelmiştir. Kale
+- Boyu $3{,}6$ m olan bir iplikten önce $85$ cm, sonra $1{,}2$ m uzunluğunda parça kesiliyor. İpliğin 
+- Bir öğrenci evinden okula $1$ km $80$ m, okuldan kütüphaneye $950$ m yürüyor. Toplam yürüdüğü yol ka
+- Boyu $1{,}2$ m olan bir fidan her hafta $15$ cm uzamaktadır. Fidanın boyu kaç hafta sonra $2$ m $10$
+- Bir yürüyüş parkurunun $\dfrac{2}{5}$'i $1{,}4$ km uzunluğundadır. Parkurun tamamı kaç metredir?
+- Bir salonda $30$ öğrenci, her sırada eşit sayıda öğrenci olacak biçimde; en az $2$ sıra ve her sırad
+- $60$ sayısının pozitif çarpanları küçükten büyüğe sıralandığında yedinci çarpan kaçtır?
+- Hem $6$'nın katı hem de $60$'ın çarpanı olan kaç pozitif doğal sayı vardır?
+- İki basamaklı bir doğal sayı $7$'nin katıdır, tek sayıdır ve rakamları toplamı $10$'dur. Bu sayı kaç
+- İki basamaklı $6$'nın katı olan en büyük sayı ile iki basamaklı $8$'in katı olan en küçük sayının fa
+- Çarpan ve katlarla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR? (Tüm sayılar pozitif doğal sayıdı
+- Deniz, "$a$ ve $b$ pozitif tam sayılar olmak üzere, $a+b$ toplamı $6$'ya kalansız bölünüyorsa $a$ ve
+- I. $6$'nın katı olan iki sayının toplamı $6$'nın katıdır. II. $12$'nin çarpanı olan iki sayının topl
+- Aşağıdaki sayılardan hangisi $6$ ile kalansız BÖLÜNEMEZ?
+- Bir doğal sayının $4$ ile kalansız bölünüp bölünmediğini anlamak için aşağıdakilerden hangisine bakm
+- $6\,475$ sayısının $9$ ile bölümünden kalan kaçtır?
+- $7\,462$ sayısına en az kaç eklenirse elde edilen sayı $9$ ile kalansız bölünür?
+- Üç basamaklı $\overline{4A8}$ sayısının $9$ ile bölümünden kalan $5$'tir. Buna göre $A$ kaçtır?
+- Dört basamaklı bir ürün kodu $\overline{2A9B}$ biçimindedir ($A$ ve $B$ birer rakamdır). Kod $10$ il
+- Dört basamaklı $\overline{6A4B}$ sayısı hem $3$ ile hem $4$ ile kalansız bölünebiliyor. Bu koşula uy
+- Üzerinde $0$, $1$, $2$, $4$, $5$ ve $7$ rakamları yazılı altı kartın üçü yan yana dizilerek rakamlar
+- $1$, $9$, $17$, $51$, $61$ ve $91$ sayılarından kaç tanesi asal sayıdır?
+- Bir çarpan ağacında $150$ sayısı önce $6\cdot25$ biçiminde yazılıyor; $6$ ve $25$ de asal çarpanları
+- $A=2\cdot3\cdot7$ ve $B=2\cdot2\cdot5\cdot5$ olduğuna göre $A+B$ kaçtır?
+- Asal çarpanları yalnızca $2$ ve $5$ olan ve her iki asal çarpanı da içeren iki basamaklı kaç doğal s
+- $p$, $2$ ve $3$'ten farklı bir asal sayıdır. $2\cdot3\cdot p$ çarpımı $100$'den küçük bir doğal sayı
+- Toplamı $31$ olan iki asal sayının çarpımı kaçtır?
+- Toplamı $40$ olan birbirinden farklı üç asal sayının çarpımı kaçtır?
+- $40$ sayısının pozitif çarpanları $1$, $2$, $4$, $5$, $8$, $10$, $20$ ve $40$; $56$ sayısının poziti
+- Aşağıdaki sayılardan hangisi $18$ ile aralarında asaldır?
+- Dişli sayıları $12$ ve $20$ olan iki dişli birbirine geçmiştir. Başlangıçta işaretli dişler birbirin
+- Kenar uzunlukları $72$ m ve $108$ m olan dikdörtgen biçimindeki bir bahçenin çevresine, dört köşede 
+- Kalemler $8$'li, silgiler $12$'li paketlerde satılıyor. Ece, aldığı kalem sayısı ile silgi sayısı eş
+- Eni $18$ cm, boyu $30$ cm olan dikdörtgen biçimli özdeş kartlar, boşluk kalmayacak ve üst üste binme
+- $100$ ile $200$ arasında (bu sayılar dahil değil) hem $6$ ile hem $8$ ile kalansız bölünebilen sayıl
+- $4$, $6$ ve $9$ ile bölündüğünde kalan her seferinde $1$ olan üç basamaklı en küçük doğal sayı kaçtı
+- $300$'den küçük, $4$ ile bölündüğünde kalan $1$, $6$ ile bölündüğünde kalan $1$ olan ve $5$ ile kala
+- Bir kumaş parçasının $\dfrac{3}{4}$ metresi masa örtüsüne ayrılıyor. Bu kısmın $\dfrac{2}{3}$'si ken
+- Bir parkurun $\dfrac{7}{10}$'unu Deniz, $\dfrac{3}{8}$'ini Kaan koşmuştur. Deniz, Kaan'dan parkurun 
+- Bir sürahideki $\dfrac{2}{3}$ litre limonata $4$ bardağa eşit miktarda paylaştırılıyor. Her bardağa 
+- Bir kentte bir ay boyunca yağışlı geçen günlerin oranı $\dfrac{7}{25}$'tir. Bu oran yüzde kaçtır?
+- Bir spor ayakkabıya $\%30$ indirim uygulanınca ayakkabının fiyatı $84$ TL oluyor. Ayakkabının indiri
+- Bir kulüp seçiminde adaylar oyların şu kadarını aldı: Aylin $\dfrac{3}{8}$'ini, Burak $\%37{,}2$'sin
+- Tabloda bir bakkalın kilogram fiyatları verilmiştir. Ela, $0{,}5$ kg peynir ve $1{,}2$ kg zeytin alı
+- Bir terzi $2{,}4$ metrelik kumaştan her biri $0{,}35$ metre uzunluğunda şeritler kesiyor. Kesilebile
+- Tabloda üç marka meyve suyunun hacmi ve fiyatı verilmiştir. Hangi markanın $1$ litresi en ucuza geli
+- Şekildeki iki şerit eşit uzunluktadır; A şeridi $12$, B şeridi $8$ eş parçaya bölünmüştür. Boyasız k
+- Şekildeki şerit eş parçalara bölünmüştür ve boyalı kısmın uzunluğu $36$ cm'dir. Şeridin boyasız kısm
+- Şekildeki $A$ şeridinin uzunluğu $24$ cm'dir. $B$ şeridinin boyalı kısmının uzunluğu, $A$ şeridinin 
+- Fiyatı $24$ TL olan bir kitap için tabloda dört kampanya verilmiştir. Hangi kampanya kitabı en ucuza
+- Tanesi $8$ TL olan defterden $12$ tane almak isteyen Ece için iki mağaza vardır: Birinde $\%20$ indi
+- Mert, parasının $\dfrac{1}{4}$'ü ile kitap, $\%20$'si ile defter, $0{,}15$'i ile kalem alıyor. Geriy
+- Tabloda üç cep telefonu tarifesinin aylık ücretleri verilmiştir. B tarifesinde ilk $100$ dakika sabi
+- $40{,}618$ sayısındaki $1$ rakamı hangi basamaktadır?
+- $207$ tane $\dfrac{1}{1000}$'lik parçanın toplamı hangi ondalık sayıdır?
+- $6{,}25$ sayısında $2$ ile $5$ rakamlarının yerleri değiştirilirse sayı ne kadar artar?
+- $8{,}075=8+7\cdot\dfrac{1}{\square}+5\cdot\dfrac{1}{\square}$ eşitliğinde kutulara sırasıyla hangi s
+- Bir ondalık sayıda onda birler basamağındaki rakam $2$ artırılıyor, yüzde birler basamağındaki rakam
+- $0$, $2$, $5$ ve $9$ rakamlarının her biri bir kez kullanılarak virgülden sonra üç basamaklı bir ond
+- $2$, $4$, $5$ ve $8$ rakamlarının her biri bir kez kullanılarak virgülden önce iki, virgülden sonra 
+- $13:5$ işleminin sonucu aşağıdakilerden hangisine eşittir?
+- Bir bölme işleminin sonucu $0{,}35$'tir. Bu işlem aşağıdakilerden hangisi olabilir?
+- Ayşe, $5$ metrelik bir kurdeleyi $4$ eş parçaya ayırıyor. Her parçanın uzunluğunu kesir ve ondalık o
+- Tabloda dört kesrin, en çok $7$ basamak gösteren bir hesap makinesindeki sonuçları verilmiştir. Bu k
+- $0{,}1272727\ldots$ biçiminde sonsuza kadar devam eden sayının devirli gösterimi aşağıdakilerden han
+- Ela, hesap makinesinde $5:9$ işlemini yapıp ekranda $0{,}5555556$ görüyor. $\dfrac{5}{9}$ sayısı ile
+- $\dfrac{1}{11}=0{,}\overline{09}$, $\dfrac{2}{11}=0{,}\overline{18}$, $\dfrac{3}{11}=0{,}\overline{2
+- $\dfrac{3}{11}$ kesrinin ondalık gösterimi $0{,}\overline{27}$'dir. Bu gösterimde virgülden sonraki 
+- Aşağıdakilerden hangisi bir futbol sahasının uzun kenarının yaklaşık uzunluğu olabilir?
+- $72$ mm kaç desimetredir?
+- Şekilde bir cetvelin parçası gösterilmiştir (birim cm). Cetvelin $0$ çizgisi kopmuştur. Bir kalemin 
+- Tabloda üç ipin uzunluğu farklı birimlerle verilmiştir. En uzun ip ile en kısa ip arasındaki fark ka
+- Bir cetvelin başı kırıldığı için ilk çizgisi $2$ cm'dir ($0$ çizgisi yoktur). Bir ip bu cetvelin $2$
+- Uzunluğu $72$ m olan doğrusal bir yolun bir kenarına, başlangıç ve bitiş noktaları da dahil olacak b
+- Bir hediye kutusunun etrafına ip $4$ kez dolanacaktır. Bir dolanma için $45$ cm ip gerekir; ayrıca f
+- Bir salyangoz $3$ m $20$ cm yüksekliğindeki bir duvara tırmanıyor. Her gün gündüz $70$ cm yukarı çık
+- Bir okul futbol takımındaki oyuncuların forma numaraları ($1$, $7$, $10$, $23$ gibi) kaydedilerek bi
+- Bir doktor, polikliniğe gelen çocukların boylarını cetvelle ölçüp santimetre cinsinden kaydediyor ($
+- Bir ankete katılan ilk öğrencinin yanıtları tabloda verilmiştir. Bu bilgilerden hangisi nicel kesikl
+- Okul müdürlüğü, spor kulübüne hangi branşların açılacağına karar vermek için öğrencilere “Hangi spor
+- Aşağıdaki sorulardan hangisi, kişiden kişiye değişen yanıtlar vermediği için bir istatistik araştırm
+- Nokta grafiği, bir sınıftaki öğrencilerin bir haftada izlediği film sayısını göstermektedir. En az $
+- Sıklık tablosu, her öğrencinin yalnızca bir içecek seçtiği bir araştırmanın sonuçlarını göstermekted
+- Sütun grafiği, bir kütüphaneden hafta içi günlerde ödünç alınan kitap sayısını göstermektedir. Aşağı
+- Nokta grafiği, bir grup öğrencinin bir ayda okuduğu kitap sayısını göstermektedir. Okuduğu kitap say
+- Bir bilgi yarışmasında $9$ öğrencinin doğru yanıt sayıları sırasıyla $7,\ 5,\ 8,\ 7,\ 6,\ 5,\ 9,\ 4,
+- Bir öğrencinin altı gün boyunca kitap okuduğu süreler (dakika) sırasıyla $40,\ 25,\ 35,\ 60,\ 30,\ 2
+- Sütun grafiği, altı öğrencinin bir sınavda çözdüğü soru sayısını göstermektedir. Verinin tepe değeri
+- Tabloda, $20$ öğrencinin bir ayda okuduğu kitap sayısı verilmiştir. Bu verinin ortancası kaçtır?
+- Ayşe, Burak, Cem ve Deniz'in bilye sayıları sırasıyla $9,\ 15,\ 21$ ve $7$'dir. Bilyeler dört kişiye
+- Beş öğrencinin yaptığı şınav sayıları $8,\ 10,\ 12,\ 14$ ve $26$ olarak kaydedilmiştir. Daha sonra $
+- Bir emlakçı, bir sokaktaki yedi evin fiyatlarını (bin TL) $900,\ 950,\ 1000,\ 1050,\ 1100,\ 1200$ ve
+- Kök-yaprak gösterimi, bir grup öğrencinin bir oyunda aldığı puanları göstermektedir. Kaç öğrencinin 
+- Kök-yaprak gösterimi, bir turnuvada yarışmacıların aldığı puanları göstermektedir. En büyük puan kaç
+- Kök-yaprak gösterimi, bir grup öğrencinin bir haftada çözdüğü soru sayısını göstermektedir. Bu verin
+- Kök-yaprak gösterimi, bir bahçedeki fidanların boylarını (cm) göstermektedir. Verinin tepe değeri il
+- Kök-yaprak gösteriminde $8$ verinin aritmetik ortalaması $23$'tür. $2$ kökünün satırındaki silinen y
+- Beş öğrencinin sınav notlarının ortalaması $80$'dir. Ece “Her öğrenci en az $70$ almıştır.” yorumunu
+- Bir bakkal, “Satışlarım arttı.” demek için sütun grafiği çiziyor. Mart ayında $120$, nisan ayında $1
+- Bir fabrika, $6$ çalışanının maaşlarının (bin TL) $25,\ 26,\ 27,\ 28,\ 29$ ve $165$ olduğunu, ortala
+- Çarkın dilimlerinin renkleri şekilde gösterilmiştir. Çark çevrilip ok bir dilimde durduğunda deney s
+- Bir çark $40$ kez çevrilmiş ve okun durduğu renkler tabloya yazılmıştır. Okun yeşil bölgede DURMAMAS
+- Bir torbada yalnızca kırmızı, mavi ve sarı toplar vardır. Torbadan geri koyarak $50$ kez top çekilmi
+- Bir torbadan geri koyarak $50$ kez top çekilmiş ve sonuçlar tabloya yazılmıştır. Sarı topun gelme sa
+- Bir torbadan geri koyarak yapılan iki seride kırmızı top gelmesinin deneysel olasılığı sırasıyla $\d
+- Bir deneyde bir olay $200$ kez denenmiş ve $34$ kez gerçekleşmiştir. Bu olayın göreli sıklığı yüzde 
+- Bir zar $90$ kez atılmış ve $6$ sayısı $18$ kez gelmiştir. $6$'nın göreli sıklığı sadeleşmiş kesir o
+- Dört okçu hedefe atış yapmış ve sonuçlar tabloda verilmiştir. Göreli sıklığı en büyük olan okçu, yan
+- Bir fabrikada $A$ makinesi $250$ ürün üretmiş ve $15$'i kusurlu çıkmıştır. $B$ makinesi $400$ ürün ü
+- Bir raptiye çok kez atılarak sivri ucunun yukarı gelme sayısı kaydedilmiş ve sonuçlar tabloda verilm
+- Bir tarım uzmanı, rastgele seçtiği $200$ tohumdan $170$'inin çimlendiğini görmüştür. Aynı oranın geç
+- Bir çark, her biri ya mavi ya da mavi olmayan $10$ eş dilimden oluşmaktadır. Çark çok kez çevrilip o
+- Sayı doğrusunda $K,\ L,\ M$ ve $N$ noktaları dört olayın olasılığını göstermektedir. Bir madeni para
+- Bir hava durumu raporunda yarın yağmur yağmasının “neredeyse kesin” olduğu söylenmektedir. Bu ifade 
+- Bir torbada yalnızca kırmızı, mavi ve sarı toplam $20$ top vardır. Torbadan geri koyarak $100$ kez t
+- Bir torbada yalnızca mavi, kırmızı ve yeşil toplam $20$ top vardır. Sayı doğrusunda $K$ noktası mavi
+- Bir torbada $2$ kırmızı, $3$ mavi ve $5$ yeşil top vardır. Sayı doğrusundaki $P,\ Q,\ R$ ve $S$ nokt
+- (harman) $0{,}42$ m uzunluğundaki bir şerit, her biri santimetre cinsinden doğal sayı olan eş parçalara ayrılacaktır. Parça uzunluğu $5$ cm
+- (harman) $30$ sayısının bütün pozitif çarpanlarından oluşan veri grubunun ortancası kaçtır?
+- (harman) Üzerinde sayı yazılı kartların bulunduğu bir torbadan $10$ kez kart çekiliyor. Gelen sayılar $117$, $234$, $315$, $402$, $513$, $6
+- (harman) Kök-yaprak gösteriminde bir grup oyuncunun puanları verilmiştir. $6$ ile kalansız bölünebilen puanların açıklığı kaçtır?
+- (harman) $14$, $17$, $20$, $23$ ve iki basamaklı $\overline{2A}$ sayıları veriliyor. $\overline{2A}$ sayısı $3$ ile, beş sayının toplamı is
+- (harman) $30$ ile $45$ arasındaki bütün asal sayıların aritmetik ortalaması kaçtır?
+- (harman) Nokta grafiği, öğrencilerin yaz tatilinde okuduğu kitap sayılarını göstermektedir. Okuduğu kitap sayısı asal sayı olan kaç öğrenci
+- (harman) Bir baba ile çocuğu aynı çizgiden, aynı ayakla yürümeye başlıyor. Babanın her adımı $60$ cm, çocuğun her adımı $45$ cm'dir. İkisin
+- (harman) Grafik dört şubedeki kız ve erkek öğrenci sayılarını göstermektedir. Hangi şubenin kız ve erkek öğrenci sayıları aralarında asaldı
+- (harman) Bir mağaza, sırayla gelen her $4$. müşteriye kalem, her $10$. müşteriye defter veriyor. İlk $200$ müşterinin yüzde kaçı yalnız kal
+- (harman) Tabloda dört futbolcunun bilgileri verilmiştir. Nicel kesikli veri içeren sütundaki verilerin açıklığı kaçtır?
+- (harman) Can, üç arkadaşının doğduğu illerin plaka kodları olan $6$, $34$ ve $35$ sayılarının ortalamasını $25$ buluyor ve “Ortalama doğum 
+- (harman) Sıklık tablosu, bir gruptaki öğrencilerin seçtiği kulüpleri göstermektedir. Her öğrenci bir kulüp seçtiğine göre müzik kulübünü se
+- (harman) Nokta grafiği, $15$ öğrencinin bir haftada evde yemek yapımına yardım ettiği gün sayılarını göstermektedir. Bu verinin ortancası k
+- (harman) Grafik, Sude'nin dört günde koştuğu yolu metre olarak göstermektedir. Sude beş günde toplam $5{,}5$ km koşmak istiyorsa beşinci gü
+- (harman) Bir sporcunun beş koşudaki süreleri (saniye) $9{,}8$; $9{,}75$; $9{,}805$; $9{,}07$ ve $9{,}9$ olarak ölçülmüştür. Bu verinin orta
+- (harman) Dört öğrencinin boyları $1{,}43$ m, $138$ cm, $15$ dm ve $1330$ mm olarak yazılmıştır. Bu öğrencilerin boy ortalaması kaç santimet
+- (harman) Derya her biri $25$ soruluk dört testin ilk üçünde $18$, $21$ ve $17$ doğru yapmıştır. Dört testteki doğru sayısı ortalamasının bi
+- (harman) Beş doğal sayının ortalaması $16$, ortancası $15$, tek tepe değeri $12$'dir. En büyük sayı $3$ ile kalansız bölünebildiğine göre e
+- (harman) Kök-yaprak gösteriminde $10$ öğrencinin aldığı puanlar verilmiştir. Puanı $70$ ve üzerinde olan öğrenciler grubun yüzde kaçıdır?
+- (harman) Kök-yaprak gösteriminde uzun atlama denemelerinin uzunlukları santimetre olarak verilmiştir. Bu verinin açıklığı kaç metredir?
+- (harman) Kök-yaprak gösteriminde $10$ kişinin bir ayda yaptığı gönüllü çalışma saatleri verilmiştir. Aşağıdakilerden hangisi doğrudur?
+- (harman) Tabloda iki dükkânın satışları verilmiştir. A dükkânının sahibi “Artış yüzdemiz daha büyük, demek ki satışımız B'den çok arttı.” d
+- (harman) Bir sinema, tablodaki oylamaya dayanarak “İzleyicilerimiz filme orta düzeyde, $3$ puan verdi.” diyor. Bu açıklama için hangisi doğ
+- (harman) Grafikte bir kırtasiyenin ocak ayındaki ve şubat-nisan arasındaki üç ayın toplam defter satışı verilmiştir. “Şubat-nisan döneminde
+- (harman) Ece halka atma oyununda $11$ atışın $4$'ünde halkayı geçirmiştir. Halkayı geçirmenin deneysel olasılığının ondalık gösterimi aşağı
+- (harman) Grafik, bir çark çevrildiğinde okun dört bölgede kaç kez durduğunu göstermektedir. Okun B bölgesinde DURMAMASININ deneysel olasılı
+- (harman) Bir kargo şirketi incelediği $80$ paketin $6$'sının hasarlı olduğunu görüyor ve her hasarlı paket için $15$ TL ödüyor. Aynı göreli
+- (harman) İki arkadaş aynı raptiyeyle yaptıkları denemelerde raptiyenin dik düşme göreli sıklığını tablodaki gibi buluyor. Sonuçlar birleşti
+- (harman) Bir torbadan top çekme deneyinde beyaz top gelmesinin göreli sıklığı tam olarak $\%15$ bulunmuştur. Bu deneyde yapılan çekiliş say
+- (harman) Beraberliğin olmadığı bir oyunda Mert'in oynadığı bütün oyunlardaki kazanma göreli sıklığı $0{,}\overline{4}$'tür. Buna göre kaybe
+- (harman) $2$ km'lik bir yürüyüş yolunun $\%40$'ı asfalt, $\dfrac{1}{4}$'ü toprak, geri kalanı çakıldır. Çakıl bölüm kaç metredir?
+- (harman) Mevcudu $40$ ile $60$ arasında olan bir izci grubunun $\dfrac{3}{8}$'i çadır, $\dfrac{1}{6}$'sı ateş görevindedir. Her izcinin en 
+- (harman) Tabloda üç ürünün fiyatı verilmiştir. Çantada $\%20$, diğer ikisinde $\%10$ indirim vardır. Üç üründen birer tane alan Ali $250$ T
+- (harman) $120$ litrelik bir bidonun $\dfrac{5}{8}$'i şerbet doludur. Şerbetin $\%40$'ı dağıtıldıktan sonra kalanı $\dfrac{3}{4}$ litrelik ş
+- (harman) Bir kalasın uzunluğu $3+4\cdot\dfrac{1}{10}+7\cdot\dfrac{1}{1000}$ metredir. Bu uzunluk kaç milimetredir?
+- (harman) Üç öğrenci aynı bulmacayı $12$, $14$ ve $15$ dakikada çözmüştür. Sürelerin aritmetik ortalamasının ondalık gösterimi hangisidir?
+- (harman) $\dfrac{\overline{5A}}{6}$ kesrinde pay iki basamaklı bir sayıdır. Bu kesrin ondalık gösteriminde devreden rakam olmaması için $A$
+- (harman) $\dfrac{3}{4}$ km uzunluğundaki bir bayrak yarışı parkuru $6$ koşucuya eşit paylaştırılıyor. Her koşucu kaç metre koşar?
+- (harman) Bir adımı $0{,}6$ m olan Zeynep, $1{,}5$ km'lik yolun $\%40$'ını yürüyor. Zeynep kaç adım atmıştır?
+- (harman) Rakamları $7$ ve $A$ olan iki basamaklı $\overline{7A}$ sayısı hem $6$ ile hem $9$ ile kalansız bölünebilmektedir. Bu sayı ile $60
+- (harman) Uzunluğu $3{,}6$ metre olan bir ipin $\dfrac{5}{12}$'i kesilip ayrılıyor. Geriye kalan parçanın $\%40$'ı boyanıyor. Boyanan kısım 
+- (harman) Bir torbadaki toplardan rastgele biri çekilip rengi not edildikten sonra torbaya geri atılıyor. İlk $40$ çekilişte kırmızı topun g
+- (harman) Şekilde $d \parallel l$'dir. $x$ açısının derece cinsinden ölçüsünün birbirinden farklı asal çarpanlarının toplamı kaçtır?
+- (harman) Şekilde $d \parallel l$'dir. $k$ keseninin bu doğrularla oluşturduğu $8$ açının ölçüleri bir veri grubu yapılıyor. Bu veri grubunu
+- (harman) Şekilde $d \parallel l$'dir. $x$ açısının ölçüsü, yazılı açının ölçüsünden yüzde kaç daha küçüktür?
+- (harman) Şekilde $d \parallel l$'dir. $x$ dar, $y$ geniş açıdır. $y$'nin derece cinsinden ölçüsü $7$'nin katı, $x$'inki ise asal sayıdır. B
+- (harman) Şekilde $d \parallel l$'dir. $k$ ve $m$ kesenlerinin oluşturduğu toplam $16$ açının ölçüleri bir veri grubu yapılıyor. Bu grubun a
+- (harman) Şekildeki $ABC$ üçgeninde $B$ açısının ölçüsü, $A$ açısının ölçüsünün $\dfrac{3}{4}$'ü kadardır. $x$ kaç derecedir?
+- (harman) Şekildeki $ABC$ üçgeninde $x$ açısının derece cinsinden ölçüsünün asal çarpanlarının çarpımı biçiminde yazılışı hangisidir?
+- (harman) Şekilde $A$, $C$ ve $D$ noktaları doğrusaldır. $x$ açısının derece cinsinden ölçüsünün çözümlenmiş hâli aşağıdakilerden hangisidir
+- (harman) Şekilde $B$, $C$ ve $D$ doğrusaldır. $ABC$ üçgeninin üç iç açısı ile $y$ dış açısının ölçülerinden oluşan dört verinin aritmetik o
+- (harman) Her kartta bir üçgenin iki iç açısı yazıyor. Kartlardan biri çekilip geri konuluyor. $40$ çekilişin sonuçları tablodadır. Geniş aç
+- (harman) Şekildeki üçgenin her iç açısı, köşesinden çizilen ışınlarla eş küçük açılara ayrılacaktır. Üç köşedeki küçük açıların hepsi birbi
+- (harman) Bir üçgenin iç açılarının derece cinsinden ölçüleri birbirinden farklı üç asal sayıdır. Bu üçgenin en büyük iç açısı olabildiğince
+- (harman) Şekildeki $ABC$ üçgeninde $D$ noktası $BC$ üzerindedir. $BAD$ açısının ölçüsü, $DAC$ açısının ölçüsünün $\dfrac{2}{3}$'üdür. $x$ k
+- (harman) Şekildeki $ABCD$ dikdörtgeninin çevresi kaç santimetredir?
+- (harman) Şekildeki $ABCD$ paralelkenarının dört iç açısının ölçülerinden oluşan veri grubunun açıklığı kaçtır?
+- (harman) Şekildeki $ABCD$ eşkenar dörtgeninin bir kenarı $\dfrac{5}{9}$ m'dir. Bu dörtgenin çevresinin metre cinsinden ondalık gösterimi ha
+- (harman) Kenar uzunlukları santimetre cinsinden doğal sayı ve çevresi $40$ cm olan paralelkenarlar çiziliyor. Komşu iki kenar uzunluğu aral
+- (harman) $4{,}32$ m uzunluğundaki bir süslemede üst sıraya özdeş dikdörtgenler, alt sıraya özdeş kareler şekildeki gibi sol uçtan başlayara
+- (harman) Şekildeki $ABCD$ paralelkenarının yalnız kısa kenarları, kendi uzunluğunun $\%25$'i kadar uzatılınca bir eşkenar dörtgen elde edil
+- (harman) Grafik, bir kutudaki dörtgen kartlarının sayılarını göstermektedir. Her kart, şeklinin en özel adıyla bir kez sayılmıştır. Kartlar
+- (harman) Şekildeki $ABCD$ yamuğunda $AB \parallel DC$'dir. Yamuğun çevresi $1{,}9$ m olduğuna göre $x$ uzunluğu kaç santimetredir?
+- (harman) Şekildeki $ABCD$ paralelkenarında $A$ açısının ölçüsü, $B$ açısının ölçüsünün $\%80$'idir. $E$ noktası $DC$ üzerindedir ve $AE$, $
+- (harman) Çevresi $2{,}4$ m olan dikdörtgenlerin kenar uzunlukları santimetre cinsinden doğal sayıdır. Uzun kenar kısa kenardan farklı ve on
+- (harman) Şekildeki $ABCD$ paralelkenarında köşegenler $O$ noktasında kesişiyor. $AO=4{,}35$ cm'dir. $AC$ uzunluğunun santimetre cinsinden ç
+- (harman) Dikdörtgen biçimindeki bir tören alanında, köşeden köşeye iki köşegen boyunca süs ipi çekiliyor. Köşegenlerden biri $0{,}15$ km ol
+- (harman) Şekildeki paralelkenarda $AC=36$ cm, $BD=48$ cm'dir. $OA$, $OB$, $OC$ ve $OD$ parçaları, hiç artmayacak biçimde, birbirine eş ve o
+- (harman) Ece, bir $ABCD$ dikdörtgeninin $AC$ köşegenini beş kez ölçüp sonuçları tabloya yazıyor. Köşegenler $O$ noktasında kesişiyor. $AC$ 
+- (harman) Şekildeki $ABCD$ eşkenar dörtgeninde köşegenler $O$ noktasında kesişiyor. $AC=4{,}5$ dm'dir ve $BD$ köşegeni $AC$'nin $\dfrac{3}{5
+- (harman) Şekildeki $ABCD$ paralelkenarında $AO$ ve $BO$ uzunlukları santimetre cinsinden birbirinden farklı iki asal sayıdır. $AC+BD=36$ cm
+- (harman) Şekildeki $ABCD$ paralelkenarında $AB=1{,}2$ dm ve $AOB$ üçgeninin çevresi $36$ cm'dir. $BD$ köşegeni $AC$ köşegeninin $\dfrac{3}{
+- (harman) Aşağıdaki sayılardan hangisinin pozitif çarpanlarının sayısı bir asal sayıdır?
+- (harman) Bir doğal sayının ardışık beş katından oluşan veri grubunun aritmetik ortalaması $63$, açıklığı $36$'dır. Bu gruptaki en büyük say
+- (harman) Tabloda dört şubenin öğrenci sayıları verilmiştir. İki şube birleştirilip hiç kimse açıkta kalmadan $6$ kişilik takımlar kurulacak
+- (harman) Bir öğrencinin dört sınav puanı $72$, $85$, $64$ ve $90$'dır. Beşinci puan $0$ ile $100$ arasında (ikisi de dahil) bir doğal sayıd
+- (harman) $3{,}15$ m uzunluğundaki bir ipin uzunluğu santimetre cinsinden yazılıyor. Elde edilen sayının asal çarpanlarının çarpımı biçimind
+- (harman) Grafikteki kitaplar raflara dizilecektir. Her rafta tek tür kitap bulunacak, bütün raflarda eşit sayıda kitap olacak ve hiç kitap 
+- (harman) $1{,}08$ km'lik düz bir yolun başından sonuna (iki uç da dahil) $18$ m'de bir fidan, $24$ m'de bir lamba yerleştiriliyor. İkisinin
+- (harman) Aşağıdaki veri gruplarından hangisinde tepe değer bulunabilir ama aritmetik ortalama hesaplanamaz?
+- (harman) Nokta grafiği, öğrencilerin bir günde içtiği su bardağı sayılarını göstermektedir. Günde en az $6$ bardak su içenler grubun kaçta 
+- (harman) Grafik, bir kütüphaneye üye olan öğrenci sayılarının iki yıldaki durumunu sınıf düzeylerine göre göstermektedir. Üye sayısı ilk yı
+- (harman) $5{,}7$ ; $5{,}07$ ; $5+7\cdot\dfrac{1}{100}$ ; $5{,}070$ ; $5{,}007$ sayılarından oluşan veri grubunun tepe değeri kaçtır?
+- (harman) Nokta grafiği, bir oyuncak kurbağanın sıçrayış uzunluklarını desimetre olarak göstermektedir. Sıçrayış uzunluklarının aritmetik or
+- (harman) Birbirinden farklı beş sayının her biri $36$'nın pozitif çarpanıdır. Bu sayılardan oluşan veri grubunun ortancası $9$ olduğuna gör
+- (harman) Kök-yaprak gösterimi bir oyundaki puanları vermektedir. Asal sayı olan puanlardan oluşan veri grubunun ortancası kaçtır?
+- (harman) Kök-yaprak gösteriminde verilen sayıların tepe değeri ile en büyüğünün en küçük ortak katı kaçtır?
+- (harman) Tabloda iki okçunun beş atıştaki puanları verilmiştir. Mert, “Ortalamaları eşit olduğuna göre ikisinin puanları aynı ölçüde değişm
+- (harman) Bir muhtar $200$ kişiye “Parkı istiyor musunuz?” diye soruyor. Yalnız $50$ kişi yanıtlıyor, $35$'i “evet” diyor. Muhtar “Bu $200$ 
+- (harman) Bir kâğıt bardak havaya atılıp nasıl düştüğü kaydedilmiş ve tablo oluşturulmuştur. Bu deneye göre bardağın yan durmasının deneysel
+- (harman) Yüzlerinde $1$, $2$, $3$ ve $4$ yazan bir topaç defalarca çevrilmiş, sonuçlar grafikte gösterilmiştir. $3$ gelmesinin göreli sıklı
+- (harman) Bir köprüden geçen araçlar gözleniyor. Gözlem sonunda kamyonların göreli sıklığı $0{,}24$ bulunuyor ve $30$ kamyon sayıldığı bilin
+- (harman) Bir olayın gerçekleşme olasılığı $0{,}\overline{6}$'dır. Bu olayla ilgili aşağıdakilerden hangisi doğrudur?
+- (harman) Grafik, Selin'in dört ayda kumbarasına attığı paraları göstermektedir. Selin biriken paranın $\%35$'ini kitaba, sonra kalan paranı
+- (harman) Bir makaradaki ipin önce $\dfrac{1}{4}$'i, sonra kalan ipin $\%40$'ı kullanılıyor. Makarada $5{,}4$ m ip kaldığına göre başlangıçt
+- (harman) Uzunluğu $1475$ mm olan bir masanın metre cinsinden uzunluğunun çözümlenmiş hâli hangisidir?
+- (harman) Tablodaki bölme işlemlerinin sonuçlarından bir veri grubu oluşturuluyor. Bu veri grubunun açıklığının ondalık gösterimi hangisidir
+- (harman) Aşağıdaki uzunluklardan hangisinin santimetre cinsinden değeri $8$'in katıdır?
+
+## Onaylanan ölçü (düzeyi, dili, hata yazımını örnek al; konusu farklı olabilir)
+{"s": "$A$ makinesi her $12$ dakikada, $B$ makinesi her $18$ dakikada bir sinyal verir. Belirli bir anda $A$'nın son sinyalinin üzerinden $4$ dakika, $B$'nin son sinyalinin üzerinden $10$ dakika geçmiştir. Bu andan itibaren $100$ dakika içinde ($100.$ dakika dahil) iki makine kaç kez aynı anda sinyal verir?", "o": ["4", "3", "2", "5"], "dogru": "3", "hata": ["$100\\div36$ sonucunu yukarı yuvarlayıp ($3$) başlangıç anını da ekleyerek $4$ bulur.", "DOĞRU", "İlk ortak sinyali ($8.$ dakika) atlar, yalnız $36$'nın katlarını ($36$ ve $72$) sayar.", "Yalnız $B$ makinesine bakar ($100\\div18$ işleminin tam kısmı $5$)."], "a": "$A$ $12-4=8$, $B$ $18-10=8$ dakika sonra sinyal verir; ilk ortak sinyal $8.$ dakikadadır. Sonra ortak sinyaller $12$ ve $18$'in en küçük ortak katı olan $36$ dakikada bir gelir: $8,\\ 44,\\ 80$ ($116>100$). Toplam $3$ kez."}
+{"s": "Bir torbada yalnızca sarı, yeşil ve kırmızı toplam 12 top vardır. Her renkten en az bir top vardır. Sarı top sayısı yeşil top sayısından, yeşil top sayısı kırmızı top sayısından fazladır. Torbada en çok kaç sarı top olabilir?", "o": ["11", "10", "8", "9"], "dogru": "9", "hata": ["Yeşil topun hiç olmayabileceğini düşünmüş.", "Yeşilin kırmızıdan fazla olması koşulunu atlayıp ikisini 1 almış.", "Yeşili kırmızıdan 2 fazla alarak gereğinden fazla top ayırmış.", "DOĞRU"], "a": "Sarı en çok olsun diye diğerleri en az olmalı: kırmızı 1, yeşil 2. Sarı $12-1-2=9$ olur; $9>2>1$ koşulu sağlanır."}
+{"s": "Bozuk bir musluk her saniye $1$ damla su damlatmaktadır. $20$ damla suyun hacmi $1$ mL olduğuna göre bu musluktan bir günde kaç litre su boşa akar?", "o": ["$4\\,320$", "$432$", "$4{,}32$", "$43{,}2$"], "dogru": "$4{,}32$", "hata": ["Sonucu mL olarak bırakır, litreye çevirmez.", "$1$ litreyi $10$ mL sanır.", "DOĞRU", "$1$ litreyi $100$ mL sanır."], "a": "Bir günde $24\\cdot60\\cdot60=86\\,400$ damla akar. $86\\,400\\div20=4\\,320$ mL su eder. $1$ litre $1\\,000$ mL olduğundan $4\\,320$ mL $=4{,}32$ litredir."}

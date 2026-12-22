@@ -1,0 +1,42 @@
+SEC=('8-0134','8-0158','7-0232')
+G=r'''SINIR (hepsi): negatif sayı, üslü gösterim ($n^2$ dahil), karekök YOK. DENKLEM kurma/çözme YOK: "denklem" sözcüğü, $x+8=20$ gibi harfli eşitlik ve iki tarafa işlem yapma ne kökte ne çözümde geçer; bilinmeyen sayı ters işlemle, tabloyla ya da deneyerek bulunur ("kural 3 katının 1 fazlası ise 40'tan 1 çıkar, 3'e böl"). Benzer terimleri toplama/çıkarma ($2x+3x$, $5n-2n$) ve parantez açma işlemi YOK (7. sınıf); yalnız $a+a+a=3a$ ve aynı durumu anlatan iki ifadeyi sayı vererek karşılaştırma olabilir. "Terim, katsayı, sabit terim, benzer terim, algoritma, akış şeması, sözde kod" sözcükleri YOK (mayısta işleniyor). Eşitsizlik, oran-orantı, paralelkenar/üçgen/yamuk ALANI, çember YOK. Şıklarda birbirine DENK iki cebirsel ifade bulunmaz: bütün şıkları değişkene en az üç değer vererek Python'la karşılaştır.
+Harfin NEYİ gösterdiği kökte açıkça yazılır ("kalem sayısı $k$"; harf nesnenin kendisi değil, SAYISI ya da FİYATIDIR). Çarpma $3x$, $3(x+2)$; bölme $\dfrac{x}{4}$ biçiminde.
+'''
+L={
+'A':(['harman','6.5.1','6.6.1','6.6.2','6.6.3','6.6.4'],'# Tip listesi A: 6. sınıf, 56 soru. "z" sütunundaki her sayı bir soru demektir. En az 26\'sında şekil/tablo/grafik olsun.\n'+G+r'''
+## 6.5.1 Bilinmeyen nicelikler, değişken, cebirsel ifade (34 soru, `konu` "6.5.1")
+Kazanım: nicelikleri belirleme (hangisi değişir, hangisi sabit kalır); tabloyla ilişki; sözel durumu cebirsel ifadeye, cebirsel ifadeyi söze/duruma çevirme; değişkene değer verme; varsayımı sayılarla sınama; aynı ilişkiyi ters yönden yazma (Ali $x$ ise Ece $x+8$; Ece $y$ ise Ali $y-8$). İki değişkenli ifade ($9m+5n$) ve parantezli ifade ($4(3x+1)$, $\dfrac{x+6}{2}$) var.
+Hatalar: "3 katının 5 fazlası" ile "5 fazlasının 3 katı"nı karıştırma; $3x$'te $x=4$ için 34 yazma; harfi nesnenin adı sanma; "eksiği"ni ters sırayla yazma ($8-x$); parantezi yok sayma; işlem önceliğini bozma; toplamsal ilişkiyi çarpımsal sanma; sabit ücreti de miktarla çarpma; ters yönde aynı işlemi kullanma.
+- A1 | z 1,1,1,1,1,1,1 | Sözden ifadeye (tek/iki işlem); ifadeden söze; değişen/değişmeyen nicelik ayırma; ifadeye uyan günlük durum; $a+a+a+a$ biçiminin karşılığı; hangi ifade verilen değerde istenen sayıyı verir.
+- A2 | z 1,1,1,1,1 | Değer verme: tek değişkenli, kesirli ($\dfrac{x}{4}$), ondalıklı değer, iki değişkenli; bir kutu-harf eşlemesinde yanlış olanı bulma.
+- A3 | z 2,2,2,2,2,2 | Tablodan ilişki bulup ifade yazma (tablo grafiği kullan; iki satır yetmeyecek biçimde: ilk sütuna uyan ama ikinciye uymayan çeldiriciler); eksik hücre; tabloyu veren durum hangisi.
+- A4 | z 2,2,2,2,2,2 | Gerçek durum: sabit ücret + birim ücret, bütçeden kalan para, kişi başı bölüşme, paketleme, yaş (yıl geçince fark değişmez), bir şeridin/telin parçaları; "bu ifadedeki 4 neyi anlatır"; ters yönden yazma.
+- A5 | z 2,2,2,2 | Hatayı bulma ve sınama: öğrencinin iddiası hangi değer için bozulur; aynı durumu anlatan iki yazım (bahçe çevresi: $2(a+b)$ ile $a+a+b+b$), değer vererek hangisi hep aynı sonucu verir.
+- A6 | z 3,3,3,3,3,3 | Çok adımlı: ifadenin değerinden geriye ters işlemle değişkenin değeri; iki tarifeyi birkaç değerde karşılaştırma (tablo); biri artarken toplamı sabit iki nicelik; zincir ilişki (Can Ada'nın 2 katı, Ece Can'ın 5 eksiği; Ada'ya göre Ece); parça parça şekilden çevre ifadesi.
+## Cebir harmanı (10 soru): asıl `konu` "6.5.1", ayrıca `konular`: ["6.5.1", ikinci konu, ...]
+İkinci konu 6.1.* (bölünebilme, asal, ortak kat/bölen: "$3n+1$ ifadesinin değeri hangi $n$ için 5'e bölünür"), 6.2.3 (ortalama), 6.4.* (kesir, yüzde, birim dönüştürme), 6.6.* (açı, çevre) içinden; her ikinci konu en çok 2 kez. İkinci bilgi birincisi olmadan kullanılamasın.
+- A7 | z 1,1,2,2,2,2,2,2,3,3 | yukarıdaki gibi.
+## Geometri tekrarı (12 soru): CEBİRSEL İFADE YOK, harf yalnız açının/uzunluğun adı
+Üçgenin iç açıları $180^\circ$, dış açı; paralel doğrular ve kesen (yöndeş, iç ters, dış ters); yamuk, paralelkenar, eşkenar dörtgen, dikdörtgen, karede kenar, açı, köşegen. İkizkenar/eşkenar üçgen açısı, "karşı durumlu", köşegenin açıortay olması, yamuğun tanım tartışması YOK. Uzunluk ölçüsünü köke yaz ($AO=7$ cm), şekle değil. Şekil gerçek ölçülü olsun ve cevabı ele vermesin. ZATEN VAR listesinde 150'den çok geometri sorusu var: gerçekten YENİ kurgu bul, aynı şekil + aynı soru atılır.
+- A8 | z 1,2,2,3 | `konu` 6.6.2 (2), 6.6.1 (2); `konular` alanı koyma.
+- A9 | z 1,1,2,2,2,2,3,3 | `konu` 6.6.3 (4) ve 6.6.4 (4), her biri 1. dönem konusundan biriyle birleşir: `konular` ["6.6.3","6.2.2"] gibi (6.1.*, 6.2.*, 6.3.2, 6.4.*). `kazanim` alanı koyma.
+'''),
+'B':(['harman','6.5.1','6.1.1','6.1.2','6.1.3','6.1.4','6.2.1','6.2.2','6.2.3','6.2.4','6.2.5','6.3.1','6.3.2','6.3.3','6.4.1','6.4.2','6.4.3','6.4.4'],'# Tip listesi B: 6. sınıf, 56 soru. "z" sütunundaki her sayı bir soru demektir. En az 30\'unda şekil/tablo/grafik olsun.\n'+G+r'''
+## 6.5.2 Sayı ve şekil örüntüleri (24 soru, `konu` "6.5.2")
+Kazanım: örüntüdeki ilişkiyi tablo, grafik ve sözle anlatma; adım numarası ($n$) ile o adımdaki sayı arasındaki kuralı cebirsel yazma ($3n+1$); kuraldan istenen adımı bulma. "Adım", "adım numarası", "örüntünün kuralı" de; "genel terim", "dizi", "ortak fark" deme. Sabit artan ya da sabit azalan örüntüler (azalanda sayı negatife inmesin; kural $50-4n$). Kural adım numarasına göre yazılır.
+Hatalar: artış miktarını kurala toplama olarak yazma ($3,7,11$ için $n+4$); ilk sayıyı sabit sanma ($4n+3$); 10. adımı 5. adımın 2 katı sanma; adım sayısını bir fazla/eksik sayma; ortak kenarı/kibriti iki kez sayma; yalnız ilk adımda sınama; adım numarası ile adımdaki sayıyı karıştırma.
+- B1 | z 1,1,1,1,1 | Kuraldan adım bulma; artıştan sonraki adımlar; tablodaki eksik; kuralı verilen örüntünün ilk üç adımı; hangi sayı örüntüsü bu kurala uyar.
+- B2 | z 2,2,2,2,2,2 | Sayı örüntüsünün kuralı; azalan örüntü; başta olmayan iki adımdan (ör. 3. ve 7. adım) kural; grafikten kural ("koor" ile yalnız noktalar: x ekseni adım, y ekseni sayı; nokta adı boş, "izgara" açık); hatalı kural ve onu bozan adım.
+- B3 | z 1,1,1,2,2,2,2,2 | Şekil örüntüsü: kibrit çöpü, masa-sandalye, karo süsleme, boncuk, çit direği. İlk 3 adımı TEK şekilde yan yana çiz ("kareli" kare/dikdörtgenler, ya da "geo" noktasiz çizgiler; adımların altına "yazi" ile "1. adım"). Şekil ile yazılan sayı Python'la denetlensin.
+- B4 | z 2 | Çokgenlerde bir köşeden çizilen köşegenlerle oluşan üçgen sayısı ya da iç açılar toplamı örüntüsü (üçgen $180^\circ$, dörtgen $360^\circ$ tablosu).
+- B5 | z 3,3,3,3 | Verilen sayı örüntüde kaçıncı adımda/hiç var mı (kural üstünde ters işlem, kalan); toplam malzemeyle en çok kaçıncı adım yapılır; iki örüntünün aynı adımda aldığı değerler ya da farkı; iki renk karo (içtekiler, kenardakiler) ayrı kurallar.
+## Örüntü harmanı (8 soru): asıl `konu` "6.5.2", ayrıca `konular`: ["6.5.2", ikinci konu, ...]
+İkinci konu 6.5.1, 6.1.*, 6.2.3, 6.4.*, 6.6.3 (çevre) içinden, dağılsın.
+- B6 | z 1,2,2,2,2,2,3,3 | Ör. iki örüntünün ortak sayıları (ortak kat); ondalıklı/kesirli artan örüntü; adım değerlerinin ortalaması; adımdaki şeklin çevresi; örüntüde 9'a bölünen ilk sayı.
+## 1. dönem harmanı (24 soru): CEBİRSEL İFADE ve ÖRÜNTÜ YOK, geometri yok
+Her soruda `konu` ASIL konunun kimliği, `konular` kullanılan BÜTÜN kimlikler (asıl dahil, en az 2). İkinci bilgi birincisi olmadan kullanılamasın. Bağlamlar çeşitli; ZATEN VAR listesinde bu türden çok soru var, YENİ kurgu bul.
+"En büyük ortak bölen/en küçük ortak kat" açık adıyla; bölünebilme yalnız 2,3,4,5,6,9,10; iki olayın "ve/veya"sı yok; asal çarpanlar $2\cdot2\cdot3$ gibi. Olasılık YALNIZ yapılmış deneyin göreli sıklığıdır; kuramsal olasılık ("torbada 3 kırmızı var, olasılık kaç") YAZMA.
+6.1.1 çarpan-kat; 6.1.2 bölünebilme; 6.1.3 asal, asal çarpan; 6.1.4 ortak bölen/kat, aralarında asal; 6.2.1 kategorik/nicel kesikli veri; 6.2.2 araştırma, sıklık tablosu, sütun/nokta grafiği; 6.2.3 ortalama, ortanca, tepe değer, açıklık; 6.2.4 kök-yaprak; 6.2.5 hatalı/yanlı yorum; 6.3.1 deneysel olasılık; 6.3.2 göreli sıklık ve tahmin; 6.3.3 olasılık değerini yorumlama; 6.4.1 kesir-ondalık-yüzde problemi; 6.4.2 ondalık çözümleme; 6.4.3 kesir-bölme, devirli ondalık; 6.4.4 uzunluk birimleri.
+Asıl konuya göre: 6.1.1 (1), 6.1.2 (2), 6.1.3 (2), 6.1.4 (1), 6.2.1 (1), 6.2.2 (1), 6.2.3 (3), 6.2.4 (2), 6.2.5 (2), 6.3.1 (1), 6.3.2 (1), 6.3.3 (1), 6.4.1 (1), 6.4.2 (2), 6.4.3 (2), 6.4.4 (1).
+- B7 | z 1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3 | yukarıdaki sayılara göre; asıl konu başına kolay/orta/zor karışsın.
+''')}
