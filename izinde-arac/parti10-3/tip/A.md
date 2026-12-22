@@ -1,0 +1,420 @@
+# Tip listesi A: 10. sınıf, 52 soru. "z" sütunundaki her sayı bir soru demektir (3 sayı = 3 soru). En az 26 soruda şekil ya da tablo olsun.
+SINIR (hepsi): 10. sınıf. Yalnız bu dosyada adı geçen bilgi ile 5-9. sınıf bilgisi (üslü-köklü sayı, özdeşlik, aralık, doğrusal ve mutlak değer fonksiyonu) kullanılır. YOK: ters fonksiyon, köklü ya da rasyonel eşitsizlik çözme, diskriminant, kök formülü, kökler toplamı/çarpımı, $-\dfrac{b}{2a}$ formülü, $ax^2+bx+c$'yi çarpanlara ayırma (iki kare farkı ve tam kare serbest), polinom, bileşke fonksiyon ve $f(f^{-1}(x))$, limit, türev, logaritma, olasılık, "mod" yazımı, analitik uzaklık formülü, "asimptot" sözcüğü ("yaklaştığı ama kesmediği doğru" de).
+Dönüşüm yalnız $g(x)=a\cdot f(x\pm r)\pm k$ biçiminde: $\sqrt{r-x}$, $\sqrt{ax+b}$ ($a\ne1$), $\dfrac1{x^2}$, $\dfrac{ax+b}{cx+d}$ YOK.
+Ek kurallar (önceki partilerde çıkan hatalar):
+- Şekil cevabı göstermesin; ölçüler ve grafikler kuralla birebir uyuşsun. Grafikte okunacak noktalar tam sayı koordinatlı olsun, `nokta` ile işaretlensin. Uzunluk ölçüsünü şekle değil KÖKE yaz ($|AB|=10$ cm); etiketin hangi parçaya ait olduğu belli olmuyor.
+- Her yanlış şıkkın değerini hata cümlesinden yeniden hesapla; hata cümlesi tam o değeri versin. Hiçbir yanlış şık başka yoldan doğru olmasın.
+- Aynı tipteki sorular farklı düşünme istesin; iki soru aynı fonksiyona, aynı sayılara ya da aynı numaraya dayanmasın. "ZATEN VAR" listesindeki kalıpları sayı değiştirerek YAZMA.
+- Verilen ölçüler mümkün olsun (üçgen eşitsizliği, alan sınırı).
+- Kök tek başına belirsiz kalmasın: tanım kümesi, değer kümesi, uçların dahil olup olmadığı yazılsın. Tanım kümesi verilmezse "en geniş tanım kümesinde" de.
+- Kökler birbirinin aynı cümlesiyle başlamasın; süs olsun diye şekil koyma, şekil soruda KULLANILSIN.
+- Rasyonel/karekök çizimi "koor" içinde "egri": {"f":"2*(x-1)**0.5+1","x1":1,"x2":10}; rasyonelde iki kol AYRI eğri ({"f":"2/(x-1)+3","x1":-6,"x2":0.95} ve {"f":"2/(x-1)+3","x1":1.05,"x2":8}) + "tekrenk":true; yaklaştığı doğrular `kesik`. Fonksiyon adını kökte işaretli noktalarla ayırt ettir, eğrinin rengiyle değil.
+- Çalışma dosyaların yalnız sana verilen klasörde dursun; başka yazarın klasörüne dokunma.
+Bu konuların ilk turu yazıldı (ZATEN VAR); burada İKİNCİ TUR var: aynı kazanım, yeni kurgu.
+## 10.4.1 Fonksiyon olma şartları ve nitel özellikler (6 soru)
+Hatalar: yatay/dikey testi karıştırma; görüntü kümesini değer kümesi sanma; $f(0)=0$ ise tek sanma; dahil olmayan uç; işaret ile artan-azalanı karıştırma.
+- F1 | z 1,1 | Tek özellik: bir bağıntının (liste, tablo ya da kural) neden fonksiyon OLMADIĞI; tek/çift fonksiyonun grafiğinin eksik yarısından bir değer.
+- F2 | z 2,2 | İki özelliğin ilişkisi: örten olması için değer kümesinde bulunması gereken/fazla olan eleman; parçalı fonksiyonda fonksiyon olma koşulu (ortak uçta iki değer).
+- F3 | z 2 | Gerçek durum grafiği (su deposu, asansör, nabız): ortalama değil nitel özellik diliyle yorum.
+- F4 | z 3 | Çift fonksiyon + belirli aralıkta azalanlık bilgisinden eşitsizlik ya da değer karşılaştırma.
+## 10.4.2 Karesel fonksiyonlar (8 soru)
+Var: $a(x-r)^2+k$: tepe, simetri, görüntü, artan-azalan, sıfır, işaret, aralıkta en büyük/küçük, dönüşüm, kolay tam kareye tamamlama. Hatalar: öteleme yönü; aralıkta tepeyi unutma; $|a|$ büyüyünce açıldığını sanma; tamamlarken eklediğini çıkarmama.
+- K1 | z 1,1 | $|a|$ ile açıklık karşılaştırma; işareti hep pozitif olan kural.
+- K2 | z 2,2,2 | İki sıfırdan simetri ekseni ve kural; parabolü iki sıfırlı yapacak öteleme miktarı; $f(x)=c$'nin çözüm sayısının $c$'ye göre değişmesi.
+- K3 | z 2 | Model (atış, maliyet, tarla) — ZATEN VAR'dakilerden başka durum.
+- K4 | z 3,3 | Hareketli aralıkta en küçük değer ($[m,m+2]$ gibi); iki parabolün düşey uzaklığının en azı.
+## 10.4.3 Karekök fonksiyonlar (10 soru)
+Hatalar: $\sqrt{x-3}$'ü sola kaydırma; tanım kümesini $k$ ile yazma; $a<0$'da görüntüyü çevirmeme; $\sqrt{a+b}=\sqrt a+\sqrt b$; $\sqrt x=-2$'yi çözümlü sanma; eşit $x$ artışında eşit $y$ artışı bekleme.
+- C1 | z 1,1,1 | Tek özellik: bire birlik nedeni, $a$'nın işaretine göre en büyük değer, grafiğin bulunduğu bölge(ler).
+- C2 | z 2,2,2,2,2 | Artış hızının azalması (eşit $x$ artışlarında $y$ artışlarını karşılaştırma); $\sqrt{x}$ grafiğiyle doğrunun kesişimi grafikten; tanım kümesi daraltılınca görüntü; $a\sqrt{x}$ ile $\sqrt{x}$ karşılaştırma; model (formül kökte: kare bahçenin kenarı-alanı, dalga hızı).
+- C3 | z 3,3 | Karekök grafiği üzerindeki noktalarla üçgen/dikdörtgen alanı; iki karekök fonksiyonun farkının en büyük/sabit olduğu yer ya da iki koşullu parametre.
+## 10.4.4 Rasyonel fonksiyonlar (10 soru)
+Hatalar: "bütün tanım kümesinde azalan" sanma; $r$ ile $k$'yı karıştırma; sıfır için paydayı $0$ yapma; $a<0$'da kolların yerini karıştırma; ters orantıda farkın sabit kaldığını sanma.
+- R1 | z 1,1,1 | Tek özellik: hangi değeri hiç almaz, hangi aralıkta artan, grafiğin geçmediği nokta/bölge.
+- R2 | z 2,2,2,2,2 | $|a|$ büyüyünce grafiğin eksenlerden uzaklaşması; tablo ile ters orantılı/orantısız ayrımı ($\frac ax+k$); öteleme sonrası bir noktanın yeni yeri; iki kolda $f(p)$, $f(q)$ sıralaması; ters orantılı model (iş-işçi, dişli, ışık) yeni durum.
+- R3 | z 3,3 | Yaklaşılan doğruların kesişimine göre simetrik noktalar; $y=\frac ax$ ile köşesi grafikte olan şeklin alanı/çevresi ya da tam sayı koşulu.
+## HARMAN: 18 soru | z 1,1,1,1,1,2,2,2,2,2,2,2,2,2,3,3,3,3 |
+Her soru işlenmiş EN AZ İKİ konuyu tek, kısa ve doğal bir soruda birleştirir; ikinci bilgi birincisi olmadan kullanılamasın. JSON'da `tip` "H1" ... "H18"; `konu` asıl konunun kimliği; ayrıca `konular`: kullanılan BÜTÜN konu kimliklerinin listesi (en az 2).
+Asıl konu sayısı: 10.1.1 trigonometrik oran, özdeşlik (2); 10.1.2 açıortay, kenarortay, ağırlık merkezi, orta dikme, yükseklik (2); 10.1.3 alan, $\frac12ab\sin C$, alan oranı (2); 10.1.4 sinüs/kosinüs teoremi (2); 10.2.1 iki yönlü tablo, koşullu göreli sıklık (1; "olasılık" deme); 10.3.1 asal çarpan, bölen sayısı (2); 10.3.2 EBOB-EKOK (2); 10.3.3 2,3,4,5,6,8,9,10 ile bölünebilme/kalan (2); 10.4.3 (2); 10.4.4 (1). En az 9 soruda 10.4.x fonksiyonlarından biri asıl ya da yardımcı olsun (ör. alanı $x$ cinsinden karekök/karesel yazma, $\frac{a}{x}$'in tam sayı değerleri ile bölen sayısı).
+YOK: Heron, $\frac{abc}{4R}$, $u\cdot r$, $2R$, kenarortay/açıortay uzunluğu formülü, Öklid, bölenlerin toplamı formülü, faktöriyel, 7 ve 11 ile bölünebilme, büyük kuvvetin kalanı, sekant, iki kat açı.
+
+## ZATEN VAR (bunlara benzer yazma)
+- $\alpha$ dar açı ve $\sin\alpha=\dfrac{5}{13}$ ise $\cos\alpha+\tan\alpha$ kaçtır?
+- Şekilde $m(\widehat{B})=90^\circ$, $|AB|=6$ ve $|BC|=8$ ise $\sin A$ kaçtır?
+- $\sin x+\cos x=\dfrac{7}{5}$ ise $\sin x\cdot\cos x$ kaçtır?
+- $\sin 30^\circ+\cos 60^\circ\cdot\tan 45^\circ+\tan 60^\circ\cdot\cot 60^\circ$ işleminin sonucu kaçtır?
+- Boyu $13$ m olan bir merdiven duvara dayanmıştır ve ayağı duvardan $5$ m uzaktadır. Merdivenin yerle yaptığı açı $\alpha$ ise $\tan\alpha$ kaçtır?
+- $\tan x=2$ ise $\dfrac{\sin x+\cos x}{\sin x-\cos x}$ ifadesinin değeri kaçtır?
+- $ABC$ üçgeninde $[AD]$ kenarortay ve $G$ ağırlık merkezidir. $|AD|=12$ cm ise $|AG|$ kaç cm'dir?
+- $m(\widehat{A})=90^\circ$ olan $ABC$ üçgeninde $|AB|=6$ cm ve $|AC|=8$ cm'dir. $[BC]$ kenarına ait kenarortayın uzunluğu kaç cm'dir?
+- Şekilde $[AD]$, $\widehat{A}$ açısının iç açıortayıdır. $|AB|=6$, $|AC|=9$ ve $|BC|=10$ ise $|BD|=x$ kaçtır?
+- $|AB|=|AC|=13$ cm ve $|BC|=10$ cm olan $ABC$ üçgeninde $[BC]$ kenarına ait yükseklik kaç cm'dir?
+- $ABC$ üçgeninde $|AB|=12$ cm, $|AC|=18$ cm ve $|BC|=20$ cm'dir. $[AD]$ iç açıortay ve $D\in[BC]$ olmak üzere $D$ noktasından $[AB]$'ye paralel çizilen doğru $[AC]$'yi $E$
+- $m(\widehat{A})=90^\circ$ olan $ABC$ üçgeninde $[AH]\perp[BC]$, $[AD]$ kenarortaydır. $m(\widehat{B})=65^\circ$ ise $m(\widehat{HAD})$ kaç derecedir?
+- Kenar uzunlukları $13$, $14$ ve $15$ cm olan üçgenin alanı kaç cm$^{2}$'dir?
+- İki kenarının uzunluğu $8$ cm ve $10$ cm, bu kenarlar arasındaki açı $30^\circ$ olan üçgenin alanı kaç cm$^{2}$'dir?
+- Şekilde $D\in[BC]$, $|BD|=2k$, $|DC|=3k$ ve $A(ABC)=60$ cm$^{2}$ ise $A(ABD)$ kaç cm$^{2}$'dir?
+- Bir kenarı $6$ cm olan eşkenar üçgenin alanı kaç cm$^{2}$'dir?
+- $ABC$ üçgeninde $|BC|=a=10$ cm kenarına ait yükseklik $8$ cm, $|AC|=b$ kenarına ait yükseklik $5$ cm ise $b$ kaç cm'dir?
+- $ABC$ üçgeninin ağırlık merkezi $G$, $[AB]$ kenarının orta noktası $E$'dir. $A(ABC)=72$ cm$^{2}$ ise $A(GEB)$ kaç cm$^{2}$'dir?
+- $ABC$ üçgeninde $|BC|=6$ cm, $m(\widehat{A})=30^\circ$ ve $m(\widehat{B})=45^\circ$ ise $|AC|$ kaç cm'dir?
+- $ABC$ üçgeninde $|AB|=5$ cm, $|AC|=8$ cm ve $m(\widehat{A})=60^\circ$ ise $|BC|$ kaç cm'dir?
+- Kenar uzunlukları $5$, $6$ ve $7$ cm olan üçgende $7$ cm'lik kenarın karşısındaki açının kosinüsü kaçtır?
+- $|BC|=8$ cm ve $m(\widehat{A})=30^\circ$ olan $ABC$ üçgeninin çevrel çemberinin yarıçapı kaç cm'dir?
+- $ABC$ üçgeninde $\sin A:\sin B:\sin C=3:5:7$ ise $m(\widehat{C})$ kaç derecedir?
+- $ABC$ üçgeninde $|AB|=8$ cm, $|AC|=5$ cm ve $A(ABC)=10\sqrt{3}$ cm$^{2}$'dir. $\widehat{A}$ dar açı ise $|BC|$ kaç cm'dir?
+- Bir sınıftaki $40$ öğrenciden kızların $9$'u gözlüklü, $11$'i gözlüksüzdür; erkeklerin $6$'sı gözlüklü, $14$'ü gözlüksüzdür. Gözlüklü öğrenciler arasında kızların oranı y
+- Spor yapan $60$ öğrencinin $45$'i, spor yapmayan $40$ öğrencinin $20$'si başarılıdır. Başarılı olma oranları arasındaki fark kaç yüzde puandır?
+- Bir ankete katılan $120$ kişiden $70$'i kadındır. Kadınlardan $28$'i, erkeklerden $20$'si çay tercih etmiştir. Rastgele seçilen bir katılımcının erkek olup çay tercih etm
+- Bir okulda $200$ öğrencinin $120$'si kızdır. Bilgisayar kulübüne kızlardan $45$, erkeklerden $55$ öğrenci üyedir. Kulübe üye olmayan kız sayısının, üye olmayan erkek sayı
+- A grubundaki $50$ kişinin $20$'si, B grubundaki $80$ kişinin $x$'i bir ürünü tercih ediyor. Gruplar ile ürünü tercih etme arasında ilişki olmaması için $x$ kaç olmalıdır?
+- $300$ kişilik bir grupta $180$ kişi kadındır. Kadınların %40'ı, erkeklerin %50'si düzenli spor yapmaktadır. Düzenli spor yapanlar arasında kadınların oranı kaçtır?
+- $360$ sayısının pozitif bölenlerinin sayısı kaçtır?
+- $210$ sayısının asal bölenlerinin toplamı kaçtır?
+- $2^{a}\cdot 3^{2}$ sayısının $18$ tane pozitif böleni varsa $a$ kaçtır?
+- $2^{3}\cdot 3\cdot 5$ sayısının pozitif bölenlerinden kaç tanesi tek sayıdır?
+- $504$ sayısını tam kare yapan en küçük pozitif tam sayı kaçtır?
+- Pozitif bölenlerinin sayısı $15$ olan en küçük doğal sayı kaçtır?
+- $3600$ sayısının pozitif bölenlerinden kaç tanesi tam karedir?
+- $48$ ile $72$ sayılarının en büyük ortak böleni (EBOB) kaçtır?
+- $12$, $18$ ve $30$ sayılarının en küçük ortak katı (EKOK) kaçtır?
+- $84$ kırmızı ve $108$ mavi balon, her pakette aynı sayıda kırmızı ve aynı sayıda mavi balon olacak ve hiç balon artmayacak biçimde paketlenecektir. En çok kaç paket yapıl
+- Üç zil sırasıyla $8$, $12$ ve $18$ dakikada bir çalmaktadır. Saat $09{:}00$'da birlikte çaldıktan sonra tekrar ilk kez saat kaçta birlikte çalarlar?
+- $a$ ve $b$ doğal sayıları için $\text{EBOB}(a,b)=4$, $\text{EKOK}(a,b)=120$ ve $a=24$ ise $b$ kaçtır?
+- $a>b$ olmak üzere $a$ ve $b$ pozitif tam sayıları için $\text{EBOB}(a,b)=12$ ve $a+b=96$ ise $a-b$ farkı en çok kaç olabilir?
+- $84$ cm $\times$ $60$ cm boyutlarındaki dikdörtgen biçimli bir zemin, kenarları tam sayı cm olan eş kare karolarla boşluk kalmadan döşenecektir. En az kaç karo gerekir?
+- $n$ pozitif tam sayı olmak üzere $\text{EKOK}(n,12)=60$ ise $n$ kaç farklı değer alır?
+- Bir doğal sayı $17$ ile bölündüğünde bölüm $5$, kalan $3$ olmaktadır. Bu sayı kaçtır?
+- $a$ sayısının $7$ ile bölümünden kalan $4$ ise $3a+2$ sayısının $7$ ile bölümünden kalan kaçtır?
+- $2^{100}$ sayısının $7$ ile bölümünden kalan kaçtır?
+- $n$ doğal sayısı $5$ ile de $8$ ile de bölündüğünde $3$ kalanını vermektedir. $n$ en küçük üç basamaklı sayı ise $n$ kaçtır?
+- $13^{2026}$ sayısının birler basamağındaki rakam kaçtır?
+- $n$ sayısı $4$ ile bölündüğünde $3$, $5$ ile bölündüğünde $4$, $6$ ile bölündüğünde $5$ kalanını vermektedir. $n$ en küçük üç basamaklı sayı ise $n$ kaçtır?
+- $a$ sayısı $9$ ile bölündüğünde $4$, $b$ sayısı $9$ ile bölündüğünde $5$ kalanını veriyor. $a\cdot b$ sayısının $9$ ile bölümünden kalan kaçtır?
+- $1!+2!+3!+\cdots+100!$ toplamının $12$ ile bölümünden kalan kaçtır?
+- Şekilde $m(\widehat{B})=90^\circ$, $|AB|=5$ ve $|BC|=12$ ise $\cos C$ kaçtır?
+- $x$ dar açı ve $\sin x\cdot\cos x=\dfrac{1}{3}$ ise $\sin x+\cos x$ kaçtır?
+- $x$ dar açı ve $\sin x=\dfrac{3}{5}$ ise $\sin^{4}x-\cos^{4}x$ kaçtır?
+- $\alpha$ dar açı ve $\cos\alpha=\dfrac{4}{5}$ ise $\tan\alpha$ kaçtır?
+- $m(\widehat{B})=90^\circ$ olan $ABC$ üçgeninde $|AC|=26$ cm ve $\sin A=\dfrac{5}{13}$ ise üçgenin çevresi kaç cm'dir?
+- $\dfrac{1}{1+\sin x}+\dfrac{1}{1-\sin x}$ ifadesi aşağıdakilerden hangisine eşittir?
+- Şekilde $m(\widehat{ABC})=90^\circ$, $[BH]\perp[AC]$, $|AH|=4$ ve $|HC|=9$ ise $\sin(\widehat{HBC})$ kaçtır?
+- $\sin 25^\circ\cdot\cos 65^\circ+\cos 25^\circ\cdot\sin 65^\circ$ işleminin sonucu kaçtır?
+- Boyu $10$ m olan bir merdiven duvara dayandığında yerle $30^\circ$ açı yapıyor. Merdivenin duvarda ulaştığı yükseklik kaç metredir?
+- $\sin 45^\circ\cdot\cos 45^\circ+\tan 45^\circ$ işleminin sonucu kaçtır?
+- $\sin 60^\circ\cdot\cot 30^\circ-\cos 60^\circ$ işleminin sonucu kaçtır?
+- $x$ dar açı ve $\tan x+\cot x=4$ ise $\sin x\cdot\cos x$ kaçtır?
+- $ABC$ üçgeninde $[AD]$ kenarortay, $G$ ağırlık merkezidir. $|GD|=5$ cm ise $|AD|$ kaç cm'dir?
+- $ABC$ üçgeninde $G$ ağırlık merkezi, $[AD]$ ve $[BE]$ kenarortaylardır. $|AD|=15$ cm ve $|BE|=18$ cm ise $|AG|+|BG|$ kaç cm'dir?
+- $m(\widehat{A})=90^\circ$ olan $ABC$ üçgeninde $[AH]$ yükseklik ve $[AD]$ kenarortaydır. $|BH|=4$ cm ve $|HC|=9$ cm ise $|AD|-|AH|$ farkı kaç cm'dir?
+- $|AB|=|AC|$ olan $ABC$ üçgeninde $[AD]$ kenarortaydır. $|BC|=16$ cm ve $|AD|=6$ cm ise $|AB|$ kaç cm'dir?
+- $ABC$ üçgeninde $|AB|=14$ cm, $|AC|=10$ cm ve $|BC|=18$ cm'dir. $[AD]$ iç açıortay ve $D\in[BC]$ ise $|BD|$ kaç cm'dir?
+- $m(\widehat{B})=90^\circ$, $|AB|=6$ cm ve $|BC|=8$ cm olan $ABC$ üçgeninde $[AD]$, $\widehat{A}$ açısının iç açıortayıdır ($D\in[BC]$). $|BD|$ kaç cm'dir?
+- $ABC$ üçgeninin ağırlık merkezi $G$'dir. $G$ noktasından $[BC]$'ye paralel çizilen doğru $[AB]$ ve $[AC]$'yi sırasıyla $D$ ve $E$ noktalarında kesiyor. $|BC|=15$ cm ise $
+- $ABC$ üçgeninde $|AB|=10$ cm, $|AC|=17$ cm ve $|BC|=21$ cm'dir. $A$ köşesinden $[BC]$'ye indirilen yüksekliğin ayağı $H$ ise $|BH|$ kaç cm'dir?
+- $ABC$ üçgeninde $D$, $[BC]$'nin orta noktası ve $E$, $[AD]$'nin orta noktasıdır. $[BE]$ doğrusu $[AC]$'yi $F$ noktasında kestiğine göre $\dfrac{|AF|}{|FC|}$ oranı kaçtır?
+- $ABC$ üçgeninde $B$ ve $C$ açılarının iç açıortayları $I$ noktasında kesişiyor. $m(\widehat{BIC})=130^\circ$ ise $m(\widehat{A})$ kaç derecedir?
+- Bir kenarı $12$ cm olan eşkenar üçgenin bir kenarına ait yükseklik kaç cm'dir?
+- $m(\widehat{A})=90^\circ$ olan $ABC$ üçgeninde hipotenüse ait kenarortay $6{,}5$ cm ve $|AB|=5$ cm ise $|AC|$ kaç cm'dir?
+- İki kenarı $6$ cm ve $10$ cm, bu kenarlar arasındaki açı $150^\circ$ olan üçgenin alanı kaç cm$^{2}$'dir?
+- İki kenarının uzunluğu $10$ cm ve $12$ cm olan bir üçgenin alanı en çok kaç cm$^{2}$ olabilir?
+- Alanı $16\sqrt{3}$ cm$^{2}$ olan eşkenar üçgenin bir kenarı kaç cm'dir?
+- $ABC$ üçgeninde $|BC|=12$ cm, $|AC|=9$ cm ve $A(ABC)=36$ cm$^{2}$'dir. $[BC]$ ve $[AC]$ kenarlarına ait yüksekliklerin uzunlukları toplamı kaç cm'dir?
+- $ABC$ üçgeninde $|AB|=9$ cm, $|AC|=8$ cm ve $A(ABC)=18$ cm$^{2}$'dir. $\widehat{A}$ dar açı ise $m(\widehat{A})$ kaç derecedir?
+- $ABC$ üçgeninde $D\in[BC]$ ve $|BD|:|DC|=3:5$'tir. $A(ABC)=64$ cm$^{2}$ ise $A(ADC)$ kaç cm$^{2}$'dir?
+- $ABC$ üçgeninde $D$, $[BC]$'nin orta noktası ve $E\in[AC]$ olmak üzere $|AE|:|EC|=1:2$'dir. $A(ABC)=60$ cm$^{2}$ ise $A(DEC)$ kaç cm$^{2}$'dir?
+- Kenar uzunlukları $7$, $15$ ve $20$ cm olan üçgenin alanı kaç cm$^{2}$'dir?
+- Bir üçgenin bir kenarı $3$ katına çıkarılıp bu kenara ait yükseklik yarıya indirilirse üçgenin alanı nasıl değişir?
+- Şekilde $D\in[BC]$, $|BD|:|DC|=1:3$ ve $E$, $[AD]$'nin orta noktasıdır. $A(ABC)=80$ cm$^{2}$ ise $A(BDE)$ kaç cm$^{2}$'dir?
+- Bir kenarı $14$ cm, bu kenara ait yüksekliği $9$ cm olan üçgenin alanı kaç cm$^{2}$'dir?
+- $A$ noktası, $[BC]$'ye paralel bir $d$ doğrusu üzerinde hareket ederken $ABC$ üçgeninin hangisi değişmez?
+- $ABC$ üçgeninde $|AB|=6$ cm, $|AC|=10$ cm ve $m(\widehat{A})=120^\circ$ ise $|BC|$ kaç cm'dir?
+- Aynı noktadan, aralarındaki açı $60^\circ$ olan iki yola çıkan iki yaya sırasıyla saatte $3$ km ve $5$ km hızla yürümektedir. $2$ saat sonra aralarındaki uzaklık kaç km'd
+- $ABC$ üçgeninde $\sin A=\dfrac{1}{3}$ ve $\sin B=\dfrac{1}{2}$ ise $\dfrac{|BC|}{|AC|}$ oranı kaçtır?
+- $ABC$ üçgeninde $m(\widehat{A})=30^\circ$, $m(\widehat{C})=45^\circ$ ve $|BC|=8$ cm ise $|AB|$ kaç cm'dir?
+- Kenar uzunlukları $6$ cm ve $8$ cm, aralarındaki açı $60^\circ$ olan bir paralelkenarın kısa köşegeni kaç cm'dir?
+- $ABC$ üçgeninde $|AB|=7$ cm, $|BC|=8$ cm ve $m(\widehat{B})=60^\circ$ ise $|AC|$ kaç cm'dir?
+- Kenar uzunlukları $7$, $8$ ve $9$ cm olan üçgenin en küçük açısının kosinüsü kaçtır?
+- $ABC$ üçgeninde $|BC|=6$ cm, $m(\widehat{B})=45^\circ$ ve $m(\widehat{C})=75^\circ$ ise $|AC|$ kaç cm'dir?
+- Kenar uzunlukları $5$, $7$ ve $8$ cm olan üçgenin çevrel çemberinin yarıçapı kaç cm'dir?
+- $ABC$ üçgeninde $|AB|=3$ cm, $|AC|=5$ cm ve $|BC|=7$ cm ise $m(\widehat{A})$ kaç derecedir?
+- $ABC$ üçgeninde $a^{2}+b^{2}=c^{2}+ab$ bağıntısı sağlanıyorsa $m(\widehat{C})$ kaç derecedir? (Kenarlar $a=|BC|$, $b=|AC|$, $c=|AB|$ ile gösterilmiştir.)
+- Çevrel çemberinin yarıçapı $5$ cm olan $ABC$ üçgeninde $m(\widehat{A})=30^\circ$ ise $|BC|$ kaç cm'dir?
+- Bir tabloda kadınlardan $a$ kişi evet, $30$ kişi hayır; erkeklerden $20$ kişi evet, $40$ kişi hayır cevabını vermiştir. Cinsiyet ile cevap arasında ilişki olmaması için $
+- $200$ öğrencinin $120$'si kızdır. İngilizce kursuna kızların %25'i, erkeklerin %50'si gitmektedir. Kursa giden öğrenciler arasında kızların oranı kaçtır?
+- Telefon kullanan $50$ kişiden $35$'i, telefon kullanmayan $80$ kişiden $16$'sı uykusuzluk sorunu yaşıyor. Telefon kullananlardaki uykusuzluk oranı, kullanmayanlardaki ora
+- X tablosunda A grubundan $50$ kişinin $30$'u, B grubundan $50$ kişinin $20$'si; Y tablosunda A grubundan $80$ kişinin $44$'ü, B grubundan $60$ kişinin $27$'si bir ürünü t
+- $200$ kişilik bir ankette katılımcıların %60'ı erkektir ve toplamda %50'si \"evet\" demiştir. Erkeklerin %70'i \"evet\" dediğine göre kadınlar arasında \"evet\" diyenleri
+- Bir okulda $100$ kız ve $100$ erkek öğrenci vardır. Kızların %45'i, erkeklerin %30'u bir kulübe üyedir. Kulüp üyeleri arasında kızların oranı yüzde kaçtır?
+- Aşağıdaki değişken çiftlerinden hangisi iki kategorik değişkendir?
+- $30$ kişilik bir sınıfta $18$ kız vardır. Kızlardan $12$'si, erkeklerden $3$'ü basketbol oynuyor. Basketbol oynayanlar arasında kızların oranı yüzde kaçtır?
+- Bir sınıfta gözlüklü kız $12$, gözlüksüz kız $18$, gözlüklü erkek $8$, gözlüksüz erkek $22$ kişidir. Kızlar arasında gözlüklü olanların oranı yüzde kaçtır?
+- E-posta kampanyası alan $200$ müşteriden $50$'si, kampanya almayan $300$ müşteriden $45$'i alışveriş yapmıştır. Bu verilere göre hangisi söylenebilir?
+- Üç ayrı mahallede spor yapanlar: A mahallesinde $40$ kişiden $10$'u, B mahallesinde $50$ kişiden $20$'si, C mahallesinde $60$ kişiden $30$'u. En yüksek ve en düşük spor y
+- Bir ankete katılan kadınların $36$'sı çay içiyor, $24$'ü içmiyor; erkeklerin $24$'ü çay içiyor, $16$'sı içmiyor. Bu verilere göre cinsiyet ile çay içme arasındaki ilişki 
+- $450\cdot n$ sayısının bir tam küp olması için $n$ pozitif tam sayısı en az kaç olabilir?
+- $2^{5}\cdot 3^{3}\cdot 7$ sayısının kaç tane pozitif böleni vardır?
+- Pozitif bölenlerinin sayısı $12$ olan en küçük doğal sayı kaçtır?
+- Uzunlukları $24$ cm, $36$ cm ve $60$ cm olan üç şerit, hiç artık kalmayacak biçimde eşit uzunlukta en az kaç parçaya bölünebilir?
+- $30$ ve $45$ sayılarının EKOK'u, EBOB'unun kaç katıdır?
+- $7$ ile bölündüğünde $3$, $5$ ile bölündüğünde $2$ kalanını veren iki basamaklı en küçük doğal sayı kaçtır?
+- $3^{50}$ sayısının $8$ ile bölümünden kalan kaçtır?
+- Şekildeki çarpan ağacında $252$ sayısı iki çarpana, ardından çarpanlardan biri yeniden iki çarpana ayrılmıştır. $a+b+c$ toplamı kaçtır?
+- $36$ öğrencilik bir sınıf, her grupta eşit sayıda öğrenci olacak, her grupta en az $2$ öğrenci bulunacak ve en az $2$ grup oluşacak biçimde gruplara ayrılacaktır. Bir gru
+- Aşağıdaki sayılardan hangisinin tam olarak $6$ tane pozitif böleni vardır?
+- Aşağıdaki ifadelerden hangisi YANLIŞTIR?
+- $2^{4}\cdot 3^{2}$ sayısının pozitif bölenlerinden kaç tanesi $6$'nın katıdır?
+- Pozitif bölenlerinin sayısı tek olan iki basamaklı kaç doğal sayı vardır?
+- $a$ ve $b$ pozitif tam sayılar ve $a>b$ olmak üzere $n=2^{a}\cdot 3^{b}$ sayısının tam $20$ tane pozitif böleni vardır. $n<1000$ olduğuna göre $n$ kaçtır?
+- $15$'in katı olan ve tam olarak $16$ tane pozitif böleni bulunan en küçük doğal sayı kaçtır?
+- Aşağıdaki sayı ikililerinden hangisi aralarında asaldır?
+- $24$ sayısının pozitif bölenleri $1,2,3,4,6,8,12,24$; $36$ sayısının pozitif bölenleri $1,2,3,4,6,9,12,18,36$'dır. Bu iki sayının ortak pozitif bölenlerinin sayısı kaçtır
+- Bir fener $6$ saniyede, diğer bir fener $10$ saniyede bir yanıp sönmektedir. İkisi aynı anda yanıp söndükten sonraki ilk $2$ dakika içinde, başlangıç anı sayılmadan ($120
+- Boyutları $72$ m ve $90$ m olan dikdörtgen biçimli bir bahçenin çevresine, köşelerde de birer fidan olacak ve komşu iki fidan arasındaki uzaklık birbirine eşit olacak biç
+- $a$ ve $b$ pozitif tam sayılar olmak üzere aşağıdaki ifadelerden hangisi her zaman doğrudur?
+- Şekilde $0$'dan $36$'ya kadar olan sayı doğrusu üzerinde, $4$'ün katları üstteki doğruda turuncu, $6$'nın katları alttaki doğruda mavi noktalarla gösterilmiştir. Üst ve a
+- $a<b$ olmak üzere $a$ ve $b$ pozitif tam sayıları için $\text{EBOB}(a,b)=4$ ve $\text{EKOK}(a,b)=240$ ise kaç farklı $(a,b)$ ikilisi vardır?
+- $a$ ve $b$ pozitif tam sayıları için $\text{EKOK}(a,b)$, $\text{EBOB}(a,b)$'nin $20$ katıdır. $a+b=36$ ise $a\cdot b$ kaçtır?
+- Üç basamaklı $\overline{37x}$ sayısı $9$ ile tam bölünebildiğine göre $x$ kaçtır?
+- $5\,183\,372$ sayısının $8$ ile bölümünden kalan kaçtır?
+- $a$ doğal sayısının $8$ ile bölümünden kalan $5$'tir. $a$ sayısının $4$ ile bölümünden kalan kaçtır?
+- Tabloda $n$ doğal sayısının $4$ ve $6$ ile bölümünden kalanlar verilmiştir. $n$ sayısının $12$ ile bölümünden kalan kaçtır?
+- Üç basamaklı $\overline{6a4}$ sayısının $3$ ile bölümünden kalan $2$ ise $a$'nın alabileceği değerlerin toplamı kaçtır?
+- $n$, $6$ ile bölündüğünde $4$ kalanını veren bir doğal sayıdır. Aşağıdakilerden hangisi her zaman doğru DEĞİLDİR?
+- $n$ sayısı $8$ ile bölündüğünde $3$, $6$ ile bölündüğünde $1$ kalanını vermektedir. $n$ en küçük üç basamaklı sayı ise $n$ kaçtır?
+- $n$ pozitif bir tam sayı olmak üzere $n^{2}$ sayısının $8$ ile bölümünden kalan olabilecek tüm değerlerin toplamı kaçtır?
+- Şekildeki $ABC$ dik üçgeninde $m(\widehat{B})=90^\circ$'dir. Aşağıdaki oranlardan hangisi en büyüktür?
+- Bir dik üçgende dar açılardan biri $\alpha$ ve $\sin\alpha=\dfrac{2}{5}$'tir. Benzer olan başka bir dik üçgende hipotenüs $35$ cm ise $\alpha$'nın karşısındaki kenar kaç 
+- Aşağıdakilerden hangisi $\sin 70^\circ$ değerine eşittir?
+- Şekilde $[AB]$ yere dik bir kuledir; $B$, $D$ ve $C$ noktaları yerde doğrusaldır. $\tan(\widehat{ADB})=\dfrac{3}{2}$, $\tan(\widehat{ACB})=\dfrac{1}{2}$ ve $|DC|=40$ m is
+- $\dfrac{(1-\sin x)(1+\sin x)}{\cos x}\cdot\tan x$ ifadesi aşağıdakilerden hangisine eşittir? ($x$ dar açı)
+- Bir rampanın yerle yaptığı açı $\alpha$ ve $\tan\alpha=0{,}15$'tir. Rampanın üst ucu yerden $1{,}2$ m yüksekte ise rampanın yerde kapladığı yatay uzunluk kaç metredir?
+- $x$ dar açı ve $\sin x=\dfrac{4}{5}$ iken bir öğrenci şu adımları yazmıştır: 1) $\cos^2x=1-\dfrac{16}{25}=\dfrac{9}{25}$; 2) $\cos x=\dfrac{3}{5}$; 3) $\tan x=\dfrac{\cos
+- Göz yüksekliği $1{,}6$ m olan bir kişi, ayakta durduğu yerden $50$ m uzaktaki bir binanın tepesine bakıyor. Bakış doğrusunun yatayla yaptığı açının tanjantı $0{,}6$ ise b
+- $x$ dar açı ve $\sin x-\cos x=\dfrac{1}{5}$ ise $\tan x+\cot x$ kaçtır?
+- Şekilde $ABCD$ bir karedir ve $E\in[DC]$'dir. Buna göre $\sin(\widehat{EAB})+\cos(\widehat{DAE})$ toplamı kaçtır?
+- Bir üçgenin üç köşesine de eşit uzaklıkta olan nokta aşağıdakilerden hangisidir?
+- Şekilde $I$ noktası $ABC$ üçgeninin iç açıortaylarının kesişim noktasıdır; $D$, $E$ ve $F$ noktaları $I$'dan kenarlara indirilen dikmelerin ayaklarıdır. $|ID|=2x+1$ ve $|
+- $|AB|=|AC|$ olan $ABC$ üçgeninde $[AD]$, $[BC]$'ye ait yüksekliktir. Aşağıdakilerden hangisi $[AD]$ ile çakışan doğru parçası DEĞİLDİR?
+- Şekilde $[AD]$, $\widehat{A}$ açısının dış açıortayıdır ve $D$ noktası $[BC]$'nin uzantısı üzerindedir. $|CD|$ kaç cm'dir?
+- Şekilde $[DE]$, $[AB]$ kenarının orta dikmesidir ($E\in[AB]$, $D\in[BC]$). $|BC|=16$ cm ve $|AC|=9$ cm ise $ADC$ üçgeninin çevresi kaç cm'dir?
+- Şekilde $A$, $B$ ve $C$ üç köydür ve $m(\widehat{B})=90^\circ$'dir. Bu üç köye de eşit uzaklıkta bir sağlık merkezi kurulacaktır. Merkezin köylere uzaklığı kaç km'dir?
+- Şekildeki $ABC$ ikizkenar üçgeninde $|AB|=|AC|$ ve $[AD]$ kenarortaydır. $m(\widehat{DAC})=27^\circ$ ise $m(\widehat{ABC})$ kaç derecedir?
+- Bir üçgenin yüksekliklerinin kesişim noktası üçgenin köşelerinden biri ise bu üçgen aşağıdakilerden hangisidir?
+- Şekilde $I$ noktası $ABC$ üçgeninin iç açıortaylarının kesişim noktasıdır. $m(\widehat{ABI})=24^\circ$ ve $m(\widehat{ACI})=31^\circ$ ise $m(\widehat{BAI})$ kaç derecedir
+- Şekilde $[AD]$ iç açıortay ve $E$, $[BC]$'nin orta noktasıdır. $|DE|$ kaç cm'dir?
+- Şekilde $m(\widehat{A})=90^\circ$'dir, $G$ ağırlık merkezidir ve $[AD]$ kenarortaydır. $|AG|=26$ cm ve $|AC|=72$ cm ise $|AB|$ kaç cm'dir?
+- Şekilde $G$, $ABC$ üçgeninin ağırlık merkezidir ve $[BG]\perp[CG]$'dir. $|BC|=18$ cm ise $[BC]$'ye ait kenarortayın uzunluğu kaç cm'dir?
+- Şekilde $[DE]\parallel[BC]$, $|AD|:|DB|=2:3$ ve $A(ADE)=12$ cm$^2$ ise $A(ABC)$ kaç cm$^2$'dir?
+- Şekilde $D$ ve $E$ noktaları $[BC]$ üzerindedir ve $|BD|:|DE|:|EC|=3:4:5$'tir. $A(ADE)=24$ cm$^2$ ise $A(ABC)$ kaç cm$^2$'dir?
+- Bir üçgenin bir kenarı $\%20$ uzatılıp bu kenara ait yükseklik $\%25$ kısaltılırsa üçgenin alanı nasıl değişir?
+- Şekildeki üçgen biçimli $ABC$ arsasının alanı $480$ m$^2$'dir. $D$ ve $E$, sırasıyla $[AB]$ ve $[AC]$ kenarlarının orta noktalarıdır. Arsanın $DBCE$ bölümünün alanı kaç m
+- Şekilde $ABCD$ yamuğunda $[AB]\parallel[DC]$'dir ve köşegenler $E$ noktasında kesişir. $A(ADC)=32$ cm$^2$ ve $A(DEC)=20$ cm$^2$ ise $A(BEC)$ kaç cm$^2$'dir?
+- Benzer iki üçgen yelkenden küçüğünün bir kenarı $2$ m, büyüğünün karşılık gelen kenarı $5$ m'dir. Büyük yelkenin alanı küçüğünden $63$ m$^2$ fazla ise küçük yelkenin alan
+- Şekilde $D\in[BC]$, $E\in[CA]$ ve $F\in[AB]$ olup $|BD|:|DC|=|CE|:|EA|=|AF|:|FB|=1:2$'dir. $A(ABC)=90$ cm$^2$ ise $A(DEF)$ kaç cm$^2$'dir?
+- $ABC$ üçgeninde $|AB|=8$ cm, $|AC|=12$ cm ve $m(\widehat{A})=30^\circ$'dir. $[AB]$ ve $[AC]$ kenarlarına ait yüksekliklerin uzunlukları toplamı kaç cm'dir?
+- Bir $ABC$ üçgeninde yalnız üç ölçü biliniyor. Aşağıdakilerin hangisinde bilinmeyen bir kenarı bulmaya sinüs teoremiyle değil, kosinüs teoremiyle başlamak gerekir?
+- $ABC$ üçgeninde $|AB|=5$ cm ve $|AC|=7$ cm'dir. Bu kenarlar değişmeden $m(\widehat{A})$ ölçüsü $60^\circ$'den $120^\circ$'ye çıkarılırsa $|BC|^2$ değeri kaç artar?
+- Şekilde $ABCD$ dörtgeninde $|AB|=5$ cm, $|BC|=8$ cm, $m(\widehat{B})=60^\circ$, $|AD|=5$ cm ve $|CD|=3$ cm'dir. $m(\widehat{ADC})$ kaç derecedir?
+- Kıyıdaki $A$ ve $B$ gözlem noktaları arasındaki uzaklık $60$ m'dir. Denizdeki $C$ teknesi için $m(\widehat{CAB})=45^\circ$ ve $m(\widehat{CBA})=105^\circ$ ölçülüyor. Tekn
+- Şekilde bir gölün karşılıklı iki ucu $A$ ve $B$'dir. $C$ noktasından ölçülen $m(\widehat{ACB})=120^\circ$'dir. Gölün genişliği $|AB|$ kaç metredir?
+- Kenar uzunlukları $6$ cm, $7$ cm ve $10$ cm olan üçgen için aşağıdakilerden hangisi doğrudur?
+- $ABC$ üçgeninde $[AH]\perp[BC]$'dir ($H\in[BC]$). $|AH|=c\sin B$, $|BH|=c\cos B$ ve $|HC|=a-c\cos B$'dir. $|AC|^2=|AH|^2+|HC|^2=c^2\sin^2B+a^2-2ac\cos B+c^2\cos^2B$ eşitl
+- Şekilde $|AB|=6$ cm, $|BC|=12$ cm ve $|AC|=10$ cm'dir; $D$, $[BC]$'nin orta noktasıdır. $|AD|$ kaç cm'dir?
+- $ABC$ üçgeninde $m(\widehat{A})=60^\circ$, $|AC|=2|AB|$ ve $|BC|=6\sqrt{3}$ cm ise $|AC|$ kaç cm'dir?
+- Tabloda $9$-A ve $9$-B sınıflarındaki öğrencilerin okula geliş biçimi verilmiştir. Servisle gelen öğrencilerin yüzde kaçı $9$-A sınıfındadır?
+- Tabloda bir okuldaki kız ve erkek öğrencilerin spor yapıp yapmadığı verilmiştir. Kız öğrencilerin yüzde kaçı spor yapmaktadır?
+- Grafikte üç sınıfın okula geliş biçimi verilmiştir. $9$-C sınıfındaki öğrencilerin yüzde kaçı servisle gelmektedir?
+- Bir okul yemekhanesinde öğrencilerin tercihi tabloda verilmiştir; bazı hücreler boştur. $10$. sınıf öğrencilerinin yüzde kaçı çorba tercih etmiştir?
+- Grafikte kız ve erkek öğrencilerin kulübe üye olma yüzdeleri verilmiştir. Kız öğrenci sayısı $50$, erkek öğrenci sayısı $40$ ise kulübe üye olan öğrenci sayısı toplam kaç
+- Tabloda üç sınıfın kitap okuma durumu verilmiştir. Sınıf ile kitap okuma arasında ilişki olmaması için $9$-C'de kitap okuyan sayısı $x$ kaç olmalıdır?
+- Grafikte kız ve erkek öğrencilerin tercih ettiği spor dalları verilmiştir. Basketbolu tercih etme oranı hangi grupta daha yüksektir ve fark kaç yüzde puandır?
+- Bir okulda cinsiyet ile kütüphane üyeliği arasında ilişki olup olmadığı araştırılacaktır. Aşağıdaki araştırma sorularından hangisi bu amaca en uygundur?
+- Tabloda iki sınıfın mevcudu ve yüzme bilenlerin yüzdesi verilmiştir. Yüzme bilen öğrencilerin yüzde kaçı $9$-A sınıfındadır?
+- Tabloda her sütundaki yüzdeler o sütundaki öğrenci sayısına göre verilmiştir. Servisle gelen $80$, yürüyerek gelen $100$ öğrenci vardır. Kız öğrencilerin yüzde kaçı servi
+- Tabloda üç grubun bir etkinliğe katılım durumu verilmiştir. Aşağıdakilerden hangisi doğrudur?
+- Hipotenüsü $34$ cm olan bir dik üçgenin dar açılarından biri $\alpha$ ve $\sin\alpha=\dfrac{8}{17}$'dir. Bu üçgenin alanı kaç cm$^2$'dir?
+- Şekilde $m(\widehat{B})=90^\circ$'dir, $[BD]$ hipotenüse ait kenarortaydır, $|BD|=25$ cm ve $\sin A=\dfrac{7}{25}$'tir. $|BC|$ kaç cm'dir?
+- $ABC$ üçgeninde $|AB|=24$ cm, $|AC|=40$ cm ve $m(\widehat{A})=120^\circ$'dir. $[AD]$, $\widehat{A}$ açısının iç açıortayı ve $D\in[BC]$ ise $|BD|$ kaç cm'dir?
+- Şekilde $[AD]$, $\widehat{A}$ açısının iç açıortayıdır ve $D\in[BC]$'dir. $|AB|=12$ cm, $|AC|=18$ cm ve $A(ABC)=90$ cm$^2$ ise $A(ABD)$ kaç cm$^2$'dir?
+- Şekilde $m(\widehat{B})=90^\circ$, $\tan C=\dfrac{3}{4}$ ve $|BC|=16$ cm'dir. $G$, $ABC$ üçgeninin ağırlık merkezi ise $A(GBC)$ kaç cm$^2$'dir?
+- $540$ sayısının tam sayı bölenlerinin sayısı kaçtır?
+- Tabloda, bir $n$ doğal sayısının asal çarpanlarına ayrılmış biçimindeki asal çarpanlar ve üsleri verilmiştir. $n$ sayısının kaç tane asal böleni vardır?
+- $p$ ve $q$ farklı asal sayılar olmak üzere $p^{2}\cdot q$ sayısının kaç tane pozitif böleni vardır?
+- $\dfrac{n+14}{n-4}$ ifadesi bir tam sayı olacak biçimde kaç farklı $n$ tam sayısı vardır?
+- $2^{4}\cdot3^{3}$ sayısının pozitif bölenlerinden kaç tanesi $12$'nin böleni DEĞİLDİR?
+- Alanı $144$ cm$^2$ olan, kenar uzunlukları tam sayı cm ve birbirinden farklı olan kaç farklı dikdörtgen vardır? (Kenarları yer değiştirerek elde edilen dikdörtgenler aynı
+- Aşağıdaki ifadelerden hangisi doğrudur?
+- Üç basamaklı ve tam olarak $10$ tane pozitif böleni olan en büyük doğal sayı kaçtır?
+- Tam olarak $21$ tane pozitif böleni olan en küçük doğal sayı ile tam olarak $14$ tane pozitif böleni olan en küçük doğal sayının farkı kaçtır?
+- $2^{3}\cdot3^{2}\cdot5$ ve $2^{2}\cdot3^{4}\cdot7$ sayılarının EBOB'u kaçtır?
+- $a$ ve $b$ pozitif tam sayıları için EBOB$(a,b)=6$ ve $a\cdot b=360$ ise EKOK$(a,b)$ kaçtır?
+- Ardışık iki pozitif tam sayının EKOK'u $156$'dır. Bu sayıların toplamı kaçtır?
+- Boyutları $72$ cm, $48$ cm ve $120$ cm olan dikdörtgenler prizması biçimli bir blok, hiç boşluk ve artık kalmayacak biçimde eş küplere ayrılacaktır. En az kaç küp elde ed
+- Tabloda, birbirine geçmiş iki dişlinin diş sayıları verilmiştir. Birbirine değen işaretli dişler ilk kez yeniden aynı konumda değdiğinde iki dişlinin attığı tur sayıların
+- Bir pistte üç koşucu aynı anda, aynı yönde ve başlangıç çizgisinden koşmaya başlıyor. Tabloda her birinin bir turu tamamlama süresi verilmiştir. Üçü başlangıç çizgisinde 
+- Bir kutudaki bilyelerden $7$ tanesi alınırsa kalan bilyeler $12$'şerli, $15$'erli ve $20$'şerli gruplara hiç artmayacak biçimde ayrılabilmektedir. Kutudaki bilye sayısı $
+- $A=2^{a}\cdot3^{2}\cdot5$ ve $B=2^{3}\cdot3^{b}\cdot7$ sayıları için EBOB$(A,B)=36$ ve EKOK$(A,B)=2^{3}\cdot3^{4}\cdot5\cdot7$ olduğuna göre $a+b$ kaçtır?
+- $a<b$ olmak üzere $a$ ve $b$ pozitif tam sayıları için EBOB$(a,b)=6$ ve EKOK$(a,b)=360$ ise $a+b$ toplamı en az kaçtır?
+- $a<b$ olmak üzere $a$ ve $b$ pozitif tam sayıları için EKOK$(a,b)-$EBOB$(a,b)=132$ ve $a+b=84$ ise $a\cdot b$ kaçtır?
+- $84\,537\,264$ sayısının $9$ ile bölümünden kalan kaçtır?
+- Dört basamaklı $\overline{27a6}$ sayısı $4$ ile tam bölünebildiğine göre $a$'nın alabileceği değerlerin toplamı kaçtır?
+- $A$ doğal sayısı $B$ ile bölündüğünde bölüm $7$, kalan $B-3$ olmaktadır. $A=93$ ise $B$ kaçtır?
+- Bir doğal sayının $12$ ile bölümünden elde edilen bölüm, kalana eşittir. Bu sayı en çok kaçtır?
+- Dört basamaklı $\overline{3a5b}$ sayısı hem $5$ hem $9$ ile tam bölünebiliyor. $a+b$ toplamının alabileceği değerlerin toplamı kaçtır?
+- Tabloda $a$ ve $b$ doğal sayılarının $6$ ile bölümünden kalanlar verilmiştir. $2a+3b$ sayısının $6$ ile bölümünden kalan kaçtır?
+- Elif, “iki basamaklı bir sayıdan rakamları yer değiştirmiş sayı çıkarılırsa fark $9$'un katıdır” önermesini şöyle göstermeye çalışıyor. I. $\overline{ab}-\overline{ba}=(1
+- Bugün Pazartesi ise bugünden $150$ gün sonra hangi gün olur?
+- Bir depodaki $\overline{5a6}$ adet kalem $8$'erli de, $9$'arlı da paketlendiğinde hiç kalem artmamaktadır. $a$ kaçtır?
+- Bölünebilmeyle ilgili aşağıdaki ifadelerden hangisi doğrudur?
+- Rakamları birbirinden farklı olan dört basamaklı $\overline{6a3b}$ sayısı $12$ ile tam bölünebiliyor. Bu koşullarda sayı en çok kaçtır?
+- Bir doğal sayı $9$ ile bölündüğünde bölüm $q$, kalan $r$ olmaktadır. $q=r+4$ ve sayı $110$'dan küçük ise bu sayı en çok kaçtır?
+- Şekilde grafiği verilen $f$ fonksiyonunun görüntü kümesi aşağıdakilerden hangisidir?
+- Şekilde grafiği verilen $f$ fonksiyonunun azalan olduğu en geniş aralık aşağıdakilerden hangisidir?
+- Şekilde grafiği verilen $f$ fonksiyonu için $f(x)=0$ denkleminin çözüm kümesindeki elemanların toplamı kaçtır?
+- $A=\{1,2,3,4\}$ ve $B=\{a,b,c,d\}$ kümeleri veriliyor. Aşağıdaki bağıntılardan hangisi $A$'dan $B$'ye bir fonksiyondur?
+- Şekilde grafiği verilen $f$ fonksiyonunun hem pozitif hem artan olduğu $x$ değerlerinin kümesi aşağıdakilerden hangisidir?
+- $f:\mathbb{R}\to B$, $f(x)=|x-1|-3$ fonksiyonu örten olacak biçimde $B$ kümesi aşağıdakilerden hangisidir?
+- $f$ tek, $g$ çift fonksiyondur. $f(3)=4$ ve $g(-3)=7$ ise $f(-3)+2g(3)-f(3)$ kaçtır?
+- $f(x)=-x+a$ ($x\le3$ için) ve $f(x)=2x-5$ ($x\ge3$ için) kuralıyla tanımlanan $f$ bir fonksiyondur. $a$ kaçtır?
+- Grafik, bir su deposundaki su miktarının zamanla değişimini göstermektedir. Depo dolarken dakikada kaç litre su alıyorsa, boşalırken dakikada bundan kaç litre fazla su ka
+- Grafik, bir asansörün zemin katına göre yüksekliğinin (m) zamanla (sn) değişimini göstermektedir. Asansör ilk $8$ saniye içinde kaç saniye hareket hâlindedir?
+- Şekilde, tanım kümesi $[-5,5]$ olan çift $f$ fonksiyonunun grafiğinin $x\ge0$ için olan kısmı verilmiştir. $f(x)=0$ denkleminin kaç farklı kökü vardır?
+- $f(x)=a|x|+b$ fonksiyonunun görüntü kümesi $[-3,\infty)$ ve $f(2)=1$ ise $a+b$ kaçtır?
+- $f$ tek, $g$ çift fonksiyondur ve $h(x)=f(x)+g(x)$ olarak tanımlanıyor. $h(3)=10$ ve $h(-3)=2$ ise $f(3)\cdot g(-3)$ kaçtır?
+- Şekilde, tepe noktası $T$ olan bir karesel fonksiyonun grafiği verilmiştir. Grafiğin simetri ekseninin denklemi aşağıdakilerden hangisidir?
+- $f(x)=-3(x+2)^{2}+4$ fonksiyonunun görüntü kümesi aşağıdakilerden hangisidir?
+- Şekildeki parabol, $y=x^{2}$ parabolünün öteletilmesiyle elde edilmiştir. Bu parabolün denklemi aşağıdakilerden hangisidir?
+- Aşağıdaki fonksiyonlardan hangisinin grafiğinin kolları $y=x^{2}$ grafiğinin kollarından en dardır?
+- Şekilde, tepe noktası $T$ olan karesel $f$ fonksiyonunun grafiği verilmiştir. $f(x)$ kuralı aşağıdakilerden hangisidir?
+- Şekilde, tepe noktası $T$ olan karesel $f$ fonksiyonunun grafiği verilmiştir. $f(2)$ kaçtır?
+- $f(x)=(x-3)^{2}-4$ fonksiyonunun $[1,6]$ aralığındaki görüntü kümesi aşağıdakilerden hangisidir?
+- $g(x)=-(x+1)^{2}+16$ fonksiyonunun grafiği $x$ eksenini iki noktada keser. Bu noktalar arasındaki uzaklık kaç birimdir?
+- $x^{2}-6x+5$ ifadesi $(x-a)^{2}+b$ biçiminde yazılırsa $a+b$ kaçtır?
+- Yerden fırlatılan bir topun, $t$ saniye sonraki yerden yüksekliği $h(t)=-5(t-2)^{2}+20$ metredir ($t=0$ atış anıdır). Top atıldıktan kaç saniye sonra yere düşer?
+- $f(x)=x^{2}-8x+3$ olmak üzere $f:[a,\infty)\to\mathbb{R}$ fonksiyonu bire bir ise $a$'nın en küçük değeri kaçtır?
+- Karesel $f$ fonksiyonunun görüntü kümesi $(-\infty,30]$ ve $f(-3)=f(7)=5$'tir. $f(4)$ kaçtır?
+- Bir kenarı duvar olan dikdörtgen biçimli bir bahçenin duvar olmayan üç kenarı $60$ m tel ile çevrilecektir. Bahçenin alanı en çok kaç m$^2$ olabilir?
+- $f(x)=x^{2}-2mx+5$ fonksiyonunun grafiğinin tepe noktası $y=2x-3$ doğrusu üzerinde ise $m$'nin alabileceği değerlerin toplamı kaçtır?
+- $f:\{1,2,3,\dots,60\}\to\mathbb{N}$ fonksiyonu, $f(n)=$ “$n$ sayısının $8$ ile bölümünden kalan” biçiminde tanımlanıyor. $f$ fonksiyonunun kaç tane sıfırı vardır?
+- $f:\{1,2,3,\dots,12\}\to\mathbb{N}$ fonksiyonu, $f(n)=$ EBOB$(n,12)$ ile tanımlanıyor. $f$ fonksiyonunun görüntü kümesi kaç elemanlıdır?
+- $f:\{1,2,3,\dots,20\}\to\mathbb{N}$ fonksiyonu, $f(n)=$ “$n$ sayısının pozitif bölen sayısı” ile tanımlanıyor. $f(n)=4$ eşitliğini sağlayan kaç farklı $n$ vardır?
+- Üç basamaklı $\overline{2a4}$ sayısı $9$ ile tam bölünebildiğine göre bu sayının kaç tane pozitif böleni vardır?
+- $f(n)=$ EBOB$(n,36)$ olsun, $g(n)$ de $n$ sayısının $5$ ile bölümünden kalanı göstersin. $f(n)=6$ ve $g(n)=3$ koşullarını sağlayan en küçük üç basamaklı $n$ sayısı kaçtır
+- $[-6,8]$ aralığında tanımlı $f$ fonksiyonunun işaret bilgisi tabloda verilmiştir. Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?
+- Şekilde $[-5,6]$ aralığında tanımlı $f$ fonksiyonunun grafiği verilmiştir. $f$ en büyük değeri olan $M$'yi $x=a$ için aldığına göre $a\cdot M$ kaçtır?
+- Gerçek sayılarda tanımlı aşağıdaki fonksiyonlardan hangisi bire bir DEĞİLDİR?
+- Şekilde $[-6,6]$ aralığında tanımlı $f$ fonksiyonunun grafiği verilmiştir. $f(x)=3$ denkleminin kaç farklı çözümü vardır?
+- Şekilde $f$ fonksiyonunun grafiğinin tamamı verilmiştir. $f$ fonksiyonunun tanım kümesi aşağıdakilerden hangisidir?
+- $f:[m,m+6]\to\mathbb{R}$, $f(x)=|x-4|+2$ fonksiyonu bire bir olmadığına göre $m$ kaç farklı tam sayı değeri alır?
+- $A=\{-2,-1,0,1,2,3,4,5,6,7\}$ kümesinin bir $K$ alt kümesi için $f:K\to\mathbb{R}$, $f(x)=|x-1|$ fonksiyonu bire birdir. $K$ en çok kaç elemanlı olabilir?
+- $f$ gerçek sayılarda tanımlı artan bir fonksiyondur. $f(1)<f(3a-4)<f(a+6)$ koşulunu sağlayan $a$ tam sayılarının toplamı kaçtır?
+- Şekilde $[-6,6]$ aralığında tanımlı $f$ fonksiyonunun grafiği verilmiştir. $x\cdot f(x)>0$ koşulunu sağlayan $x$ tam sayılarının toplamı kaçtır?
+- Bir otoparkta ilk saat $50$ TL'dir; sonra başlayan her saat için $20$ TL eklenir, fakat ücret $110$ TL'yi geçmez. Süreyi $(0,6]$ saat aralığında ücrete eşleyen fonksiyonu
+- Şekilde bir yerde $12$ saat boyunca ölçülen sıcaklığın zamana göre grafiği verilmiştir. Sıcaklık toplam kaç saat boyunca hem sıfırın altında hem de artmaktadır?
+- Şekilde iki taksi tarifesinde ücretin gidilen yola göre doğrusal değişimi verilmiştir. $A$ tarifesinin $B$ tarifesinden en az $16$ TL ucuz olduğu en küçük tam kilometre k
+- Şekilde bir aracın depo yakıtının gidilen yola göre grafiği verilmiştir; $300.$ km'de yakıt alınmıştır. Grafikteki her parça doğrusaldır. Yolculukta depoda $30$ litreden 
+- Gerçek sayılarda tanımlı $f$ fonksiyonu hem tek hem artandır. $f(a-3)+f(2a-9)<0$ eşitsizliğini sağlayan en büyük $a$ tam sayısı kaçtır?
+- $f:\mathbb{R}\to\mathbb{R}$ fonksiyonu $x<2$ için $f(x)=2x+1$, $x\ge 2$ için $f(x)=x+k$ olarak tanımlanıyor. $f$ bire bir fakat örten olmadığına göre $k$ en az hangi tam 
+- “$[0,6]$ aralığında artan $f$ ve $g$ fonksiyonlarının çarpımı da bu aralıkta artandır.” Bu iddiayı çürütmek için aşağıdaki ikililerden hangisi kullanılabilir?
+- $g(x)=-2(x-5)^2+1$ fonksiyonunun artan olduğu en geniş aralık aşağıdakilerden hangisidir?
+- $f(x)=3(x+2m-8)^2+5$ fonksiyonu çift fonksiyon olduğuna göre $m$ kaçtır?
+- $y=(x-1)^2+2$ grafiği $4$ birim sola ve $6$ birim aşağı öteleniyor. Elde edilen grafiğin denklemi aşağıdakilerden hangisidir?
+- $f(x)=x^2+10x+31$ fonksiyonunun en küçük değeri kaçtır?
+- Aşağıdaki fonksiyonlardan hangisinin tam olarak iki sıfırı vardır?
+- $y=x^2$ grafiği önce $1$ birim sola ve $4$ birim yukarı öteleniyor, sonra $x$ eksenine göre yansıtılıyor, son olarak tüm $y$ değerleri $2$ ile çarpılıyor. Elde edilen gra
+- $f(x)=-(x-2)^2+7$ ve $g(x)=(x-2)^2-11$ fonksiyonlarının grafikleri iki noktada kesişiyor. Bu iki nokta arasındaki uzaklık kaç birimdir?
+- Şekilde $f(x)=a(x-r)^2+k$ fonksiyonunun grafiği verilmiştir. Aşağıdaki ifadelerden hangisinin değeri pozitiftir?
+- Karesel $f$ fonksiyonunun bazı değerleri tabloda verilmiştir. Buna göre $f(7)$ kaçtır?
+- Şekildeki $f$ parabolü önce $x$ eksenine göre yansıtılıyor, sonra $3$ birim yukarı öteleniyor ve $g$ elde ediliyor. $g(x)>0$ koşulunu sağlayan kaç tane $x$ tam sayısı var
+- Bir köprü kemeri, $x$ metre yataydaki konum olmak üzere $h(x)=-\dfrac{1}{4}(x-6)^2+9$ (m) parabolüyle modelleniyor. Yerden $5$ m yükseklikte kemerin iç genişliği kaç metr
+- Bir fıskiyenin ağzı yerden $1$ m yüksektedir. Ağızdan çıkan su parabol çizerek yatayda $2$ m ileride en yüksek noktası olan $3$ m'ye ulaşıyor. Su, ağzın hizasından yatayd
+- Bir müzede bilet $80$ TL iken günde $200$ bilet satılıyor. Biletteki her $5$ TL'lik indirim günlük satışı $20$ bilet artırıyor. Günlük bilet geliri en çok kaç TL olabilir
+- $40$ cm uzunluğundaki bir tel iki parçaya kesilip her parçadan bir kare yapılıyor. İki karenin alanları toplamı en az kaç cm$^2$ olur?
+- $f:[1,7]\to\mathbb{R}$, $f(x)=(x-m)^2+2$ fonksiyonunun en büyük değeri $27$'dir. $m$'nin alabileceği değerlerin toplamı kaçtır?
+- $f(x)=a(x-2)^2-3$ parabolünün $y=5$ doğrusundan ayırdığı doğru parçasının uzunluğu $8$ birimdir. Buna göre $f(8)$ kaçtır?
+- Şekildeki dikdörtgenin iki kenarı eksenler üzerinde, bir köşesi $y=8-\dfrac{x^2}{4}$ parabolünün birinci bölgedeki yayı üzerindedir. Bu dikdörtgenin çevresi en çok kaç bi
+- Karesel $f$ fonksiyonunun grafiğinin simetri ekseni $x=1$ doğrusudur. $f(3)=2$ ve $f(4)=-8$ olduğuna göre $f$'nin en büyük değeri kaçtır?
+- Şekildeki $ABC$ üçgeninde $[AH]$ yükseklik, $|AB|=10$ cm ve $|HC|=15$ cm'dir. $\sin B=\dfrac{4}{5}$ olduğuna göre $\tan C$ kaçtır?
+- $\alpha$ dar açıdır. $f(x)=x\cdot\sin\alpha-2\cos\alpha$ fonksiyonunun sıfırı $\dfrac{8}{3}$ olduğuna göre $\cos\alpha-\sin\alpha$ kaçtır?
+- $x$ dar açı olmak üzere $4\cos^2x+4\sin x+1$ ifadesinin alabileceği en büyük değer kaçtır?
+- Şekildeki $ABC$ üçgeninin alanı $54$ cm$^2$, $|BC|=12$ cm'dir ve $G$ ağırlık merkezidir. $G$ noktasının $[BC]$ kenarına uzaklığı kaç cm'dir?
+- Şekildeki $ABC$ üçgeninde $m(\widehat{C})=90^\circ$, $\sin(\widehat{BAC})=\dfrac{4}{5}$, $|BC|=32$ cm ve $[AD]$ iç açıortaydır. $|BD|$ kaç cm'dir?
+- Şekildeki $ABC$ üçgeninde $m(\widehat{A})=90^\circ$, $G$ ağırlık merkezi, $|AG|=10$ cm ve $\tan B=\dfrac{3}{4}$'tür. $A$, $G$, $D$ doğrusal ve $D\in[BC]$ olduğuna göre $|
+- Bir üçgenin iki kenarının uzunlukları toplamı $12$ cm, bu kenarlar arasındaki açı $30^\circ$'dir. Üçgenin alanı en çok kaç cm$^2$ olabilir?
+- Şekildeki $ABC$ üçgeninde $|AB|=9$ cm, $|AC|=15$ cm, $[AD]$ iç açıortay, $E$ noktası $[AC]$'nin orta noktası ve $A(ABC)=64$ cm$^2$'dir. $A(ADE)$ kaç cm$^2$'dir?
+- Şekildeki $ABC$ üçgeninde $D\in[AB]$, $E\in[AC]$, $|AB|=8$ cm, $|AC|=10$ cm ve $|BD|=|AE|=x$ cm'dir. $A(ADE)$ en büyük olduğunda $DBCE$ dörtgeninin alanı kaç cm$^2$ olur?
+- Şekildeki $ABC$ üçgeninde $|AB|=|AC|=6$ cm, $m(\widehat{BAC})=120^\circ$ ve $[AD]$ kenarortaydır. $|BD|$ kaç cm'dir?
+- $ABC$ üçgeninde $|AB|=5$ cm, $|AC|=8$ cm, $m(\widehat{A})=60^\circ$ ve $H\in[BC]$ olmak üzere $[AH]\perp[BC]$'dir. $|AH|$ kaç cm'dir?
+- $ABC$ üçgeninde $m(\widehat{A})=120^\circ$ ve $|AB|+|AC|=8$ cm'dir. $|BC|$ en az kaç cm olabilir?
+- Tabloda öğrencilerin kulüp üyeliği verilmiştir. Cinsiyet ile üyelik arasında ilişki olmadığına göre $x$ sayısının kaç pozitif böleni vardır?
+- Tablodaki yüzme bilen öğrenciler, her grupta yalnız kız ya da yalnız erkek olacak ve bütün gruplarda eşit sayıda öğrenci bulunacak biçimde gruplanacaktır. En az kaç grup 
+- $f:\{1,2,3,\dots,70\}\to\mathbb{N}$, $f(n)$ sayısı $n$'nin farklı asal bölenlerinin sayısıdır. $f$ en büyük değerini kaç farklı $n$ için alır?
+- $a$ ve $b$ doğal sayıları için $a+b=10$'dur. $2^a\cdot3^b$ sayısının pozitif bölen sayısı en çok kaç olabilir?
+- İki kenarının uzunlukları cm cinsinden aralarında asal tam sayılar, bu kenarlar arasındaki açı $150^\circ$ ve alanı $63$ cm$^2$ olan birbirine eş olmayan kaç üçgen vardır
+- Şekildeki dik üçgende $\tan\alpha=\dfrac{5}{12}$'dir. Dik kenar uzunlukları cm cinsinden tam sayılar ve EKOK'ları $360$ ise hipotenüs kaç cm'dir?
+- Uzunlukları $72$ cm ve $120$ cm olan iki çubuk, artık kalmadan eşit ve olabildiğince uzun parçalara kesiliyor. Bu parçalardan ikisi, aralarında $150^\circ$ açı bulunan ik
+- $a$ ve $b$ pozitif tam sayıları için $a+b=60$ ve EBOB$(a,b)=6$'dır. $a\cdot b$ çarpımı en çok kaç olabilir?
+- $A=\{14,23,32,41\}$ kümesinde $f(n)$, $n$'nin $k$ ile bölümünden kalan olarak tanımlanıyor. $k$ aşağıdakilerden hangisi olursa $f$ bire bir olur?
+- $g(x)=50-(x-6)^2$ fonksiyonunda $x$, $0$ ile $16$ arasındaki (uçlar dahil) tam sayılardır. Kaç $x$ değeri için $g(x)$ pozitif ve $5$ ile tam bölünür?
+- $f(x)=\sqrt{x-7}+2$ fonksiyonunun en geniş tanım kümesi aşağıdakilerden hangisidir?
+- $g(x)=5-3\sqrt{x+1}$ fonksiyonunun en geniş tanım kümesindeki görüntü kümesi hangisidir?
+- $h(x)=\sqrt{x+6}-4$ fonksiyonunun grafiğinin başlangıç noktası aşağıdakilerden hangisidir?
+- $g(x)=\sqrt{x-5}+3$ fonksiyonunun grafiği, $f(x)=\sqrt{x}$ grafiği nasıl ötelenerek elde edilir?
+- $f(x)=2\sqrt{x-4}+9$ fonksiyonunun alabileceği en küçük değer kaçtır?
+- Şekilde grafiği verilen $f$ fonksiyonunun kuralı aşağıdakilerden hangisidir?
+- Şekilde en geniş tanım kümesinde tanımlı bir $f$ karekök fonksiyonunun grafiği verilmiştir. Buna göre aşağıdakilerden hangisi doğrudur?
+- Grafiği verilen $f(x)=\sqrt{x+4}$ fonksiyonu ne tek ne de çift fonksiyondur. Bunun nedeni aşağıdakilerden hangisidir?
+- Tabloda bir $f$ fonksiyonunun bazı değerleri verilmiştir. Tablodaki bütün değerlere uyan kural hangisidir?
+- Şekildeki grafik $f(x)=a\sqrt{x-r}+k$ fonksiyonuna aittir. Başlangıç noktası $A$ olduğuna göre $f(11)$ kaçtır?
+- $f(x)=\sqrt{x}$ grafiği önce $4$ birim sola ötelenir, sonra $x$ eksenine göre yansıtılır, en son $5$ birim yukarı ötelenir. Oluşan grafiğin kuralı hangisidir?
+- Şekilde $f(x)=a\sqrt{x-r}+k$ fonksiyonunun grafiği verilmiştir. Bu grafiğin $x$ eksenine göre yansıması $g$ fonksiyonunun grafiği olduğuna göre $g(8)$ kaçtır?
+- Şekildeki grafik $f(x)=a\sqrt{x-r}+k$ fonksiyonuna aittir. Buna göre $a$, $r$ ve $k$ sayılarının işaretleri için hangisi doğrudur?
+- $f(x)=a\sqrt{x-r}+k$ fonksiyonunun grafiği şekilde verilmiştir. Başlangıç noktası $A$ olduğuna göre $f$'nin sıfırı kaçtır?
+- $f(x)=7-2\sqrt{x-1}$ fonksiyonunun tanım kümesi $[5,26]$ olduğuna göre görüntü kümesi aşağıdakilerden hangisidir?
+- Şekilde bir bölümü verilen $f(x)=\sqrt{x+5}-3$ fonksiyonu en geniş tanım kümesinde tanımlıdır. $f(x)<0$ eşitsizliğini sağlayan $x$ değerlerinin kümesi hangisidir?
+- $f:[6,\infty)\to B$, $f(x)=4-\sqrt{x-2}$ fonksiyonu bire bir ve örten olduğuna göre $B$ kümesi aşağıdakilerden hangisidir?
+- $0<x<1$ olmak üzere $a=x$, $b=\sqrt{x}$ ve $c=x^2$ sayılarının küçükten büyüğe sıralanışı aşağıdakilerden hangisidir?
+- Aşağıdaki denklemlerden hangisinin gerçek sayılarda çözümü YOKTUR?
+- $h$ metre yükseklikten serbest bırakılan bir cismin yere düşme süresi yaklaşık $t(h)=\sqrt{\dfrac{h}{5}}$ saniyedir. Tablodaki yüksekliklerden aynı anda bırakılan cisimle
+- Deniz seviyesinden $h$ metre yükseklikteki bir gözlemcinin görüş uzaklığı yaklaşık $d(h)=3{,}6\sqrt{h}$ kilometredir. $49$ m yükseklikteki bir gözlemci, $36$ km uzağı gör
+- Uzunluğu $L$ metre olan bir sarkacın bir tam salınım süresi yaklaşık $T(L)=2\sqrt{L}$ saniyedir. Uzunluğu $0{,}25$ m olan sarkacın salınım süresinin $3$ katına çıkması iç
+- Bir bitkinin boyu, dikildikten $t$ hafta sonra $h(t)=5\sqrt{t}+8$ santimetredir. Bitki dikildikten sonraki ilk $9$ haftada $15$ cm uzamıştır. Bir $15$ cm daha uzaması içi
+- $f(x)=8-2\sqrt{x+4}$ fonksiyonunun grafiği $y$ eksenini $A$, $x$ eksenini $B$ noktasında şekildeki gibi kesmektedir. $O$ başlangıç noktası (orijin) olduğuna göre $AOB$ üç
+- Şekilde $f(x)=a\sqrt{x+1}+k$ fonksiyonunun grafiği ve üzerindeki iki nokta verilmiştir. Buna göre $f(48)$ kaçtır?
+- $f(x)=2\sqrt{x-m+1}+3-n$ fonksiyonunun en geniş tanım kümesi $[6,\infty)$, görüntü kümesi $[-2,\infty)$ olduğuna göre $m+n$ kaçtır?
+- $f(x)=\sqrt{x+5}-3$ fonksiyonu en geniş tanım kümesinde tanımlıdır. $60$'tan büyük olmayan kaç $x$ tam sayısı için $f(x)$ bir tam sayıdır?
+- $f(x)=5-\sqrt{x+9}$ fonksiyonu için: I. Görüntü kümesi $(-\infty,5]$'tir. II. Sıfırı $16$'dır. III. $16$'dan küçük bütün $x$ gerçek sayıları için $f$ tanımlı ve $f(x)>0$'
+- $f(x)=\dfrac{3}{x+4}-2$ fonksiyonunun en geniş tanım kümesi aşağıdakilerden hangisidir?
+- $g(x)=\dfrac{-5}{x-3}+7$ fonksiyonunun en geniş tanım kümesindeki görüntü kümesi hangisidir?
+- $f(x)=\dfrac{1}{x}$ fonksiyonunun grafiği $6$ birim sola, $1$ birim aşağı öteleniyor. Elde edilen grafik aşağıdaki hangi iki doğruya yaklaşır ama onları kesmez?
+- Aşağıdaki kurallardan hangisiyle en geniş tanım kümesinde tanımlanan fonksiyon tek fonksiyondur?
+- $h(x)=\dfrac{12}{x+5}-3$ fonksiyonunun sıfırı kaçtır?
+- $f(x)=-\dfrac{6}{x}$ fonksiyonunun grafiğinin kolları koordinat düzleminin hangi bölgelerindedir?
+- Şekilde, kesikli doğrulara yaklaşan bir grafik verilmiştir. Bu grafik aşağıdaki fonksiyonlardan hangisine aittir?
+- Şekilde en geniş tanım kümesinde tanımlı $f$ rasyonel fonksiyonunun grafiği verilmiştir. $f(x)>0$ olan $x$ değerlerinin kümesi hangisidir?
+- Tablodaki $x$ ve $f(x)$ değerlerinin hepsini sağlayan fonksiyon aşağıdakilerden hangisidir?
+- Şekildeki $f(x)=\dfrac{a}{x-r}+k$ fonksiyonunun grafiği kesikli doğrulara yaklaşmakta ve $A$ noktasından geçmektedir. Buna göre $f(4)$ kaçtır?
+- Şekilde grafiği verilen $f(x)=\dfrac{4}{x}$ fonksiyonu önce $3$ birim sağa, $1$ birim aşağı öteleniyor; sonra elde edilen grafik $x$ eksenine göre yansıtılıyor. Son grafi
+- Şekilde $f(x)=\dfrac{a}{x-r}+k$ fonksiyonunun grafiği ve yaklaştığı doğrular verilmiştir. $f$'nin grafiği $x$ eksenine göre yansıtılınca $g$'nin grafiği elde ediliyor. $g
+- Şekilde $f(x)=\dfrac{a}{x-r}+k$ fonksiyonunun grafiği ve yaklaştığı kesikli doğrular verilmiştir. $a$, $r$ ve $k$ sayılarının işaretleri için hangisi doğrudur?
+- $f(x)=\dfrac{a}{x}$ ve $g(x)=\dfrac{b}{x-2}+1$ fonksiyonlarının grafiklerinin ikisi de $P(4,3)$ noktasından geçmektedir. Buna göre $f(2)+g(3)$ kaçtır?
+- $f(x)=\dfrac{8}{x-1}+2$ fonksiyonu $[3,9]$ aralığında tanımlanıyor. Bu fonksiyonun en büyük değeri ile en küçük değerinin toplamı kaçtır?
+- Bir öğrenci $f(x)=\dfrac{4}{x-2}$ için “$f$ azalandır, $1<3$ olduğundan $f(1)>f(3)$ olur.” diyor. Grafiği şekilde verilen $f$ için bu akıl yürütmedeki hata nedir?
+- $f:A\to B$, $f(x)=\dfrac{2}{x+6}-5$ fonksiyonu bire bir ve örtendir. $A$ en geniş tanım kümesi olduğuna göre $A$ ve $B$ hangisidir?
+- $f(x)=\dfrac{10}{x+3}-2$ fonksiyonu en geniş tanım kümesinde tanımlıdır. Kaç farklı $x$ tam sayısı için $f(x)$ pozitiftir?
+- En geniş tanım kümesinde tanımlanan aşağıdaki fonksiyonlardan hangisinin sıfırı YOKTUR?
+- Bir araç belirli bir yolu sabit hızla gidiyor. Tablodaki bilgiye göre yolculuk süresinin $3$ saate inmesi için hız kaç km/sa artırılmalıdır?
+- Bir gezide $1\,800$ TL'lik araç ücreti katılan $x$ kişi arasında eşit paylaşılıyor, ayrıca herkes $40$ TL giriş ücreti ödüyor. Kişi başı ödemenin grafiği şekildedir. Buna
+- Alanı $48$ cm$^2$ olan bir dikdörtgenin bir kenarı $8$ cm'dir. Alan değişmeden bu kenar $\%25$ uzatılırsa diğer kenar yüzde kaç kısaltılmalıdır?
+- Sabit sıcaklıkta bir miktar gazın basıncı, hacmi $V$ litre iken $P(V)=\dfrac{a}{V}$ kilopaskaldır. Grafikteki $A$ noktasına göre hacim $5$ litreye çıkarılırsa basınç kaç 
+- Şekilde $y=\dfrac{a}{x}$ grafiği üzerindeki $P$ noktasından $x$ eksenine inen dikmenin ayağı $H$'dir. $OPH$ üçgeninin alanı $9$ birimkaredir. Aynı grafikte apsisi $2$ ola
+- $f(x)=\dfrac{12}{x-1}+2$ fonksiyonunun grafiği üzerinde, apsisi de ordinatı da tam sayı olan kaç nokta vardır?
+- Şekilde $y=\dfrac{k}{x}$ grafiği üzerindeki $A$ ve $B$ noktaları orijine göre simetriktir. $AC$ doğru parçası $y$ eksenine, $BC$ doğru parçası $x$ eksenine paraleldir. $A
+- $f(x)=\dfrac{a}{x-r}+3$ fonksiyonunun grafiğinin bir kolu şekildeki gibi eksenleri $A$ ve $B$ noktalarında kesmektedir. Buna göre $f(8)$ kaçtır?
+- $f(x)=\dfrac{6}{x+2}+1$ fonksiyonu için: I. $x>-2$ iken $f(x)>1$'dir. II. $f(x)=1$ olan bir $x$ gerçek sayısı vardır. III. Sıfırı $-8$'dir. İfadelerinden hangileri doğrud
+
+## Onaylanan ölçü (düzeyi, dili, hata yazımını örnek al; konusu farklı olabilir)
+{"s": "Deniz seviyesinden $h$ metre yükseklikteki bir gözlemcinin görüş uzaklığı yaklaşık $d(h)=3{,}6\\sqrt{h}$ kilometredir. $49$ m yükseklikteki bir gözlemci, $36$ km uzağı görebilmek için kaç metre daha yükselmelidir?", "o": ["$149$", "$51$", "$9$", "$3$", "$100$"], "dogru": "$51$", "hata": ["Gerekli yüksekliğe $49$'u ekler.", "DOĞRU", "Karekökler farkı olan $3$'ün karesini alır.", "Kare almadan $10-7$ farkını yükseklik sanır.", "Gerekli toplam yüksekliği yazar, bulunduğu yüksekliği çıkarmaz."], "a": "$3{,}6\\sqrt{h}=36$ ise $\\sqrt{h}=10$, $h=100$. Gözlemci $100-49=51$ m yükselmelidir."}
+{"s": "$f(x)=\\sqrt{x+5}-3$ fonksiyonu en geniş tanım kümesinde tanımlıdır. $60$'tan büyük olmayan kaç $x$ tam sayısı için $f(x)$ bir tam sayıdır?", "o": ["$17$", "$66$", "$9$", "$8$", "$6$"], "dogru": "$9$", "hata": ["Karekökün negatif değer de alabildiğini sanıp her kökü iki kez sayar.", "Tanım kümesindeki bütün tam sayıları sayar.", "DOĞRU", "Karekökün $0$ olduğu $x=-5$ değerini saymaz.", "$x$'in negatif olamayacağını sanır."], "a": "$x+5$ tam kare olmalı ve $0\\le x+5\\le65$. Kareler $0^2,1^2,\\ldots,8^2$ olduğundan $9$ tane $x$ vardır."}
+{"s": "$A$ makinesi her $12$ dakikada, $B$ makinesi her $18$ dakikada bir sinyal verir. Belirli bir anda $A$'nın son sinyalinin üzerinden $4$ dakika, $B$'nin son sinyalinin üzerinden $10$ dakika geçmiştir. Bu andan itibaren $100$ dakika içinde ($100.$ dakika dahil) iki makine kaç kez aynı anda sinyal verir?", "o": ["4", "3", "2", "5"], "dogru": "3", "hata": ["$100\\div36$ sonucunu yukarı yuvarlayıp ($3$) başlangıç anını da ekleyerek $4$ bulur.", "DOĞRU", "İlk ortak sinyali ($8.$ dakika) atlar, yalnız $36$'nın katlarını ($36$ ve $72$) sayar.", "Yalnız $B$ makinesine bakar ($100\\div18$ işleminin tam kısmı $5$)."], "a": "$A$ $12-4=8$, $B$ $18-10=8$ dakika sonra sinyal verir; ilk ortak sinyal $8.$ dakikadadır. Sonra ortak sinyaller $12$ ve $18$'in en küçük ortak katı olan $36$ dakikada bir gelir: $8,\\ 44,\\ 80$ ($116>100$). Toplam $3$ kez."}
