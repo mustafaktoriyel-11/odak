@@ -1,0 +1,513 @@
+# Tip listesi A: 8. sınıf, 56 soru: eğim (32), eski konuların yeni turu (18), harman (6). "z" sütunundaki her sayı bir soru demektir. En az 34'ünde şekil/tablo/grafik olsun.
+Her soruya `kazanim` alanı ekle (satırda yazan kod). Bu sorular nisanda sorulacak; önceki turların soruları ZATEN VAR'da: aynı numaraya dayanan soru yazma, yeni bağlam ve yeni soru yapısı bul.
+SINIR (hepsi): iki bilinmeyenli denklem sistemi cebirle çözdürülmez; ikinci dereceden denklem, eşitsizlik çözme, Pisagor (eğik uzunluğu hesaplama), benzerlik, trigonometri (tanjant, açı ölçüsünden eğim), dönüşüm geometrisi, iki nokta arası uzaklık YOK. Dik ve paralel doğruların eğim kuralı YOK. "Eğim formülü" $\dfrac{y_2-y_1}{x_2-x_1}$ adıyla anılmaz: çözümde "dikey değişim / yatay değişim" diye anlat.
+## 8.7.1 Eğim (32 soru, en az 24'ünde şekil)
+Kurallar: (1) GÜNLÜK HAYAT modelinde (rampa, merdiven, yol, çatı, kaydırak) eğim = dikey uzunluk / yatay uzunluk, işareti sorulmaz, pozitif yazılır. (2) DOĞRUDA eğimin işareti vardır: soldan sağa yükselen pozitif, alçalan negatif; $x$ eksenine paralel doğrunun eğimi $0$, $y$ eksenine paralel doğrunun eğimi tanımsız. (3) $y=mx+n$ biçiminde $x$'in katsayısı eğimdir; $ax+by=c$ önce $y$ yalnız bırakılır. (4) Yüzde eğim: $\%8$ eğim, yatay $100$ birimde $8$ birim yükselme.
+Şekiller: modeller "geo" ile (dik açı işareti, ölçüler gerçek orana yakın); doğrular "koor" içinde `cizgi` ile (uçları hesapla, pencere İÇİNDE; kullanılacak noktalar tam sayı koordinatlı ve okunur). Şekil cevabı yazmasın. Aynı doğru denklemi iki soruda kullanılmasın. Aynı bağlam (rampa, merdiven...) en çok 3 soruda.
+Hatalar: yatay/dikey (ters oran); eğik uzunluğu yatay ya da dikey sanma; azalan doğruda işareti unutma; sabit terimi eğim sanma; $ax+by=c$'de $a$'yı eğim sanma ya da işareti kaçırma; $y=b$ ile $x=a$'nın eğimini karıştırma; eğim büyükse dikliğin azaldığını sanma; eksen kesim noktalarının oranını işaretsiz ya da ters alma; yüzdeyi yanlış çevirme; birim çevirmeyi unutma.
+- S1 | 8.2.2.6 | z 1,1,2,2 | Modelden eğim: farklı bağlamlar; birim çevirme gerektiren; ölçü kökte, |AB| gibi adlı uzunluklarla.
+- S2 | 8.2.2.6 | z 1,2,2 | Eğim ve bir uzunluk verilir, öbür uzunluk bulunur; yüzde eğim (yol levhası).
+- S3 | 8.2.2.6 | z 1,2,2 | Eğimleri karşılaştırma / sıralama: aynı yükseklik farklı taban, kareli zemindeki doğru parçaları ("kareli"), hangi rampa daha dik.
+- S4 | 8.2.2.6 | z 1,1,1,2 | Denklemden eğim: $y=mx+n$, $ax+by=c$; eğimi eşit/farklı olan denklemi bulma.
+- S5 | 8.2.2.6 | z 1,1,2,2 | Grafikten eğim: iki noktadan ya da kesim noktalarından; işareti dahil.
+- S6 | 8.2.2.6 | z 1,2 | Özel durumlar: $x=a$, $y=b$; pozitif/negatif/sıfır/tanımsız eğimli doğruları şekilde ayırma.
+- S7 | 8.2.2.6 | z 2,2,3 | Bilinmeyen: verilen iki noktadan geçen doğrunun eğiminden koordinat; eğimi verilen $ax+by=c$'de katsayı.
+- S8 | 8.2.2.6 | z 2,2,3 | Grafikten denkleme: eğim ve $y$ eksenini kestiği nokta ile; eğimi ve bir noktası verilen doğru.
+- S9 | 8.2.2.6 | z 2,2,3 | Gerçek hayat grafiğinde eğimin anlamı (dakikada dolan su, km başına ücret; azalan durumda negatif); iki grafikten hangisinin değişimi hızlı. Eksen adları ve ölçekleri anlamlı ("xad","yad","xadim","yadim","esit":false).
+- S10 | 8.2.2.6 | z 3,3,3 | Çok adımlı: basamaklı merdivene rampa, iki eğimli yol/çatı, yönetmelik eğim sınırı ("en çok $\%8$") ile en az yatay uzunluk, eğimi değişince yatay uzaklığın değişimi.
+## Eski konuların yeni turu (18 soru)
+Ek SINIR: 8.4.1'de en çok 3 veri grubu, ortanca/tepe değer/açıklık YOK. 8.5.1'de tek olay, tek çekiliş, "veya" YOK. 8.6.1'de katsayılar tam sayı; gruplandırma, $x^2+5x+6$ türü ve küp özdeşlikleri YOK. Bu 18 soruda eğim ve doğru grafiği geçmesin. "konu" alanı satırın başındaki kimliktir.
+- R1 | 8.1.1.2 | z 1,2 | konu 8.1.1: EBOB / EKOK, yeni bağlam.
+- R2 | 8.1.2.2 | z 1,2 | konu 8.2.1: üs kuralları, yeni yapı.
+- R3 | 8.1.3.5 | z 2,2 | konu 8.3.1: kareköklü işlemler, geometrik şekil üzerinde.
+- R4 | 8.4.1.2 | z 1,2 | konu 8.4.1: grafik dönüştürme/yorum (grafikli).
+- R5 | 8.5.1.5 | z 1,2 | konu 8.5.1: olasılık hesabı ("cark" yazılı dilimler ya da tablo).
+- R6 | 8.2.1.3 | z 2,3 | konu 8.6.1: özdeşlik modeli / bilinenle istenen değer.
+- R7 | 8.2.1.4 | z 1,2 | konu 8.6.1: çarpanlara ayırma.
+- R8 | 8.2.2.1 | z 1,2 | konu 8.7.1: rasyonel katsayılı denklem / problem.
+- R9 | 8.2.2.5 | z 1,2 | konu 8.7.1: doğrusal ilişki tablosu (grafiksiz, eğim sözcüğü yok).
+## HARMAN (6 soru): eğimi bir 1. dönem konusuyla gerçekten birleştir (biri olmadan çözülemesin)
+`konu` "8.7.1", `kazanim` "8.2.2.6" ve ayrıca `konular`: ["8.7.1", ikinci konu].
+- H1 | konular 8.7.1 + 8.3.1 | z 2,3 | Köklü dikey/yatay uzunluklar (sonuç rasyonel ya da paydası düzenlenmiş).
+- H2 | konular 8.7.1 + 8.5.1 | z 1,2 | Birkaç doğru/rampa/denklem arasından rastgele seçilenin eğiminin belli koşulu sağlama olasılığı.
+- H3 | konular 8.7.1 + 8.6.1 | z 2 | Dikey ve yatay uzunluk cebirsel ifade; çarpanlara ayırıp sadeleştirerek eğim.
+- H4 | konular 8.7.1 + 8.2.1 | z 3 | Dikey ve yatay uzunluk üslü ifade ya da bilimsel gösterim.
+
+## ZATEN VAR (bunlara benzer yazma)
+- $48$ ve $72$ sayılarının en büyük ortak böleni (EBOB) kaçtır?
+- Bir durakta A hattı $12$ dakikada bir, B hattı $18$ dakikada bir hareket etmektedir. İkisi saat 08.00'de birlikte hareket ettiğine göre bir sonraki birlikte hareket saati
+- Uzunlukları $84$ cm ve $126$ cm olan iki ip, hiç artmayacak ve parça boyları eşit olacak biçimde kesiliyor. Parça boyu en büyük olacaksa toplam kaç parça elde edilir?
+- Aşağıdaki sayı çiftlerinden hangisi aralarında asaldır?
+- $462$ sayısının farklı asal çarpanlarının toplamı kaçtır?
+- $72$ sayısının pozitif tam bölenlerinin sayısı kaçtır?
+- İki doğal sayının EBOB'u $6$, EKOK'u $90$'dır. Sayılardan biri $18$ ise diğeri kaçtır?
+- Üç lamba sırasıyla $6$, $8$ ve $12$ saniyede bir yanmaktadır. Üçü birlikte yandıktan sonraki $2$ dakika içinde ($120$. saniye dahil) kaç kez daha birlikte yanar?
+- $2^{a}\cdot3$ biçimindeki bir doğal sayının tam $12$ pozitif böleni vardır. Buna göre $a$ kaçtır?
+- $4$'e bölündüğünde $3$, $6$'ya bölündüğünde $5$, $10$'a bölündüğünde $9$ kalanını veren en küçük pozitif doğal sayı kaçtır?
+- $100$'den küçük pozitif tam sayılardan kaç tanesi $12$'nin katıdır?
+- $1$ ile $18$ arasında ($1$ ve $18$ dahil) $18$ ile aralarında asal olan kaç sayı vardır?
+- $(-2)^{4}-2^{4}+(-3)^{2}$ işleminin sonucu kaçtır?
+- $\left(\dfrac{2}{3}\right)^{-2}$ işleminin sonucu kaçtır?
+- $(3\cdot10^{4})\cdot(2\cdot10^{-6})$ işleminin sonucu aşağıdakilerden hangisidir?
+- $0{,}00045$ sayısının bilimsel gösterimi aşağıdakilerden hangisidir?
+- $4^{3}\cdot8^{2}=2^{x}$ eşitliğinde $x$ kaçtır?
+- $5^{10}+5^{10}+5^{10}+5^{10}+5^{10}$ toplamı $5^{x}$ biçiminde yazılırsa $x$ kaçtır?
+- Işık saniyede yaklaşık $3\cdot10^{5}$ km yol alır. Güneş'ten çıkan ışık Dünya'ya yaklaşık $5\cdot10^{2}$ saniyede ulaştığına göre Güneş-Dünya uzaklığı yaklaşık kaç km'dir
+- $2^{x+1}\cdot2^{x}=32$ eşitliğini sağlayan $x$ değeri kaçtır?
+- $12^{3}\cdot\left(\dfrac{1}{6}\right)^{3}$ işleminin sonucu kaçtır?
+- $3^{2027}$ sayısının birler basamağındaki rakam kaçtır?
+- $\dfrac{10^{3}\cdot10^{-5}}{10^{-4}}$ işleminin sonucu kaçtır?
+- $a=5^{10}$, $b=2^{30}$ ve $c=3^{20}$ sayıları için aşağıdaki sıralamalardan hangisi doğrudur?
+- $2^{40}$, $4^{15}$, $8^{10}$ ve $16^{8}$ sayılarından hangisi en büyüktür?
+- $\sqrt{50}$ ifadesinin en sade biçimi aşağıdakilerden hangisidir?
+- $\sqrt{12}+\sqrt{27}$ işleminin sonucu aşağıdakilerden hangisidir?
+- $\sqrt{60}$ sayısı aşağıdaki ardışık tam sayı çiftlerinden hangisinin arasındadır?
+- $\dfrac{\sqrt{72}}{\sqrt{2}}$ işleminin sonucu kaçtır?
+- $\sqrt{45}\cdot\sqrt{20}$ işleminin sonucu kaçtır?
+- Alanı $98$ cm$^{2}$ olan karenin çevresi kaç cm'dir?
+- $2\sqrt{3}$, $3\sqrt{2}$, $4$ ve $\sqrt{13}$ sayıları küçükten büyüğe doğru sıralanırsa aşağıdakilerden hangisi elde edilir?
+- $\sqrt{2^{6}\cdot3^{2}}$ işleminin sonucu kaçtır?
+- Aşağıdakilerden hangisi irrasyonel sayıdır?
+- $3\sqrt{5}+2\sqrt{5}-\sqrt{20}$ işleminin sonucu aşağıdakilerden hangisidir?
+- $n$ bir tam sayı olmak üzere $5<\sqrt{2n+1}<7$ eşitsizliğini sağlayan kaç farklı $n$ değeri vardır?
+- Grafikte bir kitabevinin dört aydaki satış adedi gösterilmiştir. En çok satılan ay ile en az satılan ay arasındaki satış farkı kaçtır?
+- Grafikte bir kentin altı günlük sıcaklık değerleri ($^\circ$C) verilmiştir. Sıcaklıktaki artışın en fazla olduğu ardışık günler aşağıdakilerden hangisidir?
+- Grafik, $240$ öğrencinin sevdiği etkinlikleri yüzde olarak göstermektedir. Müzik etkinliğini seven öğrenci sayısı kaçtır?
+- $40$ öğrencinin bulunduğu bir sınıfta $10$ öğrenci voleybolu seviyor. Sonuçlar daire grafiği ile gösterilirse voleybol diliminin merkez açısı kaç derece olur?
+- Bir ailenin aylık $4800$ TL'lik giderini gösteren daire grafiğinde kira dilimi $150^\circ$'lik merkez açıya sahiptir. Aylık kira kaç TL'dir?
+- Grafikte bir sınıfın beş günlük ödev tamamlama sayıları verilmiştir. Bu verilerin aritmetik ortalaması kaçtır?
+- Bir sütun grafiğinde dikey eksen $90$'dan başlamaktadır. A sütunu $92$, B sütunu $96$ değerini göstermektedir. Aşağıdaki yorumlardan hangisi doğrudur?
+- Grafikte bir mağazanın altı haftalık müşteri sayıları ($\times100$) verilmiştir. En yüksek ve en düşük değerler arasındaki fark kaçtır?
+- Grafik, bir kitaplıktaki $640$ kitabın türlere göre dağılımını göstermektedir. Roman ve Tarih türündeki kitapların toplam sayısı kaçtır?
+- $150$ sayısı asal çarpanlarının çarpımı biçiminde $2^{a}\cdot3^{b}\cdot5^{c}$ olarak yazılıyor. Buna göre $a+b+c$ toplamı kaçtır?
+- $36$ ve $48$ sayılarını birlikte tam bölen kaç farklı pozitif tam sayı vardır?
+- İki koşucu aynı çizgiden aynı anda ve aynı yöne doğru pistte koşmaya başlıyor. Biri bir turu $40$ saniyede, diğeri $60$ saniyede tamamlıyor. İkisi çizgide ilk kez yeniden
+- Bir okulda $60$ kız ve $84$ erkek öğrenci, her grupta kız sayısı aynı ve erkek sayısı aynı olacak biçimde, kimse açıkta kalmadan en fazla kaç gruba ayrılabilir?
+- $10$ ile $20$ arasındaki ($10$ ve $20$ dahil) kaç doğal sayı $24$ ile aralarında asaldır?
+- İki doğal sayının çarpımı $1200$, EBOB'u $10$'dur. Bu sayıların EKOK'u kaçtır?
+- Üç arkadaş okul kütüphanesinde sırasıyla $4$, $6$ ve $9$ günde bir nöbet tutuyor. Pazartesi günü üçü birlikte nöbet tuttuğuna göre bir sonraki birlikte nöbetleri hangi gü
+- Hem $12$ hem de $18$ ile tam bölünebilen en küçük üç basamaklı doğal sayı kaçtır?
+- $45$ sayısının pozitif tam sayı çarpanlarının toplamı kaçtır?
+- Çarpımları $91$ olan ve her ikisi de $1$'den büyük iki doğal sayı aralarında asaldır. Bu sayıların toplamı kaçtır?
+- Bir kırtasiyede $36$ kalem, $54$ silgi ve $90$ defter vardır. Hiçbir ürün artmayacak ve her pakette üç ürün çeşidinden de aynı sayıda bulunacak biçimde en fazla sayıda öz
+- Bir terminalden $15$ dakikada bir ve $20$ dakikada bir iki hat otobüsü kalkıyor. İki otobüs saat $09.00$'da birlikte kalktığına göre $09.00$ ile $12.00$ arasında ($09.00$
+- Aşağıdakilerden hangisi her zaman doğrudur?
+- $(-3)^{3}+(-2)^{4}-(-1)^{101}$ işleminin sonucu kaçtır?
+- $\left(-\dfrac{1}{2}\right)^{-3}$ işleminin sonucu kaçtır?
+- $3\cdot10^{2}+5\cdot10^{0}+4\cdot10^{-2}$ işleminin sonucu aşağıdakilerden hangisidir?
+- $3{,}2\cdot10^{5}+8{,}5\cdot10^{4}$ toplamının bilimsel gösterimi aşağıdakilerden hangisidir?
+- Boyu $2\cdot10^{-6}$ metre olan bakterilerden $5\cdot10^{3}$ tanesi aynı doğru üzerinde uç uca dizilirse toplam uzunluk kaç santimetre olur?
+- Boş hafızası $4\cdot10^{9}$ bayt olan bir telefona, her biri $2\cdot10^{6}$ bayt olan fotoğraflardan en fazla kaç tane kaydedilebilir?
+- $\dfrac{9^{3}}{3^{4}}$ işleminin sonucu kaçtır?
+- $\left(\dfrac{1}{2}\right)^{-3}+\left(\dfrac{1}{3}\right)^{-2}$ işleminin sonucu kaçtır?
+- $2^{x}=\dfrac{1}{32}$ eşitliğini sağlayan $x$ değeri kaçtır?
+- $a=2^{-1}$, $b=3^{-1}$ ve $c=6^{-1}$ olduğuna göre aşağıdaki sıralamalardan hangisi doğrudur?
+- $n$ tek doğal sayı olmak üzere $(-1)^{n}+(-1)^{n+1}+(-1)^{2n}$ işleminin sonucu kaçtır?
+- Bir yıldız kümesine uzaklık $1{,}2\cdot10^{21}$ km'dir. Bir ışık yılı yaklaşık $9{,}6\cdot10^{12}$ km olduğuna göre bu uzaklık kaç ışık yılıdır?
+- $\dfrac{0{,}0003\cdot5000}{0{,}06}$ işleminin sonucu kaçtır?
+- $\sqrt{0{,}49}+\sqrt{1{,}44}$ işleminin sonucu kaçtır?
+- $\sqrt{70}$ sayısına en yakın tam sayı kaçtır?
+- $3\sqrt{5}$ ifadesinin katsayısı kök içine alınırsa aşağıdakilerden hangisi elde edilir?
+- $\sqrt{18}\cdot\sqrt{8}$ işleminin sonucu kaçtır?
+- $\sqrt{54}\cdot\sqrt{n}$ çarpımının sonucunu doğal sayı yapan en küçük pozitif tam sayı $n$ kaçtır?
+- Kısa kenarı $\sqrt{8}$ cm, uzun kenarı $\sqrt{18}$ cm olan dikdörtgen biçimli bir kartonun çevresi kaç santimetredir?
+- $\sqrt{200}-\sqrt{50}+\sqrt{8}$ işleminin sonucu aşağıdakilerden hangisidir?
+- $\sqrt{16}$, $\sqrt{20}$, $\pi$, $0{,}25$, $\sqrt{\dfrac{1}{4}}$ ve $\sqrt{3}$ sayılarından kaç tanesi irrasyonel sayıdır?
+- $\sqrt{150}$ ile $\sqrt{300}$ sayıları arasında kaç tane tam sayı vardır?
+- $\dfrac{\sqrt{96}}{\sqrt{6}}\cdot\sqrt{2}$ işleminin sonucu aşağıdakilerden hangisidir?
+- Boyları $\sqrt{20}$ m ve $3\sqrt{5}$ m olan iki tahta, uç uca eklenerek tek bir tahta elde ediliyor. Elde edilen tahtanın boyu kaç metredir?
+- $\sqrt{0{,}0036}\cdot\sqrt{2500}$ işleminin sonucu kaçtır?
+- Aşağıdaki sayılardan hangisi $\sqrt{40}$ ile $\sqrt{90}$ arasındadır?
+- $\sqrt{81}$ sayısı için aşağıdakilerden hangisi doğrudur?
+- Çizgi grafiği, Ankara ve İzmir'in beş günlük en yüksek sıcaklıklarını ($^\circ$C) göstermektedir. İki kentin sıcaklıkları arasındaki farkın en fazla olduğu gün hangisidir
+- Sütun grafiği, bir okulda kız ve erkek öğrencilerin üç ayda okuduğu kitap sayılarını göstermektedir. Tüm öğrencilerin okuduğu kitap sayısı bakımından en çok okunan ay ile
+- Bir daire grafiğinde $54^\circ$'lik merkez açıya sahip dilim, $15$ kişiyi göstermektedir. Bu grafik toplam kaç kişinin verisini göstermektedir?
+- Bir şehirde bir yıl boyunca ayların ortalama sıcaklığındaki değişimi göstermek ve değişimin yönünü kolayca izlemek için aşağıdaki grafik türlerinden hangisi en uygundur?
+- Bir torbada $4$ sarı, $6$ yeşil ve $5$ beyaz bilye vardır. Torbadan rastgele bir bilye çekiliyor. Her bilye ayrı bir sonuç sayıldığına göre bu deneyin kaç olası durumu va
+- Şekildeki çark $8$ eş dilime ayrılmıştır. Çark çevrilip durduğunda sabit gösterge bir dilimi gösterir. Göstergenin belirli bir dilimi gösterme olasılığı kaçtır?
+- Bir torbada $2$ kırmızı ve $7$ mavi bilye vardır. Aşağıdakilerden hangisi doğrudur?
+- Düzgün bir zar atıldığında üst yüze gelen sayının $6$'nın çarpanı olma olasılığı kaçtır?
+- Bir olayın olma olasılığı $\dfrac{3}{8}$ ise bu olayın olmama olasılığı kaçtır?
+- $1$'den $20$'ye kadar ($1$ ve $20$ dahil) numaralanmış $20$ özdeş kart bir kutuya konuyor. Kutudan rastgele çekilen kartın numarasının $4$'ün katı olma olasılığı kaçtır?
+- Aşağıdaki olaylardan hangisinin olma olasılığı $0$'dır?
+- Aşağıdaki torbalardan hangisinden rastgele bir top çekildiğinde kırmızı top gelme olasılığı $\dfrac{1}{2}$ olur?
+- Bir torbada $3$ kırmızı ve birkaç mavi top vardır. Torbadan rastgele bir top çekildiğinde kırmızı gelme olasılığı $\dfrac{1}{4}$ olduğuna göre torbada kaç mavi top vardır
+- $40$ öğrencinin bulunduğu bir sınıfta $18$ kız öğrenci vardır. Sınıftan rastgele seçilen bir öğrencinin erkek olma olasılığı kaçtır?
+- Aşağıdakilerden hangisi bir olayın olasılık değeri OLAMAZ?
+- Bir çarkın $5$ eş diliminden $2$ tanesi mavi, $1$ tanesi sarı ve $2$ tanesi kırmızıdır. Çark çevrildiğinde ok bir dilimde duruyor. Aşağıdakilerden hangisi doğrudur?
+- Grafikte bir okul kütüphanesinde bir ayda ödünç alınan kitapların türlere göre sayısı verilmiştir. En çok ödünç alınan tür, en az ödünç alınan türün kaç katıdır?
+- Grafikte bir fidanın dikildiği günden itibaren haftalık boy uzunluğu (cm) verilmiştir. Fidanın bir hafta içinde en çok uzadığı zaman aralığı ve bu uzama miktarı aşağıdaki
+- Grafik, $80$ öğrencinin kayıt olduğu spor branşlarının dağılımını merkez açılarıyla göstermektedir. Voleybol ve yüzme branşlarına kayıtlı toplam öğrenci sayısı kaçtır?
+- Aşağıdaki verilerden hangisini göstermek için daire grafiği en uygun olur?
+- Bir sınıfta Ece $12$, Can $20$, Ali $8$, Mert $16$ kitap okumuştur. Bu verileri gösteren aşağıdaki sütun grafiğinde bir öğrencinin sütunu yanlış çizilmiştir. Yanlış çizil
+- Grafikte üç sınıfın üç ayda okuduğu kitap sayıları verilmiştir. Üç sınıfın birlikte okuduğu kitap sayısı bakımından en çok okunan ay ile en az okunan ay arasındaki fark k
+- Çizgi grafiği, iki mağazanın altı aylık satış adetlerini ($\times 10$) göstermektedir. A mağazasının satışının B mağazasından fazla olduğu kaç ay vardır?
+- Grafikte bir sınıftaki öğrencilerin ilgilendiği etkinlikler gösterilmiştir. Bu veriler daire grafiğine aktarılırsa Müzik diliminin merkez açısı ile Kitap diliminin merkez
+- Daire grafiğinde bir ailenin aylık $12000$ TL'lik giderinin dağılımı gösterilmiştir. Ulaşım diliminin yüzdesi grafikte belirtilmemiştir. Bu veriler, $1$ cm yükseklik $600
+- Grafikte A, B ve C okullarının dört denemedeki puan ortalamaları verilmiştir. Üç okulun ortalamaları arasındaki en büyük ve en küçük değer farkının en az olduğu deneme aş
+- Çizgi grafiği, bir kafede beş gün boyunca satılan çay sayısını göstermektedir. Bu grafiğe göre aşağıdakilerden hangisi YANLIŞTIR?
+- Grafikte Elif'in bir haftada günlere göre okuduğu sayfa sayıları verilmiştir. Elif kaç gün $30$ sayfadan daha fazla kitap okumuştur?
+- Haftanın günlerinden biri rastgele seçiliyor. Seçilen günün adında "a" harfi bulunma olasılığı kaçtır?
+- Bir sınıfta nöbet tutacak bir öğrenci $8$ kişi arasından kura ile belirlenecektir. Her öğrencinin seçilme şansı eşit olduğuna göre Mert'in seçilme olasılığı kaçtır?
+- Aşağıdaki olaylardan hangisinin olma olasılığı $1$'dir?
+- Bir torbada $2$ kırmızı, $5$ mavi, $3$ sarı ve $4$ yeşil top vardır. Torbadan rastgele bir top çekildiğinde gelme olasılığı en az olan renk ile en çok olan renk sırasıyla
+- Şekildeki çark $12$ eş dilime ayrılmıştır. Çark çevrilip durduğunda ok bir dilimi göstermektedir. Buna göre aşağıdakilerden hangisi doğrudur?
+- Bir torbada $3$ kırmızı ve $5$ mavi top vardır. Torbaya kaç kırmızı top eklenirse torbadan rastgele çekilen bir topun kırmızı olma olasılığı $\dfrac{1}{2}$ olur?
+- $1$'den $30$'a kadar ($1$ ve $30$ dahil) numaralanmış $30$ özdeş kart bir kutuya konuluyor. Kutudan rastgele çekilen kartın numarasının asal sayı olma olasılığı kaçtır?
+- Ali, "Zar atıldığında $6$ gelir ya da gelmez; iki durum olduğu için $6$ gelme olasılığı $\dfrac{1}{2}$'dir." demiştir. Ali'nin bu düşüncesi ile ilgili aşağıdakilerden han
+- MATEMATİK kelimesindeki her harf ayrı bir karta yazılıp kartlar bir torbaya konuyor. Torbadan rastgele çekilen kartta ünlü harf bulunma olasılığı kaçtır?
+- Bir torbada $24$ top vardır. Torbadan rastgele çekilen bir topun kırmızı olmama olasılığı $\dfrac{5}{8}$'dir. Buna göre torbada kaç kırmızı top vardır?
+- A torbasında $3$ kırmızı, $5$ mavi; B torbasında $5$ kırmızı, $7$ mavi; C torbasında $6$ kırmızı, $10$ mavi top vardır. Her torbadan rastgele bir top çekildiğinde aşağıda
+- Bir torbadaki kırmızı top sayısı mavi top sayısının $2$ katıdır. Torbada ayrıca $6$ yeşil top vardır ve rastgele çekilen bir topun mavi olma olasılığı $\dfrac{1}{5}$'tir.
+- Bir doğal sayının pozitif bölenleri küçükten büyüğe $1,\ 2,\ 3,\ 4,\ A,\ 9,\ 12,\ B,\ 36$ biçiminde sıralanmıştır. Buna göre $A+B$ kaçtır?
+- Birbirini döndüren iki dişli çarktan birinde $12$, diğerinde $18$ diş vardır. Başlangıçta iki çarktan birer diş işaretleniyor ve bu dişler birbirine değiyor. İşaretli diş
+- $a$ iki basamaklı bir doğal sayı ve $a<50$'dir. $a$ ile $10$ aralarında asaldır, $a$ ile $21$ ise aralarında asal DEĞİLDİR. Bu koşullara uyan kaç farklı $a$ sayısı vardır
+- $A$ makinesi her $12$ dakikada, $B$ makinesi her $18$ dakikada bir sinyal verir. Belirli bir anda $A$'nın son sinyalinin üzerinden $4$ dakika, $B$'nin son sinyalinin üzer
+- $(2^{3})^{2}$ ifadesi aşağıdakilerden hangisine eşittir?
+- $305{,}0702=3\cdot10^{a}+5\cdot10^{b}+7\cdot10^{c}+2\cdot10^{d}$ olduğuna göre $a+b+c+d$ kaçtır?
+- $2500\cdot10^{-6}=25\cdot10^{a}=2{,}5\cdot10^{b}$ olduğuna göre $a+b$ kaçtır?
+- Dört virüsün metre cinsinden çapları $A:\ 4{,}5\cdot10^{-7}$, $B:\ 0{,}52\cdot10^{-6}$, $C:\ 2{,}1\cdot10^{-7}$ ve $D:\ 3\cdot10^{-8}$'dir. Virüslerin çaplarına göre küçü
+- Bir laboratuvarda $A$ kabındaki $5$ bakteri her saat sayısını iki katına çıkarmaktadır. $B$ kabındaki $1280$ bakteri ise her saat sayısını yarıya indirmektedir. Kaç saat 
+- Şekilde sayı doğrusu üzerinde gösterilen $P$ noktasına karşılık gelen sayı aşağıdakilerden hangisi olabilir?
+- Elif $\sqrt{27}+2\sqrt{12}$ işlemini şu adımlarla yapıyor: Adım 1: $\sqrt{27}=\sqrt{9\cdot3}=3\sqrt{3}$. Adım 2: $2\sqrt{12}=2\sqrt{4\cdot3}=4\sqrt{3}$. Adım 3: $3\sqrt{3
+- Alanı $60$ cm$^{2}$ olan bir dikdörtgenin kısa kenarı $\sqrt{15}$ cm'dir. Bu dikdörtgenin çevresi kaç cm'dir?
+- Alanları $98$, $50$ ve $18$ cm$^{2}$ olan üç karenin birer kenarı uç uca eklenerek bir doğru parçası oluşturuluyor. Bu doğru parçası, en büyük karenin bir kenarından kaç 
+- $2\sqrt{18}$ ile çarpıldığında sonucu doğal sayı yapan sayı aşağıdakilerden hangisidir?
+- Aşağıdaki eşitliklerden hangisi doğrudur?
+- Aşağıdakilerden hangisi her zaman bir irrasyonel sayıdır?
+- Şekildeki sütun grafiği, bir kütüphanede bir haftanın beş gününde ödünç verilen kitap ve dergi sayılarını göstermektedir. Kaç günde ödünç verilen kitap sayısı, dergi sayı
+- Şekildeki çizgi grafiği, bir mağazada altı ay boyunca satılan bisiklet ve paten sayılarını göstermektedir. Hangi ay aralığında bisiklet satışı artarken paten satışı azalm
+- Grafikte dört 8. sınıf şubesindeki öğrencilerin tercih ettiği spor dalları gösterilmiştir. Her öğrenci bir dal seçmiştir. Öğrenci sayısı en fazla olan şubede, dört şubeni
+- Şekildeki daire grafiği, bir okuldaki öğrencilerin kulüp tercihlerini göstermektedir. Satranç kulübüne 18 öğrenci yazıldığına göre robotik kulübüne kaç öğrenci yazılmıştı
+- Tabloda bir kitaplıktaki kitapların türlere göre sayısı verilmiştir. Kitaplığa 6 tane daha şiir kitabı eklenirse bu veriler bir daire grafiğiyle gösterildiğinde şiir kita
+- Şekildeki sütun grafiği, bir kafede bir günde satılan çay, kahve ve süt bardağı sayılarını göstermektedir. Bu veriler daire grafiğiyle gösterilirse çay, kahve ve süt dili
+- Bir okul, öğrencilerinin okula geliş biçimlerini (yürüyerek, servisle, bisikletle) ve her biçimin tüm öğrencilerin ne kadarını oluşturduğunu göstermek istiyor. Bunun için
+- Grafikte bir okuldaki öğrencilerin en sevdiği kitap türlerinin dağılımı merkez açılarıyla verilmiştir. Her öğrenci bir tür seçmiştir. Romanı seçenler hikâyeyi seçenlerden
+- Bir kutuda 7 kırmızı kart vardır. Mor kart sayısı kırmızı kart sayısından 5 fazla, yeşil kart sayısı ise mor kart sayısının yarısı kadardır. Kutudan bakmadan bir kart çek
+- Şekildeki eş dilimli çark çevrilip kendiliğinden durduğunda ok bir renkte kalacaktır. Aşağıdakilerden hangisi doğrudur?
+- Bir torbada yalnız renkleri farklı $8$ kırmızı, $5$ mavi ve $2$ yeşil top vardır. Torbadan rastgele bir top çekildiğinde üç rengin de gelme olasılığı eşit olsun isteniyor
+- Bir torbada yalnızca sarı, yeşil ve kırmızı toplam 12 top vardır. Her renkten en az bir top vardır. Sarı top sayısı yeşil top sayısından, yeşil top sayısı kırmızı top say
+- Bir çarpan ağacında $1260$ sayısı $36$ ile $a$ sayılarının çarpımı olarak yazılmıştır. $36$ sayısı da $4$ ile $b$ sayılarının çarpımına ayrılmıştır. Buna göre $a+b$ kaçtı
+- $12\cdot18\cdot20$ çarpımı asal çarpanlarına ayrılıp $2^{a}\cdot3^{b}\cdot5^{c}$ biçiminde yazılıyor. Buna göre $a+b+c$ toplamı kaçtır?
+- Çarpımları $144$ ve toplamları $30$ olan iki pozitif tam sayının farkı kaçtır?
+- Çarpımları $420$ olan ve ikisi de çift sayı olan iki pozitif tam sayının toplamı en az kaç olabilir?
+- $A=2^{3}\cdot3^{2}\cdot5$ ve $B=2^{2}\cdot3^{4}\cdot7$ olduğuna göre $A$ ile $B$ sayılarının EBOB'u kaçtır?
+- Tabloda $72$ ve $60$ sayılarının EKOK'unu bulmak için yapılan asal çarpan algoritmasının ilk satırları verilmiştir. Algoritma iki sayı da $1$ olana dek aynı biçimde sürdü
+- Bir yol $A$'dan $B$'ye $156$ m, $B$'den $C$'ye $234$ m uzunluğundadır. $A$, $B$ ve $C$ noktalarına birer direk gelecek ve ardışık direklerin arası yol boyunca hep eşit ol
+- A ve B vapurları bir iskeleden sırasıyla $40$ ve $75$ dakikada bir kalkmaktadır. İki vapur sabah $06.00$'da birlikte kalktığına göre, bu kalkış sayılmazsa üçüncü kez birl
+- Aralarında asal iki doğal sayının EKOK'u $210$'dur. Sayılardan biri $14$ ise diğeri kaçtır?
+- Ardışık iki çift doğal sayının EKOK'u $840$'tır. Bu sayıların toplamı kaçtır?
+- Aşağıdaki sayılardan hangisi negatif sayıdır?
+- $a=-2^{2}$, $b=(-2)^{-2}$ ve $c=-2^{-2}$ olduğuna göre aşağıdaki sıralamalardan hangisi doğrudur?
+- Kenar uzunlukları $2^{3}$ cm ve $2^{5}$ cm olan dikdörtgenin çevresi $2^{a}\cdot5$ cm olduğuna göre $a$ kaçtır?
+- $2^{10}+2^{10}+2^{11}+2^{12}$ toplamı $2^{x}$ biçiminde yazıldığına göre $x$ kaçtır?
+- $9\cdot10^{2}+3\cdot10^{-2}+7\cdot10^{-1}$ çözümlemesi verilen sayı aşağıdakilerden hangisidir?
+- $7391{,}25$ sayısında $9$ ile $5$ rakamlarının yerleri değiştirilirse sayı nasıl değişir?
+- $52000$ sayısı $a\cdot10^{3}$ ve $b\cdot10^{5}$ biçiminde yazılırsa $a+b$ kaçtır?
+- $0{,}00072$ sayısının aşağıdaki yazılışlarından hangisi YANLIŞTIR?
+- $0{,}0072\cdot10^{-5}$ sayısı bilimsel gösterimde $a\cdot10^{n}$ ($1\le a<10$) biçiminde yazılırsa $n$ kaçtır?
+- Bir DNA sarmalının çapı yaklaşık $2\cdot10^{-9}$ metre, bir saç telinin kalınlığı yaklaşık $8\cdot10^{-2}$ milimetredir. Saç telinin kalınlığı DNA çapının kaç katıdır?
+- Eş kare biçimli karolarla, boşluk ve artık kalmadan kare biçimli bir zemin döşeniyor. Toplam $256$ karo kullanıldığına göre zeminin bir kenarı boyunca kaç karo vardır?
+- $n$ doğal sayı olmak üzere $\sqrt{n}$ sayısı $7$ ile $8$ arasındadır ve $8$'e daha yakındır. $n$ çift sayı olduğuna göre $n$ kaç farklı değer alabilir?
+- Aşağıdakilerden hangisi $\sqrt{72}$ sayısına eşit DEĞİLDİR?
+- $2\sqrt{a}=\sqrt{b}$ ve $a+b=45$ olduğuna göre $a$ kaçtır?
+- $2\sqrt{6}$ sayısı $\sqrt{3}$ sayısının kaç katıdır?
+- Şekilde kenar uzunlukları cm cinsinden verilen dikdörtgenin alanı kaç cm$^{2}$'dir?
+- Boyu $5\sqrt{12}$ cm olan bir çubuktan $\sqrt{27}$ cm uzunluğunda bir parça kesiliyor. Kalan parçanın uzunluğu $a\sqrt{3}$ cm olduğuna göre $a$ kaçtır?
+- Kenar uzunluğu $\sqrt{72}$ cm olan bir karenin çevresi, kenar uzunlukları $a$ cm ve $\sqrt{50}$ cm olan bir dikdörtgenin çevresine eşittir. Buna göre $a$ kaç cm'dir?
+- $\sqrt2$, $\sqrt3$, $3\sqrt2$, $\sqrt6$, $\sqrt{18}$, $\sqrt{32}$ sayılarından kaç tanesi $\sqrt8$ ile çarpıldığında sonuç doğal sayı olur?
+- $n$, $1$ ile $60$ arasında ($1$ ve $60$ dahil) bir pozitif tam sayı olmak üzere $\sqrt{12}\cdot\sqrt{n}$ çarpımını doğal sayı yapan kaç farklı $n$ değeri vardır?
+- Alanı $2{,}56$ m$^{2}$ olan kare biçimindeki bir halının dört kenarına, metresi $15$ TL olan saçak dikilecektir. Saçak için kaç TL ödenir?
+- Tabloda sayılar rasyonel ve irrasyonel sayılar olarak sınıflandırılmıştır. Yalnız bir sayı yanlış sütuna yerleştirildiğine göre bu sayı aşağıdakilerden hangisidir?
+- Grafikte bir spor salonuna dört gün boyunca sabah ve akşam seanslarında gelen üye sayıları gösterilmiştir. Bu grafiğe göre aşağıdakilerden hangisi doğrudur?
+- Grafikte üç mahalle kütüphanesinde dört yılda ödünç alınan kitap sayıları (yüz) gösterilmiştir. Bu grafikle ilgili aşağıdaki yorumlardan hangisi YANLIŞTIR?
+- Grafikte bir yüzücünün altı denemede $50$ m'yi tamamlama süreleri gösterilmiştir. Yüzücünün süresi $2$. denemeden $5$. denemeye kadar toplam kaç saniye kısalmıştır?
+- Grafikte Çınar ve Lale apartmanlarının altı aylık su tüketimleri (ton) gösterilmiştir. İki apartmanın tüketiminin eşit olduğu ayda Çınar apartmanının tüketimi bir önceki 
+- Grafikte bir depoya dört gün boyunca giren ve depodan çıkan ürün miktarları (ton) gösterilmiştir. Depoda ilk günün başında $60$ ton ürün bulunduğuna göre günlerin sonunda
+- Grafikte $60$ kişinin katıldığı bir ankette kişilerin en çok sevdiği etkinlikler merkez açılarıyla gösterilmiştir. Dans diliminin açısı yazılmamıştır. Dansı seçenlerin sa
+- Grafikte $72$ kişinin katıldığı bir ankette kişilerin en çok sevdiği spor dalları merkez açılarıyla gösterilmiştir. Tenis diliminin açısı yazılmamıştır. Basketbolu seçenl
+- Tabloda bir kitaplıktaki kitapların türlere göre sayısı verilmiş, Deneme türünün sayısı yazılmamıştır. Bu veriler daire grafiğiyle gösterildiğinde Roman diliminin merkez 
+- Grafikte bir okuldaki üç kulübün üye sayıları gösterilmiştir. Dans kulübünün sütunu grafiğe eklenmemiştir. Dans kulübü de eklenerek veriler daire grafiğine aktarıldığında
+- Bir daire grafiğinde üç dilimin merkez açıları $180^\circ$, $120^\circ$ ve $60^\circ$'dir. Dilimlerin yanında hiçbir sayı yazılmamıştır. Yalnız bu grafiğe bakılarak aşağı
+- Grafikte bir okuldaki öğrencilerin okula geliş biçimlerinin yüzdeleri gösterilmiştir. Öğrenci sayısı verilmemiştir. Yalnız bu grafiğe bakılarak aşağıdakilerden hangisi ke
+- Grafikte bir sınıftaki $36$ öğrencinin katıldığı kulüpler merkez açılarıyla gösterilmiştir. Spor kulübüne $4$ öğrenci daha katılır ve veriler yeniden daire grafiğiyle gös
+- Bir sınıfta $14$ kız ve $12$ erkek öğrenci vardır. Sınıf listesinden bakmadan bir öğrenci seçilecektir. Her öğrenci ayrı bir sonuç olduğuna göre bu seçimin olası durum sa
+- Bir torbada $9$ sarı, $5$ yeşil, $9$ mor ve $4$ beyaz top vardır. Torbadan rastgele bir top çekiliyor. Aşağıdakilerden hangisi doğrudur?
+- Yüzleri $1$'den $20$'ye kadar numaralanmış, yirmi yüzlü düzgün bir zar atılıyor. Üst yüze $13$ gelme olasılığı kaçtır?
+- Bir çekilişte aynı büyüklükteki, farklı numaralı kuponlardan biri rastgele çekilecektir. Her kuponun çekilme şansı eşittir ve belirli bir kuponun çekilme olasılığı $\dfra
+- Aşağıdaki deneylerin hangisinde sonuçlar eş şanslı DEĞİLDİR?
+- Bir torbada yalnız $5$ yeşil bilye vardır. Torbadan bakmadan bir bilye çekildiğinde bilyenin yeşil olma olasılığı kaçtır?
+- Bir olayın olma olasılığı, olmama olasılığının $4$ katıdır. Bu olayın olma olasılığı kaçtır?
+- Bir olayın olasılığı $\dfrac{x}{12}$'dir. Bu olay ne imkânsız ne de kesin bir olay olduğuna göre $x$'in alabileceği tam sayı değerlerinin sayısı kaçtır?
+- $1$'den $25$'e kadar ($1$ ve $25$ dahil) numaralanmış $25$ özdeş kart bir torbaya konuyor. Torbadan rastgele çekilen kartın numarasının tam kare olma olasılığı kaçtır?
+- Tabloda bir futbol takımının sezon boyunca oynadığı $20$ maçın sonuçları verilmiştir. Takımın oynadığı maçlardan rastgele seçilen birinin mağlubiyetle sonuçlanmamış olma 
+- Bir sınıfta $12$ kız ve $8$ erkek öğrenci vardır. Kızların $5$'i, erkeklerin $3$'ü gözlük kullanmaktadır. Sınıftan rastgele seçilen bir öğrencinin gözlük kullanmama olası
+- İki basamaklı her doğal sayı ayrı bir karta yazılıp kartlar bir torbaya konuyor. Torbadan rastgele çekilen kartta yazan sayının rakamları toplamının $9$ olma olasılığı ka
+- Bir sınıfta kız öğrenci sayısı erkek öğrenci sayısından $4$ fazladır. Sınıftan rastgele seçilen bir öğrencinin kız olma olasılığı $\dfrac{7}{12}$ olduğuna göre sınıfta ka
+- Bir torbada $4$ sarı ve $8$ mavi top vardır. Torbaya $6$ sarı top eklenirse rastgele çekilen bir topun sarı olma olasılığı ne kadar artar?
+- Bir torbada $6$ kırmızı ve $10$ mavi top vardır. Torbaya $4$ kırmızı top eklenip torbadan bir miktar mavi top çıkarılıyor. Rastgele çekilen bir topun kırmızı olma olasılı
+- Grafikte bir okuldaki dört $8$. sınıf şubesinin öğrenci sayıları gösterilmiştir. Bu öğrenciler arasından rastgele seçilen bir öğrencinin $8$/B şubesinde olma olasılığı ka
+- Grafikte bir yarışmaya katılanların branşlara göre dağılımı merkez açılarıyla gösterilmiştir. Sosyal diliminin açısı yazılmamıştır. Fen branşındakilerin tamamı yarışmadan
+- A çarkı $8$ eş dilime ayrılmış ve dilimlerden $3$'ü maviye boyanmıştır. B çarkı $12$ eş dilime ayrılmıştır. Her çarkta ok bir dilimde durmaktadır. B çarkından mavi gelme 
+- $3x^2y-5xy+7x-4$ cebirsel ifadesinin sabit terim dahil bütün katsayılarının toplamı kaçtır?
+- $-x^2+6x-y+9$ cebirsel ifadesi için aşağıdakilerden hangisi YANLIŞTIR?
+- $3(2x-1)-2(x-4)$ ifadesinin en sade biçimi aşağıdakilerden hangisidir?
+- Bir tel üç parçaya ayrılıyor. Birinci parça $(2x+3)$ cm, ikinci parça birinci parçadan $(x-1)$ cm kısa, üçüncü parça ikinci parçanın 2 katından $4$ cm uzundur. $x>1$ olma
+- $A=3x-2$ ve $B=x+4$ olduğuna göre $2A-3B$ ifadesinin eşiti aşağıdakilerden hangisidir?
+- $(-3a^2b)\cdot(4ab^3)$ çarpımının sonucu aşağıdakilerden hangisidir?
+- $4x\cdot(ax-5)=12x^2-20x$ eşitliği her $x$ için sağlandığına göre $a$ kaçtır?
+- $(x+4)(2x-3)-x(x-2)$ ifadesinin en sade biçimi aşağıdakilerden hangisidir?
+- Şekilde parçalara ayrılmış bir dikdörtgenin kenar uzunlukları ve bazı parçalarının alanları verilmiştir. Dikdörtgenin tüm alanını veren ifade aşağıdakilerden hangisidir?
+- Şekilde, dikdörtgen biçimli bir levhanın "Kesilen" yazılı parçası çıkarılacaktır. Kenar uzunlukları verildiğine göre ($x>0$) kalan kısmın alanını veren ifade aşağıdakiler
+- Şekilde, dikdörtgen biçimli bir fotoğrafın çevresine her kenardan eşit genişlikte çerçeve yapılmıştır ($x>0$). Çerçevenin alanını veren ifade aşağıdakilerden hangisidir?
+- $(3x-5)^2$ ifadesinin açılımı aşağıdakilerden hangisidir?
+- $(2x+a)^2=4x^2+12x+b$ eşitliği her $x$ için sağlandığına göre $a+b$ kaçtır?
+- Şekilde, parçalara ayrılmış bir karenin kenar uzunlukları verilmiştir. Karenin alanını veren cebirsel ifadede $x$ teriminin katsayısı kaçtır?
+- $128^2-72^2$ işleminin sonucu kaçtır?
+- Şekilde, kare biçimli bir kartonun bir köşesinden küçük bir kare kesilip çıkarılmıştır ($x>2$). Kalan parçanın alanını veren ifade aşağıdakilerden hangisidir?
+- Kareleri toplamı $53$, çarpımları $14$ olan iki pozitif sayının toplamı kaçtır?
+- $6x^2-9x$ ifadesinin çarpanlarından biri aşağıdakilerden hangisidir?
+- $9x^2-25$ ifadesi, katsayıları tam sayı olan iki birinci dereceden çarpanın çarpımı olarak yazılıyor. Bu iki çarpanın toplamı aşağıdakilerden hangisidir?
+- Alanı $9x^2-24x+16$ cm$^2$ olan karenin çevresi kaç cm'dir? ($x>2$)
+- $4x^2-12x+9$ ve $4x^2-9$ ifadelerinin ortak çarpanı aşağıdakilerden hangisidir?
+- $3x^2-12x+12$ ifadesi $a(x-b)^2$ biçiminde yazılıyor. Buna göre $a+b$ kaçtır?
+- Üzerinde $1$'den $30$'a kadar birer sayı yazan $30$ özdeş kart bir torbaya konuyor. Torbadan rastgele çekilen kartın üzerindeki sayının $30$ ile aralarında asal olma olas
+- $12^3$ ve $18^2$ sayılarının en büyük ortak böleni kaçtır?
+- $\sqrt{4\cdot10^{8}}$ ifadesinin bilimsel gösterimi aşağıdakilerden hangisidir?
+- Bir torbada $2^4$ tane kırmızı, $2^5$ tane mavi ve $2^3$ tane sarı bilye vardır. Torbadan rastgele bir bilye çekiliyor. Çekilen bilyenin kırmızı olma olasılığı kaçtır?
+- $\sqrt{2^{10}+2^{10}+2^{10}+2^{10}}$ işleminin sonucu kaçtır?
+- $\sqrt{108\cdot x}$ ifadesinin değeri bir doğal sayı olacak şekilde $x$ en az kaç olmalıdır?
+- Üzerinde $\sqrt{8}$, $\sqrt{12}$, $\sqrt{18}$, $\sqrt{20}$, $\sqrt{27}$, $\sqrt{32}$, $\sqrt{45}$, $\sqrt{50}$ ve $\sqrt{72}$ yazan dokuz özdeş kart bir kutuya konuyor. R
+- Grafikte bir okuldaki $8.$ sınıf öğrencilerinin üye olduğu kulüplerin dağılımı verilmiştir. Her öğrenci yalnız bir kulübe üyedir. Rastgele seçilen bir öğrencinin Tiyatro 
+- Grafikte $144$ öğrencinin seçtiği spor dalları gösterilmiştir. Futbolu ve voleybolu seçenler gruplara ayrılacaktır. Her grupta yalnız bir daldan öğrenci olacak, bütün gru
+- Üzerinde $1$'den $30$'a kadar ($1$ ve $30$ dahil) birer sayı yazan $30$ özdeş kart bir torbaya konuyor. Torbadan rastgele çekilen kartın üzerindeki sayı $n$ ise $\sqrt{12
+- Bir torbadaki top sayısı, $20$'den büyük olan ve hem $4$'e hem $6$'ya kalansız bölünebilen en küçük sayıdır. Torbadan rastgele çekilen topun kırmızı olma olasılığı $\dfra
+- Aşağıdaki terim çiftlerinden hangisi benzer terimlerden oluşur?
+- Eş çubuklarla, şekildeki gibi yan yana bitişik kareler yapılıyor. Şekilde ilk $3$ kare gösterilmiştir. Aşağıdakilerden hangisi $n$ kare için gereken çubuk sayısını VERMEZ
+- Bir sinemada tam bilet $x$ TL, öğrenci bileti ise tam biletten $30$ TL ucuzdur. $3$ tam ve $5$ öğrenci bileti alan bir grup kasaya $1000$ TL veriyor. Paraları yettiğine g
+- Şekildeki alan modelinde büyük dikdörtgen iki parçaya ayrılmış, parçaların içine alanları yazılmıştır. Buna göre soru işareti yerine hangi sayı gelmelidir?
+- Şekildeki dikdörtgen biçimli bahçede, kenarlara paralel ve genişliği $2$ m olan iki yol birbirini kesmektedir. Kenar uzunlukları metre cinsinden verildiğine göre ($x>0$) 
+- Bir afişin kenarları $(2x+3)$ cm ve $(x+4)$ cm, başka bir afişin kenarları ise $2x$ cm ve $(x+5)$ cm'dir ($x>0$). Birinci afişin alanı ikincininkinden kaç cm$^2$ fazladır
+- Şekildeki büyük dikdörtgen dört küçük dikdörtgene ayrılmış, üçünün alanı ve bir kenar parçası yazılmıştır. Buna göre büyük dikdörtgenin çevresini veren ifade aşağıdakiler
+- Şekilde, parçalara ayrılmış bir karenin kenar parçalarının uzunlukları verilmiştir. Bu karenin alanı iki farklı yoldan yazıldığında aşağıdaki özdeşliklerden hangisi elde 
+- Aşağıdaki eşitliklerden hangisi bir özdeşlik DEĞİLDİR?
+- Baran $(2x-3)^2-(x-3)(x+3)$ ifadesini sadeleştiriyor. 1. adım: $(2x-3)^2=4x^2-12x+9$. 2. adım: $(x-3)(x+3)=x^2-9$. 3. adım: $4x^2-12x+9-x^2-9$. 4. adım: $3x^2-12x$. Baran
+- $47^2+2\cdot47\cdot13+13^2$ işleminin sonucu kaçtır?
+- Kenar uzunlukları arasındaki fark $4$ cm olan iki karenin alanları farkı $104$ cm$^2$'dir. Bu iki karenin birer kenar uzunluğunun toplamı kaç cm'dir?
+- Çevresi $34$ cm, alanı $60$ cm$^2$ olan bir dikdörtgenin bir kısa ve bir uzun kenarı üzerine, dışa doğru birer kare çiziliyor. Bu iki karenin alanları toplamı kaç cm$^2$'
+- Kenarı $(x+6)$ cm olan karenin alanı, kenarı $(x-6)$ cm olan karenin alanından $240$ cm$^2$ fazladır ($x>6$). Büyük karenin alanı kaç cm$^2$'dir?
+- $24x^2y-36xy^2$ ifadesindeki iki terimin en büyük ortak çarpanı aşağıdakilerden hangisidir?
+- $x^2+\square+81$ ifadesinin bir tam kare olması için $\square$ yerine aşağıdakilerden hangisi yazılabilir?
+- $5x^2-45$ ifadesi tamamen çarpanlarına ayrılıyor. Aşağıdakilerden hangisi bu çarpanlardan biri DEĞİLDİR?
+- Şekilde dikdörtgen biçimli bir zeminin kısa kenar uzunluğu (m) ile içine yazılmış alanı (m$^2$) verilmiştir ($x>4$). Bu zeminin çevresi kaç metredir?
+- $2x^2+20x+50$ ifadesi aşağıdakilerden hangisine eşittir?
+- Aşağıdaki ifadelerden hangisi, iki kare farkı özdeşliğiyle katsayıları tam sayı olan iki çarpana ayrılabilir?
+- Uzun kenarı kısa kenarının $3$ katı olan bir dikdörtgenin alanı $(3x^2+24x+48)$ cm$^2$'dir ($x>0$). Bu dikdörtgenin çevresi kaç cm'dir?
+- $16x^2+40x+9$ ifadesine hangi sayı eklenirse elde edilen ifade bir tam kare olur?
+- Bir koleksiyoncu pullarını $8$'erli grupladığında da $14$'erli grupladığında da hiç pul artmıyor. Pul sayısı $100$'den fazla ve $150$'den az olduğuna göre kaç pulu vardır
+- Bir mağazanın açılışında gelen her $12.$ müşteriye kalem, her $15.$ müşteriye defter hediye ediliyor. İlk $200$ müşteriden kaç tanesi hem kalem hem defter almıştır?
+- $a$ ve $b$, $1$'den büyük ve aralarında asal iki doğal sayıdır. $a\cdot b=2^3\cdot3^2\cdot5\cdot7$ olduğuna göre $a+b$ toplamı en az kaçtır?
+- Aşağıdakilerden hangisi $\dfrac{1}{81}$ sayısına eşit DEĞİLDİR?
+- $9^{8}$ sayısının üçte biri aşağıdakilerden hangisidir?
+- Tabloda dört ülkenin nüfusu ve yüz ölçümü verilmiştir. Kilometrekare başına düşen kişi sayısı en fazla olan ülke hangisidir?
+- Bir deney kabında başlangıçta $5\cdot2^3$ mikroorganizma vardır ve sayıları her $30$ dakikada $4$ katına çıkmaktadır. $2$ saat sonraki sayı $5\cdot2^{n}$ olduğuna göre $n
+- $-\sqrt{30}$ sayısı sayı doğrusunda hangi iki ardışık tam sayı arasındadır?
+- Aşağıdaki sayılardan hangisi bir doğal sayının karesi DEĞİLDİR?
+- $\sqrt{180}$ sayısı, $a$ ve $b$ doğal sayılar ve $b$ olabildiğince küçük olacak biçimde $a\sqrt{b}$ şeklinde yazılıyor. Buna göre $a+b$ kaçtır?
+- Şekilde alanları içlerine yazılmış iki kare, tabanları aynı doğru üzerinde olacak biçimde yan yana yapıştırılmıştır. Oluşan şeklin çevresi kaç cm'dir?
+- $\dfrac{6}{\sqrt{2}}+\sqrt{8}-\dfrac{4}{\sqrt{8}}$ işleminin sonucu aşağıdakilerden hangisidir?
+- Grafikte A ve B otoparklarına dört gün boyunca giren araç sayıları gösterilmiştir. İki otoparka giren toplam araç sayısı hangi gün en fazladır?
+- Aslı ve Bora ocak ayında sıfırdan para biriktirmeye başlamıştır. Grafik, ay sonlarındaki toplam birikimlerini gösteriyor. Bora'nın o ay biriktirdiği para, hangi ayda Aslı
+- Daire grafiği bir kitaplıktaki masal, roman ve şiir kitaplarının dağılımını gösteriyor. Aynı veriler sütun grafiğine aktarılırsa sırasıyla masal, roman ve şiir sütunların
+- Grafik bir spor okuluna kayıtlı öğrencilerin dağılımını gösteriyor. Tenise kayıtlı $9$ öğrenci vardır. Kaç yeni öğrenci yalnız tenise kaydolursa yeni daire grafiğinde ten
+- Şekildeki $12$ eş dilimli çark çevrilip duruyor ve ok bir dilimi gösteriyor. Hangi rengin gelme olasılığı $\dfrac{1}{3}$'tür?
+- Şekildeki kareli tahta $20$ eş kareden oluşuyor. Rastgele seçilen bir birim karenin boyalı bölgede olma olasılığı kaçtır?
+- Tabloda bir kutudaki kalemlerin renklerine göre sayıları verilmiştir. Kutudan rastgele alınan bir kalemin mavi olma olasılığı $\dfrac{2}{5}$ olduğuna göre kutuda kaç mavi
+- $1$'den $30$'a kadar numaralanmış kartlardan üzerinde $3$'ün katı yazanların tümü çıkarılıyor. Kalan kartlardan rastgele biri çekildiğinde üzerindeki sayının $4$'ün katı 
+- $(\sqrt{11}+\sqrt{5})\cdot(\sqrt{11}-\sqrt{5})$ işleminin sonucu kaçtır?
+- Şekildeki karenin kenarı, uzunlukları cm cinsinden yazılmış iki parçadan oluşuyor. Karenin alanı kaç cm$^2$'dir?
+- $x=\sqrt{7}+3$ olduğuna göre $x^2-6x$ ifadesinin değeri kaçtır?
+- Alanı $75$ cm$^2$ olan kare kartonun köşesinden alanı $12$ cm$^2$ olan bir kare kesiliyor. Kalan parça şekildeki kesikli çizgiden ikiye ayrılıp parçalar, eşit kenarları b
+- $(2^5+2^3)^2-(2^5-2^3)^2$ işleminin sonucu aşağıdakilerden hangisidir?
+- $3^{10}-3^{8}$ ifadesi ortak çarpan parantezine alınıp sadeleştirildiğinde aşağıdakilerden hangisi elde edilir?
+- $53^2-47^2$ sayısının kaç farklı asal çarpanı vardır?
+- $x$ bir doğal sayı ve $x^2-25$ bir asal sayıdır. Bu asal sayı kaçtır?
+- Yedi kartta $x^2-16$, $2x-8$, $x^2-8x+16$, $x^2+16$, $x^2+4x$, $x^2-4$ ve $x^2+8x+16$ ifadeleri yazılıdır. Rastgele çekilen karttaki ifadenin çarpanlarından birinin $x-4$
+- Tablodaki beş eşitliğin her biri ayrı bir karta yazılıyor. Rastgele çekilen karttaki eşitliğin bir özdeşlik olma olasılığı kaçtır?
+- Grafik bir okulun satranç kulübündeki üyeleri sınıf düzeyine göre gösteriyor. Üyeler arasından rastgele seçilen birinin $7.$ sınıfta okuyan bir kız olma olasılığı kaçtır?
+- Grafik bir mağazada üç günde çekiliş kuponu dolduran kadın ve erkek müşteri sayılarını gösteriyor. Her müşteri bir kupon doldurmuştur. Erkeklerin kuponları arasından rast
+- Tabloda bir fabrikanın üç ayda ürettiği vida sayıları verilmiştir. Bu veriler daire grafiğiyle gösterilirse şubat ayını gösteren dilimin merkez açısı kaç derece olur?
+- $1$'den $30$'a kadar numaralanmış kartlardan biri çekiliyor, üzerindeki sayı $n$'dir. $\sqrt{n}$'nin, $a$ ve $b$ $1$'den büyük doğal sayılar ve $\sqrt{b}$ irrasyonel olma
+- $\dfrac{2x}{5}-3=7$ denkleminin çözümü kaçtır?
+- $0{,}4x+1{,}8=5$ denklemini sağlayan $x$ değeri kaçtır?
+- $\dfrac{x+7}{4}=-2$ olduğuna göre $2x+1$ ifadesinin değeri kaçtır?
+- $4(x-3)=x+9$ denkleminin kökü kaçtır?
+- $3(2x-5)-2(x-4)=21$ denkleminin kökü kaçtır?
+- $\dfrac{x+4}{3}=\dfrac{x-2}{2}+1$ olduğuna göre $3x-5$ kaçtır?
+- $\dfrac{5x-1}{4}-\dfrac{x-3}{2}=8$ denkleminin çözümü kaçtır?
+- Sude, $\dfrac{x}{2}-\dfrac{x-4}{3}=5$ denklemini tablodaki adımlarla çözmüştür. İlk hata hangi adımda yapılmıştır?
+- $\dfrac{a(x-1)}{2}-3=x+a$ denkleminin kökü, $3x-4=x+10$ denkleminin kökü ile aynıdır. Buna göre $a$ kaçtır?
+- “Bir sayının $4$ katının $7$ eksiği, aynı sayının $2$ katının $9$ fazlasına eşittir.” cümlesine uygun denklem hangisidir?
+- Modelin tamamı bir kitabın $x$ sayfasını, boyalı bölümü Mert'in okuduğu sayfaları göstermektedir. Mert'in okumadığı $46$ sayfa kaldığına göre hangi denklem doğrudur?
+- Şekildeki iki parçalı dikdörtgenin alanı, kenarları $2$ cm ve $(2x+1)$ cm olan başka bir dikdörtgenin alanına eşittir (şekildeki uzunluklar cm'dir). Hangi denklem yazılab
+- Ali'nin yaşı, Ece'nin yaşının $3$ katından $2$ eksiktir. İkisinin yaşları toplamı $34$ olduğuna göre Ali kaç yaşındadır?
+- Deniz parasının $\dfrac{2}{7}$'si ile bilet, ardından $45$ TL ile yemek almıştır. Geriye başlangıçtaki parasının yarısı kaldığına göre başlangıçta kaç TL'si vardı?
+- Bir su deposunun $\dfrac{3}{8}$'i doludur. Depoya $35$ L su eklenince deponun $\dfrac{2}{3}$'ü dolmuştur. Deponun tamamı kaç litre su alır?
+- Bir bisikletli yolun $\dfrac{2}{5}$'ini gittikten sonra $6$ km daha gidiyor. Bu durumda yolun tam ortasına varmasına $3$ km kalıyor. Yolun tamamı kaç kilometredir?
+- Şekildeki $ABC$ üçgeninin iç açılarının ölçüleri verilmiştir. Bu üçgenin en büyük açısı kaç derecedir?
+- Şekildeki dikdörtgen ile eşkenar üçgenin çevreleri eşittir. Uzunluklar santimetre olduğuna göre üçgenin bir kenarı kaç santimetredir?
+- Şekilde $A$, $O$ ve $B$ noktaları doğrusaldır. Verilen iki açının ölçüleri farkı kaç derecedir?
+- Bir çiftçi tarlasının $\dfrac{1}{4}$'üne buğday, kalan bölümün $\dfrac{2}{5}$'ine arpa ekmiştir. Ekilmeyen $18$ dönümlük yer kaldığına göre tarlanın tamamı kaç dönümdür?
+- Bir kursta A tarifesinde $300$ TL kayıt ücreti alınır, ilk $3$ ders ücretsizdir, sonraki her ders $35$ TL'dir. B tarifesinde her ders $50$ TL'dir. Kaç ders alınırsa iki t
+- Aylin bir kitabı üç günde bitirmiştir. İlk gün kitabın $\dfrac{1}{3}$'ünü, ikinci gün kalanın $\dfrac{1}{4}$'ünden $6$ sayfa fazlasını, üçüncü gün ilk günden $14$ sayfa f
+- Koordinat düzleminde verilen $K$ noktasına karşılık gelen sıralı ikili hangisidir?
+- Aşağıdaki noktalardan hangisi koordinat düzleminin IV. bölgesindedir?
+- Şekildeki noktalardan $y$ ekseni üzerinde bulunanın sıralı ikilisi hangisidir?
+- $P(-4,\ 7)$ noktasının $x$ eksenine uzaklığı kaç birimdir?
+- $a\cdot b>0$ ve $a+b<0$ olduğuna göre $N(-a,\ b)$ noktası koordinat düzleminin hangi bölgesindedir?
+- $M(2m-8,\ m+3)$ noktası $y$ ekseni üzerindedir. Buna göre $M$ noktasının $x$ eksenine uzaklığı kaç birimdir?
+- II. bölgede bulunan $K(3-k,\ 2k+5)$ noktasının $y$ eksenine uzaklığı $8$ birimdir. Buna göre $K$ noktasının ordinatı kaçtır?
+- Bir robot, şekildeki $R$ noktasından $5$ birim sola ve $4$ birim yukarı gidiyor. Robotun ulaştığı noktanın sıralı ikilisi hangisidir?
+- Bir haritada $M$ marketi, $P$ parkı gösteriyor. Eksenlerin yönü değişmeden başlangıç noktası markete taşınırsa parkın yeni sıralı ikilisi ne olur?
+- Bir depo robotu $A$ noktasından önce $2$ birim sağa, sonra $6$ birim yukarı gidiyor. $B$ noktasına ulaşması için bundan sonra hangi hareketi yapmalıdır?
+- Kenarları eksenlere paralel olan bir dikdörtgenin karşılıklı iki köşesi şekildeki $A$ ve $C$ noktalarıdır. Bu dikdörtgenin çevresi kaç birimdir?
+- Şekildeki $ABC$ dik üçgeninin dik kenarları eksenlere paraleldir. Üçgenin alanı kaç birimkaredir?
+- Bir köşesi $(1,\ -2)$ olan, alanı $16$ birimkare olan ve kenarları eksenlere paralel olan karelerden kaç tanesinin III. bölgede hiç köşesi yoktur?
+- $ABCD$ dikdörtgeninin $A$ ve $B$ köşeleri şekilde verilmiştir. Dikdörtgenin alanı $40$ birimkare ve $C$ köşesi IV. bölgede olduğuna göre $D$ köşesi hangisidir?
+- Tablodaki $x$ ve $y$ değerleri arasındaki ilişkiyi gösteren denklem hangisidir?
+- Tablo, $y=5x-2$ denklemine göre hazırlanmıştır. $K$ yerine hangi sayı yazılmalıdır?
+- Tabloda alınan defter sayısı $x$, ödenen ücret $y$ ile gösterilmiştir. Bağımlı değişken ve ilişkinin denklemi hangisinde doğru verilmiştir?
+- Bir takside açılış ücreti $25$ TL, gidilen her kilometrenin ücreti $18$ TL'dir. Gidilen yol $x$ km, ödenen ücret $y$ TL ise ilişkinin denklemi hangisidir?
+- $24$ cm boyundaki bir mum yakılınca boyu her saat $3$ cm kısalıyor. $x$ saat sonra mumun kalan boyu $y$ cm olduğuna göre denklem hangisidir?
+- Ece'nin kumbarasında bir miktar para vardır ve her hafta eşit miktarda para eklemektedir. Tabloya göre $9$. haftanın sonunda kumbarada kaç TL olur?
+- Sabit hızla boşalan bir depoda kalan su miktarı tabloda verilmiştir. Kaçıncı dakikanın sonunda depoda $140$ L su kalır?
+- Bir kargo şirketi sabit bir ücrete ek olarak her kilogram için aynı ücreti alıyor. Tabloya göre $x$ kg'lık paketin ücreti $y$ TL'yi veren denklem hangisidir?
+- Tabloda $x$ değerlerine karşılık gelen $K$, $L$ ve $M$ değerleri verilmiştir. Hangilerinin $x$ ile arasındaki ilişki doğrusaldır?
+- Aşağıdaki sıralı ikililerden hangisi $y=-3x+4$ denklemini sağlayan ikililerden biri DEĞİLDİR?
+- Tablodaki değerler arasında doğrusal bir ilişki vardır. Buna göre $k$ kaçtır?
+- Ela ve Can her hafta kendilerine özgü sabit miktarda para biriktiriyor. Tabloda bazı haftaların sonundaki toplam paraları (TL) verilmiştir. Kaçıncı haftanın sonunda paral
+- Tablodaki $x$ ve $y$ değerleri arasında doğrusal bir ilişki vardır. Bu ilişkiye göre $y=82$ olduğunda $x$ kaç olur?
+- Şekilde eş karelerle oluşturulan örüntünün soldan sağa ilk üç adımı verilmiştir. Örüntü aynı kuralla sürerse kaçıncı adımda $74$ kare kullanılır?
+- $(x+5)^2-x^2=85$ denklemini sağlayan $x$ değeri kaçtır?
+- $(x-3)(x+3)=x(x-4)+11$ olduğuna göre $3x-2$ ifadesinin değeri kaçtır?
+- Şekildeki kare bahçenin alanı, dikdörtgen bahçenin alanından $37$ m$^2$ fazladır. Uzunluklar metre olduğuna göre dikdörtgen bahçenin çevresi kaç metredir?
+- Bir torbada $x$ mavi, $(x+4)$ kırmızı ve $5$ sarı top vardır. Rastgele çekilen bir topun mavi olma olasılığı $\dfrac{2}{5}$ olduğuna göre torbada toplam kaç top vardır?
+- $40$ bilyelik bir torbadan rastgele çekilen bilyenin kırmızı olma olasılığı $\dfrac{1}{5}$'tir. Torbaya kaç kırmızı bilye daha atılırsa bu olasılık $\dfrac{1}{2}$ olur?
+- Daire grafiği $72$ öğrencinin seçtiği sporları göstermektedir: futbol (F), basketbol (B), voleybol (V) ve yüzme (Y). Futbolu kaç öğrenci seçmiştir?
+- Kenar uzunlukları santimetre cinsinden doğal sayı ve alanı $54$ cm$^2$ olan, birbirine eş olmayan kaç farklı dikdörtgen çizilebilir?
+- $a$, $b$ ve $c$ birbirinden farklı asal sayılardır. $1400=a^{3}\cdot b^{2}\cdot c$ olduğuna göre $a+b\cdot c$ işleminin sonucu kaçtır?
+- Kalınlığı $18$ mm olan dergiler bir yığın, kalınlığı $24$ mm olan ansiklopediler ayrı bir yığın yapılacak şekilde üst üste konuyor. İki yığının yüksekliği eşit ve $30$ cm
+- Bir gösteride öğrenciler $10$'arlı sıralara dizilince $3$ öğrenci artıyor. $12$'şerli sıralara dizilince son sırayı tamamlamak için $5$ öğrenci daha gerekiyor. Öğrenci sa
+- Üzerlerinde $14$, $15$, $27$ ve $35$ yazan dört karttan ikisi seçilecektir. Kartlardaki sayılar aralarında asal olacak biçimde kaç farklı kart ikilisi seçilebilir?
+- Tablodaki kartlardan hangilerinde yazan ifadeler $2^{6}$ sayısına eşittir?
+- Tablonun her satırındaki üç sayının çarpımı birbirine eşittir. Buna göre $\bigstar$ yerine hangi sayı yazılmalıdır?
+- Bir barajda $46$ milyar litre su birikmiştir. Bu miktarın litre cinsinden bilimsel gösterimi aşağıdakilerden hangisidir?
+- Tablodaki dört sayı bilimsel gösterimle yazılmıştır. Hangi satırdaki yazılış YANLIŞTIR?
+- Ayrıtı $2^{6}$ cm olan küp biçimli bir kutu, ayrıtı $2^{2}$ cm olan küplerle tamamen doludur. Bu küçük küplerin hepsi masaya tek kat olarak, boşluksuz bir kare oluşturaca
+- Sayı doğrusunda verilen noktalardan hangisi $\sqrt{11}$ sayısına karşılık gelebilir?
+- Alanı $130$ dm$^2$ olan kare bir masanın yüzeyini tamamen örtecek kare bir örtü seçilecektir. Kenarı desimetre cinsinden doğal sayı olan en küçük örtünün alanı, masanın a
+- Şekildeki $ABC$ üçgeninde $|AB|=|AC|=\sqrt{45}$ cm ve $|BC|=\sqrt{20}$ cm'dir. Bu üçgenin çevresi kaç santimetredir?
+- Şekilde $ABCD$ dikdörtgeni, bir kare ile bir dikdörtgene ayrılmıştır. Parçaların alanları içlerine yazılmıştır. $ABCD$ dikdörtgeninin çevresi kaç santimetredir?
+- Şekil, her birinin alanı $5$ cm$^2$ olan $7$ eş kareden oluşmuştur. Bu şeklin çevresi kaç santimetredir?
+- Alanı $150$ m$^2$ olan dikdörtgen biçimli $ABCD$ bahçesi, şekildeki gibi $3$ eş kare bölüme ayrılmıştır. Bahçenin dış kenarlarına ve bölümleri ayıran çizgilere bir sıra t
+- Grafik, iki kantinde dört gün boyunca satılan ayran sayılarını göstermektedir. Hangi gün A kantininde satılan ayran sayısı, B kantininde satılanın $2$ katıdır?
+- Grafik, iki kulübün beş aydaki üye sayılarını göstermektedir. Şubattan mayısa kadar olan ayların kaçında, iki kulübün üye sayıları arasındaki fark bir önceki aya göre aza
+- Tabloda bir kantinde bir günde satılan tostlar gösterilmiştir. Bu veriler daire grafiğine aktarılırsa kaşarlı tost diliminin merkez açısı kaç derece olur?
+- Üç şubenin bağışladığı kitaplar daire grafiğiyle gösterildiğinde C şubesinin dilimi $135^\circ$ oluyor. Sütun grafiğine ise yalnız A ve B şubelerinin sütunları çizilmişti
+- Grafik, $40$ kişilik 8/A sınıfının kulüp seçimlerini gösteriyor. $20$ kişilik 8/B sınıfında ise satrancı $14$, resmi $2$, müziği $4$ öğrenci seçiyor. İki sınıfın verileri
+- Şekildeki $8$ eş dilimli çark çevrilip durduğunda okun gri OLMAYAN bir dilimi gösterme olasılığı kaçtır?
+- $1$'den $40$'a kadar ($1$ ve $40$ dahil) numaralanmış özdeş kartlardan biri rastgele çekiliyor. Çekilen karttaki sayının rakamları arasında $3$ bulunma olasılığı kaçtır?
+- Bir çekilişte $40$ eş bilet vardır. Tabloda hediye kazandıran biletlerin sayıları verilmiştir; kalan biletler boştur. Rastgele çekilen bir biletin hediye kazandırma olası
+- PAPATYA kelimesinin her harfi ayrı bir özdeş karta yazılıp kartlar bir torbaya konuyor. Torbadan rastgele bir kart çekiliyor. Aşağıdakilerden hangisi doğrudur?
+- Bir torbada $9$ beyaz ve $15$ siyah bilye vardır. Torbadan eşit sayıda beyaz ve siyah bilye çıkarılıyor. Kalan bilyelerden rastgele çekilen birinin beyaz olma olasılığı $
+- Şekildeki alan modelinde büyük dikdörtgen dört parçaya ayrılmıştır. Kenar parçalarının uzunlukları verildiğine göre büyük dikdörtgenin alanını veren ifade hangisidir? ($x
+- $|AB|=(3x+2)$ cm ve $|BC|=(x+4)$ cm olan $ABCD$ dikdörtgeni biçimindeki kartondan, şekildeki gibi kenarı $x$ cm olan iki eş kare kesilip çıkarılıyor. Kalan kartonun alanı
+- Kenarı $x$ birim olan $1$ kare karton, kenarları $x$ ve $1$ birim olan $6$ şerit ve kenarı $1$ birim olan $9$ küçük kare vardır. Bu parçaların tümü boşluksuz ve üst üste 
+- Kenarı $65$ cm olan kare bir levhanın köşesinden kenarı $35$ cm olan bir kare kesiliyor. Kalan parça uygun biçimde ikiye ayrılıp kısa kenarı $30$ cm olan bir dikdörtgen o
+- $a$ ve $b$ sayıları için $a^2+b^2=74$ ve $(a-b)^2=4$ olduğuna göre $(a+b)^2$ kaçtır?
+- Alanı $(4x^2+10x)$ cm$^2$ olan bir dikdörtgenin bir kenarı $2x$ cm'dir ($x>0$). Diğer kenarının uzunluğunu santimetre cinsinden veren ifade hangisidir?
+- $(x-2)^2-36$ ifadesinin çarpanlarına ayrılmış biçimi aşağıdakilerden hangisidir?
+- $x\cdot y=15$ ve $x^2y+xy^2=120$ olduğuna göre $x^2+y^2$ kaçtır?
+- $\dfrac{x}{2}-\dfrac{x}{5}=9$ denklemini sağlayan $x$ değeri kaçtır?
+- Bir antrenmanın süresinin $\dfrac{1}{4}$'ü ısınmaya, $\dfrac{2}{5}$'i teknik çalışmaya ayrılıyor. Kalan $42$ dakikada maç yapılıyor. Antrenmanın tamamı kaç dakikadır?
+- İki kavanozda eşit miktarda bal vardır. Birinci kavanozdaki balın $\dfrac{1}{4}$'ü, ikincideki balın $\dfrac{2}{5}$'i kullanılıyor. İkinci kavanozdan $90$ g daha fazla ba
+- $40$ soruluk bir yarışmada her doğru cevap $2{,}5$ puan kazandırıyor, her yanlış cevap $1{,}5$ puan kaybettiriyor. Tüm soruları cevaplayan Derya $80$ puan aldığına göre k
+- Şekilde aynı noktadan çıkan üç ışının oluşturduğu açıların ölçüleri verilmiştir. Bu üç açı birlikte tam açıyı oluşturduğuna göre $x$ kaç derecedir?
+- Şekildeki terazi dengededir. K ile gösterilen kutuların her biri eşit kütlededir. Bir K kutusunun kütlesi kaç gramdır?
+- Koordinat düzlemindeki $K$ noktasının $x$ eksenine uzaklığı ile $y$ eksenine uzaklığının toplamı kaç birimdir?
+- Şekilde $ABCD$ karesinin $A$ ve $B$ köşeleri verilmiştir. Karenin $D$ köşesi II. bölgede olduğuna göre $D$ köşesinin koordinatları nedir?
+- Koordinat düzleminde verilen $ABC$ üçgeninin alanı kaç birimkaredir?
+- Aşağıdakilerin hangisinde $x$ ile $y$ arasında doğrusal bir ilişki vardır?
+- Bir tabletin şarjı her saat eşit miktarda azalmaktadır. Tabloda bazı saatlerin sonunda kalan şarj yüzdeleri verilmiştir. $\bigstar$ yerine hangi sayı yazılmalıdır?
+- Tabloda iki yazıcının sabit hızla çalışırken bastıkları sayfa sayıları verilmiştir. İki yazıcı aynı anda çalışmaya başlarsa $15.$ dakikanın sonunda A yazıcısı B'den kaç s
+- Bir dağda yükseklik arttıkça hava sıcaklığı doğrusal olarak azalmaktadır. Tabloda iki yükseklikte ölçülen sıcaklıklar verilmiştir. Sıcaklığın $16^\circ$C olduğu yükseklik
+- Aynı anda yakılan iki mumun boyları sabit hızla kısalmaktadır. Tabloda ilk iki saatteki boyları (cm) verilmiştir. İki mumun boyu eşit olduğu anda her birinin boyu kaç san
+- Alanları $28$ cm$^2$ ve $63$ cm$^2$ olan iki karenin birer kenar uzunluğu toplanıyor. Kenarı bu toplam kadar olan yeni karenin alanı kaç santimetrekaredir?
+- Bir karenin kenarı $(\sqrt{11}+\sqrt{3})$ cm, başka bir karenin kenarı $(\sqrt{11}-\sqrt{3})$ cm'dir. Büyük karenin alanı küçük karenin alanından kaç santimetrekare fazla
+- $1$'den $24$'e kadar ($1$ ve $24$ dahil) numaralanmış özdeş kartlardan biri rastgele çekiliyor. Karttaki sayının $20$'nin pozitif bir çarpanı olma olasılığı kaçtır?
+- Bir kutudaki özdeş kartların üzerinde $4$, $9$, $10$, $14$, $15$, $21$, $25$ ve $26$ sayıları yazılıdır. Rastgele çekilen karttaki sayının $35$ ile aralarında asal olma o
+- Grafik, bir müzeyi beş günde ziyaret eden kişi sayılarını gösteriyor. Bu ziyaretçilerden rastgele seçilen birinin, ziyaretçi sayısının bir önceki güne göre arttığı günler
+- Alanı $3^{6}$ cm$^2$ olan karenin çevresi kaç santimetredir?
+- Her birinin alanı $6{,}4\cdot10^{-3}$ m$^2$ olan kare etiketlerden $5\cdot10^{2}$ tanesi, kenarları birbirine değecek biçimde yan yana tek sıra diziliyor. Sıranın uzunluğ
+- $2^{12}+2^{8}+4$ sayısı, aşağıdaki sayılardan hangisinin karesine eşittir?
+- Aşağıdaki noktalardan hangisi $y=4x-7$ doğrusu üzerindedir?
+- $A(a,\ -4)$ noktası $2x+3y=6$ doğrusu üzerindedir. Buna göre $a$ kaçtır?
+- $y=-2x+5$ doğrusu üzerindeki bir noktanın apsisi $-3$'tür. Bu noktanın ordinatı kaçtır?
+- Şekildeki doğrunun $x$ eksenini kestiği noktanın sıralı ikilisi hangisidir?
+- $y=3x-12$ doğrusu $x$ eksenini hangi noktada keser?
+- $5x-2y=20$ doğrusunun eksenleri kestiği noktalar hangisinde birlikte verilmiştir?
+- $3x-4y=24$ doğrusunun $x$ eksenini kestiği noktanın apsisi $p$, $y$ eksenini kestiği noktanın ordinatı $r$'dir. Buna göre $p+r$ kaçtır?
+- Koordinat düzlemindeki $x=-5$ doğrusu için aşağıdakilerden hangisi doğrudur?
+- Şekildeki doğrunun denklemi aşağıdakilerden hangisidir?
+- $A(6,\ -2)$ noktasından geçen ve $x$ eksenine paralel olan doğru ile $B(-4,\ 7)$ noktasından geçen ve $y$ eksenine paralel olan doğru hangi noktada kesişir?
+- Aşağıdaki denklemlerden hangisinin grafiği orijinden (başlangıç noktasından) geçer?
+- Orijinden ve $A$ noktasından geçen şekildeki doğrunun denklemi hangisidir?
+- Şekilde eksenleri kestiği noktalar görülen doğru hangi denklemin grafiğidir?
+- Şekildeki doğrunun denklemi hangisidir?
+- Şekildeki $K$ ve $L$ noktalarından geçen doğrunun denklemi hangisidir?
+- Şekildeki doğru üzerindeki bütün noktaların sağladığı denklem aşağıdakilerden hangisidir?
+- Tablo $y=7-3x$ denklemine göre doldurulacaktır. Buna göre $K+L$ kaçtır?
+- $y=-2x-6$ doğrusu koordinat düzleminin hangi bölgesinden GEÇMEZ?
+- Ece, $y=4-\dfrac{x}{2}$ doğrusunu çizmek için tabloyu hazırlamış, satırlardan birinde hata yapmıştır. Hatalı satırdaki $x$ değeri kaçtır?
+- $y=ax+11$ doğrusu $(3,\ -4)$ noktasından geçtiğine göre $a$ kaçtır?
+- $4x+ky=36$ doğrusu $y$ eksenini $(0,\ -12)$ noktasında kesiyor. Buna göre $k$ kaçtır?
+- Şekildeki doğru ile koordinat eksenlerinin sınırladığı üçgenin alanı kaç birimkaredir?
+- $y=2x+8$ doğrusu, $x=2$ doğrusu ve $x$ ekseni arasında kalan üçgenin alanı kaç birimkaredir?
+- $k>0$ olmak üzere $y=-3x+k$ doğrusu ile koordinat eksenlerinin sınırladığı üçgenin alanı $54$ birimkaredir. Buna göre $k$ kaçtır?
+- Şekilde bir köşesi orijinde, iki kenarı eksenler üzerinde olan karenin dördüncü köşesi $y=-2x+12$ doğrusu üzerindedir. Karenin alanı kaç birimkaredir?
+- $y=3x-9$ ve $y=ax+6$ doğruları $x$ eksenini aynı noktada kesiyor. Buna göre $y=ax+6$ doğrusu ile koordinat eksenlerinin sınırladığı üçgenin alanı kaç birimkaredir?
+- Grafik, bir fidanın dikildikten sonraki boyunu göstermektedir. Fidan dikildiği gün kaç santimetredir?
+- Grafikte yükselmekte olan bir sıcak hava balonunun yerden yüksekliği gösterilmiştir. $6.$ dakikada balon yerden kaç metre yüksektedir?
+- Grafik, üç boyutlu yazıcıyla basılan bir vazonun yüksekliğinin zamana göre değişimini göstermektedir. Vazonun yüksekliği kaçıncı dakikada $30$ mm olur?
+- Grafikte, koşu bandındaki bir sporcunun harcadığı enerji gösterilmiştir. Harcanan enerji $80$ kcal'den $200$ kcal'ye kaç dakikada çıkar?
+- Grafik, bir bisiklet kiralama noktasında süreye göre ödenen ücreti göstermektedir. Süre $x$ saat, ücret $y$ TL ise grafiğin denklemi hangisidir?
+- Bir kitabın okunmadan kalan sayfa sayısı $y$, geçen gün sayısı $x$ olmak üzere $y=240-30x$ denklemiyle veriliyor. Bu doğrunun $x$ eksenini kestiği nokta neyi anlatır?
+- Grafik, şarja takılan bir tabletin pil yüzdesini göstermektedir. Pil yüzdesi her dakikada kaç puan artmaktadır?
+- Bir lunaparkta giriş ücreti $120$ TL, her oyuncak için ücret $45$ TL'dir. Binilen oyuncak sayısı $x$, ödenen toplam $y$ TL'dir. Hangi nokta ve yorumu bu ilişkinin grafiği
+- Grafikte bir satış temsilcisinin aylık kazancı gösterilmiştir. Kazanç, sabit maaş ile satılan ürün başına ödenen primden oluşuyor. $30$ ürün satan temsilcinin prim geliri
+- Grafik, masaya bırakılan bir çayın ilk $10$ dakikadaki sıcaklığını göstermektedir. Süre $x$ dakika, sıcaklık $y$ $^\circ$C ise bu bölümün denklemi hangisidir?
+- Grafik, yola dolu depoyla çıkan bir otomobilde kalan yakıtı göstermektedir. Yakıt tüketimi aynı biçimde sürerse başlangıçtaki yakıt toplam kaç kilometrede biter?
+- Grafik, bir trenin varış istasyonuna kalan yolunu göstermektedir. Tren aynı hızla giderse hareketinden ne kadar süre sonra istasyona varır?
+- Grafik, çalışan bir robot süpürgenin pil yüzdesini göstermektedir. Süpürge, pil $\%25$'e düşünce şarj istasyonuna dönüyor. Çalışmaya başladıktan kaç dakika sonra dönmeye 
+- Grafik, bir manavdan alınan elmanın kütlesi ile ödenen ücret arasındaki ilişkiyi göstermektedir. Doğrunun orijinden geçmesi neyi anlatır?
+- Grafik, mayalanan bir hamurun kap içindeki yüksekliğini göstermektedir. Aşağıdaki ölçüm kayıtlarından hangisi grafikle uyumludur?
+- Grafik, güneş açtıktan sonra bir bahçedeki kar kalınlığını göstermektedir. Buna göre aşağıdakilerden hangisi YANLIŞTIR?
+- Sabit hızla yürüyen Mert'in parkın girişine uzaklığı tabloda verilmiştir. Bu doğrusal ilişkinin grafiği için hangisi doğrudur?
+- Grafikte bir yüzme havuzunun iki tarifesine göre aylık ödemeler gösterilmiştir. A tarifesinde üyelik ücreti vardır, B tarifesinde yoktur. Ayda $7$ kez giden biri ucuz tar
+- Grafik, aynı yolda aynı yöne yürüyen K ve L'nin başlangıç çizgisine uzaklıklarını göstermektedir. L, K'ye yetiştiği anda başlangıç çizgisinden kaç metre uzaktadır?
+- Grafik, aynı anda harekete geçen A ve B asansörlerinin zeminden yüksekliklerini göstermektedir. Asansörlerin yükseklik farkının $20$ m olduğu anların saniye cinsinden top
+- Grafikte iki elektrikli skuter firmasının süreye göre ücretleri gösterilmiştir. Ücretler aynı biçimde artıyor. $220$ TL'si olan biri hangi firmayla, diğerine göre kaç dak
+- Grafik, mola vererek yol alan bir bisikletlinin aldığı yolu göstermektedir. Bisikletli hiç mola vermeden $5$ saat boyunca ilk hızıyla gitseydi kaç kilometre daha fazla yo
+- Grafik, bir baskı makinesinin bastığı sayfa sayısını göstermektedir. Makine $10.$ dakikadan sonra yavaşlamış ve bu yeni hızını korumuştur. $2400$ sayfalık iş toplam kaç d
+- Grafik, inişe geçen bir uçağın yüksekliğini göstermektedir. Uçak $10.$ dakikadan sonraki alçalma hızını korursa inişe başladıktan kaç dakika sonra yere iner?
+- $A(\sqrt{8},\ k)$ noktası $y=\sqrt{2}\,x+5$ doğrusu üzerindedir. Buna göre $k$ kaçtır?
+- Şekildeki doğru ile eksenlerin sınırladığı üçgensel bölgeyle aynı alana sahip bir karenin bir kenarı kaç birimdir?
+- Tablodaki noktaların her biri eş kartlara yazılıp bir kutuya atılıyor. Kutudan rastgele çekilen karttaki noktanın $y=2x-1$ doğrusu üzerinde olma olasılığı kaçtır?
+- Şekilde bir doğru ile $8$ nokta verilmiştir. Bu noktalardan rastgele biri seçildiğinde seçilen noktanın doğru üzerinde olma olasılığı kaçtır?
+- $P(2a-1,\ a+7)$ noktası $y=2x-3$ doğrusu üzerindedir. Buna göre $P$ noktasının ordinatı kaçtır?
+- $2x+y=30$ doğrusu üzerinde, iki koordinatı da pozitif tam sayı ve ordinatı $3$'ün katı olan kaç nokta vardır?
+
+## Onaylanan ölçü (düzeyi, dili, hata yazımını örnek al; konusu farklı olabilir)
+{"s": "$A$ makinesi her $12$ dakikada, $B$ makinesi her $18$ dakikada bir sinyal verir. Belirli bir anda $A$'nın son sinyalinin üzerinden $4$ dakika, $B$'nin son sinyalinin üzerinden $10$ dakika geçmiştir. Bu andan itibaren $100$ dakika içinde ($100.$ dakika dahil) iki makine kaç kez aynı anda sinyal verir?", "o": ["4", "3", "2", "5"], "dogru": "3", "hata": ["$100\\div36$ sonucunu yukarı yuvarlayıp ($3$) başlangıç anını da ekleyerek $4$ bulur.", "DOĞRU", "İlk ortak sinyali ($8.$ dakika) atlar, yalnız $36$'nın katlarını ($36$ ve $72$) sayar.", "Yalnız $B$ makinesine bakar ($100\\div18$ işleminin tam kısmı $5$)."], "a": "$A$ $12-4=8$, $B$ $18-10=8$ dakika sonra sinyal verir; ilk ortak sinyal $8.$ dakikadadır. Sonra ortak sinyaller $12$ ve $18$'in en küçük ortak katı olan $36$ dakikada bir gelir: $8,\\ 44,\\ 80$ ($116>100$). Toplam $3$ kez."}
+{"s": "Bir torbada yalnızca sarı, yeşil ve kırmızı toplam 12 top vardır. Her renkten en az bir top vardır. Sarı top sayısı yeşil top sayısından, yeşil top sayısı kırmızı top sayısından fazladır. Torbada en çok kaç sarı top olabilir?", "o": ["11", "10", "8", "9"], "dogru": "9", "hata": ["Yeşil topun hiç olmayabileceğini düşünmüş.", "Yeşilin kırmızıdan fazla olması koşulunu atlayıp ikisini 1 almış.", "Yeşili kırmızıdan 2 fazla alarak gereğinden fazla top ayırmış.", "DOĞRU"], "a": "Sarı en çok olsun diye diğerleri en az olmalı: kırmızı 1, yeşil 2. Sarı $12-1-2=9$ olur; $9>2>1$ koşulu sağlanır."}
+{"s": "Bozuk bir musluk her saniye $1$ damla su damlatmaktadır. $20$ damla suyun hacmi $1$ mL olduğuna göre bu musluktan bir günde kaç litre su boşa akar?", "o": ["$4\\,320$", "$432$", "$4{,}32$", "$43{,}2$"], "dogru": "$4{,}32$", "hata": ["Sonucu mL olarak bırakır, litreye çevirmez.", "$1$ litreyi $10$ mL sanır.", "DOĞRU", "$1$ litreyi $100$ mL sanır."], "a": "Bir günde $24\\cdot60\\cdot60=86\\,400$ damla akar. $86\\,400\\div20=4\\,320$ mL su eder. $1$ litre $1\\,000$ mL olduğundan $4\\,320$ mL $=4{,}32$ litredir."}
