@@ -1,0 +1,1486 @@
+[
+ {
+  "soru": {
+   "id": "5-0379",
+   "konu": "5.1.3",
+   "zorluk": 1,
+   "s": "Şekildeki eş parçalı şeridin tamamı $1$ metredir. Boyalı parça uzunluğundaki $8$ kurdele uç uca eklenirse toplam uzunluk kaç metre olur?",
+   "o": [
+    "$1\\dfrac{3}{5}$",
+    "$\\dfrac{3}{5}$",
+    "$\\dfrac{5}{8}$",
+    "$8\\dfrac{1}{5}$"
+   ],
+   "c": 0,
+   "a": "Her kurdele $\\dfrac{1}{5}$ metredir. $8$ tane $\\dfrac{1}{5}$, $\\dfrac{8}{5}$ eder. $5$ parça $1$ metreyi tamamlar, $3$ parça artar: $1\\dfrac{3}{5}$ metre.",
+   "sekil": "<svg viewBox=\"0 0 290 42\"><rect x=\"10\" y=\"6\" width=\"44\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"54\" y=\"6\" width=\"44\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"98\" y=\"6\" width=\"44\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"142\" y=\"6\" width=\"44\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"186\" y=\"6\" width=\"44\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "C1",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "DOĞRU",
+   "Tamamlanan $1$ bütünü yazmayı unutur.",
+   "Pay ile paydayı ters yazar.",
+   "Kurdele sayısını tam kısım yapar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0380",
+   "konu": "5.1.3",
+   "zorluk": 1,
+   "s": "Ela, $\\dfrac{1}{5}$'ten başlayıp beşte birer ileriye sayıyor: $\\dfrac{1}{5}$, $\\dfrac{2}{5}$, $\\dfrac{3}{5}$, $\\dfrac{4}{5}$, $1$, $1\\dfrac{1}{5}$, ... Ela'nın $13$. sırada söylediği sayı hangisidir?",
+   "o": [
+    "$3\\dfrac{2}{5}$",
+    "$2\\dfrac{3}{5}$",
+    "$3\\dfrac{1}{5}$",
+    "$2\\dfrac{2}{5}$"
+   ],
+   "c": 1,
+   "a": "$13$. sırada $13$ tane $\\dfrac{1}{5}$ vardır. $5$'erli gruplardan $2$ bütün olur, $3$ parça artar: $2\\dfrac{3}{5}$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C1",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "$13\\div5$ işleminde bölüm ile kalanın yerini karıştırır.",
+   "DOĞRU",
+   "$1$ ve $2$ gibi doğal sayıları sıraya katmaz.",
+   "Saymaya $0$'dan başlayıp $0$'ı birinci sayı kabul eder."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0381",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Ali, $3$'ten başlayıp yedide birer geriye doğru sayıyor. $3$'ü söyledikten sonra söylediği $4$. sayı hangisidir?",
+   "o": [
+    "$3\\dfrac{3}{7}$",
+    "$2\\dfrac{4}{7}$",
+    "$3\\dfrac{4}{7}$",
+    "$2\\dfrac{3}{7}$"
+   ],
+   "c": 3,
+   "a": "$3$ bütünün sonuncusu $7$ eş parçaya ayrılır. $4$ adım geri gidince bu bütünden $3$ parça kalır; $2$ bütün de tamdır: $2\\dfrac{3}{7}$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C1",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "Kalan parçayı $3$ bulur ama tam kısmı azaltmaz.",
+   "$3$'ü de $4$ sayıdan biri sayar, yalnız $3$ adım geri gider.",
+   "Geriye yerine ileriye sayar.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0382",
+   "konu": "5.1.3",
+   "zorluk": 1,
+   "s": "$\\dfrac{31}{7}$ bileşik kesrinin tam sayılı kesir olarak yazılışı hangisidir?",
+   "o": [
+    "$3\\dfrac{1}{7}$",
+    "$3\\dfrac{4}{7}$",
+    "$4\\dfrac{7}{3}$",
+    "$4\\dfrac{3}{7}$"
+   ],
+   "c": 3,
+   "a": "$31\\div7$ işleminde bölüm $4$, kalan $3$'tür. Payda değişmez: $4\\dfrac{3}{7}$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C2",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "$31$'in rakamlarını tam kısım ve pay diye ayırır.",
+   "Bölüm ile kalanın yerini karıştırır.",
+   "Kalanı paydaya, paydayı paya yazar.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0383",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Şekildeki gibi $9$ eş parçalı çikolatalardan $49$ parça ikram edilecektir. Bir çikolata bitmeden yenisi açılmıyor. Kaç çikolata açılır ve son açılandan kaç parça artar?",
+   "o": [
+    "$5$ çikolata açılır, $5$ parça artar.",
+    "$6$ çikolata açılır, $4$ parça artar.",
+    "$6$ çikolata açılır, $5$ parça artar.",
+    "$5$ çikolata açılır, $4$ parça artar."
+   ],
+   "c": 2,
+   "a": "$49\\div9$ işleminde bölüm $5$, kalan $4$'tür. $5$ çikolata biter, $4$ parça için $6$. çikolata açılır. Bundan $9-4=5$ parça artar.",
+   "sekil": "<svg viewBox=\"0 0 290 42\"><rect x=\"10\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"34.4\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"58.9\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"83.3\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"107.8\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"132.2\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"156.7\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"181.1\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"205.6\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "C2",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "Son açılan çikolatayı açılanlara katmaz.",
+   "Son çikolatadan yenen parça sayısını artan sanır.",
+   "DOĞRU",
+   "Yalnız tamamen biten çikolataları sayar, kalanı artan sanır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0384",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Mert, $5\\dfrac{2}{7}$ sayısını bileşik kesre çevirirken $5$ ile $2$'yi çarpıp $7$ eklemiş ve $\\dfrac{17}{7}$ yazmıştır. Doğru bileşik kesrin payı, Mert'in yazdığı kesrin payından kaç fazladır?",
+   "o": [
+    "$54$",
+    "$20$",
+    "$37$",
+    "$18$"
+   ],
+   "c": 1,
+   "a": "Doğru çevirmede $5\\cdot7+2=37$ olur, kesir $\\dfrac{37}{7}$'dir. $37-17=20$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C2",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "Farkı almak yerine iki payı toplar.",
+   "DOĞRU",
+   "Farkı almaz, doğru payı yazar.",
+   "Doğru payı bulurken $2$'yi eklemeyi unutur: $35-17$."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0385",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "$4\\dfrac{\\square}{9}=\\dfrac{44}{9}$ eşitliğinde kutuya hangi sayı yazılmalıdır?",
+   "o": [
+    "$1$",
+    "$8$",
+    "$35$",
+    "$40$"
+   ],
+   "c": 1,
+   "a": "$4$ bütünde $4\\cdot9=36$ tane $\\dfrac{1}{9}$ vardır. $44-36=8$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C3",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "$5$ bütüne kaç parça kaldığını bulur: $45-44$.",
+   "DOĞRU",
+   "Paydan paydayı yalnız bir kez çıkarır: $44-9$.",
+   "Paydan tam kısmı çıkarır: $44-4$."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0386",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "$\\dfrac{\\square}{6}$ kesri bir doğal sayıya eşittir. Kutuya $10$'dan büyük, $40$'tan küçük kaç farklı doğal sayı yazılabilir?",
+   "o": [
+    "$29$",
+    "$6$",
+    "$5$",
+    "$4$"
+   ],
+   "c": 2,
+   "a": "Pay $6$'nın katı olmalıdır: $12$, $18$, $24$, $30$, $36$. Toplam $5$ sayı vardır.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C3",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "Aralıktaki bütün sayıları sayar, $6$'nın katı olma koşuluna bakmaz.",
+   "$10$'dan küçük olan $6$'yı da sayar.",
+   "DOĞRU",
+   "Kesrin eşit olduğu en büyük ve en küçük sayının farkını alır: $6-2$."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0387",
+   "konu": "5.1.3",
+   "zorluk": 3,
+   "s": "$4\\dfrac{\\square}{7}$ bir tam sayılı kesirdir ve $\\dfrac{\\triangle}{7}$ bileşik kesrine eşittir. Kutuya yazılabilecek en büyük sayı yazılırsa $\\triangle$ kaç olur?",
+   "o": [
+    "$35$",
+    "$10$",
+    "$34$",
+    "$29$"
+   ],
+   "c": 2,
+   "a": "Tam sayılı kesrin kesir kısmında pay paydadan küçüktür; kutu en çok $6$ olur. $4\\cdot7+6=34$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C3",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "Kutuya paydaya eşit olan $7$'yi yazar.",
+   "Tam kısım ile kutudaki $6$'yı toplar.",
+   "DOĞRU",
+   "En büyük yerine en küçük sayıyı, $1$'i yazar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0388",
+   "konu": "5.1.3",
+   "zorluk": 1,
+   "s": "Tabloda bir filmin başlama ve bitiş saati verilmiştir. Filmin süresi kaç saattir?",
+   "o": [
+    "$\\dfrac{3}{4}$",
+    "$1\\dfrac{3}{4}$",
+    "$1\\dfrac{45}{100}$",
+    "$1\\dfrac{1}{4}$"
+   ],
+   "c": 1,
+   "a": "Süre $1$ saat $45$ dakikadır. $45$ dakika $3$ çeyrek saattir: $1\\dfrac{3}{4}$ saat.",
+   "sekil": "<svg viewBox=\"0 0 290 50\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Başlama</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Bitiş</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10.00</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">11.45</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "C4",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "$1$ tam saati saymaz, yalnız $45$ dakikayı yazar.",
+   "DOĞRU",
+   "$1$ saati $100$ dakika sanır.",
+   "$45$ dakikayı bir çeyrek saat sanır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0389",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Şekildeki eş parçalı şerit $1$ metredir ve boyalı parça bir robotun adım uzunluğudur. Robot bir noktadan $19$ adım ileri, sonra $6$ adım geri gidiyor. Başladığı noktadan kaç metre uzaktadır?",
+   "o": [
+    "$13\\dfrac{1}{8}$",
+    "$2\\dfrac{3}{8}$",
+    "$3\\dfrac{1}{8}$",
+    "$1\\dfrac{5}{8}$"
+   ],
+   "c": 3,
+   "a": "Robot başlangıçtan $19-6=13$ adım uzaktadır. Her adım $\\dfrac{1}{8}$ metredir. $13$ tane $\\dfrac{1}{8}$ ise $1\\dfrac{5}{8}$ metredir.",
+   "sekil": "<svg viewBox=\"0 0 290 42\"><rect x=\"10\" y=\"6\" width=\"27.5\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"37.5\" y=\"6\" width=\"27.5\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"65\" y=\"6\" width=\"27.5\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"92.5\" y=\"6\" width=\"27.5\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"120\" y=\"6\" width=\"27.5\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"147.5\" y=\"6\" width=\"27.5\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"175\" y=\"6\" width=\"27.5\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"202.5\" y=\"6\" width=\"27.5\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "C4",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "Kalan adım sayısını tam kısım yapar.",
+   "Geri atılan adımları hesaba katmaz: $19$ adım.",
+   "Geri atılan adımları da ileri sayar: $25$ adım.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0390",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Bir maket $1\\dfrac{5}{6}$ saatte tamamlanmıştır. Bu süre kaç dakikadır?",
+   "o": [
+    "$116$",
+    "$65$",
+    "$50$",
+    "$110$"
+   ],
+   "c": 3,
+   "a": "$\\dfrac{1}{6}$ saat $10$ dakikadır; $\\dfrac{5}{6}$ saat $50$ dakika eder. $60+50=110$ dakika.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C4",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "Pay ile paydayı yan yana yazıp $56$ dakika sanır.",
+   "$\\dfrac{5}{6}$ saati $5$ dakika sanır.",
+   "$1$ tam saati hesaba katmaz.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0391",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Bir telin $\\dfrac{3}{5}$'i $18$ cm'dir. Bu telin $2\\dfrac{1}{5}$'i kadar uzunluk kaç cm olur?",
+   "o": [
+    "$66$",
+    "$198$",
+    "$36$",
+    "$60$"
+   ],
+   "c": 0,
+   "a": "$18\\div3=6$ cm telin $\\dfrac{1}{5}$'i, $5\\cdot6=30$ cm tamamıdır. $2$ tam tel $60$ cm, $\\dfrac{1}{5}$'i $6$ cm'dir: $60+6=66$ cm.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C5",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "DOĞRU",
+   "$18$ cm'yi telin $\\dfrac{1}{5}$'i sanır: $11\\cdot18$.",
+   "Tam kısmı $2$ yerine $1$ alır: $30+6$.",
+   "$2$ tam teli bulur, $\\dfrac{1}{5}$'lik parçayı eklemez."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0392",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Şekildeki eş parçalı şeridin boyalı kısmı, bir kurdelenin $\\dfrac{4}{3}$'ü kadardır. Bu kurdelenin uzunluğu, şeridin kaç parçası kadardır?",
+   "o": [
+    "$15$",
+    "$9$",
+    "$16$",
+    "$3$"
+   ],
+   "c": 1,
+   "a": "Boyalı $12$ parça, $4$ tane $\\dfrac{1}{3}$ kurdeledir. $\\dfrac{1}{3}$'i $3$ parça, tamamı $9$ parçadır.",
+   "sekil": "<svg viewBox=\"0 0 290 42\"><rect x=\"10\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"24.7\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"39.3\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"54\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"68.7\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"83.3\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"98\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"112.7\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"127.3\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"142\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"156.7\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"171.3\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"186\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"200.7\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"215.3\" y=\"6\" width=\"14.7\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "C5",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "Şeridin tamamını kurdele sanır.",
+   "DOĞRU",
+   "Boyalı parçayı $3$'e bölüp $4$ ile çarpar.",
+   "Kurdelenin yalnız $\\dfrac{1}{3}$'ini bulur."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0393",
+   "konu": "5.1.3",
+   "zorluk": 3,
+   "s": "Kareli zemindeki boyalı bölge, bir bütünün $\\dfrac{3}{4}$'üdür. Aynı bütünün $\\dfrac{5}{3}$'ü kaç birim karedir?",
+   "o": [
+    "$8$",
+    "$30$",
+    "$40$",
+    "$24$"
+   ],
+   "c": 2,
+   "a": "Boyalı $18$ kare $3$ tane $\\dfrac{1}{4}$'tür; $\\dfrac{1}{4}$'i $6$, bütün $24$ karedir. $24$'ün $\\dfrac{1}{3}$'i $8$, $\\dfrac{5}{3}$'ü $40$ karedir.",
+   "sekil": "<svg viewBox=\"0 0 206 130\"><polygon points=\"32,98 164,98 164,32 32,32\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"120\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"120\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"120\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"120\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"120\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"120\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"120\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"120\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"120\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"186\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"186\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"186\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"186\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"186\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"32,98 164,98 164,32 32,32\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"54\" y1=\"98\" x2=\"54\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"76\" y1=\"98\" x2=\"76\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"98\" y1=\"98\" x2=\"98\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"120\" y1=\"98\" x2=\"120\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"142\" y1=\"98\" x2=\"142\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"32\" y1=\"76\" x2=\"164\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"2\"/><line x1=\"32\" y1=\"54\" x2=\"164\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"2\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "C5",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "Bütünün yalnız $\\dfrac{1}{3}$'ini bulur.",
+   "Boyalı bölgeyi bütün sanıp onun $\\dfrac{5}{3}$'ünü alır.",
+   "DOĞRU",
+   "Bütünü bulur ve orada bırakır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0394",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Aşağıdaki sorulardan hangisinin cevabı $3\\dfrac{3}{4}$'tür?",
+   "o": [
+    "$15$ öğrenci $4$ kişilik masalara oturacaksa en az kaç masa gerekir?",
+    "$15$ balonla $4$'erli kaç demet yapılabilir?",
+    "$15$ metre kurdele $4$ eş parçaya kesilirse bir parça kaç metre olur?",
+    "$4$ metre kurdele $15$ eş parçaya kesilirse bir parça kaç metre olur?"
+   ],
+   "c": 2,
+   "a": "Kurdele kesilebildiği için $15\\div4$ sonucu $3\\dfrac{3}{4}$ metredir. Masa sorusunun cevabı $4$, demet sorusunun $3$, son sorunun $\\dfrac{4}{15}$'tir.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C6",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "Masa sayısının yukarı tamamlanması gerektiğini görmez.",
+   "Demet sayısının yalnız tam demetler olduğunu görmez.",
+   "DOĞRU",
+   "Bölünen ile böleni ters alır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0395",
+   "konu": "5.1.3",
+   "zorluk": 3,
+   "s": "$23$ metre ip ve $23$ boncuk $4$ arkadaşa paylaştırılacaktır. İpin tamamı eşit uzunlukta verilecek, boncuklar bölünmeden eşit sayıda dağıtılacaktır. Kişi başı kaç metre ip düşer, kaç boncuk artar?",
+   "o": [
+    "$5\\dfrac{3}{4}$ metre ip düşer, $3$ boncuk artar.",
+    "$5$ metre ip düşer, $3$ boncuk artar.",
+    "$5\\dfrac{3}{4}$ metre ip düşer, $5$ boncuk artar.",
+    "$6$ metre ip düşer, $3$ boncuk artar."
+   ],
+   "c": 0,
+   "a": "$23\\div4$ işleminde bölüm $5$, kalan $3$'tür. İp kesilebildiği için kişi başı $5\\dfrac{3}{4}$ metre olur; $3$ boncuk artar.",
+   "kaynak": "ozgun"
+  },
+  "tip": "C6",
+  "hafta": "2027-02-08",
+  "ilk": "2027-02-22",
+  "hata": [
+   "DOĞRU",
+   "İpi de boncuk gibi bölünemez sayar.",
+   "Kişi başı düşen boncuğu artan boncuk sanır.",
+   "İp miktarını bir üst doğal sayıya tamamlar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0396",
+   "konu": "5.1.3",
+   "zorluk": 1,
+   "s": "Şekildeki dairelerin her biri bir bütündür ve $10$ eş dilime ayrılmıştır. Boyalı kısımların tamamının ondalık gösterimi hangisidir?",
+   "o": [
+    "$23$",
+    "$0{,}23$",
+    "$2{,}3$",
+    "$2{,}03$"
+   ],
+   "c": 2,
+   "a": "$2$ daire tam boyalıdır, üçüncüde $10$ dilimden $3$'ü boyalıdır: $2\\dfrac{3}{10}=2{,}3$.",
+   "sekil": "<svg viewBox=\"0 0 228 76\"><path d=\"M 40 38 L 40 7 A 31 31 0 0 1 58.2 12.9 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 58.2 12.9 A 31 31 0 0 1 69.5 28.4 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 69.5 28.4 A 31 31 0 0 1 69.5 47.6 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 69.5 47.6 A 31 31 0 0 1 58.2 63.1 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 58.2 63.1 A 31 31 0 0 1 40 69 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 40 69 A 31 31 0 0 1 21.8 63.1 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 21.8 63.1 A 31 31 0 0 1 10.5 47.6 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 10.5 47.6 A 31 31 0 0 1 10.5 28.4 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 10.5 28.4 A 31 31 0 0 1 21.8 12.9 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 21.8 12.9 A 31 31 0 0 1 40 7 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 114 7 A 31 31 0 0 1 132.2 12.9 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 132.2 12.9 A 31 31 0 0 1 143.5 28.4 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 143.5 28.4 A 31 31 0 0 1 143.5 47.6 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 143.5 47.6 A 31 31 0 0 1 132.2 63.1 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 132.2 63.1 A 31 31 0 0 1 114 69 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 114 69 A 31 31 0 0 1 95.8 63.1 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 95.8 63.1 A 31 31 0 0 1 84.5 47.6 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 84.5 47.6 A 31 31 0 0 1 84.5 28.4 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 84.5 28.4 A 31 31 0 0 1 95.8 12.9 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 95.8 12.9 A 31 31 0 0 1 114 7 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 188 7 A 31 31 0 0 1 206.2 12.9 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 206.2 12.9 A 31 31 0 0 1 217.5 28.4 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 217.5 28.4 A 31 31 0 0 1 217.5 47.6 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 217.5 47.6 A 31 31 0 0 1 206.2 63.1 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 206.2 63.1 A 31 31 0 0 1 188 69 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 188 69 A 31 31 0 0 1 169.8 63.1 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 169.8 63.1 A 31 31 0 0 1 158.5 47.6 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 158.5 47.6 A 31 31 0 0 1 158.5 28.4 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 158.5 28.4 A 31 31 0 0 1 169.8 12.9 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 169.8 12.9 A 31 31 0 0 1 188 7 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "D1",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
+  "hata": [
+   "Boyalı dilim sayısını yazar.",
+   "Boyalı $23$ dilimi $100$ parçalık bir bütünden sayar.",
+   "DOĞRU",
+   "$\\dfrac{3}{10}$'u $0{,}03$ yazar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0397",
+   "konu": "5.1.3",
+   "zorluk": 1,
+   "s": "Şekildeki şerit $25$ eş parçaya ayrılmıştır. Boyalı kısmın ondalık gösterimi hangisidir?",
+   "o": [
+    "$0{,}28$",
+    "$0{,}72$",
+    "$0{,}07$",
+    "$0{,}7$"
+   ],
+   "c": 0,
+   "a": "Boyalı kısım $\\dfrac{7}{25}$'tir. Pay ve payda $4$ ile genişletilirse $\\dfrac{28}{100}=0{,}28$ olur.",
+   "sekil": "<svg viewBox=\"0 0 290 42\"><rect x=\"10\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"18.8\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"27.6\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"36.4\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"45.2\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"54\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"62.8\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"71.6\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"80.4\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"89.2\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"98\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"106.8\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"115.6\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"124.4\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"133.2\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"142\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"150.8\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"159.6\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"168.4\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"177.2\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"186\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"194.8\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"203.6\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"212.4\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"221.2\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "D1",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
+  "hata": [
+   "DOĞRU",
+   "Boyasız kısmı yazar.",
+   "Paydayı $100$ yapar ama payı genişletmez.",
+   "Boyalı parça sayısını virgülden sonra doğrudan yazar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0398",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Bir paketin kütlesi $5\\dfrac{7}{20}$ kilogramdır. Dijital tartı bu kütleyi ondalık gösterimle hangi sayı olarak gösterir?",
+   "o": [
+    "$5{,}7$",
+    "$5{,}07$",
+    "$5{,}35$",
+    "$0{,}57$"
+   ],
+   "c": 2,
+   "a": "$\\dfrac{7}{20}$, $5$ ile genişletilirse $\\dfrac{35}{100}$ olur. $5\\dfrac{35}{100}=5{,}35$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "D1",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
+  "hata": [
+   "Paydayı yok sayıp payı virgülden sonra yazar.",
+   "Paydayı $100$ yapar ama payı genişletmez.",
+   "DOĞRU",
+   "Tam kısmı ve payı virgülden sonra yan yana yazar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0399",
+   "konu": "5.1.3",
+   "zorluk": 1,
+   "s": "Bir kumbarada $305$ kuruş vardır. Bu para lira cinsinden nasıl yazılır?",
+   "o": [
+    "$30{,}5$",
+    "$3{,}05$",
+    "$3{,}5$",
+    "$0{,}35$"
+   ],
+   "c": 1,
+   "a": "$100$ kuruş $1$ liradır. $305$ kuruş $3$ lira $5$ kuruştur: $3{,}05$ lira.",
+   "kaynak": "ozgun"
+  },
+  "tip": "D2",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
+  "hata": [
+   "$1$ lirayı $10$ kuruş sanır.",
+   "DOĞRU",
+   "$5$ kuruşu $50$ kuruş gibi yazar.",
+   "$305$'teki $0$'ı atıp $35$ kuruş sanır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0400",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Bir sıranın uzunluğu $1$ metre $4$ santimetredir. Bu uzunluğun metre cinsinden gösterimi hangisidir?",
+   "o": [
+    "$10{,}4$",
+    "$0{,}14$",
+    "$1{,}4$",
+    "$1{,}04$"
+   ],
+   "c": 3,
+   "a": "$4$ cm, $\\dfrac{4}{100}$ metredir. Uzunluk $1\\dfrac{4}{100}=1{,}04$ metredir.",
+   "kaynak": "ozgun"
+  },
+  "tip": "D2",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
+  "hata": [
+   "$104$ santimetreyi $100$ yerine $10$ ile bölerek metreye çevirir.",
+   "$1$ ile $4$ rakamlarını yan yana getirip $14$ santimetre sanır.",
+   "$4$ santimetreyi $40$ santimetre gibi yazar.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0401",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Tabloda Zeynep'in cüzdanındaki madenî paralar verilmiştir. Zeynep'in parasının lira cinsinden gösterimi hangisidir?",
+   "o": [
+    "$4{,}45$",
+    "$4{,}25$",
+    "$44{,}5$",
+    "$3{,}09$"
+   ],
+   "c": 0,
+   "a": "$3$ lira $300$ kuruştur. $300+5\\cdot25+4\\cdot5=445$ kuruş eder, bu da $4{,}45$ liradır.",
+   "sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Para</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Adet</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1 lira</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">25 kuruş</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5 kuruş</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "D2",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
+  "hata": [
+   "DOĞRU",
+   "$5$ kuruşlukları hesaba katmaz.",
+   "$1$ lirayı $10$ kuruş sanır.",
+   "Kuruşların değerini değil adedini ($5+4=9$) yazar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0402",
+   "konu": "5.1.3",
+   "zorluk": 3,
+   "s": "Bir marangoz $3$ metrelik tahtadan her biri $45$ santimetre olan $5$ parça kesiyor. Kalan tahtanın metre cinsinden uzunluğu hangisidir?",
+   "o": [
+    "$2{,}25$",
+    "$7{,}5$",
+    "$0{,}75$",
+    "$2{,}55$"
+   ],
+   "c": 2,
+   "a": "Tahta $300$ cm'dir. Kesilen $5\\cdot45=225$ cm, kalan $300-225=75$ cm'dir. Bu da $0{,}75$ metredir.",
+   "kaynak": "ozgun"
+  },
+  "tip": "D2",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
+  "hata": [
+   "Kalanı değil kesilen uzunluğu yazar.",
+   "$1$ metreyi $10$ santimetre sanır.",
+   "DOĞRU",
+   "Yalnız bir parça keser: $300-45$."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0403",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Sayı doğrusunda ardışık iki doğal sayının arası eş parçalara ayrılmıştır. K noktasını gösteren ondalık sayı hangisidir?",
+   "o": [
+    "$3{,}6$",
+    "$3{,}3$",
+    "$3{,}4$",
+    "$0{,}6$"
+   ],
+   "c": 0,
+   "a": "Aralık $5$ eş parçadır, K $3$. parçanın sonundadır: $3\\dfrac{3}{5}=3\\dfrac{6}{10}=3{,}6$.",
+   "sekil": "<svg viewBox=\"0 0 300 68\"><line x1=\"6\" y1=\"40\" x2=\"294\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"35\" x2=\"20\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"20\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"280\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><line x1=\"72\" y1=\"37\" x2=\"72\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"124\" y1=\"37\" x2=\"124\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"176\" y1=\"37\" x2=\"176\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"228\" y1=\"37\" x2=\"228\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><circle cx=\"176\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"176\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "D3",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
+  "hata": [
+   "DOĞRU",
+   "Her küçük parçayı $0{,}1$ sayar.",
+   "Parçaları sağdaki sayıdan başlayarak sayar.",
+   "$3$ tamı yazmayı unutur."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0404",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Şekildeki sayı doğrusunda $1$ ile $2$ arası eş parçalara ayrılmıştır. K noktasının ondalık gösterimi hangisidir?",
+   "o": [
+    "$1{,}75$",
+    "$1{,}8$",
+    "$1{,}3$",
+    "$1{,}34$"
+   ],
+   "c": 0,
+   "a": "Aralık $4$ eş parçadır ve K $3$. parçanın sonundadır: $1\\dfrac{3}{4}=1\\dfrac{75}{100}=1{,}75$.",
+   "sekil": "<svg viewBox=\"0 0 300 68\"><line x1=\"6\" y1=\"40\" x2=\"294\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"35\" x2=\"20\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"20\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"280\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><line x1=\"85\" y1=\"37\" x2=\"85\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"150\" y1=\"37\" x2=\"150\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"37\" x2=\"215\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><circle cx=\"215\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"215\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "D3",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
+  "hata": [
+   "DOĞRU",
+   "Parça yerine çizgi sayıp $\\dfrac{4}{5}$ bulur.",
+   "Her küçük parçayı $0{,}1$ sayar.",
+   "$\\dfrac{3}{4}$'ün pay ve paydasını virgülden sonra yazar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0405",
+   "konu": "5.1.3",
+   "zorluk": 3,
+   "s": "Sayı doğrusunda $5{,}6$ ile $5{,}7$ arası eş parçalara ayrılmıştır. K noktasının gösterdiği sayıya eşit olan tam sayılı kesir hangisidir?",
+   "o": [
+    "$5\\dfrac{33}{50}$",
+    "$5\\dfrac{63}{100}$",
+    "$5\\dfrac{3}{5}$",
+    "$5\\dfrac{33}{100}$"
+   ],
+   "c": 0,
+   "a": "$0{,}1$'lik aralık $5$ eş parçaya ayrılınca her parça $0{,}02$ olur. K, $5{,}66$'dır: $5\\dfrac{66}{100}=5\\dfrac{33}{50}$.",
+   "sekil": "<svg viewBox=\"0 0 300 68\"><line x1=\"6\" y1=\"40\" x2=\"294\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"35\" x2=\"20\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"20\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5,6</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"280\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5,7</text><line x1=\"72\" y1=\"37\" x2=\"72\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"124\" y1=\"37\" x2=\"124\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"176\" y1=\"37\" x2=\"176\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"228\" y1=\"37\" x2=\"228\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><circle cx=\"176\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"176\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "D3",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
+  "hata": [
+   "DOĞRU",
+   "Her küçük parçayı $0{,}01$ sayar.",
+   "Küçük parçayı bütünün beşte biri sanır.",
+   "Sadeleştirirken yalnız payı böler."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0406",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Şekildeki şerit $20$ eş parçaya ayrılmıştır. Şeridin $0{,}35$'ini göstermek için kaç parça boyanmalıdır?",
+   "o": [
+    "$5$",
+    "$35$",
+    "$13$",
+    "$7$"
+   ],
+   "c": 3,
+   "a": "$0{,}35=\\dfrac{35}{100}$'dür. Pay ve payda $5$ ile sadeleştirilirse $\\dfrac{7}{20}$ olur; $7$ parça boyanır.",
+   "sekil": "<svg viewBox=\"0 0 290 42\"><rect x=\"10\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"21\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"32\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"43\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"54\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"65\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"76\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"87\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"98\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"109\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"120\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"131\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"142\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"153\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"164\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"175\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"186\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"197\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"208\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"219\" y=\"6\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "D4",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
+  "hata": [
+   "Bir parçanın yüzlükte kaç kareye karşılık geldiğini yazar.",
+   "Şeridi $100$ parçalı sanır.",
+   "Boyasız kalacak parça sayısını yazar.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0407",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "$1{,}2=\\dfrac{30}{\\square}$ eşitliğinde kutuya hangi sayı yazılmalıdır?",
+   "o": [
+    "$150$",
+    "$25$",
+    "$10$",
+    "$4$"
+   ],
+   "c": 1,
+   "a": "$1{,}2=\\dfrac{12}{10}=\\dfrac{6}{5}$'tir. Payın $30$ olması için $5$ ile genişletilir: $\\dfrac{30}{25}$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "D4",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
+  "hata": [
+   "Tam kısmı unutup $0{,}2=\\dfrac{30}{150}$ yazar.",
+   "DOĞRU",
+   "$\\dfrac{12}{10}$'un payını $30$ yapar, paydayı değiştirmez.",
+   "$\\dfrac{120}{100}$'de payı $30$ yapan bölme sayısını ($4$) payda sanır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0408",
+   "konu": "5.1.3",
+   "zorluk": 3,
+   "s": "Ece'den bir yüzlük kartın $0{,}8$'ini boyaması istenmiş, Ece ise şekildeki gibi boyamıştır. İstenen boyamayı tamamlamak için kaç küçük kare daha boyamalıdır?",
+   "o": [
+    "$72$",
+    "$92$",
+    "$8$",
+    "$80$"
+   ],
+   "c": 0,
+   "a": "$0{,}8=\\dfrac{80}{100}$ olduğundan $80$ kare boyalı olmalıdır. Şekilde $8$ kare boyalıdır: $80-8=72$.",
+   "sekil": "<svg viewBox=\"0 0 136 136\"><path d=\"M8 8h12v96h-12z\" fill=\"#FF8A1F\" stroke=\"none\"/><path d=\"M20 8v120M8 20h120M32 8v120M8 32h120M44 8v120M8 44h120M56 8v120M8 56h120M68 8v120M8 68h120M80 8v120M8 80h120M92 8v120M8 92h120M104 8v120M8 104h120M116 8v120M8 116h120\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"0.5\"/><rect x=\"8\" y=\"8\" width=\"120\" height=\"120\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.5\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "D4",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
+  "hata": [
+   "DOĞRU",
+   "Boyasız karelerin tümünü boyamak gerektiğini sanır.",
+   "Boyalı kare sayısını yazar.",
+   "Önceden boyalı kareleri hesaba katmaz."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0409",
+   "konu": "5.1.3",
+   "zorluk": 3,
+   "s": "Şekildeki eş uzunlukta iki şeridin her biri bir bütündür; biri $25$, diğeri $20$ eş parçalıdır. İkisinde de $0{,}8$ boyanırsa boyanan parça sayıları arasındaki fark kaç olur?",
+   "o": [
+    "$5$",
+    "$36$",
+    "$80$",
+    "$4$"
+   ],
+   "c": 3,
+   "a": "$0{,}8=\\dfrac{20}{25}=\\dfrac{16}{20}$'dir. Birinde $20$, diğerinde $16$ parça boyanır; fark $4$'tür.",
+   "sekil": "<svg viewBox=\"0 0 290 78\"><text x=\"236\" y=\"24\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">A</text><rect x=\"10\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"18.8\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"27.6\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"36.4\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"45.2\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"54\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"62.8\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"71.6\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"80.4\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"89.2\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"98\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"106.8\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"115.6\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"124.4\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"133.2\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"142\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"150.8\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"159.6\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"168.4\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"177.2\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"186\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"194.8\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"203.6\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"212.4\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"221.2\" y=\"6\" width=\"8.8\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"236\" y=\"60\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">B</text><rect x=\"10\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"21\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"32\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"43\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"54\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"65\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"76\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"87\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"98\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"109\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"120\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"131\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"142\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"153\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"164\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"175\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"186\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"197\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"208\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"219\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "D4",
+  "hafta": "2027-02-22",
+  "ilk": "2027-03-08",
+  "hata": [
+   "Şeritlerin toplam parça sayılarının farkını alır.",
+   "Boyanan parça sayılarını toplar.",
+   "Her şeridi yüzlük sanıp bir şeritte boyanacak parçayı $80$ bulur.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0410",
+   "konu": "5.1.3",
+   "zorluk": 1,
+   "s": "Şekildeki şerit bir bütündür ve eş parçalara ayrılmıştır. Her parça $3$ eş parçaya bölünürse aynı boyalı kısım kaç küçük parçadan oluşur?",
+   "o": [
+    "$18$",
+    "$15$",
+    "$5$",
+    "$8$"
+   ],
+   "c": 1,
+   "a": "Boyalı $5$ parçanın her biri $3$ küçük parçaya ayrılır: $5\\cdot3=15$ küçük parça olur.",
+   "sekil": "<svg viewBox=\"0 0 290 42\"><rect x=\"10\" y=\"6\" width=\"36.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"46.7\" y=\"6\" width=\"36.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"83.3\" y=\"6\" width=\"36.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"120\" y=\"6\" width=\"36.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"156.7\" y=\"6\" width=\"36.7\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"193.3\" y=\"6\" width=\"36.7\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "E1",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "Şeritteki bütün küçük parçaları sayar.",
+   "DOĞRU",
+   "Bölünse de boyalı parça sayısının değişmediğini sanır.",
+   "Boyalı parça sayısına 3 ekler."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0411",
+   "konu": "5.1.3",
+   "zorluk": 1,
+   "s": "Şekildeki daire bir bütündür ve $12$ eş dilime ayrılmıştır. Yan yana olan dilimler üçer üçer birleştirilirse boyalı kısım yeni eş dilimlerden kaçını kaplar?",
+   "o": [
+    "$3$",
+    "$9$",
+    "$4$",
+    "$6$"
+   ],
+   "c": 0,
+   "a": "$12$ dilim üçer birleşince $4$ eş dilim olur. Boyalı $9$ dilim, $9\\div3=3$ yeni dilim eder.",
+   "sekil": "<svg viewBox=\"0 0 150 76\"><path d=\"M 40 38 L 40 7 A 31 31 0 0 1 55.5 11.2 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 55.5 11.2 A 31 31 0 0 1 66.8 22.5 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 66.8 22.5 A 31 31 0 0 1 71 38 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 71 38 A 31 31 0 0 1 66.8 53.5 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 66.8 53.5 A 31 31 0 0 1 55.5 64.8 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 55.5 64.8 A 31 31 0 0 1 40 69 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 40 69 A 31 31 0 0 1 24.5 64.8 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 24.5 64.8 A 31 31 0 0 1 13.2 53.5 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 13.2 53.5 A 31 31 0 0 1 9 38 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 9 38 A 31 31 0 0 1 13.2 22.5 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 13.2 22.5 A 31 31 0 0 1 24.5 11.2 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 24.5 11.2 A 31 31 0 0 1 40 7 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "E1",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "DOĞRU",
+   "Birleştirmeden sonra da eski boyalı dilim sayısını yazar.",
+   "Yeni dilimlerin toplam sayısını yazar.",
+   "Boyalı dilim sayısından 3 çıkarır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0412",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Şekildeki A ve B şeritleri eş uzunlukta birer bütündür, ikisi de eş parçalıdır. A'nın her parçası kaça bölünürse A'daki parça sayısı B'ninkine eşit olur ve boyalı kısım kaç küçük parça olur?",
+   "o": [
+    "$4$'e bölünür, $3$ parça",
+    "$4$'e bölünür, $12$ parça",
+    "$3$'e bölünür, $9$ parça",
+    "$15$'e bölünür, $45$ parça"
+   ],
+   "c": 1,
+   "a": "A'da $5$, B'de $20$ parça vardır. $20\\div5=4$ olduğundan her parça $4$'e bölünür; boyalı $3$ parça $3\\cdot4=12$ küçük parça olur.",
+   "sekil": "<svg viewBox=\"0 0 290 78\"><text x=\"236\" y=\"24\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">A</text><rect x=\"10\" y=\"6\" width=\"44\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"54\" y=\"6\" width=\"44\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"98\" y=\"6\" width=\"44\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"142\" y=\"6\" width=\"44\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"186\" y=\"6\" width=\"44\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><text x=\"236\" y=\"60\" font-size=\"12\" text-anchor=\"start\" fill=\"#141B3F\">B</text><rect x=\"10\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"21\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"32\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"43\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"54\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"65\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"76\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"87\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"98\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"109\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"120\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"131\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"142\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"153\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"164\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"175\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"186\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"197\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"208\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"219\" y=\"42\" width=\"11\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "E1",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "Bölme sayısını bulur ama boyalı parça sayısını değiştirmez.",
+   "DOĞRU",
+   "Kaça bölüneceğini A'daki boyalı parça sayısı sanır.",
+   "Kaça bölüneceğini parça sayılarının farkı sanır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0413",
+   "konu": "5.1.3",
+   "zorluk": 1,
+   "s": "Şekildeki şerit bir bütündür ve eş parçalara ayrılmıştır. Boyalı kısmı gösteren kesir, paydası $45$ olacak biçimde genişletilirse hangisi elde edilir?",
+   "o": [
+    "$\\dfrac{9}{45}$",
+    "$\\dfrac{40}{45}$",
+    "$\\dfrac{20}{45}$",
+    "$\\dfrac{4}{45}$"
+   ],
+   "c": 2,
+   "a": "Boyalı kısım $\\dfrac{4}{9}$'dur. $45=9\\cdot5$ olduğundan pay da $5$ ile çarpılır: $\\dfrac{4}{9}=\\dfrac{20}{45}$.",
+   "sekil": "<svg viewBox=\"0 0 290 42\"><rect x=\"10\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"34.4\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"58.9\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"83.3\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"107.8\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"132.2\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"156.7\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"181.1\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/><rect x=\"205.6\" y=\"6\" width=\"24.4\" height=\"26\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.3\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "E2",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "Paya eski paydayı yazar.",
+   "Paydaya eklenen 36'yı paya da ekler.",
+   "DOĞRU",
+   "Yalnız paydayı değiştirir, payı aynı bırakır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0414",
+   "konu": "5.1.3",
+   "zorluk": 1,
+   "s": "$\\dfrac{18}{42}$ kesri sadeleştirilerek en sade biçimde yazılırsa hangisi elde edilir?",
+   "o": [
+    "$\\dfrac{6}{14}$",
+    "$\\dfrac{3}{42}$",
+    "$\\dfrac{3}{7}$",
+    "$\\dfrac{9}{21}$"
+   ],
+   "c": 2,
+   "a": "Pay ve payda $6$'ya bölünür: $\\dfrac{18}{42}=\\dfrac{3}{7}$. $3$ ile $7$'nin $1$'den başka ortak böleni yoktur.",
+   "kaynak": "ozgun"
+  },
+  "tip": "E2",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "Yalnız 3 ile sadeleştirip bırakır.",
+   "Yalnız payı sadeleştirir.",
+   "DOĞRU",
+   "Yalnız 2 ile sadeleştirip bırakır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0415",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Aşağıdaki kesirlerden hangisi $2\\dfrac{2}{3}$ sayısına denk DEĞİLDİR?",
+   "o": [
+    "$\\dfrac{14}{6}$",
+    "$\\dfrac{8}{3}$",
+    "$\\dfrac{16}{6}$",
+    "$2\\dfrac{8}{12}$"
+   ],
+   "c": 0,
+   "a": "$2\\dfrac{2}{3}=\\dfrac{8}{3}=\\dfrac{16}{6}$ ve $2\\dfrac{2}{3}=2\\dfrac{8}{12}$'dir. $\\dfrac{14}{6}=\\dfrac{7}{3}$ olduğundan denk değildir.",
+   "kaynak": "ozgun"
+  },
+  "tip": "E2",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "DOĞRU",
+   "Tam sayılı kesri bileşik kesre çevirince değerin değiştiğini sanır.",
+   "Sayıları farklı göründüğü için genişletilmiş bileşik kesri denk saymaz.",
+   "Kesir kısmı genişletilen tam sayılı kesri denk saymaz."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0416",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Şekildeki dairelerin her biri bir bütündür ve eş dilimlere ayrılmıştır. Boyalı miktar, paydası $8$ olan bir kesirle yazılırsa pay ile paydanın toplamı kaç olur?",
+   "o": [
+    "$16$",
+    "$11$",
+    "$19$",
+    "$32$"
+   ],
+   "c": 3,
+   "a": "$3$ bütün boyalıdır ve $1=\\dfrac{8}{8}$ olduğundan $3=\\dfrac{24}{8}$ eder. Toplam $24+8=32$ olur.",
+   "sekil": "<svg viewBox=\"0 0 228 76\"><path d=\"M 40 38 L 40 7 A 31 31 0 0 1 61.9 16.1 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 61.9 16.1 A 31 31 0 0 1 71 38 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 71 38 A 31 31 0 0 1 61.9 59.9 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 61.9 59.9 A 31 31 0 0 1 40 69 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 40 69 A 31 31 0 0 1 18.1 59.9 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 18.1 59.9 A 31 31 0 0 1 9 38 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 9 38 A 31 31 0 0 1 18.1 16.1 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 18.1 16.1 A 31 31 0 0 1 40 7 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 114 7 A 31 31 0 0 1 135.9 16.1 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 135.9 16.1 A 31 31 0 0 1 145 38 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 145 38 A 31 31 0 0 1 135.9 59.9 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 135.9 59.9 A 31 31 0 0 1 114 69 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 114 69 A 31 31 0 0 1 92.1 59.9 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 92.1 59.9 A 31 31 0 0 1 83 38 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 83 38 A 31 31 0 0 1 92.1 16.1 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 114 38 L 92.1 16.1 A 31 31 0 0 1 114 7 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 188 7 A 31 31 0 0 1 209.9 16.1 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 209.9 16.1 A 31 31 0 0 1 219 38 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 219 38 A 31 31 0 0 1 209.9 59.9 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 209.9 59.9 A 31 31 0 0 1 188 69 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 188 69 A 31 31 0 0 1 166.1 59.9 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 166.1 59.9 A 31 31 0 0 1 157 38 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 157 38 A 31 31 0 0 1 166.1 16.1 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 188 38 L 166.1 16.1 A 31 31 0 0 1 188 7 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "E2",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "Doğal sayıyı 8 bölü 8 sanır.",
+   "3'ü payı 3, paydası 8 olan kesir sanır.",
+   "Paya 3 ile 8'in toplamını yazar.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0417",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "$\\dfrac{12}{30}=\\dfrac{2}{\\square}=\\dfrac{\\triangle}{45}$ eşitliğinde $\\square$ ve $\\triangle$ yerine yazılacak sayıların toplamı kaçtır?",
+   "o": [
+    "$32$",
+    "$47$",
+    "$23$",
+    "$17$"
+   ],
+   "c": 2,
+   "a": "$\\dfrac{12}{30}$, $6$ ile sadeleşince $\\dfrac{2}{5}$ olur. $45=5\\cdot9$ olduğundan $\\triangle=2\\cdot9=18$'dir. Toplam $5+18=23$ olur.",
+   "kaynak": "ozgun"
+  },
+  "tip": "E3",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "Üçgeni bulurken paydaya eklenen 15'i paya da ekler (12+15=27).",
+   "Genişletme yerine ekleme ve çıkarma yapar: kutuya 20, üçgene 2+25=27 bulur.",
+   "DOĞRU",
+   "Üçüncü kesirde de ilk sadeleştirmedeki 6 ile çarpar (üçgene 12 bulur)."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0418",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "$\\dfrac{5}{9}$ ve $\\dfrac{3}{4}$ kesirlerinin her biri, paydası $36$ olan denk kesir olarak yazılıyor. Elde edilen iki kesrin payları arasındaki fark kaçtır?",
+   "o": [
+    "$47$",
+    "$3$",
+    "$2$",
+    "$7$"
+   ],
+   "c": 3,
+   "a": "$36=9\\cdot4$ olduğundan $\\dfrac{5}{9}=\\dfrac{20}{36}$; $36=4\\cdot9$ olduğundan $\\dfrac{3}{4}=\\dfrac{27}{36}$'dır. Payların farkı $27-20=7$'dir.",
+   "kaynak": "ozgun"
+  },
+  "tip": "E3",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "Payların farkını değil toplamını yazar: $20+27$.",
+   "Paydaya eklenen sayıyı paya da ekler: $5+27=32$ ve $3+32=35$.",
+   "Yalnız paydaları değiştirir, eski payların farkını alır: $5-3$.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0419",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "$\\dfrac{3}{7}$ kesrine denk olan kesirlerden, payı iki basamaklı en küçük sayı olanın paydası kaçtır?",
+   "o": [
+    "$16$",
+    "$70$",
+    "$14$",
+    "$28$"
+   ],
+   "c": 3,
+   "a": "$3$'ün katları içinde iki basamaklı en küçük sayı $12$'dir. $4$ ile genişletilir: $\\dfrac{12}{28}$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "E3",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "Payı 12 yapmak için pay ve paydaya 9 ekler.",
+   "Payı 30 yapar; 10 ile genişletir.",
+   "Payı değil paydayı iki basamaklı en küçük sayı yapar.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0420",
+   "konu": "5.1.3",
+   "zorluk": 3,
+   "s": "$\\dfrac{4}{6}$ kesrine denk olan ve paydası iki basamaklı olup $40$'tan küçük olan kaç farklı kesir vardır?",
+   "o": [
+    "$5$",
+    "$13$",
+    "$10$",
+    "$9$"
+   ],
+   "c": 2,
+   "a": "$\\dfrac{4}{6}=\\dfrac{2}{3}$. Payda $3$'ün katıdır: $12, 15, 18, 21, 24, 27, 30, 33, 36, 39$. Bunlar $10$ tanedir.",
+   "kaynak": "ozgun"
+  },
+  "tip": "E3",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "Kesri sadeleştirmeden yalnız paydası 6'nın katı olanları sayar.",
+   "Paydası tek basamaklı olan denk kesirleri de sayar.",
+   "DOĞRU",
+   "12 ile 39 farkını 3'e bölüp 1 eklemeyi unutur."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0421",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Bir tarif için $\\dfrac{2}{3}$ su bardağı süt gerekiyor. Aşağıdaki ölçeklerden hangisi birkaç kez tam doldurularak bu süt tam olarak ölçülebilir?",
+   "o": [
+    "$\\dfrac{1}{4}$ su bardağı",
+    "$\\dfrac{1}{5}$ su bardağı",
+    "$\\dfrac{1}{2}$ su bardağı",
+    "$\\dfrac{1}{6}$ su bardağı"
+   ],
+   "c": 3,
+   "a": "$\\dfrac{2}{3}=\\dfrac{4}{6}$ olduğundan $\\dfrac{1}{6}$'lik ölçek $4$ kez doldurulursa tam ölçülür.",
+   "kaynak": "ozgun"
+  },
+  "tip": "E4",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "Paydanın, 3'ün katı olmak yerine 3'ten 1 fazla olmasının yeteceğini sanır.",
+   "Pay ile paydayı toplayıp paydası 5 olan ölçeği seçer.",
+   "Paydaki 2'ye bakıp yarımlık ölçeğin uyacağını sanır.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0422",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Tabloda iki koro verilmiştir. Kızlar iki koroda da koronun aynı kesrini oluşturmaktadır. Buna göre B korosunda kaç kız vardır?",
+   "o": [
+    "$24$",
+    "$26$",
+    "$8$",
+    "$6$"
+   ],
+   "c": 0,
+   "a": "A korosunda $\\dfrac{18}{24}=\\dfrac{3}{4}$'tür. $\\dfrac{3}{4}=\\dfrac{24}{32}$ olduğundan B korosunda $24$ kız vardır.",
+   "sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Koro</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kişi</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kız</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">A</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">24</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">18</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">B</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">32</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">?</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "E4",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "DOĞRU",
+   "Kişi sayısı 8 arttığı için kız sayısına da 8 ekler.",
+   "B korosunda kız olmayanların sayısını bulur.",
+   "A korosunda kız olmayanların sayısını yazar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0423",
+   "konu": "5.1.3",
+   "zorluk": 3,
+   "s": "Bir kutudaki $30$ bilyenin $18$'i kırmızıdır. Kutuya $15$ bilye daha atılıyor. Kırmızıların bütün bilyelere göre kesri değişmediğine göre atılan bilyelerin kaçı kırmızıdır?",
+   "o": [
+    "$15$",
+    "$6$",
+    "$27$",
+    "$9$"
+   ],
+   "c": 3,
+   "a": "$\\dfrac{18}{30}=\\dfrac{3}{5}$'tir. Toplam $45$ bilye olur ve $\\dfrac{3}{5}=\\dfrac{27}{45}$'tir. $27-18=9$ kırmızı bilye atılmıştır.",
+   "kaynak": "ozgun"
+  },
+  "tip": "E4",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "Atılan bilyelerin hepsinin kırmızı olduğunu düşünür.",
+   "Atılan bilyelerden kırmızı olmayanların sayısını bulur.",
+   "Kutudaki toplam kırmızı bilye sayısını yazar.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0424",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Umut, “Bir kesrin payına ve paydasına aynı sayı eklenirse kesrin değeri hiç değişmez.” diyor. Aşağıdakilerden hangisi bu sözün yanlış olduğunu gösterir?",
+   "o": [
+    "$\\dfrac{2}{2}$'de pay ve paydaya $3$ eklenirse $\\dfrac{5}{5}$ olur.",
+    "$\\dfrac{1}{2}$'de pay ve paydaya $2$ eklenirse $\\dfrac{3}{4}$ olur.",
+    "$\\dfrac{1}{2}$'de pay ve payda $2$ ile çarpılırsa $\\dfrac{2}{4}$ olur.",
+    "$\\dfrac{2}{4}$'te pay ve payda $2$'ye bölünürse $\\dfrac{1}{2}$ olur."
+   ],
+   "c": 1,
+   "a": "$\\dfrac{1}{2}$ bir yarımdır; $\\dfrac{3}{4}=\\dfrac{6}{8}$ ise yarım olan $\\dfrac{4}{8}$'e eşit değildir. Bu örnekte değer değişmiştir.",
+   "kaynak": "ozgun"
+  },
+  "tip": "E5",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "Değerin değişmediği özel bir örneği karşı örnek sanır.",
+   "DOĞRU",
+   "Ekleme ile çarparak genişletmeyi karıştırır.",
+   "Sadeleştirmeyi ekleme işlemiyle karıştırır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0425",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Kareli zeminin tamamı bir bütündür. Soldaki ve sağdaki boyalı bölgeler için aşağıdakilerden hangisi doğrudur?",
+   "o": [
+    "İkisi de bütünün $\\dfrac{1}{3}$'ini gösterir.",
+    "İkisi de bütünün $\\dfrac{1}{4}$'ini gösterir.",
+    "Biçimleri farklı olduğundan aynı kesri göstermezler.",
+    "İkisi de bütünün $\\dfrac{1}{6}$'sını gösterir."
+   ],
+   "c": 1,
+   "a": "Zemin $24$ karedir, her bölge $6$ karedir. $\\dfrac{6}{24}=\\dfrac{1}{4}$ olur.",
+   "sekil": "<svg viewBox=\"0 0 206 86\"><polygon points=\"10,76 54,76 54,10 10,10\" fill=\"#9AA3C7\" stroke=\"none\"/><polygon points=\"98,76 164,76 164,54 142,54 142,32 120,32 120,10 98,10\" fill=\"#FF8A1F\" stroke=\"none\"/><line x1=\"10\" y1=\"76\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"76\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"76\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"76\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"76\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"76\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"76\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"76\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"186\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"186\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"186\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"10,76 54,76 54,10 10,10\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/><polygon points=\"98,76 164,76 164,54 142,54 142,32 120,32 120,10 98,10\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "E5",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "Boyalı kare sayısını boyasız kare sayısına oranlar.",
+   "DOĞRU",
+   "Farklı görünen bölgelerin farklı kesir olduğunu sanır.",
+   "Boyalı 6 kareyi paydaya yazar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0426",
+   "konu": "5.1.3",
+   "zorluk": 3,
+   "s": "Elif şu adımları yazıyor: I. $\\dfrac{42}{56}=\\dfrac{21}{28}$, II. $\\dfrac{21}{28}=\\dfrac{3}{7}$, III. $\\dfrac{3}{7}=\\dfrac{9}{21}$. Hatalı adım ve $\\dfrac{42}{56}$'nın en sade biçimi hangisinde doğru verilmiştir?",
+   "o": [
+    "III. adım; $\\dfrac{3}{7}$",
+    "II. adım; $\\dfrac{3}{4}$",
+    "I. adım; $\\dfrac{3}{7}$",
+    "II. adım; $\\dfrac{21}{28}$"
+   ],
+   "c": 1,
+   "a": "II. adımda pay $7$'ye, payda $4$'e bölünmüştür. Doğrusu $\\dfrac{21}{28}=\\dfrac{3}{4}$'tür ve bu en sade biçimdir.",
+   "kaynak": "ozgun"
+  },
+  "tip": "E5",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-01",
+  "hata": [
+   "Sadeleştirme sırasında genişletme yapılmasını hata sanır, II. adımı doğru kabul eder.",
+   "DOĞRU",
+   "İlk adımda da 7 ile bölünmesi gerektiğini sanır, sonraki sonucu doğru kabul eder.",
+   "Hatalı adımı bulur ama sadeleştirmeyi yarıda bırakır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0427",
+   "konu": "5.1.3",
+   "zorluk": 1,
+   "s": "Şekildeki daire bir bütündür ve eş dilimlere ayrılmıştır. Dairenin yüzde kaçı boyalıdır?",
+   "o": [
+    "$\\%60$",
+    "$\\%40$",
+    "$\\%2$",
+    "$\\%20$"
+   ],
+   "c": 1,
+   "a": "Boyalı kısım $\\dfrac{2}{5}=\\dfrac{40}{100}$'dür, yani $\\%40$'tır.",
+   "sekil": "<svg viewBox=\"0 0 150 76\"><path d=\"M 40 38 L 40 7 A 31 31 0 0 1 69.5 28.4 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 69.5 28.4 A 31 31 0 0 1 58.2 63.1 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 58.2 63.1 A 31 31 0 0 1 21.8 63.1 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 21.8 63.1 A 31 31 0 0 1 10.5 28.4 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><path d=\"M 40 38 L 10.5 28.4 A 31 31 0 0 1 40 7 Z\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.2\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "F1",
+  "hafta": "2027-03-01",
+  "ilk": "2027-03-15",
+  "hata": [
+   "Boyasız kısmın yüzdesini yazar.",
+   "DOĞRU",
+   "Boyalı dilim sayısını yüzde sanır.",
+   "Her dilimi %10 sayar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0428",
+   "konu": "5.1.3",
+   "zorluk": 1,
+   "s": "Kareli zemin $50$ eş kareden oluşan bir bütündür. Zeminin yüzde kaçı boyalıdır?",
+   "o": [
+    "$\\%13$",
+    "$\\%26$",
+    "$\\%37$",
+    "$\\%74$"
+   ],
+   "c": 1,
+   "a": "$13$ kare boyalıdır. $\\dfrac{13}{50}=\\dfrac{26}{100}$ olduğundan $\\%26$'sı boyalıdır.",
+   "sekil": "<svg viewBox=\"0 0 250 130\"><polygon points=\"10,120 120,120 120,76 76,76 76,54 10,54\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"120\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"120\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"120\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"120\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"120\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"120\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"120\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"120\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"120\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"120\" x2=\"208\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"120\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"230\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"230\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"230\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"10,120 120,120 120,76 76,76 76,54 10,54\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "F1",
+  "hafta": "2027-03-01",
+  "ilk": "2027-03-15",
+  "hata": [
+   "Boyalı kare sayısını yüzde sanır.",
+   "DOĞRU",
+   "Boyasız kare sayısını yüzde sanır.",
+   "Boyasız kısmın yüzdesini yazar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0429",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Sayı doğrusunda $0$ ile $1$ arası $20$ eş parçaya ayrılmıştır. K noktasının gösterdiği sayı yüzde kaça eşittir?",
+   "o": [
+    "$\\%35$",
+    "$\\%70$",
+    "$\\%65$",
+    "$\\%7$"
+   ],
+   "c": 0,
+   "a": "K, $0$'dan $7$ parça sağdadır: $\\dfrac{7}{20}=\\dfrac{35}{100}=\\%35$.",
+   "sekil": "<svg viewBox=\"0 0 300 68\"><line x1=\"6\" y1=\"40\" x2=\"294\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"35\" x2=\"20\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"20\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"280\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"33\" y1=\"37\" x2=\"33\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"46\" y1=\"37\" x2=\"46\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"59\" y1=\"37\" x2=\"59\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"72\" y1=\"37\" x2=\"72\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"85\" y1=\"37\" x2=\"85\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98\" y1=\"37\" x2=\"98\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"111\" y1=\"37\" x2=\"111\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"124\" y1=\"37\" x2=\"124\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"137\" y1=\"37\" x2=\"137\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"150\" y1=\"37\" x2=\"150\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"163\" y1=\"37\" x2=\"163\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"176\" y1=\"37\" x2=\"176\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"189\" y1=\"37\" x2=\"189\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"202\" y1=\"37\" x2=\"202\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"37\" x2=\"215\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"228\" y1=\"37\" x2=\"228\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"241\" y1=\"37\" x2=\"241\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"254\" y1=\"37\" x2=\"254\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"267\" y1=\"37\" x2=\"267\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><circle cx=\"111\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"111\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "F2",
+  "hafta": "2027-03-01",
+  "ilk": "2027-03-15",
+  "hata": [
+   "DOĞRU",
+   "Her parçayı %10 sayar.",
+   "Parçaları 1 tarafından sayar.",
+   "0'dan sayılan parça sayısını yüzde sanır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0430",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Sayı doğrusunda $0$ ile $1$ arası eş parçalara ayrılmıştır. K noktasının gösterdiği sayının ondalık ve yüzde gösterimi hangisinde doğru verilmiştir?",
+   "o": [
+    "$0{,}4$ ve $\\%40$",
+    "$0{,}2$ ve $\\%20$",
+    "$0{,}8$ ve $\\%80$",
+    "$0{,}8$ ve $\\%8$"
+   ],
+   "c": 2,
+   "a": "$0$ ile $1$ arası $5$ eş parçadır ve K, $\\dfrac{4}{5}$'tir. $\\dfrac{4}{5}=\\dfrac{8}{10}=0{,}8=\\%80$.",
+   "sekil": "<svg viewBox=\"0 0 300 68\"><line x1=\"6\" y1=\"40\" x2=\"294\" y2=\"40\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"35\" x2=\"20\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"20\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">0</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><text x=\"280\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1</text><line x1=\"72\" y1=\"37\" x2=\"72\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"124\" y1=\"37\" x2=\"124\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"176\" y1=\"37\" x2=\"176\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"228\" y1=\"37\" x2=\"228\" y2=\"43\" stroke=\"#141B3F\" stroke-width=\"1\"/><circle cx=\"228\" cy=\"40\" r=\"3.5\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"228\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "F2",
+  "hafta": "2027-03-01",
+  "ilk": "2027-03-15",
+  "hata": [
+   "Her parçayı 0,1 sayar.",
+   "Parçaları 1 tarafından sayar.",
+   "DOĞRU",
+   "0,8'i yüzdeye çevirirken %8 yazar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0431",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Ceren $50$ sayfalık bir kitabın ilk gün $14$ sayfasını, ikinci gün ilk günden $4$ sayfa fazlasını okuyor. Kitabın yüzde kaçı okunmamıştır?",
+   "o": [
+    "$\\%64$",
+    "$\\%44$",
+    "$\\%36$",
+    "$\\%18$"
+   ],
+   "c": 2,
+   "a": "İkinci gün $14+4=18$ sayfa okunur. Kalan $50-14-18=18$ sayfadır. $\\dfrac{18}{50}=\\dfrac{36}{100}=\\%36$.",
+   "kaynak": "ozgun"
+  },
+  "tip": "F3",
+  "hafta": "2027-03-01",
+  "ilk": "2027-03-15",
+  "hata": [
+   "Okunan kısmın yüzdesini yazar.",
+   "İkinci gün de 14 sayfa okunduğunu sanır.",
+   "DOĞRU",
+   "Kalan sayfa sayısını yüzde sanır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0432",
+   "konu": "5.1.3",
+   "zorluk": 2,
+   "s": "Kareli zeminde $20$ eş kare vardır. Zemine sağdan $5$ karelik boyasız bir sütun eklenirse yeni zeminin yüzde kaçı boyalı olur?",
+   "o": [
+    "$\\%40$",
+    "$\\%35$",
+    "$\\%8$",
+    "$\\%32$"
+   ],
+   "c": 3,
+   "a": "Boyalı kare $8$ tanedir, yeni zemin $25$ karedir. $\\dfrac{8}{25}=\\dfrac{32}{100}=\\%32$.",
+   "sekil": "<svg viewBox=\"0 0 118 130\"><polygon points=\"10,120 54,120 54,32 10,32\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"120\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"120\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"120\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"120\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"120\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"98\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"98\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"98\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"98\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"98\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"10,120 54,120 54,32 10,32\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "F3",
+  "hafta": "2027-03-01",
+  "ilk": "2027-03-15",
+  "hata": [
+   "Bütün değişse de yüzdenin aynı kalacağını sanır.",
+   "Eklenen 5 kare için eski yüzdeden 5 çıkarır.",
+   "Boyalı kare sayısını yüzde sanır.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0433",
+   "konu": "5.1.3",
+   "zorluk": 3,
+   "s": "Şekildeki her kare bir otobüs koltuğudur; $50$ koltuk vardır ve boyalı olanlar doludur. Koltukların $\\%30$'unun boş olması için kaç yolcu inmelidir?",
+   "o": [
+    "$6$",
+    "$21$",
+    "$11$",
+    "$15$"
+   ],
+   "c": 0,
+   "a": "$\\%30=\\dfrac{15}{50}$ olduğundan $15$ koltuk boş olmalıdır. Şimdi $9$ koltuk boştur. $15-9=6$ yolcu inmelidir.",
+   "sekil": "<svg viewBox=\"0 0 250 130\"><polygon points=\"10,120 208,120 208,98 186,98 186,10 10,10\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"10\" y1=\"120\" x2=\"10\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"32\" y1=\"120\" x2=\"32\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"54\" y1=\"120\" x2=\"54\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"76\" y1=\"120\" x2=\"76\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"98\" y1=\"120\" x2=\"98\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"120\" y1=\"120\" x2=\"120\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"142\" y1=\"120\" x2=\"142\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"164\" y1=\"120\" x2=\"164\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"186\" y1=\"120\" x2=\"186\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"208\" y1=\"120\" x2=\"208\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"230\" y1=\"120\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"98\" x2=\"230\" y2=\"98\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"76\" x2=\"230\" y2=\"76\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"54\" x2=\"230\" y2=\"54\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><line x1=\"10\" y1=\"10\" x2=\"230\" y2=\"10\" stroke=\"#141B3F\" stroke-width=\"0.4\"/><polygon points=\"10,120 208,120 208,98 186,98 186,10 10,10\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"2\"/></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "F3",
+  "hafta": "2027-03-01",
+  "ilk": "2027-03-15",
+  "hata": [
+   "DOĞRU",
+   "30 koltuğun boş olması gerektiğini sanır.",
+   "Dolu koltuk sayısından 30 çıkarır.",
+   "Sonunda boş olması gereken koltuk sayısını yazar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "5-0434",
+   "konu": "5.1.3",
+   "zorluk": 3,
+   "s": "Ada $20$ soruluk bir testte $13$ doğru yapmış, sonra $5$ soruluk ek bölümü çözmüştür. $25$ sorunun $\\%68$'ini doğru yaptığına göre ek bölümde kaç doğrusu vardır?",
+   "o": [
+    "$3$",
+    "$17$",
+    "$8$",
+    "$4$"
+   ],
+   "c": 3,
+   "a": "$\\%68=\\dfrac{68}{100}=\\dfrac{17}{25}$ olduğundan toplam $17$ doğru vardır. $17-13=4$ tanesi ek bölümdedir.",
+   "kaynak": "ozgun"
+  },
+  "tip": "F3",
+  "hafta": "2027-03-01",
+  "ilk": "2027-03-15",
+  "hata": [
+   "İlk bölümün yüzdesi olan 65 ile 68'in farkını soru sayısı sanır.",
+   "Toplam doğru sayısını yazar.",
+   "Testin tamamındaki yanlış sayısını bulur.",
+   "DOĞRU"
+  ]
+ }
+]
