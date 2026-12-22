@@ -1,0 +1,216 @@
+# Tip listesi A: 12. sınıf, 56 soru (24 türevle grafik, 18 türev ikinci tur, 14 harman). "z" sütunundaki her sayı bir soru demektir. En az 32 soruda şekil ya da tablo olsun (çoğu "koor").
+SINIR (hepsi): 12. sınıf, 2018 programı, nisan - mayıs başı. Türev kuralı yalnız $c$, $ax^n$ ($n$ rasyonel) ve bunlardan toplam, fark, çarpım, bölüm, zincir kuralı ile kurulan fonksiyonlar için var. $\sin,\cos,\tan,\ln,\log,e^x,a^x$ TÜREVİ ve İNTEGRALİ YOK; kapalı ve parametrik fonksiyon, İKİNCİ TÜREV, bükeylik (çukurluk), dönüm noktası, L'Hospital, Rolle/ortalama değer teoremi adı, sonucu $\pm\infty$ olan limit, asimptot, düşey teğet YOK. 9-11. sınıf bilgisi (parabol, polinom, doğru, Pisagor, benzerlik, alan ve hacim formülleri) serbest.
+Şekil cevabı ELE VERMEZ; çizim kökteki kuralla ve verilen değerlerle birebir uyuşur (kodla denetle). Okunacak her nokta ızgara kesişiminde olsun, eksende sayısı yazsın. Uzunluk ölçüsünü yalnız şekle değil KÖKE yaz ($|AB|=10$ cm). En çok 2 soru aynı bağlamda olsun; adında "maksimum", "minimum" geçen kök şıkların $x$ mi, değer mi olduğunu açık söylesin.
+Parçalı fonksiyonu sözle yaz (\begin{cases} yasak): "$x<2$ için $f(x)=x+1$, $x\ge2$ için $f(x)=3x-a$". Kuralsız $f$ kullanıyorsan "türevlenebilir $f$ fonksiyonu" de. Soru nesnesine, başlıkta verilmişse, `kazanim` alanını koy. `zorluk` 1-3 sayı, `konular` liste: karıştırma.
+"koor" içinde üçüncü/dördüncü derece eğri "egri":[{"f":"x**3-3*x"}] ile, parabol "parabol" ile çizilir. Eğrinin tepe ve çukur noktaları y sınırı içinde kalsın; büyük değerlerde "yadim" kullan ve "esit":false yaz.
+Bu dosyada en büyük alan / en az maliyet gibi MAKSİMUM-MİNİMUM PROBLEMİ ve İNTEGRAL YOK (öbür yazarda ve sonraki haftalarda).
+## 12.5.3 Türev yardımıyla grafik — `kazanim`: "12.5.3.3" (24 soru)
+Var: yalnız POLİNOM fonksiyonlar. Eksenleri kestiği noktalar, $f'$ işaret tablosu, yerel ekstremumlar, uç davranışı (sözle: "$x$ büyüdükçe grafik yükselir"), eksene teğet olma (çift katlı kök) ile eksene teğet olmadan yatay geçiş (üç katlı kök), grafikten kuralı bulma, grafiğin bir yatay doğruyla kaç noktada kesiştiği.
+Hatalar: çift katlı kökte eksenin kesildiğini sanma; başkatsayının işaretini ters yorumlama; $f$ ile $f'$ grafiğini karıştırma; $y$ eksenini kestiği noktayı başkatsayı sanma; çarpan işaretini ters alma ($x+2$ için kök $2$); başkatsayıyı $1$ sayma; her $f'(x)=0$ noktasında dönüş sanma; yerel değeri mutlak değer sanma.
+- A1 | z 1,1,1,1,1,1,1,1 | Grafikten kural seçme (kökler, çift kat); başkatsayı ve sabit terimin işareti; değişim tablosundan grafiğin özelliği; kuralı verilen polinomun grafiği için doğru/yanlış cümle; $y$ eksenini ve $x$ eksenini kestiği noktalar; $f$ grafiğinden $f'(x)=0$ kök sayısı.
+- A2 | z 2,2,2,2,2,2,2,2,2,2,2 | Grafikten bilinmeyen katsayıyla başkatsayıyı bulup bir değer hesaplama; $f'$ grafiği ile $f$'nin bir değeri verilince $f$'nin grafiği için doğru cümle; dördüncü derece çift fonksiyonun grafiği ($x$ eksenini kestiği nokta sayısı); değişim tablosunda eksik ya da hatalı satır; $x$ eksenine teğet olma koşulundan katsayı; yatay doğruyla kesişim sayısı (bankadaki $f(x)=k$ sorusundan farklı kurgu); $y=f(x)$ ile $y=f(x)+k$, $y=-f(x)$, $y=f(x-a)$ grafiklerinin ekstremum noktaları; öğrencinin çiziminde hata bulma; $f(x)\ge0$ çözüm kümesini grafikten ve türevle; görüntü kümesi (kapalı aralıkta).
+- A3 | z 3,3,3,3,3 | $f'$ grafiği ile iki değerden $f(x)=0$ denkleminin kök sayısı; eksene teğet ve yerel ekstremumu verilen üçüncü derece polinomun kuralı; parametreye göre $x$ eksenini üç/bir noktada kesme; $|f(x)|$ grafiğinin türevsiz ya da yerel ekstremum noktası sayısı; iki grafiğin kesişim sayısını fark fonksiyonunun grafiğiyle bulma. Her biri ayrı kurgu.
+## Türev ikinci tur (18 soru; `konular` KOYMA)
+Bankada bu konulardan çok soru var: ZATEN VAR listesini oku, YAPICA farklı kur (yalnız sayısı ya da bağlamı değişmiş soru yazma).
+- A4 | z 1,1,2,2,2 | `konu` "12.5.2", `kazanim` "12.5.2.3" ya da "12.5.2.2": çarpım/bölüm kuralı, teğet, türevlenebilirlik.
+- A5 | z 1,2,2,2,3 | `konu` "12.5.2", `kazanim` "12.5.2.4": zincir kuralı.
+- A6 | z 1,2,2,3 | `konu` "12.5.3", `kazanim` "12.5.3.1": artan-azalan ("yerel ekstremum" sözcüğü yok; açık aralık yaz, uç nokta tartışmasına girme).
+- A7 | z 1,2,2,3 | `konu` "12.5.3", `kazanim` "12.5.3.2": yerel ve mutlak ekstremum (gerçek hayatta en iyileme DEĞİL).
+## H: harman (14 soru)
+HEPSİ en az iki konuyu birleştirir. `konu` ASIL konunun kimliği; ayrıca `konular`: kullanılan BÜTÜN konu kimliklerinin listesi (asıl dahil, en az 2). İkinci bilgi, birincisi olmadan kullanılamasın; yapay yan yana koyma değil. Aynı kurgu ikinci kez kullanılmasın. `kazanim` KOYMA. Geçerli konu kimlikleri YALNIZ şunlar: 12.1.1 üstel fonksiyon, 12.1.2 logaritma fonksiyonu, 12.1.3 üstel-logaritmik denklem ve eşitsizlik, 12.2.1 diziler, 12.3.1 toplam-fark ve iki kat açı formülleri, 12.3.2 trigonometrik denklem, 12.4.1 dönüşümler, 12.5.1 limit-süreklilik, 12.5.2 türev, 12.5.3 türevin uygulamaları. Asıl konular: 12.1.1 (1), 12.1.2 (2), 12.1.3 (2), 12.2.1 (2), 12.3.1 (2), 12.3.2 (1), 12.4.1 (2), 12.5.1 (2). Tam 7'sinde `konular` içinde 12.5.2 de olsun (ör. teğet eğimi = $\tan\alpha$ ve iki kat açı; ötelenen/yansıtılan eğrinin teğeti; türev değerlerinin oluşturduğu dizi; $f'(x)=0$ köklerinin logaritmalı denkleme girmesi; üs olarak polinomun en küçük değeri değil türev değeri); öbürleri türevsiz. Üstel, logaritma ve trigonometrik fonksiyonun TÜREVİNİ alma. Dönüşüm/ters dönüşüm ($\sin a+\sin b$) formülleri, dizinin limiti, sonsuz toplam YOK. 12.4.1'de doğrunun DOĞRUYA göre simetriği YOK. Trigonometrik denklemde aralık kökte açıkça yazılır.
+- H1 | z 1,1,1 | İki konu birer kısa adım.
+- H2 | z 2,2,2,2,2,2,2 | İki konu.
+- H3 | z 3,3,3,3 | Zincirleme.
+
+## ZATEN VAR (bunlara benzer yazma)
+- $f(x)=\dfrac{8}{x^2}$ fonksiyonu veriliyor. Buna göre $f'(2)$ değeri kaçtır?
+- $f(x)=12x^{\dfrac{2}{3}}$ fonksiyonunun $x=8$ noktasındaki türevi kaçtır?
+- $f$ sabit fonksiyon ve $f(2)=9$ olduğuna göre $2\cdot f(7)+f'(5)$ toplamı kaçtır?
+- $\lim\limits_{h\to0}\dfrac{(3+h)^4-81}{h}$ limiti aşağıdakilerden hangisine eşittir?
+- Şekilde $y=f(x)$ eğrisi ve eğriye $A$ noktasında çizilen teğet doğrusu verilmiştir. $B$ noktası bu teğetin üzerindedir. Buna göre $f'(6)$ kaçtır?
+- $y=f(x)$ eğrisine apsisi $2$ olan noktada çizilen teğetin denklemi $3x+2y=8$'dir. Buna göre $f'(2)$ kaçtır?
+- Tabloda bir fidanın boyunun bazı günlerdeki ölçümü verilmiştir. Fidanın boyunun $2.$ günden $10.$ güne kadarki ortalama değişim oranı günde kaç santimetredir?
+- $f(x)=\dfrac{10}{\sqrt{x}}$ fonksiyonuna göre $f'(4)$ değeri kaçtır?
+- Aşağıdaki fonksiyonlardan hangisinin türevi $f'(x)=6x^{-3}$ olur?
+- Şekilde $f(x)=\dfrac{12}{x}$ fonksiyonunun grafiğinin bir parçası ve üzerindeki $A$ noktası verilmiştir. Grafiğe $A$ noktasında çizilen teğetin denklemi aşağıdakilerden h
+- $f(x)=x^3$ eğrisine apsisi $2$ olan noktada çizilen teğet, $x$ eksenini hangi apsisli noktada keser?
+- Şekilde $y=f(x)$ eğrisine $A$ noktasında çizilen teğet, $x$ eksenini $B$ noktasında kesmektedir. Buna göre $f(4)+f'(4)$ toplamı kaçtır?
+- $f'(3)=6$ olduğuna göre $\lim\limits_{h\to0}\dfrac{f(3+4h)-f(3)}{2h}$ limiti kaçtır?
+- $f(x)=x^5$ olduğuna göre $\lim\limits_{x\to2}\dfrac{f(x)-f(2)}{x^2-4}$ limiti kaçtır?
+- Bir bisikletlinin $t$ saniyede aldığı yol $s(t)=3t^2$ metredir. Bisikletlinin $t=5$ anındaki anlık hızı, $[1,5]$ aralığındaki ortalama hızından kaç m/sn fazladır?
+- Tabloda $f$ fonksiyonunun ve türevinin bazı değerleri verilmiştir. $y=f(x)$ eğrisine apsisi $5$ olan noktada çizilen teğet, $y$ eksenini hangi ordinatlı noktada keser?
+- $f(x)=5x-2x^2$ fonksiyonu için $f'(-1)=\lim\limits_{h\to0}\dfrac{f(-1+h)-f(-1)}{h}$ tanımından hareketle $f'(-1)$ kaçtır?
+- $x<1$ için $f(x)=2x^3$ ve $x\ge1$ için $f(x)=\dfrac{2}{x}$ olan $f$ fonksiyonunun grafiği verilmiştir. $x=1$'deki soldan türevden sağdan türev çıkarılırsa sonuç kaç olur?
+- Şekilde doğru parçalarından oluşan $y=f(x)$ grafiği verilmiştir. $x=2$'deki sağdan türevden soldan türev çıkarılırsa sonuç kaç olur?
+- $f(x)=3\sqrt{x}$ eğrisinin apsisi $a$ olan noktasındaki teğetin eğimi $\dfrac14$'tür. Buna göre $a$ kaçtır?
+- $f(x)=x^3$ eğrisinin $x+12y=5$ doğrusuna dik olan iki teğeti vardır. Bu teğetlerin $y$ eksenini kestiği noktalar arasındaki uzaklık kaç birimdir?
+- Bir öğrenci $f(x)=\dfrac{6}{x^2}$ için $f'(2)$ değerini şöyle buluyor: 1) $f(x)=6x^{-2}$ 2) $f'(x)=6\cdot(-2)\cdot x^{-2+1}$ 3) $f'(x)=-12x^{-1}$ 4) $f'(2)=-\dfrac{12}{2}
+- Yüzey alanı $150$ cm$^2$ olan şekildeki küpün hacminin, bir ayrıtının uzunluğuna göre anlık değişim oranı kaçtır?
+- $f(x)=ax^2$ eğrisine apsisi $3$ olan noktada çizilen teğet $(5,14)$ noktasından geçmektedir. Buna göre $a$ kaçtır?
+- $f(x)=ax^n$ fonksiyonunda $f(4)=24$ ve $f'(4)=9$'dur. $a$ gerçek, $n$ rasyonel sayı olduğuna göre $f(9)$ kaçtır?
+- $a>0$ olmak üzere $f(x)=\dfrac{8}{x^2}$ eğrisine apsisi $a$ olan noktada çizilen teğetin eksenlerle oluşturduğu üçgenin alanı $6$ birimkaredir. Buna göre $a$ kaçtır?
+- Bir $d$ doğrusu, şekilde grafikleri verilen $f(x)=x^2$ ve $g(x)=\dfrac{8}{x}$ eğrilerinin ikisine de teğettir. Buna göre $d$ doğrusunun eğimi kaçtır?
+- Şekilde $y=f(x)$ eğrisine $A$ noktasında çizilen teğet verilmiştir. $B$ noktası teğetin üzerindedir. Buna göre $\lim\limits_{x\to4}\dfrac{f(x)-f(4)}{\sqrt{x}-2}$ limiti k
+- Doğrusal bir yolda hareket eden aracın konumu $s(t)=t^3$ metredir ($t$ saniye). $[1,4]$ aralığındaki ortalama hız, hangi $t$ anındaki anlık hıza eşittir?
+- Şekildeki $P(2,-5)$ noktasından $f(x)=x^2$ parabolüne iki teğet çiziliyor. Teğetlerin değme noktalarını birleştiren doğrunun eğimi kaçtır?
+- Şekilde $f$ fonksiyonunun grafiği verilmiştir. Aşağıdaki apsislerin hangisinde $f$ sürekli olduğu hâlde türevli DEĞİLDİR?
+- Şekilde $f$ fonksiyonunun grafiği verilmiştir. $x=2$ noktasındaki türevlilik için aşağıdakilerden hangisi doğrudur?
+- Şekilde $f(x)=|x-2|-1$ fonksiyonunun grafiği verilmiştir. Bu grafik, aşağıdaki genellemelerden hangisinin yanlış olduğunu gösteren bir örnektir?
+- Aşağıdaki fonksiyonlardan hangisi $x=1$ noktasında türevli DEĞİLDİR?
+- Şekilde $(-4,6)$ aralığında tanımlı $f$ fonksiyonunun grafiği verilmiştir. Grafiğin $0\le x\le2$ kısmı bir parabol parçası, diğer kısımları doğru parçalarıdır. $f$ bu ara
+- $x<1$ için $f(x)=x^2+3x$, $x\ge1$ için $f(x)=ax^2-x+1$ veriliyor. Ali, $x=1$'de iki parçanın türevlerini eşitleyip $a=3$ buluyor ve $f$'nin bu değer için $x=1$'de türevli
+- $f(x)=\left|x^2-4x\right|-4|x|$ fonksiyonu gerçek sayıların kaç noktasında türevli DEĞİLDİR?
+- Bir kargo firmasında paketin kütlesine göre ücreti veren $f$ fonksiyonunun grafiği şekildedir. $f$'nin $(0,12)$ aralığında sürekli olduğu hâlde türevli olmadığı noktaları
+- $x<3$ için $f(x)=x^2-2x$, $x>3$ için $f(x)=4x-9$ ve $f(3)=k$ veriliyor. $x=3$ noktası için aşağıdakilerden hangisi doğrudur?
+- $f$'nin grafiği $x=1$, $x=2$ ve $x=3$ noktalarının her iki yanında doğrusaldır. Bu noktalara ait bilgiler tabloda verilmiştir. $f$ bu noktaların hangilerinde türevlidir?
+- $x<0$ için $f(x)=x^2+1$; $0\le x<2$ için $f(x)=1$; $2\le x<4$ için $f(x)=x^2-4x+5$; $x\ge4$ için $f(x)=2x-3$ veriliyor. $f$ gerçek sayıların kaç noktasında türevli DEĞİLD
+- $x<1$ için $f(x)=ax^2+b$, $x\ge1$ için $f(x)=4\sqrt{x}+2x$ olarak tanımlanan $f$ fonksiyonu $x=1$ noktasında türevlidir. Buna göre $f(-3)+f(4)$ kaçtır?
+- Bir kaydırağın kesiti: $x\le0$ için $y=8$; $0<x<6$ için $y=8-ax^2$; $x\ge6$ için eğimi $-1$ olan bir doğru. Parçalar kopmadan ve kırılmadan birleşiyor. Birim metre olduğu
+- $a$ ve $b$ gerçek sayılar olmak üzere $f(x)=\left(x^2+ax+b\right)\cdot\left|x^2-2x-3\right|$ fonksiyonu tüm gerçek sayılarda türevlidir. Buna göre $f(1)$ kaçtır?
+- $f(x)=\dfrac{x^4}{2}-3x^2+7x-5$ olduğuna göre $f'(-2)$ kaçtır?
+- $f(x)=x^3+kx^2-4x$ fonksiyonu için $f'(-1)=11$ olduğuna göre $k$ kaçtır?
+- Türevlenebilir $f$ ve $g$ fonksiyonlarının $x=3$'teki değerleri tabloda verilmiştir. $h=f\cdot g-f$ olduğuna göre $h'(3)$ kaçtır?
+- Şekilde doğrusal $g$ fonksiyonunun grafiği verilmiştir. $h(x)=\dfrac{g(x)}{x+2}$ olduğuna göre $h'(1)$ kaçtır?
+- $x\ne0$ için $f(x)=\dfrac{x^3+4x^2-2}{x^2}$ olduğuna göre $f'(2)$ kaçtır?
+- $f(x)=6\sqrt{x}-\dfrac{8}{x}+\dfrac{x^2}{4}$ olduğuna göre $f'(4)$ kaçtır?
+- Şekilde $u$ fonksiyonunun grafiği olan parabol ile $v$ doğrusal fonksiyonunun grafiği verilmiştir. $f=u\cdot v$ olduğuna göre $f'(x)$ aşağıdakilerden hangisidir?
+- Şekilde baş katsayısı $1$ olan ikinci dereceden $f$ polinom fonksiyonunun grafiği verilmiştir. Buna göre $f'(4)$ kaçtır?
+- $f(x)=x^3-x$ fonksiyonu ile grafiği şekilde verilen baş katsayısı $1$ olan ikinci dereceden $g$ polinom fonksiyonu için $f'(x)=g'(x)$ denkleminin köklerinin toplamı kaçtı
+- Şekilde doğru parçalarından oluşan $f$ ve $g$ fonksiyonlarının grafikleri verilmiştir. Buna göre $(f\cdot g)'(2)$ kaçtır?
+- Şekilde doğrusal $f$ fonksiyonunun grafiği $[CD]$, doğru parçalarından oluşan $g$ fonksiyonunun grafiği ise $ABE$ çizgisidir. Buna göre $\left(\dfrac{f}{g}\right)'(4)$ ka
+- Şekilde $f(x)=\dfrac{x+3}{x-1}$ fonksiyonunun grafiğinin $x>1$ için olan kolu ve üzerindeki $A$ noktası verilmiştir. Grafiğe $A$ noktasında çizilen teğetin denklemi aşağı
+- $f(x)=\dfrac{x^3}{3}-3x^2+8x+1$ eğrisinin bir $A$ noktasındaki teğeti, $x$ ekseninin pozitif yönüyle $135^\circ$'lik açı yapıyor. Buna göre $A$ noktasının ordinatı kaçtır
+- Şekilde $y=x^2-6x$ parabolü ile $d$ doğrusu verilmiştir. Parabolün $d$ doğrusuna dik olan teğeti, $y$ eksenini hangi ordinatlı noktada keser?
+- Şekilde $y=g(x)$ eğrisi ve $A$ noktasındaki teğeti (kesikli doğru) verilmiştir. $f(x)=x^2\cdot g(x)$ olduğuna göre $f'(2)$ kaçtır?
+- $f(x)=x^2+3f'(2)\cdot x-1$ olduğuna göre $f(2)$ kaçtır?
+- $\lim\limits_{x\to-1}\dfrac{x^7+3x^2-2}{x+1}$ limitinin değeri kaçtır?
+- Doğrusal yolda hareket eden bir robotun $t$. saniyedeki konumu $s(t)=t^3-6t^2+15t$ metredir. Robotun anlık hızının $6$ m/sn olduğu iki andaki konumları arasındaki uzaklık
+- Ece, $f(x)=\dfrac{x^2}{x-3}$ için şunları yazıyor: 1) $f'(x)=\dfrac{2x(x-3)-x^2\cdot1}{(x-3)^2}$  2) $f'(x)=\dfrac{2x^2-6-x^2}{(x-3)^2}$  3) $f'(x)=\dfrac{x^2-6}{(x-3)^2}
+- Şekilde üçüncü dereceden $P$ polinom fonksiyonunun grafiği verilmiştir. $P(3)=P'(3)=0$ olduğuna göre $P(5)$ kaçtır?
+- $P(x)=ax^3+bx^2+cx+d$ polinomunun türevi $P'(x)=6x^2-4x+3$'tür. $P(1)=7$ olduğuna göre $P(-1)$ kaçtır?
+- Şekilde $y=\dfrac{4}{x}$ eğrisi ve $P$ noktası verilmiştir. $P$ noktasından bu eğriye çizilen iki teğetin eğimleri toplamı kaçtır?
+- Şekilde $x>0$ için $y=\dfrac{16}{x}$ eğrisi verilmiştir. $y=k-x^2$ parabolü bu eğriyle bir noktada ortak teğete sahiptir. Bu ortak teğetin eksenlerle oluşturduğu üçgenin 
+- Şekilde $f(x)=x^3-2x^2+3$ eğrisinin bir parçası verilmiştir. Eğriye $A$ noktasında çizilen teğet, eğriyi ikinci kez $B$ noktasında kesiyor. $B$ noktasının ordinatı kaçtır
+- $f(x)=(x-1)(x-3)(x-k)$ fonksiyonu için $f'(1)=8$ olduğuna göre $f'(3)$ kaçtır?
+- Şekilde $y=f(x)$ eğrisi, bu eğrinin $A$ noktasındaki teğeti (kesikli doğru) ve $y=g(x)$ doğrusu (düz doğru) verilmiştir. $h(x)=\dfrac{x\cdot f(x)}{g(x)}$ olduğuna göre $h
+- $f(x)=(5-2x)^4$ olduğuna göre $f'(1)$ kaçtır?
+- $g$ türevlenebilir bir fonksiyondur ve tabloda $g(4)$ ile $g'(4)$ verilmiştir. $f(x)=\sqrt{g(x)}$ olduğuna göre $f'(4)$ kaçtır?
+- $f(x)=\dfrac{12}{3x-4}$ olduğuna göre $f'(2)$ kaçtır?
+- $f$ türevlenebilir bir fonksiyondur ve türevinin bazı değerleri tabloda verilmiştir. $g(x)=f(3x-4)$ olduğuna göre $g'(3)$ kaçtır?
+- Tabloda türevlenebilir $f$ ve $g$ fonksiyonlarının ve türevlerinin bazı değerleri verilmiştir. Buna göre $(f\circ g)'(2)$ kaçtır?
+- $h(x)=(x^3+2x)^5$ olduğuna göre $h'(x)$ aşağıdakilerden hangisidir?
+- $f(x)=x^3+x$ ve $g(x)=f(2x)$ olduğuna göre $g'(1)$ kaçtır?
+- Şekilde doğrusal $f$ fonksiyonunun grafiği verilmiştir. $g(x)=[f(x)]^6$ olduğuna göre $g'(2)$ kaçtır?
+- Şekilde doğru parçalarından oluşan $f$ ve $g$ fonksiyonlarının grafikleri verilmiştir. Buna göre $(f\circ g)'(1)$ kaçtır?
+- Şekilde $y=f(x)$ eğrisine $A$ noktasında çizilen teğet verilmiştir; $B$ noktası teğetin üzerindedir. $h(x)=[f(x)]^3$ olduğuna göre $h'(2)$ kaçtır?
+- $\lim\limits_{x\to2}\dfrac{(x^2-3)^{10}-1}{x-2}$ limitinin değeri kaçtır?
+- Tabloda türevlenebilir $f$ fonksiyonunun ve türevinin bazı değerleri verilmiştir. $h(x)=x\cdot f(3x)$ olduğuna göre $h'(2)$ kaçtır?
+- $f$ türevlenebilir bir fonksiyon ve her $x$ gerçek sayısı için $f(2x+1)=x^3+4x$ olduğuna göre $f'(5)$ kaçtır?
+- $h(x)=(x^2-3)^4$ fonksiyonunun grafiğine apsisi $2$ olan noktada çizilen teğetin denklemi aşağıdakilerden hangisidir?
+- $a>0$ olmak üzere $f(x)=(x^2+a)^3$ fonksiyonunda $f'(1)=150$'dir. Buna göre $a$ kaçtır?
+- Türevlenebilir $f$ fonksiyonu çift fonksiyondur. Şekilde $f'$ fonksiyonunun $[0, 4]$ aralığındaki grafiği verilmiştir. $g(x)=f(x^2-6)$ olduğuna göre $g'(2)$ kaçtır?
+- Şekildeki dairesel yağ lekesinin yarıçapı $t$ saniyede $r(t)=1+3t$ santimetredir. $t=2$ anında lekenin alanının zamana göre anlık değişim hızı kaç cm$^2$/sn'dir?
+- Bir öğrenci $h(x)=(x^2+3x)^4$ için $h'(1)$ değerini tablodaki adımlarla buluyor. İlk hata hangi adımda yapılmıştır?
+- $h(x)=x\cdot\sqrt{2x+1}$ olduğuna göre $h'(4)$ kaçtır?
+- $h(x)=\left(2+\sqrt{x^2+7}\right)^3$ olduğuna göre $h'(3)$ kaçtır?
+- Şekilde doğru parçalarından oluşan $f$ fonksiyonunun grafiği verilmiştir. $h(x)=f(f(x))$ olduğuna göre $h'(1)+h'(5)$ kaçtır?
+- Pozitif değerli, türevlenebilir $f$ fonksiyonu $1$'i içeren bir açık aralıktaki her $x$ için $f(3x-2)\cdot f(x)=x^4+8x-5$ eşitliğini sağlıyor. Buna göre $f'(1)$ kaçtır?
+- $a$ ve $b$ gerçek sayı, $f(x)=\sqrt{ax+b}$'dir. Tabloda $f(3)$ ve $f'(3)$ verilmiştir. Buna göre $f(7)$ kaçtır?
+- Şekilde $y=f(x)$ eğrisine $A$ noktasında çizilen teğet verilmiştir ($B$ teğet üzerindedir). $h(x)=\left[f(x^2-2)\right]^2$ eğrisine apsisi $2$ olan noktada çizilen teğet,
+- Şekilde üçüncü dereceden bir polinom olan $f$ fonksiyonunun grafiği verilmiştir. $f'(x)<0$ koşulunu sağlayan $x$ değerlerinin oluşturduğu aralık aşağıdakilerden hangisidi
+- Şekilde $f$ fonksiyonunun türevi olan $f'$ fonksiyonunun grafiği verilmiştir. Buna göre $f$ aşağıdaki aralıkların hangisinde artandır?
+- $f$ ikinci dereceden bir polinom fonksiyonudur ve şekilde $f'$ fonksiyonunun grafiği verilmiştir. $f$ fonksiyonunun azalan olduğu en geniş açık aralık hangisidir?
+- $f(x)=x^3+3x^2-9x+1$ fonksiyonunun azalan olduğu en geniş açık aralık aşağıdakilerden hangisidir?
+- Türevlenebilir $f$ fonksiyonunun $[0, 6]$ aralığında türevinin grafiği şekilde verilmiştir. Aşağıdakilerden hangisi kesinlikle doğrudur?
+- $f(x)=x^3+ax^2+bx+2$ fonksiyonunun azalan olduğu en geniş açık aralık $(1, 5)$ olduğuna göre $a+b$ kaçtır?
+- Türevlenebilir $f$ fonksiyonunun türevinin işareti tabloda verilmiştir. $g(x)=f(5-x)$ olduğuna göre $g$ aşağıdaki aralıkların hangisinde artandır?
+- Türevlenebilir $f$ fonksiyonunun türevinin grafiği şekildeki gibidir. Aşağıdakilerden hangisi YANLIŞTIR?
+- Gerçek sayılarda türevlenebilir $f$ ve $g$ için her $x$'te $f'(x)>0$ ve $g'(x)<0$'dır. Aşağıdakilerden hangileri daima doğrudur? I. $f-g$ artandır. II. $f\cdot g$ azaland
+- Bir depodaki su hacminin zamana göre değişim hızı $V'(t)$'nin $0\le t\le 9$ (saat) aralığındaki grafiği verilmiştir. Depodaki su miktarı toplam kaç saat boyunca azalmakta
+- $f(x)=\dfrac{x}{x^2+4}$ fonksiyonunun artan olduğu en geniş açık aralık aşağıdakilerden hangisidir?
+- $f(x)=x^3+mx^2+12x-1$ fonksiyonu gerçek sayıların tamamında artan olduğuna göre $m$'nin alabileceği kaç farklı tam sayı değeri vardır?
+- Şekilde türevlenebilir $f$ fonksiyonunun türevinin grafiği bir doğrudur. $g(x)=f(x^2-2x)$ olduğuna göre $g$ aşağıdaki aralıkların hangisinde azalandır?
+- $f(x)=\dfrac{x^3}{3}+\dfrac{x^2}{2}-mx$ fonksiyonu $(-3, 1)$ aralığında azalan olduğuna göre $m$'nin alabileceği en küçük değer kaçtır?
+- Şekilde $[-3, 5]$ aralığında tanımlı $f$ fonksiyonunun grafiği verilmiştir. $f$'nin yerel maksimum değerlerinin toplamı kaçtır?
+- Şekilde $[-2, 5]$ aralığında tanımlı $f$ fonksiyonunun grafiği verilmiştir. $f$'nin mutlak maksimum değeri ile mutlak minimum değerinin toplamı kaçtır?
+- $f(x)=x^3-12x+3$ fonksiyonunun yerel maksimum değeri kaçtır?
+- Türevlenebilir $f$ fonksiyonunun türevinin işareti tabloda verilmiştir. $f$'nin yerel minimum noktalarının apsisleri toplamı kaçtır?
+- Aşağıdaki fonksiyonların hangisinde $f'(0)=0$ olduğu hâlde $x=0$ noktasında yerel ekstremum yoktur?
+- Şekilde türevlenebilir $f$ fonksiyonunun türevinin grafiği verilmiştir. Buna göre $f$'nin kaç tane yerel ekstremum noktası vardır?
+- $f(x)=x^3-3x^2-9x+4$ fonksiyonunun $[-2, 6]$ aralığındaki mutlak maksimum değeri ile mutlak minimum değerinin toplamı kaçtır?
+- Şekilde $f(x)=x^3+ax^2+bx$ fonksiyonunun türevinin grafiği verilmiştir. Buna göre $f$'nin yerel minimum değeri kaçtır?
+- Sürekli $f$ fonksiyonunun türevinin grafiği şekildeki gibidir; $f'(1)$ tanımsızdır. Buna göre $f$'nin yerel ekstremum noktalarının apsisleri toplamı kaçtır?
+- Türevi $f'(x)=x(x-4)^2(x+2)^3$ olan $f$ fonksiyonunun yerel ekstremum noktalarının apsisleri toplamı kaçtır?
+- $f(x)=2x^3-3x^2-12x+5$ olmak üzere $f(x)=k$ denkleminin üç farklı gerçek kökü olmasını sağlayan kaç tane $k$ tam sayısı vardır?
+- $f(x)=x^3-6x^2+9x+1$ fonksiyonunun grafiğinde yerel maksimum noktası ile yerel minimum noktasını birleştiren doğrunun eğimi kaçtır?
+- $f(x)=\dfrac{x^2+3}{x-1}$ fonksiyonunun yerel maksimum değeri kaçtır?
+- Bir öğrenci $f(x)=x^4-4x^3+2$ için tablodaki çözümü yapıyor. Bu fonksiyon için doğru sonuç aşağıdakilerden hangisidir?
+- Gerçek sayılarda tanımlı bir $f$ fonksiyonu için hangileri daima doğrudur? I. $f'(a)=0$ ise $x=a$'da yerel ekstremum vardır. II. $f$, $a$'da türevli ve yerel ekstremumluy
+- Şekilde $f(x)=x^3+ax^2+bx+c$ eğrisine $A$ noktasında çizilen teğet verilmiştir ($B$ teğet üzerindedir). $f$'nin yerel minimumu $x=2$'de olduğuna göre yerel maksimum değer
+- $f(x)=3x^4-8x^3+6kx^2$ fonksiyonunun yalnız bir tane yerel ekstremum noktası olmasını sağlayan $k$ değerlerinin tamamı aşağıdakilerden hangisidir?
+- $[-3, 6]$ aralığında sürekli $f$'nin türevinin grafiği verilmiştir ve $f(-3)<f(6)$'dır. $f$ mutlak maksimumunu $x=p$'de, mutlak minimumunu $x=r$'de aldığına göre $p-r$ ka
+- (harman) $\lim\limits_{x\to4}\log_2\left(\dfrac{x^2-16}{x-4}\right)$ limitinin değeri kaçtır?
+- (harman) $\lim\limits_{x\to0}\dfrac{1-\cos2x}{3\sin^2x}$ limitinin değeri kaçtır?
+- (harman) $x<2$ için $f(x)=2^{x+a}$, $x\ge2$ için $f(x)=x^2+12$ olarak tanımlanan $f$ fonksiyonu gerçek sayılarda süreklidir. Buna göre $f(0)+f(3)$ kaçtır?
+- (harman) Şekilde $y=\log_2x$ grafiği üzerinde $A$ ve $B$ noktaları verilmiştir. Pozitif terimli bir $(a_n)$ geometrik dizisinde $a_1$, $A$'nın apsisi; $a_3$, $B$'nin apsisidir. Bu
+- (harman) $k$ bir gerçek sayı olmak üzere $x<k$ için $f(x)=9^x$, $x\ge k$ için $f(x)=4\cdot3^x-3$ olarak tanımlanan $f$ fonksiyonu gerçek sayılarda süreklidir. $k$'nin alabileceği 
+- (harman) $(a_n)$ aritmetik dizisinde $a_1=3$'tür. $\lim\limits_{x\to a_4}\dfrac{x^2-(a_4)^2}{x-a_4}=30$ olduğuna göre dizinin ortak farkı kaçtır?
+- (harman) $\alpha$ ve $\beta$ dar açılardır. Tabloda pozitif terimli bir geometrik dizinin ilk üç terimi verilmiştir. $\tan\alpha=a_2$ ve $\tan\beta=a_3$ olduğuna göre $\tan(\alpha
+- (harman) $\log_{1/2}(\cos2x)=1$ denkleminin $[0,2\pi)$ aralığındaki köklerinin toplamı kaçtır?
+- (harman) Şekildeki $P_1$ noktasından başlayarak her $P_{n+1}$ noktası, $P_n$'nin orijin etrafında pozitif yönde $90^\circ$ döndürülüp $2$ birim sağa ötelenmesiyle bulunuyor. $P_{5
+- (harman) Genel terimi $a_n=2^{n-3}$ olan dizinin ilk $n$ teriminin çarpımı $1024$'ten büyüktür. Buna göre $n$ en az kaçtır?
+- (harman) $y=2^x$ grafiği $y$ eksenine göre yansıtılıp dikey doğrultuda ötelenerek şekildeki $g$ grafiği elde edilmiştir. Kesikli doğru grafiğin asimptotudur. Buna göre $g(-3)$ kaç
+- (harman) $f(x)=3^x$ fonksiyonunun ters fonksiyonu $g$'dir. Buna göre $g\left(f(2)\cdot f(5)\right)$ değeri kaçtır?
+- (harman) Bir aritmetik dizinin ilk terimi $\log_2 3$, ikinci terimi $\log_2 6$'dır. Buna göre bu dizinin $5$. terimi aşağıdakilerden hangisidir?
+- (harman) $0<x<\dfrac{\pi}{2}$ olmak üzere $2^{\sin x}=\sqrt2$ denkleminin çözümü aşağıdakilerden hangisidir?
+- (harman) $(a_n)$ bir aritmetik dizi ve $a_1=1$'dir. $f(x)=2^x$ olmak üzere $b_n=f(a_n)$ dizisi ortak çarpanı $8$ olan bir geometrik dizidir. Buna göre $a_4$ kaçtır?
+- (harman) $a>1$ için $f(x)=a^x$ grafiğinin $y$ eksenine göre yansıması $g$'nin grafiğidir. Şekildeki $A$ noktası $f$, $B$ noktası $g$ üzerindedir ve $|AB|=4$ birimdir. Buna göre $f
+- (harman) Pozitif terimli bir geometrik dizide $\log a_1+\log a_2+\log a_3+\log a_4+\log a_5=10$ olduğuna göre $a_3$ kaçtır?
+- (harman) $f(x)=\log_2x$ grafiği $x$ eksenine göre yansıtılıp yukarı ötelenerek şekildeki $g$ grafiği elde ediliyor. $g$ grafiği $A$ noktasından geçtiğine göre $x$ eksenini hangi a
+- (harman) İlk terimi $5$, ortak çarpanı $3$ olan geometrik dizinin $1000$'den büyük ilk terimi kaçıncı terimdir?
+- (harman) $2\cos x=-1$ denkleminin pozitif kökleri küçükten büyüğe sıralanarak $(a_n)$ dizisi oluşturuluyor. Buna göre $a_5$ kaçtır?
+- (harman) $\dfrac{9^{\cos^2x}}{3}=\sqrt3$ denkleminin $(0,\pi)$ aralığında iki kökü vardır. Büyük kök ile küçük kökün farkı kaçtır?
+- (harman) Ortak farkı pozitif olan bir aritmetik dizide $a_1+a_2+a_3=6$ ve $2^{a_1}+2^{a_2}+2^{a_3}=21$ olduğuna göre $a_{10}$ kaçtır?
+- (harman) Her nokta önce $y=x$ doğrusuna göre yansıtılıp sonra $2$ birim sağa ötelenerek bir sonraki nokta bulunuyor. Şekilde $P_1$, $P_2$ ve $P_3$ noktaları verilmiştir. Buna göre
+- (harman) $f(x)=\log_2x$ grafiği sola ötelenerek $g$ grafiği elde ediliyor. Şekilde iki grafik gösterilmiştir. $x=4$ doğrusu üzerinde grafikler arasındaki uzaklık $2$ birimdir. Bun
+- (harman) İlk terimi $\sin15^\circ$, ortak çarpanı $2\cos15^\circ$ olan geometrik dizinin ikinci terimi kaçtır?
+- (harman) $\log_2\left(\sin70^\circ\cos25^\circ-\cos70^\circ\sin25^\circ\right)$ ifadesinin değeri kaçtır?
+- (harman) $f(x)=4^x$ olduğuna göre $f\left(\cos^2 22{,}5^\circ-\sin^2 22{,}5^\circ\right)$ değeri kaçtır?
+- (harman) $x$ dar açı olmak üzere, bir geometrik dizinin ilk iki terimi sırasıyla $\sin x$ ve $\sin2x$'tir. Dizinin ortak çarpanı $\dfrac65$ olduğuna göre üçüncü terimi kaçtır?
+- (harman) Şekildeki $A(4,3)$ noktası orijin etrafında pozitif yönde (saat yönünün tersine) $45^\circ$ döndürülüyor. Elde edilen noktanın ordinatı kaçtır?
+- (harman) Genel terimi $a_n=\sin(15n^\circ)\cdot\cos(15n^\circ)$ olan dizinin ilk $6$ teriminin toplamı kaçtır?
+- (harman) $a$ ve $b$ dar açılar, $a+b=45^\circ$, $\tan a=2^x$ ve $\tan b=\dfrac35$ olduğuna göre $x$ kaçtır?
+- (harman) Orijin etrafında yapılan bir dönme, şekildeki $A(7,1)$ noktasını $A'(5,5)$ noktasına taşıyor. Aynı dönme $B(10,0)$ noktasını hangi noktaya taşır?
+- (harman) Bir $ABC$ üçgeninde $m(\widehat A)<m(\widehat B)<m(\widehat C)$ olup açı ölçüleri bu sırayla bir aritmetik dizi oluşturuyor. $\cos(C-A)=\dfrac14$ olduğuna göre $\tan A\cd
+- (harman) Şekildeki $y=\cos x$ grafiği $\dfrac\pi3$ birim sağa ötelenerek $y=g(x)$ grafiği elde ediliyor. $g(x)=\dfrac12$ denkleminin $[0,2\pi)$ aralığındaki köklerinin toplamı kaç
+- (harman) $\log_3(\tan x)=\dfrac12$ denkleminin $[0,2\pi)$ aralığındaki köklerinin toplamı kaçtır?
+- (harman) Şekildeki $y=\cos x$ grafiği $x$ eksenine göre yansıtılıp $1$ birim yukarı ötelenince $y=g(x)$ grafiği oluşuyor. $g(x)=\sin^2x$ denkleminin $[0,2\pi)$ aralığında kaç fark
+- (harman) $\cos2x$, $\sin x$ ve $\dfrac12$ sayıları bu sırayla bir aritmetik dizinin ardışık üç terimidir. Bu koşulu sağlayan $x\in[0,2\pi)$ değerlerinin toplamı kaçtır?
+- (harman) $4^{\sin^2x}\cdot2^{\sin x}=2$ denkleminin $[0,2\pi)$ aralığındaki köklerinin toplamı kaçtır?
+- (harman) $\log_3\left(4\sin^2x\right)=1$ denkleminin $\left[0,\dfrac{3\pi}{2}\right)$ aralığındaki köklerinin toplamı kaçtır?
+- (harman) $A(\tan x,\,1)$ noktası orijin etrafında pozitif yönde $90^\circ$ döndürülünce elde edilen nokta, şekildeki $y=x+1+\sqrt3$ doğrusu üzerinde oluyor. $x\in[0,2\pi)$ değerle
+- (harman) İlk terimi $4\cos^2x$, ortak farkı $2\sin x$ olan aritmetik dizinin ilk $4$ teriminin toplamı $18$'dir. Bu koşulu sağlayan $x\in[0,2\pi)$ değerlerinin toplamı kaçtır?
+- (harman) Şekildeki $f(x)=\sin x$ grafiği $\dfrac\pi3$ birim sola ötelenerek $g$ elde ediliyor. $f(x)+g(x)=0$ denkleminin $[0,2\pi)$ aralığındaki köklerinin toplamı kaçtır?
+- (harman) Şekildeki $y=4^x$ grafiğinin ordinatı $8$ olan noktası orijine göre yansıtılıyor. Elde edilen noktanın koordinatları toplamı kaçtır?
+- (harman) Şekildeki $P_1(2,5)$ noktasından başlanarak her nokta, bir öncekine $(x,y)\to(x+3,\,y-2)$ ötelemesi uygulanarak elde ediliyor. Buna göre $P_{10}$ noktasının koordinatları
+- (harman) Şekildeki $f(x)=2^x$ grafiği $y$ eksenine göre yansıtılıp ardından $4$ birim sağa ötelenerek $y=g(x)$ grafiği elde ediliyor. $f$ ile $g$ grafiklerinin kesim noktasının or
+- (harman) Şekildeki $y=3^x$ grafiği $y=x$ doğrusuna göre yansıtılıyor, sonra $2$ birim sola ötelenerek $y=h(x)$ grafiği elde ediliyor. Buna göre $h(7)$ kaçtır?
+- (harman) İlk terimi $4$, ortak farkı $3$ olan $(a_n)$ aritmetik dizisi için $(n,a_n)$ noktaları $x$ eksenine göre yansıtılıp $40$ birim yukarı öteleniyor. Görüntüsü $x$ ekseninin 
+- (harman) $\theta$ dar açı olmak üzere şekildeki $P(4,0)$ noktası orijin etrafında pozitif yönde $\theta$ kadar döndürülüp $2$ birim yukarı öteleniyor. Son noktanın ordinatı $4$ ol
+- (harman) Şekildeki $y=2^x$ grafiği $m$ birim sağa ve $n$ birim yukarı ötelenince elde edilen $y=g(x)$ grafiği $(3,5)$ ve $(5,11)$ noktalarından geçiyor. Buna göre $g(6)$ kaçtır?
+- (harman) Şekildeki $y=x^2$ parabolü $r>0$ birim sağa ve $k$ birim yukarı ötelenince $y=g(x)$ parabolü oluşuyor. $r$, $k$, $12$ sayıları bu sırayla aritmetik dizidir ve $g(0)=11$'d
+- (harman) İlk terimi $3$ ve ikinci terimi $24$ olan bir geometrik dizinin $a_{n}$ terimleri için $b_{n}=\log_{2}a_{n}$ dizisinin ortak farkı kaçtır?
+- (harman) Şekilde $f(x)=a^{x}$ fonksiyonunun grafiği ve grafik üzerindeki $A$ noktası verilmiştir. $a_{n}=f(n)$ ($n\in\mathbb{Z}^{+}$) olarak tanımlanan dizinin ilk $4$ teriminin t
+- (harman) $a_{1}=3$ ve ortak çarpanı $2$ olan geometrik dizinin ilk $n$ teriminin toplamı $3\,069$ olduğuna göre $n$ kaçtır?
+- (harman) $f(x)=2^{x+1}-3$ ve $g(x)=f^{-1}(x)$ olduğuna göre $g(13)+g(5)$ kaçtır?
+- (harman) $\log_{2}(x-1)$, $\log_{2}(x+1)$ ve $\log_{2}(4x-4)$ sayıları bu sırayla bir aritmetik dizinin ardışık terimleridir. Buna göre $x$ kaçtır?
+- (harman) $\log_2\left(\sin15^\circ\cos15^\circ\right)$ işleminin sonucu kaçtır?
+- (harman) Bir aritmetik dizinin ilk terimi $a_1=\cos50^\circ\cos5^\circ+\sin50^\circ\sin5^\circ$, ortak farkı $d=\sin50^\circ\cos20^\circ-\cos50^\circ\sin20^\circ$ olduğuna göre $a
+- (harman) $4^{\sin x}-3\cdot2^{\sin x}+2=0$ denkleminin $[0,2\pi)$ aralığındaki köklerinin toplamı kaçtır?
+- (harman) $0<x<\dfrac\pi2$ olmak üzere $\log_2(\sin x)+\log_2(\cos x)=-2$ denkleminin köklerinin toplamı kaçtır?
+- (harman) $0<x<\dfrac\pi2$ olmak üzere $\dfrac14,\ \sin x,\ \cos^2x$ sayıları bu sırayla bir geometrik dizinin ardışık üç terimidir. Buna göre $\sin2x$ kaçtır?
+
+## Onaylanan ölçü (düzeyi, dili, hata yazımını örnek al; konusu farklı olabilir)
+{"s": "Bir depodaki su hacminin zamana göre değişim hızı $V'(t)$'nin $0\\le t\\le 9$ (saat) aralığındaki grafiği verilmiştir. Depodaki su miktarı toplam kaç saat boyunca azalmaktadır?", "o": ["$\\dfrac{9}{2}$", "$5$", "$2$", "$4$", "$7$"], "dogru": "$5$", "hata": ["$V'$ grafiğinin alçaldığı süreyi suyun azaldığı süre sanır.", "DOĞRU", "Azalmanın başladığı anı süre olarak verir.", "Suyun arttığı toplam süreyi hesaplar.", "Azalmanın bittiği anı süre olarak verir."], "a": "Su, $V'(t)<0$ iken azalır. Grafik $t=2$ ile $t=7$ arasında eksenin altındadır; süre $5$ saattir."}
+{"s": "$f(x)=2x^3-3x^2-12x+5$ olmak üzere $f(x)=k$ denkleminin üç farklı gerçek kökü olmasını sağlayan kaç tane $k$ tam sayısı vardır?", "o": ["$28$", "$11$", "$27$", "$26$", "$2$"], "dogru": "$26$", "hata": ["Yerel değerlere eşit olan $k=-15$ ve $k=12$'yi de sayar.", "Yalnız pozitif tam sayıları sayar.", "Uç değerlerin farkı $27$'yi tam sayı adedi sanır.", "DOĞRU", "Yerel değerler yerine $-1$ ve $2$ apsisleri arasını sayar."], "a": "Yerel maksimum $f(-1)=12$, yerel minimum $f(2)=-15$. Üç kök için $-15<k<12$ olmalı; $26$ tam sayı vardır."}
+{"s": "Şekilde $f(x)=x^3+ax^2+bx+c$ eğrisine $A$ noktasında çizilen teğet verilmiştir ($B$ teğet üzerindedir). $f$'nin yerel minimumu $x=2$'de olduğuna göre yerel maksimum değeri kaçtır?", "o": ["$-9$", "$-1$", "$-\\dfrac{3}{2}$", "$\\dfrac{7}{2}$", "$\\dfrac{9}{2}$"], "dogru": "$\\dfrac{9}{2}$", "hata": ["Yerel minimum değeri $f(2)$'yi hesaplar.", "Değer yerine yerel maksimum noktasının apsisini verir.", "Bulduğu $a$ katsayısını sorulan değer sanır.", "Sabit terim $c$'yi hesaba katmaz.", "DOĞRU"], "a": "Teğetten $c=1$, $b=f'(0)=-6$. $f'(2)=12+4a-6=0$ ise $a=-\\dfrac32$. Yerel maksimum $f(-1)=\\dfrac92$."}
