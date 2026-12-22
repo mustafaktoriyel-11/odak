@@ -1,0 +1,235 @@
+# Tip listesi B: 7. sınıf, 38 soru. "z" sütunundaki her sayı bir soru demektir (3 sayı = 3 soru). En az 24'ünde şekil, grafik ya da tablo olsun.
+SINIR (hepsi): Pisagor, kareköklü sayı, benzerlik, trigonometri, $\pi$'li denklem çözme zinciri, silindir/koni, kiriş ve daire kesmesi (dairenin kirişle ayrılan parçası), teğet kuralları, koordinat, açıortay teoremi, ağırlık merkezi 2:1 YOK. Pisagor gerektiren uzunluğu kökte ver. $r^2$ bulunursa tam kare olsun ("hangi sayının kendisiyle çarpımı").
+Ek kurallar (önceki partilerde çıkan hatalar):
+- Şekil cevabı göstermesin; ölçüler şekille orantılı olsun. Şekle bakıp sayarak ya da ölçerek bulunan cevap olmasın. Kökte adı geçen her nokta şekilde olsun.
+- Her yanlış şıkkı hata cümlesinden yeniden hesapla; hata cümlesi o sayıyı gerçekten versin.
+- Aynı tipteki sorular farklı durum ve farklı düşünme istesin; yalnız sayı değiştirme. Alakasız hikâye, süs şekli olmasın.
+- Kök tek başına okunduğunda belirsiz kalmasın; istenen bölgeyi ("boyalı bölge") ve birimi açıkça yaz.
+- ZATEN VAR listesindeki soruların durumunu ve düşünme yolunu tekrarlama.
+- "zorluk" alanına 1-3 sayısı, "konular" alanına kimlik listesi yazılır; ikisini karıştırma.
+- $\pi$ sayısal kullanılacaksa kökün sonunda değeri yaz: "($\pi=3$ alınız.)", bazılarında $3{,}14$ ya da $\dfrac{22}{7}$. Cevap $\pi$ cinsindense "kaç $\pi$" deme, şıkları $16\pi$ biçiminde ver. Sayısal ile $\pi$'li şıkkı aynı soruda karıştırma. "Çemberin uzunluğu / dairenin çevresi" ile "dairenin alanı" sözlerini doğru kullan.
+- Yalnız formülde yerine koyma sorusu en çok 4 tane olsun; gerisi ilişki, parçalama, karşılaştırma, tersten düşünme.
+
+## 7.8.3 Eşkenar dörtgen ve yamuğun alanı
+İçerik: eşkenar dörtgen = $\dfrac{e\cdot f}{2}$ (köşegenler dik ve birbirini ortalar; dört eş dik üçgen; köşegenlerin kurduğu dikdörtgenin yarısı) ve bir kenar × o kenara ait yükseklik; yamuk = $\dfrac{(a+c)\cdot h}{2}$ (köşegenle iki üçgene ayırma, iki eş yamuktan paralelkenar). Hatalar: 2'ye bölmeyi unutma; yarım köşegeni köşegen sanma; yan kenarı yükseklik sanma; tabanları çarpma; yalnız bir tabanı kullanma. "geo" şeklinde köşeleri ölçülere göre yerleştir; yamuk ve eşkenar dörtgen gerçekten öyle olsun.
+- F1 | z 1,1,2 | Köşegen uzunluklarından eşkenar dörtgenin alanı (yarım köşegen verilmesi de).
+- F2 | z 1,2 | Parçalama/tamamlama: bağıntının nereden geldiği, dikdörtgen ya da paralelkenarla ilişkisi.
+- F3 | z 1,1,2,2 | Yamuğun alanı: fazladan yan kenar verilmesi, dik yamuk, köşegenin ayırdığı iki üçgen.
+- F4 | z 2,2,3 | Tersten: alandan köşegen, taban, yükseklik; eşkenar dörtgende kenara ait yükseklik.
+- F5 | z 2,2 | Kareli zeminde ("kareli") ya da birleşik şekilde alan.
+- F6 | z 2,3 | Bir uzunluk değişince alan nasıl değişir; öğrenci iddiasını değerlendirme.
+## 7.7 ikinci tur (7.8 bilgisi KULLANILMAZ)
+- G1 | z 1,2,3 | `konu` 7.7.2: tek bilinmeyenli denklem/eşitsizlik problemi; ZATEN VAR'dakilerden farklı durum.
+- G2 | z 1,2 | `konu` 7.7.3: karşı örnek; harfli kısa gerekçe (harf tam sayı, kökte yaz).
+- G3 | z 2 | `konu` 7.7.4: algoritma ("kod" ya da "akis"); koşul, döngü yok.
+## Harman: 4 soru | z 1,1,2,2 | tip "H1"-"H4"
+7.8.1 ile daha önce işlenmiş EN AZ BİR konuyu birleştirir; 7.8.2 ve 7.8.3 KULLANILMAZ. `konular` içinde "7.8.1" var.
+## Harman: 8 soru | z 1,2,2,2,2,2,3,3 | tip "H5"-"H12"
+7.8.2 ile daha önce işlenmiş EN AZ BİR konuyu birleştirir; 7.8.3 KULLANILMAZ. `konular` içinde "7.8.2" var.
+## Harman: 4 soru | z 1,2,2,3 | tip "H13"-"H16"
+7.8.3 ile daha önce işlenmiş EN AZ BİR konuyu birleştirir. `konular` içinde "7.8.3" var.
+## Bütün harmanlar için
+Tek, kısa ve doğal bir soru; ikinci bilgi birincisi olmadan kullanılamasın. `konu` ASIL konunun kimliği; ayrıca `konular`: kullanılan bütün konu kimliklerinin listesi. Öbür konular: 7.3.1 veri/daire grafiği, ortalama; 7.4.1 yansıma; 7.4.2 orta dikme, açıortay; 7.5.1 kenarortay, açıortay, yükseklik; 7.6.1 oran; 7.6.3 doğru orantı; 7.7.1 cebirsel ifade; 7.7.2 denklem/eşitsizlik; 7.9.1 olasılık (daireye atış değil: çark, eş olmayan dilimde "alanla orantılı" açıkça yazılırsa); 7.2.4 hacim; 7.1.4 rasyonel sayılar. Her biri en çok 2 kez. Harmandaki daire sorularında yalnız $\pi$'yi kökte ver, kalıp soru olmasın.
+
+## ZATEN VAR (bunlara benzer yazma)
+- $200$ cm'lik bir kurdeleden her biri $x$ cm olan $5$ eş parça kesilince geriye $35$ cm kurdele kalıyor. Bu duruma uygun denklem hangisidir?
+- Boyu $40$ cm olan bir fidan her ay $6$ cm uzuyor. Bu fidanın boyunun $n$ ay sonra $94$ cm olduğunu anlatan denklem hangisidir?
+- A bidonunda $x$ litre, B bidonunda A'dakinin $2$ katından $3$ litre fazla su vardır. A'dan B'ye $4$ litre su aktarılınca B'deki su, A'da kalanın $3$ katı oluyor. Uygun de
+- Terazi dengededir. $x$ yazılı kutular özdeştir, sayılar kilogram cinsinden kütleyi gösterir. Aşağıdaki işlemlerden hangisi yapılırsa denge kesinlikle korunur?
+- Terazi dengededir. $x$ yazılı kutular özdeştir, sayılar kilogram cinsinden kütleyi gösterir. Aşağıdakilerden hangisi yapılırsa denge BOZULUR?
+- $\dfrac{2x}{5}-3=7$ denkleminde iki yana sırayla aynı işlemler uygulanarak $x$ yalnız bırakılacaktır. Hangi işlem sırası bunu doğru yapar?
+- $3x+5=17$ eşitliği veriliyor. $x$'i bulmadan, eşitliğin iki yanında aynı işlemler yapılarak $6x+15$ ifadesinin değeri aranıyor. Bu değer kaçtır?
+- $8x-4=5x+17$ denkleminin çözümü kaçtır?
+- $3(x-2)=x-14$ denkleminin çözümü kaçtır?
+- $\dfrac{x}{3}+2=\dfrac{x}{2}-1$ denklemini sağlayan $x$ değeri kaçtır?
+- $0{,}4(x+5)=0{,}9x-2{,}5$ denkleminin çözümü kaçtır?
+- İki kavanozda toplam $74$ bilye vardır. Birinci kavanozda ikinciden $12$ bilye fazladır. İkinci kavanozda kaç bilye vardır?
+- İki depoya, tabloda verilen başlangıç miktarlarının üzerine aynı anda su akıtılmaya başlanıyor; her musluk hep aynı hızla akıyor. Depolardaki su miktarları eşit olduğunda
+- $90$ fidan üç sıraya dikiliyor. İkinci sıraya birincinin $2$ katı, üçüncü sıraya ikinciden $10$ fazla fidan dikiliyor. Üçüncü sıraya kaç fidan dikilmiştir?
+- $20$ soruluk bir yarışmada her doğru cevap $5$ puan kazandırıyor, her yanlış cevap $3$ puan sildiriyor. Bütün soruları cevaplayan bir yarışmacı $52$ puan aldığına göre ka
+- Bir bisikletçi birinci gün yolun $\dfrac14$'ünden $6$ km fazlasını, ikinci gün kalan yolun yarısından $3$ km fazlasını gidiyor. Geriye $12$ km kaldığına göre yolun tamamı
+- Bir gösteride tablodaki fiyatlarla toplam $120$ bilet satılıyor. Öğrenci biletlerinden gelen para, tam biletlerden gelen paradan $800$ TL fazladır. Toplam bilet geliri ka
+- Bir öğrenci $6x-7=2x+9$ denklemini tablodaki adımlarla çözüyor. İlk hata hangi adımda yapılmıştır?
+- Bir öğrenci $3(2x-1)-(x-4)=21$ denklemini tablodaki adımlarla çözüyor. İlk hatanın yapıldığı adım ve denklemin doğru çözümü hangisidir?
+- Bir öğrenci $\dfrac{x}{2}-\dfrac{x-1}{3}=4$ denklemini tablodaki adımlarla çözüyor. Bu çözüm için aşağıdakilerden hangisi doğrudur?
+- Aşağıdaki eşitliklerden hangisi $x$'in her değeri için doğrudur?
+- $5(x-2)+3=5x-\square$ eşitliği $x$'in her değeri için doğru ise $\square$ yerine hangi sayı yazılmalıdır?
+- $4(x+1)-x=k\cdot x+10$ eşitliğini sağlayan hiçbir $x$ değeri yoktur ($k$ bir sayıdır). Aynı $k$ sayısı için $5(x-k)=2x+4k$ denklemini sağlayan $x$ kaçtır?
+- Şekildeki ABCD dikdörtgeninde $|AB|=(x+4)$ cm ve $|BC|=x$ cm'dir. Dikdörtgenin çevresi $32$ cm olduğuna göre $|AB|$ kaç santimetredir?
+- Şekilde A, O ve D noktaları aynı doğru üzerindedir. Açı ölçüleri derece cinsinden yazılmıştır. Bu açıların en büyüğü kaç derecedir?
+- Şekildeki ABC üçgeninde $|AB|=|AC|=(2x+1)$ cm ve $|BC|=(x+4)$ cm'dir. Üçgenin çevresi $41$ cm olduğuna göre $|AB|$ kaç santimetredir?
+- Bir yük asansörü en çok $450$ kg taşıyabiliyor. Kütlesi $70$ kg olan bir görevli, yanına $x$ kg yük alarak asansöre biniyor. Asansörün taşıma sınırının aşılmadığını hangi
+- Elif bu hafta en az $200$ dakika yürümek istiyor. Hafta içinde $5$ gün, her gün $t$ dakika; hafta sonunda da bir kez $35$ dakika yürüyecek. Hedefe ulaşmasını hangi eşitsi
+- Bir $x$ sayısının $3$ katının $7$ eksiği, aynı sayının $4$ fazlasının $2$ katından büyüktür. Bu durum hangi eşitsizlikle yazılır?
+- Bir araç en çok $1200$ kg yük taşıyor. Araca tablodaki büyük kolilerden $18$ tane yüklendikten sonra $k$ tane de küçük koli yüklenecek. Sınırın aşılmaması koşulu hangisid
+- $-4x>28$ eşitsizliğinin çözümü hangisidir?
+- $7x-3\ge 4x+12$ eşitsizliğini sağlayan en küçük tam sayı kaçtır?
+- $2(3-x)>x+18$ eşitsizliğinin çözümü hangisidir?
+- $7-\dfrac{x}{2}\le\dfrac{x}{4}+1$ eşitsizliğinin çözümü hangisidir?
+- Bir taşıma dronunda $2$ kg'lik bir kasaya her biri $1{,}5$ kg olan paketler konuyor. Kasa ile paketlerin toplam kütlesi en çok $14$ kg olabildiğine göre kasaya en çok kaç
+- Bir öğrencinin ilk üç sınav puanı $78$, $91$ ve $82$'dir. Dört sınavın aritmetik ortalamasının en az $85$ olması için dördüncü sınavdan en az kaç almalıdır? (Puanlar tam 
+- Bir oyun salonunda giriş ücreti $65$ TL'dir ve her oyun için ayrıca $18$ TL ödenir. $400$ TL'si olan Arda giriş yaptıktan sonra en çok kaç oyun oynayabilir?
+- $900$ L su bulunan bir depodan dakikada hep $35$ L su kullanılıyor. Depoda $200$ L'den az su kalınca uyarı ışığı yanıyor. Işığın yandığı ilk tam dakika sonu kaçıncıdır?
+- İki yazıcının hazırlık süreleri ve bir sayfayı basma süreleri tabloda verilmiştir. En az kaç sayfalık bir işi A yazıcısı, B yazıcısından daha kısa sürede tamamlar?
+- Dikdörtgen bir bahçenin uzun kenarı kısa kenarından $11$ m fazladır. $3$ m'lik giriş boş bırakılarak çevresine en çok $140$ m tel çekiliyor. Kenarlar metre olarak tam say
+- $2x+3=11$ denkleminin çözümü $4$'tür. Ali, “$4$ sayısı $2x+3<11$ eşitsizliğini de sağlar.” diyor. Ali'nin söylediği için hangisi doğrudur?
+- Zeynep, “$-2x\le 10$ eşitsizliğinde $-2$'ye bölünce yön değişir, sınır da dahil olmaktan çıkar; çözüm $x>-5$ olur.” diyor. Bu iddia için hangisi doğrudur?
+- İki depodaki su tablodaki gibi hep aynı hızla boşaltılıyor. Boşaltma aynı anda başlıyor. M deposunda K deposundakinden en az $35$ L fazla su olduğu ilk tam dakika kaçıncı
+- I. $4x-1=19$ denkleminin çözümü $x=5$'tir. II. $19<4x-1$ eşitsizliğinin çözümü $x>5$'tir. III. $1-4x<-19$ eşitsizliğinin çözümü $x<5$'tir. Bu ifadelerden hangileri doğrud
+- Tabloda ardışık iki tek sayının toplamları verilmiştir. Tablodaki bütün örneklerin desteklediği varsayım hangisidir?
+- Ece birkaç tek sayıyı kendisiyle çarpıp sonuçtan $1$ çıkarıyor. Tablodaki bütün örneklerin desteklediği varsayım hangisidir?
+- Şekilde bir nokta örüntüsünün ilk üç adımı verilmiştir. Üç adımın da desteklediği varsayım hangisidir?
+- “$5$'e tam bölünen her sayı $10$'a da tam bölünür.” iddiasının yanlış olduğunu aşağıdaki sayılardan hangisi gösterir?
+- “Her rasyonel sayının kendisiyle çarpımı, o sayıdan büyüktür.” iddiasını aşağıdakilerden hangisi çürütür?
+- Mert, “$n$ tek sayı ise $3n+2$ asal sayıdır.” diyor. Tablodaki $n$ değerlerinden hangileri bu iddiayı çürütür?
+- $n$ bir tam sayıdır. Ardışık üç çift sayının en küçüğü $2n$ ise diğer ikisi aşağıdakilerden hangisidir?
+- “Herhangi iki tek sayının toplamı çifttir.” önermesini ispatlamak için iki tek sayı nasıl gösterilmelidir? ($k$ ve $m$ tam sayıdır.)
+- $n$ bir tam sayıdır. $3$'ün ardışık üç katından en küçüğü $3n$'dir. Bu üç sayının toplamı için hangisi $n$'nin her değerinde doğrudur?
+- Tabloda “Bir çift sayı ile bir tek sayının toplamı tektir.” önermesinin ispatı verilmiştir ($k$, $m$ tam sayı). $3.$ adıma ne yazılmalıdır?
+- Can, ardışık üç tek sayının toplamının her zaman $6$'nın katı olduğunu tablodaki adımlarla “ispatlıyor” ($k$ tam sayı). Hata hangi adımdadır ve nedir?
+- $n$ pozitif tam sayıdır. “$n$'den başlayan ardışık altı tam sayının toplamı $6$'nın katıdır.” önermesi için hangisi doğrudur?
+- $n$ tam sayı olmak üzere hangileri her zaman doğrudur? I. $n$'den başlayan ardışık $3$ sayının toplamı $3$'ün katıdır. II. Ardışık $4$ sayının toplamı $4$'ün katıdır. III
+- $n$ bir tam sayıdır. “En küçüğü $n$ olan ardışık üç tam sayının toplamı $6$'nın katıdır.” önermesi için hangisi doğrudur?
+- Şekildeki akış şemasında başlangıç sayısı olarak $-7$ alınırsa hangi sayı yazılır?
+- Aşağıdaki algoritmada $\dfrac34$ sayısı seçilirse yazılan sonuç kaç olur?
+- Aşağıdaki algoritma önce $-8$ sayısı için çalıştırılıyor. Yazılan sonuç, algoritmaya yeni girdi olarak veriliyor. İkinci çalıştırmada hangi sayı yazılır?
+- Şekildeki akış şemasına $x$ sayısı girildiğinde yazılan ifade hangisidir?
+- Aşağıdaki algoritmaya $x$ sayısı girildiğinde yazılan sonucu hangi ifade gösterir?
+- Aşağıdaki algoritma, her girdi için aynı sonucu veren daha kısa bir algoritmayla değiştirilecektir. Kısa algoritmanın işlemi hangisi olmalıdır?
+- $3(x+4)-2$ ifadesini hesaplayan algoritmanın adımları tabloda karışık sırada verilmiştir. Doğru sıra hangisidir?
+- Aşağıdaki algoritmanın her $x$ girdisi için $-2x-9$ sonucunu vermesi isteniyor. $2.$ adıma hangisi yazılmalıdır?
+- Zeynep, $x=-4$ için $6-2\cdot(x+7)$ ifadesinin değerini tablodaki adımlarla hesaplıyor. Hata hangi adımdadır ve doğrusu nedir?
+- Şekildeki akış şemasında yazılan sonuç $-4$ olduğuna göre başlangıçta alınan sayı kaçtır?
+- Tabloda A ve B algoritmalarının adımları verilmiştir. İki algoritmaya aynı sayı girildiğinde aynı sonuç yazılıyor. Girilen sayı kaçtır?
+- A otoparkı ücreti şekildeki algoritmayla hesaplıyor. B otoparkında ücret, saat sayısının $18$ katından $10$ TL fazladır. A'da $120$ TL ödenen süre kadar B'de kalan araç k
+- (harman) Şekildeki kare prizmanın taban ayrıtı $6$ cm'dir. Prizmanın bütün ayrıtlarının uzunlukları toplamı $100$ cm olduğuna göre yüksekliği kaç santimetredir?
+- (harman) Şekildeki DEF üçgeni, ABC üçgeninin d doğrusuna göre yansımasıdır; A, B, C noktalarının görüntüleri sırasıyla D, E, F'dir. $|AB|=(2x+3)$ cm ve $|DE|=17$ cm olduğuna göre 
+- (harman) Taban ayrıtları $8$ cm ve $5$ cm olan dikdörtgenler prizması biçiminde bir kutu yapılacaktır. Yüksekliği santimetre olarak tam sayı olan kutunun hacmi $300$ cm$^3$'ten fa
+- (harman) Tabanı $20$ cm $\times$ $15$ cm olan dikdörtgenler prizması biçimindeki kapta bir miktar su vardır. Kaba $1{,}5$ L daha su eklenince kaptaki su miktarı $3{,}6$ L oluyor. 
+- (harman) Şekildeki kapalı dikdörtgenler prizmasının taban ayrıtları $6$ cm ve $4$ cm, yüzey alanı $148$ cm$^2$'dir. Bu prizmanın hacmi kaç cm$^3$'tür?
+- (harman) Şekilde d doğrusu $[AB]$'nin orta dikmesidir ve P noktası d üzerindedir. $|PA|=(5x-7)$ cm, $|PB|=(2x+14)$ cm olduğuna göre $|PB|$ kaç santimetredir?
+- (harman) Şekilde $[OC$, AOB açısının açıortayıdır. $m(\widehat{AOC})=(3x+4)^\circ$ ve $m(\widehat{COB})=(5x-20)^\circ$ olduğuna göre $m(\widehat{AOB})$ kaç derecedir?
+- (harman) Şekildeki ABC üçgeninde $[AD]$ kenarortaydır. $|BD|=(2x+1)$ cm ve $|DC|=(x+5)$ cm olduğuna göre $|BC|$ kaç santimetredir?
+- (harman) Şekildeki ABC üçgeninde $[AD]$ açıortaydır. $m(\widehat{BAD})=(2x-3)^\circ$, $m(\widehat{DAC})=(x+14)^\circ$ ve $m(\widehat{ABC})=50^\circ$ olduğuna göre $m(\widehat{ACB}
+- (harman) Dikdörtgenler prizması biçimindeki iki kabın taban alanları ve su yükseklikleri (cm) tablodadır. A kabından B kabına kaç litre su aktarılırsa iki kaptaki su yükseklikleri
+- (harman) Taban ayrıtı $5$ cm olan kapalı bir kare prizma yapılacaktır. Yüksekliği santimetre olarak tam sayıdır ve yüzey alanı en çok $400$ cm$^2$'dir. Bu prizmanın hacmi en çok k
+- (harman) ABC üçgeninde $[BC]$'nin orta dikmesi pergel ve cetvelle çizilip $[BC]$'yi kestiği D noktası A ile birleştiriliyor. $|BD|=(3x-1)$, $|DC|=(x+9)$, $|AB|=(2x+6)$ ve $|AC|=24
+- (harman) Beş sütunlu bir yapının üstten görünümünde sayılar, o karedeki küp sayısıdır; alt kenar öndür. Sütunlardaki küp sayılarının aritmetik ortalaması $2$ olduğuna göre yapının
+- (harman) Üstten görünümü verilen yapıdaki sayılar küp sayılarıdır. Her eş küpün kütlesi $(x+2)$ gramdır. Yapıyı, her ayrıtında $3$ küp bulunan büyük bir küpe tamamlamak için eklen
+- (harman) Açınımı verilen dikdörtgenler prizmasında iki taban alanının toplamının, dört yan yüzün alanları toplamına oranı kaçtır?
+- (harman) Şekildeki kapalı dikdörtgenler prizması, tabanına paralel tek bir kesikle iki küçük prizmaya ayrılıyor (ayrıt uzunlukları cm). İki parçanın yüzey alanları toplamı kaç cm$
+- (harman) Şekildeki K yapısı eş küplerden oluşuyor; her küpün altı doludur ve gizli sütun yoktur. Aynı küplerden yapılan L yapısının hacminin K'nin hacmine oranı $\dfrac32$'dir. L 
+- (harman) Şekildeki prizmanın içi, hacmi $1$ cm$^3$ olan küplerle boşluksuz doldurulmuştur; ayrıtlar boyunca küp sayıları verilmiştir. Prizmadan $2x$ küp alınırsa kalan küplerin to
+- (harman) Taban ayrıtları $1{,}6$ dm ve $2{,}5$ dm olan dikdörtgenler prizması biçimindeki kutunun yüksekliği, dm cinsinden sayı doğrusundaki K noktasına karşılık gelen sayıdır. Ku
+- (harman) Şekildeki dikdörtgenler prizması biçimindeki kap tamamen su doludur. Suyun $\dfrac23$'ü kaç litredir?
+- (harman) Tabanı $30$ cm $\times$ $20$ cm olan dikdörtgenler prizması biçimindeki boş kaba, hep aynı hızla su akıtılıyor. Grafik kaptaki su miktarını (L) zamana (dk) göre gösteriyo
+- (harman) Hacmi $360$ cm$^3$ olan şekildeki kutunun yalnız dört yan yüzü etiketle tamamen kaplanacaktır. Etiket kâğıdının $1$ dm$^2$'si $0{,}8$ TL'dir. Bir kutunun etiketi kaç TL t
+- (harman) Bir dikdörtgenler prizmasının taban ayrıtlarının oranı $\dfrac32$, taban alanı $54$ cm$^2$ ve hacmi $270$ cm$^3$'tür. Prizmanın dört yan yüzünün alanları toplamı kaç cm$^
+- (harman) Şekilde ABCD dikdörtgeninin d doğrusuna göre yansıması A'B'C'D' dikdörtgenidir. $|AB|=5$ cm ve B noktasının d'ye uzaklığı $x$ cm'dir. A ile A' noktaları arasındaki uzaklı
+- (harman) Tablodaki harfler özdeş kartlara yazılıp bir kart rastgele çekiliyor. Çekilen harfin düşey bir simetri eksenine sahip olma olasılığı kaçtır?
+- (harman) Şekilde [OC, AOB açısının açıortayıdır. [OD ışını COB açısının içindedir ve COD açısının DOB açısına oranı $\dfrac23$'tür. $m(\widehat{AOB})=100^\circ$ olduğuna göre $m(\
+- (harman) Şekildeki ABC üçgeninde [AD], [BC] kenarına ait kenarortaydır. $|BC|=18$ cm ve $|BD|$ uzunluğunun $|AB|$ uzunluğuna oranı $\dfrac34$ olduğuna göre $|AB|$ kaç santimetredi
+- (harman) ABC üçgeninde A köşesinden çıkan kenarortay çizilecektir. $|BC|=7{,}5$ cm'dir. B ve C merkezli, eş yarıçaplı yayların iki noktada kesişmesi için pergel açıklığı aşağıdaki
+- (harman) Bir makine hep aynı hızla çalışarak $2$ saatte $90$ parça üretiyor. Grafik makinenin dört gündeki çalışma sürelerini (saat) gösteriyor. Makine bu dört günde günlük ortala
+- (harman) Şekildeki çark $8$ eş dilimlidir. Çark bir kez çevrildiğinde okun, mutlak değeri $0{,}8$'den küçük bir sayının yazılı olduğu dilimde durma olasılığı kaçtır?
+- (harman) Daire biçimindeki çark K, L, M, N bölgelerine ayrılmıştır. K'nin merkez açısının L'ninkine oranı $2$'dir. Çark bir kez çevrildiğinde okun L bölgesinde durma olasılığı kaç
+- (harman) Tablodaki işlemler özdeş kartlara yazılıp bir kart rastgele çekiliyor. Çekilen karttaki işlemin sonucunun negatif olma olasılığı kaçtır?
+- (harman) Ayrıtı $2$ cm olan küpün hacminin, ayrıtı $6$ cm olan küpün hacmine oranı kaçtır?
+- (harman) Bir sürahide $2$ dm$^3$, bir şişede $800$ mL su vardır. Sürahideki su miktarının şişedeki su miktarına oranı kaçtır?
+- (harman) Daire grafiği, bir okuldaki öğrencilerin seçtiği kulüpleri göstermektedir. Resim kulübünü seçenlerin sayısının spor kulübünü seçenlerin sayısına oranı kaçtır?
+- (harman) Sayı doğrusundaki A noktasına karşılık gelen sayının mutlak değerinin, B noktasına karşılık gelen sayının mutlak değerine oranı kaçtır?
+- (harman) Şekilde $m(\widehat{AOB})=150^\circ$'dir. [OC ışını AOB açısını, $m(\widehat{AOC})$ ölçüsünün $m(\widehat{COB})$ ölçüsüne oranı $\dfrac23$ olacak biçimde ayırıyor. [OD, A
+- (harman) Deniz'in iki sınavdan aldığı puanların aritmetik ortalaması $70$'tir. Birinci puanının ikinci puanına oranı $\dfrac34$ olduğuna göre ikinci sınavdan kaç puan almıştır?
+- (harman) Bir kumaşın ücreti uzunluğuyla orantılıdır. Bu kumaşın $2\dfrac12$ metresi $180$ TL olduğuna göre $0{,}75$ metresi kaç TL'dir?
+- (harman) Taban ayrıtları $30$ cm ve $20$ cm olan dikdörtgenler prizması biçimindeki boş kaba, hep aynı hızla akan bir musluktan su dolduruluyor. Grafik su yüksekliğini gösteriyor.
+- (harman) Şekildeki kare prizmanın taban ayrıtı $4$ cm, yüksekliği $8$ cm'dir. Ayrıtı $4$ cm olan bir küpün yüzey alanının bu prizmanın yüzey alanına oranı kaçtır?
+- (harman) Tabloda altı ölçümün sonuçları verilmiştir. Bu verilerin ortancası kaçtır?
+- (harman) Tabanı $12$ cm $\times$ $10$ cm olan bir kapta su yüksekliği $8$ cm'dir. Bu suyun bir kısmı, tabanı $8$ cm $\times$ $8$ cm olan boş kaba aktarılıyor. Aktarmadan sonra bir
+- (harman) ABC üçgeninde [AH] yükseklik, [AD] kenarortaydır; H ve D noktaları [BC] üzerindedir. $|BC|=15$ cm, $|BH|$ uzunluğunun $|HC|$ uzunluğuna oranı $\dfrac23$ ve ABC'nin alanı 
+- (harman) Şekildeki yapıda her küpün altı doludur ve görünmeyen başka sütun yoktur. Yapıdaki küplerden biri rastgele seçiliyor. Seçilen küpün zemine değmeyen bir küp olma olasılığı
+- (harman) Eş küplerden yapılan bir yapının üstten görünümünde karelerdeki sayılar sütunlardaki küp sayısıdır; alt kenar öndür. Önden görünümdeki kare sayısının toplam küp sayısına 
+- (harman) Şekildeki kapalı kutunun bütün yüzeyini boyamak için $47$ g boya gidiyor. Aynı kalınlıkta boyayla ayrıtı $6$ cm olan bir küpün bütün yüzeyi boyanırsa kaç gram boya gider?
+- (harman) Şekildeki prizmanın bütün yüzeyi boyanıp prizma ayrıtı $1$ cm olan küplere ayrılıyor. Rastgele seçilen bir küçük küpün tam iki yüzünün boyalı olma olasılığı kaçtır?
+- (harman) Şekildeki yapı ayrıtı $2$ cm olan eş küplerden, içi dolu aynı malzemeden yapılmıştır; malzemenin her $1$ cm$^3$'ü $3$ gramdır. Yapının kütlesi kaç gramdır? (Görünmeyen sü
+- (harman) Şekildeki koli, ayrıtları $8$ cm, $6$ cm ve $5$ cm olan sabun kutularıyla boşluksuz dolduruluyor. Bu kutuların her $16$ tanesi $1{,}2$ kg'dır. Kolideki sabun kutularının 
+- (harman) Şekildeki boş akvaryuma hep aynı hızla dakikada $750$ mL su akıtılıyor. Akvaryumun $\dfrac45$'i kaç dakikada dolar? ($1$ mL $=1$ cm$^3$)
+- (harman) Şekildeki kutu ağzına kadar meyve suyu doludur. Bir şişede ise $1{,}2$ L meyve suyu vardır. Kutudaki meyve suyu miktarının şişedekine oranı kaçtır?
+- (harman) Taban ayrıtı $1{,}5$ dm olan kare prizma biçimindeki bir kutunun dört yan yüzünün alanları toplamı $12$ dm$^2$'dir. Bu kutunun hacmi kaç dm$^3$'tür?
+- (harman) Kareli zeminde d doğrusunun sağındaki P, R, S, T, U noktalarından biri rastgele seçiliyor. Seçilen noktanın, soldaki K, L, M noktalarından birinin d'ye göre yansıması olm
+- (harman) Şekilde d doğrusu $[AB]$'nin orta dikmesidir ve C noktası d üzerindedir. $|AB|=12$ cm ve $|CA|$ uzunluğunun $|AB|$ uzunluğuna oranı $\dfrac56$'dır. ABC üçgeninin çevresi 
+- (harman) Şekilde D, O, A noktaları doğrusaldır. $m(\widehat{AOB})$ ölçüsünün $m(\widehat{BOD})$ ölçüsüne oranı $\dfrac45$'tir. $[OC$ ışını AOB açısının açıortayı olduğuna göre $m(
+- (harman) Şekildeki ABC üçgeninde A, B ve C açılarının ölçüleri sırasıyla $4$, $2$ ve $3$ sayılarıyla orantılıdır. $[AH]$ yükseklik olduğuna göre $m(\widehat{BAH})$ kaç derecedir?
+- (harman) ABC üçgeninde $|BC|=8{,}6$ cm'dir. $[BC]$'ye ait kenarortayı çizmek için B ve C merkezli, eş yarıçaplı yaylar iki noktada kesiştirilip $[BC]$'nin orta noktası bulunacaktı
+- (harman) Bir koroda kız öğrenci sayısının erkek öğrenci sayısına oranı $\dfrac35$'tir. Korodan rastgele seçilen bir öğrencinin kız olma olasılığı kaçtır?
+- (harman) Tablodaki torbalarda toplar renkleri dışında özdeştir. II. torbadan rastgele mavi top çekme olasılığı I. torbadakine eşittir. II. torbada kaç mavi top vardır?
+- (harman) Nokta grafiği $8$ öğrencinin çözdüğü bulmaca sayılarını gösteriyor. Rastgele seçilen bir öğrencinin, grubun aritmetik ortalamasından FAZLA bulmaca çözmüş olma olasılığı k
+- (harman) Sütun grafiği bir fidanlıkta beş günde dikilen fidan sayılarını gösteriyor. Bu verilerin aritmetik ortalamasının ortancasına oranı kaçtır?
+- (harman) Tablodaki sayılar özdeş kartlara yazılıp bir kart rastgele çekiliyor. Çekilen sayının $-0{,}7$'den büyük ve $0{,}\overline{6}$'dan küçük olma olasılığı kaçtır?
+- (harman) Tabloda bir yaylada dört sabah ölçülen sıcaklıkların üçü verilmiştir. Dört sıcaklığın aritmetik ortalaması $0{,}5^\circ$C olduğuna göre dördüncü sabah sıcaklık kaç derece
+- (harman) Şekildeki dikdörtgenler prizmasının bütün ayrıtlarının uzunlukları toplamı kaç santimetredir? (Ayrıt uzunlukları santimetredir.)
+- (harman) Açınımı verilen dikdörtgenler prizması biçiminde, üstü açık bir kutu yapılacaktır. Ölçüleri $5$ cm ve $2$ cm olan yüzlerden biri kutunun üstü olduğu için kesilip atılıyor
+- (harman) Şekildeki dikdörtgenler prizmasının hacmi kaç santimetreküptür? (Ayrıt uzunlukları santimetredir.)
+- (harman) Tabloda ayrıt uzunlukları santimetre olarak verilen A ve B kutuları dikdörtgenler prizmasıdır. A kutusunun hacmi B kutusununkinden kaç santimetreküp fazladır? ($x>1$)
+- (harman) Tabanının kenarları $20$ cm ve $10$ cm olan dikdörtgenler prizması biçimindeki kapta $(x+5)$ cm yüksekliğinde su vardır. Kaptan $600$ mL su boşaltılırsa kapta kaç litre s
+- (harman) Şekilde ABC üçgeninin d doğrusuna göre yansıması A'B'C' üçgenidir. $|AB|=(x+2)$ cm, $|BC|=5$ cm ve $|AC|=(x+4)$ cm olduğuna göre A'B'C' üçgeninin çevresi kaç santimetredi
+- (harman) A noktası d doğrusuna $(2x-1)$ cm, B noktası ise $4$ cm uzaklıktadır. A' ve B', bu noktaların d doğrusuna göre yansımalarıdır. $|AA'|+|BB'|$ toplamı kaç santimetredir? ($
+- (harman) Şekilde d doğrusu [AB] doğru parçasının orta dikmesidir ve P noktası d üzerindedir. $|PA|=(3x-2)$ cm, $|AB|=8$ cm olduğuna göre PAB üçgeninin çevresi kaç santimetredir? (
+- (harman) Şekilde A, O ve D noktaları aynı doğru üzerindedir. [OC, AOB açısının açıortayıdır ve AOC açısının ölçüsü $(2x+10)^\circ$'dir. Buna göre BOD açısının ölçüsü kaç derecedir
+- (harman) ABC üçgeninde [AD] kenarortaydır. $|AB|=7$ cm, $|AC|=5$ cm ve $|BD|=(x+3)$ cm olduğuna göre ABC üçgeninin çevresi kaç santimetredir?
+- (harman) ABC üçgeninde [AH] yükseklik, [AD] kenarortaydır. $|AH|=8$ cm, $|BH|=(x+5)$ cm ve $|HC|=(x-1)$ cm'dir. H noktası [BC] üzerinde olduğuna göre ABD üçgeninin alanı kaç santi
+- (harman) Pergel ve cetvelle ABC üçgeninde [AC]'nin orta dikmesi çizilerek orta noktası M bulunuyor ve B ile M birleştiriliyor. $|AB|=(2x+3)$ cm, $|BC|=(x+1)$ cm'dir. ABM üçgeninin
+- (harman) $(12x+24)$ metrelik bir halatın önce $\dfrac13$'ü, sonra kalan kısmının $\dfrac14$'ü kesiliyor. Geriye kaç metre halat kalır?
+- (harman) Tabloda bir kantinde dört günde satılan sandviç sayıları verilmiştir. Günlük ortalama satış sayısı aşağıdakilerden hangisidir? ($x>1$)
+- (harman) Bir kavanozdaki yeşil bilyelerin sayısının sarı bilyelerin sayısına oranı $\dfrac35$'tir ve $k$ pozitif tam sayı olmak üzere $3k$ yeşil bilye vardır. Kavanoza $6$ sarı bi
+- (harman) İki taksi durağının tarifesi tablodadır. A durağıyla her biri $4$ km olan iki ayrı yolculuk yapmak, B durağıyla $8$ km'lik tek yolculuk yapmaktan kaç TL daha pahalıdır?
+- (harman) Sayı doğrusunda $A$, $B$, $C$ ve $D$ noktaları gösterilmiştir. Bu noktalardan hangisinin mutlak değeri en büyüktür?
+- (harman) $a<0<b$, $|a|=\dfrac34$ ve $|b|=\dfrac52$ olduğuna göre $b-a$ kaçtır?
+- (harman) Aşağıdaki sayılardan hangisi $0{,}\overline{6}$'dan büyük, $0{,}7$'den küçüktür?
+- (harman) $a=-0{,}\overline{6}$ ve $b=1{,}\overline{3}$ olduğuna göre $|a|+|b|$ kaçtır?
+- (harman) $a=-\dfrac34$, $b=-0{,}8$, $c=\left|-0{,}7\right|$ ve $d=-\dfrac58$ sayılarının küçükten büyüğe doğru sıralaması aşağıdakilerden hangisidir?
+- (harman) $A=-\dfrac79$, $B=-0{,}7\overline{8}$ ve $C=-0{,}\overline{78}$ sayılarının büyükten küçüğe doğru sıralaması aşağıdakilerden hangisidir?
+- (harman) Aynı uzunlukta üç ipten Ali birinin $\dfrac38$'ünü, Ece $0{,}35$'ini, Can $\dfrac25$'ini kullanıyor. En çok kullanan ile en az kullanan arasındaki fark, bir ipin uzunluğu
+- (harman) Bir kentte sabah hava sıcaklığı $-3{,}5^\circ$C'tir. Öğlene kadar sıcaklık $\dfrac92$ derece artmış, akşama kadar da $6{,}25$ derece düşmüştür. Akşamki sıcaklık kaç derec
+- (harman) Bir öğrenci dört gün boyunca sırasıyla $\dfrac34$, $1{,}5$, $2\dfrac34$ ve $3$ saat kitap okumuştur. Günlük ortalama okuma süresi kaç saattir?
+- (harman) Grafikte bir ailenin aylık $7\,200$ TL'lik bütçesinin dağılımı merkez açılarıyla gösterilmiştir. Kira ve yiyecek dışında kalan paranın $\dfrac38$'i ulaşıma ayrılırsa ulaş
+- (harman) Elif'in $144$ TL parası vardır. Önce parasının $0{,}\overline{3}$'ü ile bir kitap, sonra kalan parasının $\dfrac38$'i ile bir defter alıyor. Elif'in geriye kaç TL parası 
+- (harman) Taban ayrıtları $2{,}5$ cm ve $4$ cm, yüksekliği $6$ cm olan bir dikdörtgenler prizması ile taban ayrıtları $5$ cm ve $1{,}5$ cm olan bir başka dikdörtgenler prizmasının 
+- (harman) Şekildeki dikdörtgenler prizması biçimindeki akvaryumun yarısı su doludur. Boş kısım, $1{,}5$ litrelik bir sürahi her defasında tam doldurularak suyla doldurulacaktır. Sü
+- (harman) Açınımı verilen kapalı dikdörtgenler prizması biçimindeki kutunun bütün yüzeyine her $1$ cm$^2$ için $0{,}3$ gram boya sürülecektir. Bu kutu için toplam kaç gram boya ger
+- (harman) Şekildeki yapı, ayrıtı $3$ cm olan eş küplerden oluşmuştur. Bu yapının hacmi kaç cm$^3$'tür? (Her küpün altı doludur; arkada görünmeyen başka sütun yoktur.)
+- (harman) Üstten görünümü verilen yapı, ayrıtı $2$ cm olan $10$ eş küpten oluşmuştur. Kareler üzerindeki sayılar, o sütundaki küp sayısını göstermektedir. Zemine değen yüzler dahil
+- (harman) Ayrıtı $24$ cm olan küp biçimindeki bir kap, yüksekliğinin $\dfrac34$'üne kadar su ile doludur. Bu su, tabanı $36$ cm $\times$ $32$ cm olan dikdörtgenler prizması biçimin
+- (harman) Ayrıtı $6$ cm olan bir küp, bir yüzüne paralel iki kesikle $3$ eş dikdörtgenler prizmasına ayrılıyor. Parçaların yüzey alanları toplamı, küpün yüzey alanından kaç cm$^2$ 
+- (harman) Grafikte $10$ öğrencinin bir ayda okuduğu kitap sayıları gösterilmiştir. Bu verilerin aritmetik ortalaması ile ortancası arasındaki fark kaçtır?
+- (harman) Grafikte bir öğrencinin beş gün boyunca ders çalıştığı süreler saat olarak gösterilmiştir. Bu verilerin ortalama mutlak sapması kaç saattir?
+- (harman) Sayı doğrusundaki $K$ noktasının $0{,}5$ noktasına göre simetriği $L$'dir. $L$'ye karşılık gelen sayının mutlak değeri kaçtır?
+- (harman) $|a|=1{,}5$, $|b|=\dfrac{12}{5}$ ve $a<b$ olduğuna göre $a+b$ toplamının alabileceği değerlerin toplamı kaçtır?
+- (harman) $[AB]$ doğru parçasının orta dikmesi sayı doğrusunu şekildeki $M$ noktasında kesiyor. $C$ noktası $B$'ye $\dfrac12$ birim uzaklıktadır ve $C$'nin mutlak değeri $B$'ninkin
+- (harman) $a=-2{,}1\overline{6}$ sayısının mutlak değeri aşağıdakilerden hangisine eşittir?
+- (harman) $0{,}\overline{5}+\dfrac16$ toplamının ondalık gösterimi aşağıdakilerden hangisidir?
+- (harman) Tabloda bir yayladaki dört sabahın sıcaklıkları verilmiştir. En soğuk sabah hangi gündür?
+- (harman) Payı bir tam sayı, paydası $4$ olan kesirlerden kaç tanesi $-1{,}\overline{3}$ ile $0{,}6$ arasındadır? (Sadeleşebilen kesirler de sayılacaktır.)
+- (harman) $a=-\dfrac56$ sayısının sayı doğrusunda $-1$ noktasına göre simetriği $b$, $b$'nin $0$ noktasına göre simetriği $c$'dir. $d=1{,}1$ olduğuna göre doğru sıralama hangisidir
+- (harman) Tabloda bir göletteki su seviyesinin dört aydaki değişimi verilmiştir. Artış $+$, azalış $-$ ile gösterilmiştir. Nisan sonunda seviye $8{,}3$ dm olduğuna göre ocak başınd
+- (harman) $5\dfrac13$ litre sütün $\dfrac14$'ü muhallebiye ayrılıyor. Kalan süt, her biri $0{,}\overline{6}$ litre alan bardaklara dolduruluyor. Kaç bardak tam dolar?
+- (harman) Bir böcek sayı doğrusunda $0$'dan başlayıp $2\dfrac34$ birim sağa, sonra $5{,}5$ birim sola, sonra da bir miktar sağa ya da sola gidiyor. Toplam $12{,}5$ birim yol alıp n
+- (harman) Taban ayrıtları $2\dfrac12$ dm ve $1{,}6$ dm olan dikdörtgenler prizması biçimindeki kutunun hacmi $6$ dm$^3$'tür. Kutunun yüksekliği, uzun taban ayrıtından kaç dm kısadı
+- (harman) Üstten görünümü verilen yapı, ayrıtı $2$ cm olan eş küplerden oluşuyor. Yapıyı döndürmeden içine alabilen en küçük dikdörtgenler prizması biçimindeki kutunun iç hacmi kaç
+- (harman) Ayrıtı $1$ cm olan $12$ küpün tamamı kullanılarak içi dolu farklı dikdörtgenler prizmaları yapılıyor. Bu prizmaların yüzey alanlarından en büyüğü ile en küçüğü arasındaki
+- (harman) Şekildeki dikdörtgenler prizması biçimindeki kapalı kutunun dış yüzeyinin $\dfrac14$'ü etiketle kaplıdır. Etiketsiz kısmın alanı kaç dm$^2$'dir?
+- (harman) Şekildeki odanın dört duvarı ve tavanı boyanacaktır. Kapı ile pencereler toplam $4{,}2$ m$^2$'dir ve boyanmayacaktır. $1$ litre boya $7$ m$^2$ yer boyadığına göre kaç lit
+- (harman) Ayrıtları $6$ cm, $4$ cm ve $2\dfrac12$ cm olan dikdörtgenler prizması biçimindeki kutu, ayrıtı $\dfrac12$ cm olan küp şekerlerle boşluk kalmadan dolduruluyor. Kutuya kaç
+- (harman) Şekildeki kapta su yüksekliği $5$ cm'dir. Kabın tabanına ayrıtı $6$ cm olan içi dolu bir metal küp bırakılıyor. Su taşmadığına göre suyun yeni yüksekliği kaç cm olur?
+- (harman) Şekildeki boş kaba, dakikada $1\dfrac14$ litre su akıtan bir musluk $18$ dakika açık bırakılıyor. Kapta su yüksekliği kaç cm olur?
+- (harman) İç ayrıtları $20$ cm, $16$ cm ve $10$ cm olan dikdörtgenler prizması biçimindeki kap ağzına kadar su doludur. Bu suyun tamamı, iç ayrıtı $15$ cm olan küp biçimindeki boş 
+- (harman) Yüzey alanı $216$ cm$^2$ olan bir küple aynı hacimde, taban ayrıtları $4$ cm ve $9$ cm olan kapalı bir dikdörtgenler prizması yapılıyor. İki cismin yüzey alanları arasınd
+- (harman) Şekildeki dikdörtgen kartonun köşelerinden eş kareler kesiliyor ve kenarlar kesik çizgilerden katlanarak üstü açık bir kutu yapılıyor. Kutunun hacmi kaç cm$^3$'tür?
+- (harman) Tabloda dört öğrencinin bir soruyu çözme süreleri verilmiştir. Bu sürelerin ortancası kaç dakikadır?
+- (harman) Tabanlarının her biri $20$ cm$^2$ olan dört dikdörtgenler prizması biçimindeki kutunun yükseklikleri grafikte verilmiştir. Kutuların hacimlerinin aritmetik ortalaması kaç
+- (harman) Grafik bir sporcunun ilk dört gün yüzdüğü mesafeleri gösteriyor. Beş günlük ortalamanın $2{,}5$ km olması için beşinci gün kaç km yüzmelidir?
+- (harman) Tablodaki dört ölçüme bir beşinci ölçüm eklenince aritmetik ortalama $-0{,}5$ oluyor. Beş ölçümün ortalama mutlak sapması kaçtır?
+
+## Onaylanan ölçü (düzeyi, dili, hata yazımını örnek al; konusu farklı olabilir)
+{"s": "Bir koroda kız sayısının erkek sayısına oranı $\\dfrac53$'tür ve koroda $48$ kişi vardır. Kızların sayısı değişmeden bu oranın $\\dfrac54$ olması için koroya kaç erkek katılmalıdır?", "o": ["$6$", "$1$", "$12$", "$24$"], "dogru": "$6$", "hata": ["DOĞRU", "Oranlardaki $3$ ile $4$'ün farkını kişi sayısı sanır.", "Kız ve erkek sayısını eşitleyecek kadar erkek ekler.", "Yeni erkek sayısını katılan erkek sayısı sanır."], "a": "$48\\div8=6$; $30$ kız, $18$ erkek vardır. Oran $\\dfrac54$ iken $30$ kız için $24$ erkek gerekir. $24-18=6$ erkek katılmalıdır."}
+{"s": "Tabloda açılış ücreti olan ve her kilometre için aynı ücreti alan bir tarife verilmiştir. Yeni tarifede ücret yolla orantılı olacak ve $10$ km'lik yolculuğun ücreti değişmeyecektir. Yeni tarifede $1$ km kaç TL olmalıdır?", "o": ["$19$", "$17$", "$15$", "$12{,}5$"], "dogru": "$17$", "hata": ["$10$ km'nin eski ücretine açılış ücretini bir kez daha ekler.", "DOĞRU", "Açılış ücretini kaldırıp eski kilometre ücretini aynen kullanır.", "$7$ km'nin ücretini $10$ km'nin ücreti sanır."], "a": "$4$ km fark $60$ TL olduğundan $1$ km $15$ TL, açılış $65-45=20$ TL'dir. $10$ km $170$ TL tutar; orantılı tarifede $1$ km $170\\div10=17$ TL olur."}
+{"s": "$A$ makinesi her $12$ dakikada, $B$ makinesi her $18$ dakikada bir sinyal verir. Belirli bir anda $A$'nın son sinyalinin üzerinden $4$ dakika, $B$'nin son sinyalinin üzerinden $10$ dakika geçmiştir. Bu andan itibaren $100$ dakika içinde ($100.$ dakika dahil) iki makine kaç kez aynı anda sinyal verir?", "o": ["4", "3", "2", "5"], "dogru": "3", "hata": ["$100\\div36$ sonucunu yukarı yuvarlayıp ($3$) başlangıç anını da ekleyerek $4$ bulur.", "DOĞRU", "İlk ortak sinyali ($8.$ dakika) atlar, yalnız $36$'nın katlarını ($36$ ve $72$) sayar.", "Yalnız $B$ makinesine bakar ($100\\div18$ işleminin tam kısmı $5$)."], "a": "$A$ $12-4=8$, $B$ $18-10=8$ dakika sonra sinyal verir; ilk ortak sinyal $8.$ dakikadadır. Sonra ortak sinyaller $12$ ve $18$'in en küçük ortak katı olan $36$ dakikada bir gelir: $8,\\ 44,\\ 80$ ($116>100$). Toplam $3$ kez."}
