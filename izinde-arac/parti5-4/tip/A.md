@@ -1,0 +1,200 @@
+# Tip listesi A: 5. sınıf, 42 soru. "z" sütunundaki her sayı bir soru demektir. En az 20'sinde şekil olsun ("pay", "serit", "dogru", "kareli", "yuzluk", "tablo"; tablo en çok 4).
+SINIR (hepsi): kesirlerle ve ondalıklarla toplama, çıkarma, çarpma, bölme YOK (kökte de çözümde de); "fark" yalnız eş parça sayısıyla söylenir. İçler dışlar çarpımı, EKOK/EBOB, oran-orantı, devirli ondalık, yuvarlama, basamak adı (onda birler), negatif sayı, %100'den büyük yüzde YOK. Doğal sayılarla dört işlem serbest. Harfli denklem yok (boş kutu $\square$ olur).
+"Kim yanlış yapmıştır" kalıbı dosyada en çok 2. Aynı kesir iki soruda cevap olmasın. Bağlamlar çeşitli olsun (atölye, bahçe, spor, kitap, yol, müzik, kargo...); pizza/pasta/pide en çok 1. Kişi adları çeşitli olsun.
+Şekil cevabı yazılı göstermesin; şekilli kökte "eş parça/eş dilim" denmiş ve neyin bir bütün olduğu belli olsun. Şekildeki bilgi soru için GEREKLİ olsun (süs şekil yok).
+Her soru başka bir düşünme yolu istesin: yalnız sayıları ya da bağlamı değişmiş ikiz soru yazma.
+## K tipleri: konu "5.1.4", eşit paydalı kesirleri karşılaştırma (16 soru)
+HAFTA SINIRI (çok önemli): öğrenci bu hafta YALNIZ paydaları EŞİT kesirleri karşılaştırmayı öğrendi (basit, bileşik, tam sayılı). Kökte, şıklarda ve çözümde paydası farklı iki kesir karşılaştırılmaz (payda eşitleme de yok); yarıma/1'e yakınlık, sayı doğrusu, ondalık, yüzde YOK. Doğal sayı ile karşılaştırma, doğal sayı aynı paydayla yazılarak yapılabilir (2 = 14/7).
+Hatalar: tam kısma bakmadan paylara bakma; 2 3/7'yi 6/7 ya da 5/7 sanma; sıralamayı ters yazma; sınır değeri de sayma ya da unutma; boyasız parçayı sayma; süre/derecede küçük olanın iyi olduğunu unutma.
+- K1 | z 1,1,1 | Aynı bütünün eş parçaları: model ya da durumdan iki-üç kesri karşılaştırma; boyasız kısımları karşılaştırınca sonucun tersine dönmesi.
+- K2 | z 1,1,2,2 | Tam sayılı ve bileşik kesirler (paydalar eşit): en büyük, en küçük, sondan ikinci, sıraya yeni sayı ekleme.
+- K3 | z 2,2,3 | Boş kutu: pay ya da tam kısım eksik, iki yanlı koşul; kaç doğal sayı uyar; en büyük/en küçük değer.
+- K4 | z 2,2 | Tablo ya da durum: tur, bardak, sayfa, kablo; başta/sonda olan, iki koşulu birden sağlayan.
+- K5 | z 2,2 | Akıl yürütme: paylara 1 eklenince/pay iki katına çıkınca sıra değişir mi; verilen ipuçlarından gizli kesri bulma.
+- K6 | z 3,3 | Birden çok adım: rakam kartlarıyla koşula uyan kesir kurma; dört kişinin sırası ipuçlarıyla.
+## R tipleri: konu "5.1.3", genel tekrar (26 soru)
+Bütün gösterimler (birim, bileşik, tam sayılı, denk, ondalık en çok 2 basamak, yüzde) serbest; çevrilen payda 2, 4, 5, 10, 20, 25, 50, 100. KARŞILAŞTIRMA/SIRALAMA ("hangisi büyük", "sırala", "arasında") YOK.
+R1-R4'te `konular` alanına köşeli ayraçtaki kimliği listeyle yaz (ör. "konular":["5.4.2"]); soru iki konuyu gerçekten birleştirsin. `konu` yine "5.1.3".
+- R1 | z 1,2,2,3 | [5.4.2] Dikdörtgenin alanı ve kesir: alanın belirli kesri kaç birim kare; bahçenin bölümleri (kareli zemin); kenarlar bölününce oluşan eş parçalar.
+- R2 | z 2,2,3 | [5.4.1] Çevre ve kesir: çevrenin bir kenara düşen kısmı en sade kesirle ya da yüzdeyle; tel, çit, şerit.
+- R3 | z 1,2,2 | [5.3.3] Açı ve kesir: dik açının/doğru açının/tam açının eş bölünmesi (90, 180, 360 derece); akrep-yelkovanın taradığı kısım.
+- R4 | z 1,2,2,3 | [5.1.2] Dört işlemli problem: üretim, bilet, okuma planı; önce doğal sayı işlemi, sonra sonucun bütünün hangi kesri/yüzdesi olduğu ya da bütünün bir kesrinin kaç tane olduğu.
+- R5 | z 1,1,2,2 | Gösterimler arası bağ: aynı çokluğun üç yazımı; hangi iki kart eşittir; bir modelin söylemediği yazım.
+- R6 | z 1,1,2,3 | Sayı doğrusu, cetvel, gösterge (yakıt, pil, termos): eş aralıktan okuma, tersinden bölünüşü bulma.
+- R7 | z 1,1,2,2 | Modelin kendisi değişince: yeniden bölme, birleştirme, iki modeli tek bütün yapma, yüzlük kartta bölge taşıma.
+
+## ZATEN VAR (bunlara benzer yazma; ok işaretinden sonrası cevabı)
+- Şekildeki dairelerin her biri bir bütündür ve eş dilimlere ayrılmıştır. Boyalı kısımların tamamı aşağıdakilerden hangisiyle gösterilir? => $2\dfrac{3}{4}$
+- Şekildeki şeritlerin her biri bir bütündür. Boyalı kısımların tamamında kaç tane $\dfrac{1}{5}$ vardır? => $7$
+- Kareli zemindeki boyalı parça, bir bütünün $\dfrac{1}{4}$'idir. Bu bütün kaç birim kareden oluşur? => $24$
+- Şekildeki şeritlerin her biri bir bütündür. Boyalı miktarın $4$ bütün olması için kaç tane daha $\dfrac{1}{6}$'lik parça boyanmalıdır? => $9$
+- Bir fırıncı, her biri $8$ eş dilime ayrılmış pidelerden $3\dfrac{5}{8}$ pide satmıştır. Fırıncı kaç dilim pide satmıştır? => $29$
+- Sayı doğrusunda ardışık iki doğal sayının arası eş parçalara ayrılmıştır. K noktasını gösteren tam sayılı kesir hangisidir? => $1\dfrac{2}{5}$
+- Sayı doğrusunda ardışık iki doğal sayının arası eş parçalara ayrılmıştır. K noktasından sağa doğru $4$ küçük parça ilerlenirse hangi sayıya varılır? => $3\dfrac{1}{2}$
+- Sayı doğrusunda ardışık iki doğal sayının arası eş parçalara ayrılmıştır. $\dfrac{8}{3}$ kesrini gösteren nokta hangisidir? => M
+- Sayı doğrusunda ardışık iki doğal sayının arası eş parçalara ayrılmıştır. K noktası aşağıdakilerden hangisiyle gösterilir? => $\dfrac{5}{2}$
+- Sayı doğrusunda $2$ ile $4$ arası $8$ eş parçaya ayrılmıştır. K noktasını gösteren tam sayılı kesir hangisidir? => $3\dfrac{1}{4}$
+- $5$ eş gözleme, $4$ arkadaşa hiç artmayacak biçimde eşit olarak paylaştırılıyor. Her birine ne kadar gözleme düşer? => $1\dfrac{1}{4}$
+- Bir terzi $2\dfrac{3}{4}$ metre şeridin tamamını, her biri $\dfrac{1}{4}$ metre olan eş parçalara ayırıyor. Kaç parça elde eder? => $11$
+- Şekildeki şeritlerin her biri $1$ litrelik bir kabı, boyalı kısımlar içlerindeki suyu gösteriyor. Bu suyun tamamıyla $\dfrac{1}{6}$ litrelik kaç barda => $16$
+- Bir kazanda $4\dfrac{1}{2}$ litre komposto vardır. Her birine $\dfrac{1}{4}$ litre konulan $7$ kâse dolduruluyor. Kazanda kaç litre komposto kalır? => $2\dfrac{3}{4}$
+- Aşağıdakilerden hangisi $\dfrac{2}{3}$ kesrine denktir? => $\dfrac{8}{12}$
+- $\dfrac{20}{35}$ kesrinin en sade biçimi hangisidir? => $\dfrac{4}{7}$
+- A ve B şeritleri eş uzunluktadır. B şeridi $12$ eş parçaya ayrılmıştır. A'daki boyalı kısımla eşit uzunlukta yer boyamak için B'de kaç parça boyanmalı => $8$
+- Şekilde birim karelerden oluşan dikdörtgenin bir kısmı boyanmıştır. Boyalı kısmı en sade biçimde gösteren kesir hangisidir? => $\dfrac{3}{8}$
+- $\dfrac{5}{6}$ kesrine denk olan ve paydası $20$'den büyük, $30$'dan küçük olan kesir hangisidir? => $\dfrac{20}{24}$
+- $\dfrac{6}{10}=\dfrac{\square}{25}$ eşitliğinde kutuya hangi sayı yazılmalıdır? => $15$
+- $\dfrac{3}{5}$ kesrine denk olan bir kesrin payı ile paydasının toplamı $40$'tır. Bu kesrin paydası kaçtır? => $25$
+- Şekildeki yüzlük kartın boyalı kısmının ondalık gösterimi hangisidir? => $0{,}07$
+- $\dfrac{13}{10}$ kesrinin ondalık gösterimi hangisidir? => $1{,}3$
+- Bir yüzlük kartın $0{,}6$'sını boyamak için kaç küçük kare boyanmalıdır? => $60$
+- Şekildeki yüzlük kartların her biri bir bütündür. Boyalı kısımların tamamının ondalık gösterimi hangisidir? => $1{,}45$
+- Deniz, $2\dfrac{5}{100}$ sayısının ondalık gösterimini yanlışlıkla $2{,}5$ diye yazmıştır. Deniz'in yazdığı $2{,}5$ sayısı aşağıdakilerden hangisine e => $2\dfrac{1}{2}$
+- Sayı doğrusunda $2{,}3$ ile $2{,}4$ arası $10$ eş parçaya ayrılmıştır. K noktasının gösterdiği ondalık sayı hangisidir? => $2{,}34$
+- $2{,}08$ sayısı yüzlük kartlarla modellenecektir. İki kart tamamen boyandıktan sonra üçüncü kartta kaç küçük kare boyasız kalır? => $92$
+- $\dfrac{3}{5}$ kesrinin ondalık gösterimi hangisidir? => $0{,}6$
+- $0{,}45$ ondalık sayısına eşit olan en sade kesir hangisidir? => $\dfrac{9}{20}$
+- $25$ km'lik bir yürüyüş yolunun $17$ km'si yürünmüştür. Yolun yürünen kısmı bir yüzlük kartta gösterilirse kaç küçük kare boyanır? => $68$
+- Aşağıdaki kesirlerden hangisinin ondalık gösteriminde virgülden sonra en az iki basamak gerekir? => $\dfrac{7}{20}$
+- $0{,}36$ sayısı en sade kesir olarak yazıldığında payı ile paydasının toplamı kaç olur? => $34$
+- Şekildeki yüzlük kartın yüzde kaçı boyalı DEĞİLDİR? => $\%70$
+- Bir kulüpteki öğrencilerin $\%20$'si gözlüklüdür. Buna göre aşağıdakilerden hangisi kesinlikle doğrudur? => Gözlüklüler, kulübün $\dfrac{1}{5}$'i kadardır.
+- Şekildeki şerit eş parçalara ayrılmıştır. Şeridin yüzde kaçı boyalıdır? => $\%60$
+- Şekildeki dikdörtgen $20$ birim kareden oluşmaktadır. Dikdörtgenin yüzde kaçı boyalıdır? => $\%55$
+- $25$ eş kareye ayrılmış bahçede $9$ karelik bölüme domates, $6$ karelik bölüme biber ekilmiştir (boyalı yerler). Bahçenin yüzde kaçı boştur? => $\%40$
+- $20$ eş parçalı bir şeridin $\%35$'i maviye, başka parçalardan oluşan $\dfrac{1}{4}$'i kırmızıya boyanıyor. Şeridin yüzde kaçı boyasız kalır? => $\%40$
+- Aşağıdaki eşitliklerden hangisi doğrudur? => $\dfrac{3}{50}=0{,}06=\%6$
+- Tablodaki her satır aynı çokluğun üç gösterimidir. K ve L yerine sırasıyla ne yazılmalıdır? => $0{,}35$ ve $\%35$
+- Aşağıdakilerden hangisi diğer üçüne eşit DEĞİLDİR? => $0{,}08$
+- Tablonun her satırında aynı çokluğun üç gösterimi yazılmak istenmiş, ancak bir satırda hata yapılmıştır. Hatalı satır hangisidir? => M
+- $\dfrac{\square}{25}=\%48=\dfrac{24}{\triangle}$ eşitliğinde $\square$ ve $\triangle$ yerine yazılacak sayıların toplamı kaçtır? => $62$
+- $1{,}6=\dfrac{\square}{5}=1\dfrac{\triangle}{20}$ eşitliğinde $\square$ ve $\triangle$ yerine sırasıyla hangi sayılar yazılmalıdır? => $8$ ve $12$
+- Tabloda bir sınıftaki öğrencilerin seçtiği sporlar verilmiştir. Her öğrenci bir spor seçmiştir. Voleybol seçenler sınıfın yüzde kaçıdır? => $\%30$
+- Bir takım oynadığı $25$ maçın $14$'ünü kazanmış, $5$'inde berabere kalmış, diğerlerini kaybetmiştir. Takımın bütün maçlarının ne kadarını kaybettiğini => $0{,}24$
+- Şekildeki her kare, $50$ koltuklu bir salonun bir koltuğunu gösteriyor. Boyalı kareler dolu koltuklardır. Koltukların yüzde kaçı boştur? => $\%36$
+- Şekildeki $20$ eş parçalı çubuk bir dosyanın indirilmesini gösteriyor. Boyalı kısım inen bölümdür. Dosyanın yüzde kaçının daha inmesi gerekir? => $\%15$
+- Bir kutudaki $20$ kalemin $8$'i kırmızıdır. Kutudan kırmızı olmayan $4$ kalem alınırsa kalan kalemlerin yüzde kaçı kırmızı olur? => $\%50$
+- Bir okçu ilk $20$ atışının $13$'ünde hedefi vurmuştur. Ardından yaptığı $5$ atışın hepsinde de vurmuştur. Tüm atışlarının yüzde kaçında hedefi vurmuşt => $\%72$
+- Şekilde $20$ birim karelik dikdörtgenin bir kısmı boyanmıştır. Dikdörtgenin $\%45$'inin boyalı olması için kaç kare daha boyanmalıdır? => $6$
+- Aşağıdaki modellerin hangisinde boyalı kısım $0{,}25$'i GÖSTERMEZ? => $1$ parçası boyalı, $4$ parçası boyasız eş parçalı şerit
+- Şekildeki dairelerin her biri bir bütündür. Ece boyalı miktarın $\dfrac{7}{8}$ olduğunu söylüyor. Ece nasıl bir hata yapmıştır? => İki daireyi birlikte tek bütün saymıştır.
+- Her biri $8$ eş dilime ayrılmış şekildeki daireler birer bütündür. $2{,}25$ sayısını göstermek için toplam kaç dilim boyanmalıdır? => $18$
+- Aşağıdaki eş parçalı şeritlerden hangisinde, parçaları bölmeden tam parçalar boyayarak şeridin tam $\%15$'i gösterilebilir? => $40$ eş parçalı şerit
+- $\dfrac{1}{4}$ ile $\dfrac{1}{9}$ kesirlerini karşılaştıran açıklamalardan hangisi doğrudur? => $\dfrac{1}{4}$ büyüktür; bütün $4$ eşe bölününce parçalar, $
+- Şekildeki şerit $9$ eş parçaya ayrılmıştır. Aynı uzunluktaki başka bir şeritte aşağıdaki kesirlerden hangisi boyanırsa boyalı kısım şekildekinden daha => $\dfrac{4}{7}$
+- Aşağıdaki karşılaştırmalardan hangisi YANLIŞTIR? => $\dfrac{5}{9}<\dfrac{5}{11}$
+- Payı $1$ olan aşağıdaki kesirlerden hangisi $\dfrac{1}{8}$'den büyük, $\dfrac{1}{5}$'ten küçüktür? => $\dfrac{1}{6}$
+- $\dfrac{6}{13}$, $\dfrac{9}{11}$, $\dfrac{6}{17}$ ve $\dfrac{9}{13}$ kesirlerinin en büyüğü ile en küçüğü hangi seçenekte doğru verilmiştir? => En büyük $\dfrac{9}{11}$, en küçük $\dfrac{6}{17}$
+- I. Paydaları eşit iki kesirden payı büyük olan daha büyüktür. II. Birim kesirlerde payda büyüdükçe kesir büyür. III. Payları eşit iki kesirden paydası => I ve III
+- Aşağıdaki kesirlerden hangisi yarımdan büyüktür? => $\dfrac{7}{12}$
+- $\dfrac{9}{10}$, $\dfrac{3}{4}$, $\dfrac{7}{8}$ ve $\dfrac{5}{4}$ kesirlerinden hangisi $1$'e en yakındır? => $\dfrac{9}{10}$
+- Tabloda dört öğrencinin aynı kitabın ne kadarını okuduğu verilmiştir. Kitabın yarısından fazlasını okuyanlar kimlerdir? => Berk ve Cem
+- Aynı uzunluktaki iki yoldan birincisinin $\dfrac{5}{6}$'sı, ikincisinin $\dfrac{7}{8}$'i asfaltlanmıştır. Hangisinde asfaltlanan kısım daha uzundur ve => İkincide; asfaltsız kalan $\dfrac{1}{8}$'lik parça, $\dfrac{
+- $\dfrac{3}{5}$, $\dfrac{4}{9}$, $\dfrac{11}{12}$, $\dfrac{8}{8}$, $\dfrac{13}{24}$ ve $\dfrac{9}{8}$ kesirlerinden kaç tanesi yarımdan büyük, $1$'den  => 3
+- Aşağıdaki kesirlerden hangisi yarımdan büyük, $\dfrac{7}{8}$'den küçüktür? => $\dfrac{6}{7}$
+- Şekildeki eş dairelerin her biri bir bütündür. Aşağıdakilerden hangisi boyalı kısımların tamamını gösteren kesirden büyüktür? => $\dfrac{11}{6}$
+- Aşağıdaki kesirlerden hangisi $\dfrac{3}{5}$'ten büyüktür? => $\dfrac{13}{20}$
+- Şekildeki şerit A'dır. Aynı uzunluktaki B şeridi $15$ eş parçaya ayrılacaktır. B'deki boyalı kısmın A'dakinden daha uzun olması için en az kaç parça b => 13
+- $\dfrac{27}{10}$, $2\dfrac{3}{5}$, $\dfrac{29}{20}$ ve $\dfrac{5}{2}$ sayılarından hangisi en büyüktür? => $\dfrac{27}{10}$
+- Aşağıdaki karşılaştırmalardan hangisi doğrudur? => $\dfrac{13}{4}>3\dfrac{1}{8}$
+- Eş büyüklükte pideler alınıyor. Kerem pideleri $4$'er eş dilime bölüp $7$ dilim, Lale ise $12$'şer eş dilime bölüp $20$ dilim yiyor. Kim daha çok pide => Kerem, $1$ dilim
+- Dört ipin uzunlukları $3{,}4$ m, $3{,}25$ m, $3{,}09$ m ve $2{,}97$ m'dir. En uzun ip kaç metredir? => $3{,}4$
+- Tabloda $100$ m koşusundaki süreler verilmiştir. Yarışı kim birinci bitirmiştir? => Mina
+- Kütlelerle ilgili aşağıdaki karşılaştırmalardan hangisi doğrudur? => $5{,}60$ kg $=5{,}6$ kg
+- Bir kargo aracının bölmesine kütlesi $4{,}4$ kg'dan çok, $5$ kg'dan az olan paketler konacaktır. Tablodaki paketlerden hangileri bu bölmeye konur? => K ve M
+- Aşağıdakilerden hangisi $2{,}7$ m'den uzun, $2{,}75$ m'den kısadır? => $2{,}72$ m
+- Uzun atlama yarışmasında dört sporcunun en iyi atlayışları tabloda verilmiştir. Yarışmada ikinci olan sporcunun atlayışı kaç metredir? => $4{,}45$
+- Dört kutunun üçünün kütlesi $3{,}2$ kg, $3{,}15$ kg ve $3{,}02$ kg'dır. Kutular ağırdan hafife sıralanınca dördüncü kutu ikinci sırada oluyor. Bu kutu => $3{,}18$ kg
+- Yüzlük kartta boyalı kısmın gösterdiği sayıdan daha büyük olan hangisidir? => $0{,}4$
+- Yüzde ile ondalık gösterimi karşılaştıran aşağıdaki ifadelerden hangisi doğrudur? => $\%8<0{,}8$
+- Tabloda dört yürüyüş parkurunun uzunlukları verilmiştir. En uzun parkur hangisidir? => L
+- Aşağıdakilerden hangisi $\%60$'tan büyük, $0{,}7$'den küçüktür? => $\dfrac{13}{20}$
+- Aynı testi çözen dört öğrencinin, testin ne kadarını doğru cevapladığı tabloda verilmiştir. En çok doğrusu olan kimdir? => Gül
+- Yüzlük kartın boyanmamış kısmı aşağıdaki sayılardan hangisinden küçüktür? => $\dfrac{3}{5}$
+- $\dfrac{1}{2}$, $0{,}3$ ve $\%70$ sayılarının küçükten büyüğe sıralanışı hangisidir? => $0{,}3<\dfrac{1}{2}<\%70$
+- $1{,}3$ m, $1{,}25$ m ve $1{,}09$ m uzunluklarının büyükten küçüğe sıralanışı hangisidir? => $1{,}3>1{,}25>1{,}09$
+- $\dfrac{11}{20}$, $0{,}6$, $\dfrac{1}{2}$, $\%52$ ve $0{,}07$ sayıları büyükten küçüğe sıralanırsa ikinci sırada hangisi olur? => $\dfrac{11}{20}$
+- $K=\dfrac{11}{10}$, $L=1{,}02$ ve $M=\%95$ sayılarının küçükten büyüğe sıralanışı hangisidir? => $M<L<K$
+- $\dfrac{3}{4}$, $\dfrac{3}{7}$, $\dfrac{3}{5}$ ve $\dfrac{1}{2}$ kesirlerinin küçükten büyüğe sıralanışı hangisidir? => $\dfrac{3}{7}<\dfrac{1}{2}<\dfrac{3}{5}<\dfrac{3}{4}$
+- Tabloda dört yarışmacının aynı bulmacayı çözme süreleri verilmiştir. En hızlıdan en yavaşa sıralanış hangisidir? => B, D, C, A
+- Özdeş dört sürahinin ne kadarının dolu olduğu tabloda verilmiştir. Bunlarla özdeş E sürahisi eklenip beşi çoktan aza doğru sıralanınca E üçüncü sırada => $0{,}62$
+- Sayı doğrusunda $0$ ile $1$ arası eş parçalara ayrılmıştır. Aşağıdakilerden hangisi K noktasının gösterdiği sayıdan küçüktür? => $0{,}65$
+- Sayı doğrusundaki noktalardan hangisinin gösterdiği sayı $1$'den büyük, $1{,}5$'ten küçüktür? => L
+- Sayı doğrusunda $3{,}4$ ile $3{,}5$ arası eş parçalara ayrılmıştır. Aşağıdakilerden hangisi K noktasının gösterdiği sayıdan büyüktür? => $3\dfrac{1}{2}$
+- $0$ ile $1$ arası $20$ eş parçaya ayrılmış sayı doğrusunda T noktası $\dfrac{1}{2}$'yi gösteriyor. Aşağıdaki sayılardan hangisi T'ye en yakındır? => $\dfrac{9}{20}$
+- Sayı doğrusunda $0$ ile $1$ arası $20$ eş parçaya ayrılmıştır. Aşağıdaki sayılardan hangisi K ile L noktalarının gösterdiği sayıların arasındadır? => $0{,}68$
+- Sayı doğrusunda $1{,}2$ ile $1{,}3$ arası eş parçalara ayrılmıştır. Aşağıdakilerden hangisi K'nin gösterdiği sayıdan büyük, L'ninkinden küçüktür? => $1\dfrac{1}{4}$
+- Sayı doğrusunda $2$ ile $3$ arası $20$ eş parçaya ayrılmıştır. T noktası $2{,}5$'i gösteriyor. Aşağıdaki sayılardan hangisi T'ye, K noktasının gösterd => $2{,}6$
+- $\dfrac{\square}{12}<\dfrac{2}{3}$ ifadesinde $\square$ yerine yazılabilecek en büyük doğal sayı kaçtır? => 7
+- $\dfrac{3}{5}<\dfrac{\square}{20}<0{,}8$ ifadesinde $\square$ yerine kaç farklı doğal sayı yazılabilir? => 3
+- $4{,}\square 7<4{,}59$ ifadesinde $\square$ yerine kaç farklı rakam yazılabilir? => 6
+- $\dfrac{1}{2}<\dfrac{5}{\square}<1$ ifadesinde $\square$ yerine kaç farklı doğal sayı yazılabilir? => 4
+- $2{,}35<2\dfrac{\square}{10}<2\dfrac{3}{4}$ koşulunu sağlayan $\square$ doğal sayılarının en küçüğü ile en büyüğünün toplamı kaçtır? => 11
+- Bir kitap kampanyasında her sınıfın hedefi aynıdır. Hedefinin en az $\%75$'ine ulaşan sınıflar ödül alacaktır. Tabloya göre ödül alan sınıflar hangile => 5/A ve 5/C
+- Büyüklükleri bilinmeyen iki su deposundan A'nın $\dfrac{3}{4}$'ü, B'nin $\%60$'ı doludur. Aşağıdakilerden hangisi doğrudur? => Depoların büyüklüğü bilinmeden hangisinde daha çok su olduğu
+- Tabloda dört yolun yürüme süresi ve taş döşeli kısmı verilmiştir. En az $0{,}7$'si taş döşeli olan yollardan süresi en kısa olan hangisidir? => L
+- Can, "Paydası büyük olan kesir her zaman daha küçüktür." diyor. Aşağıdakilerden hangisi Can'ın yanıldığını gösterir? => $\dfrac{5}{6}>\dfrac{2}{3}$
+- Ece, "Virgülden sonra daha çok rakamı olan ondalık gösterim daha büyüktür." diyor. Aşağıdakilerden hangisi bu iddianın yanlış olduğunu gösterir? => $0{,}45<0{,}6$
+- I. Payı, paydasının yarısından küçük olan kesirler yarımdan küçüktür. II. Payı paydasından $1$ eksik olan kesirlerde payda büyüdükçe kesir büyür. III. => I ve II
+- Şekildeki eş parçalı şeridin tamamı $1$ metredir. Boyalı parça uzunluğundaki $8$ kurdele uç uca eklenirse toplam uzunluk kaç metre olur? => $1\dfrac{3}{5}$
+- Ela, $\dfrac{1}{5}$'ten başlayıp beşte birer ileriye sayıyor: $\dfrac{1}{5}$, $\dfrac{2}{5}$, $\dfrac{3}{5}$, $\dfrac{4}{5}$, $1$, $1\dfrac{1}{5}$, .. => $2\dfrac{3}{5}$
+- Ali, $3$'ten başlayıp yedide birer geriye doğru sayıyor. $3$'ü söyledikten sonra söylediği $4$. sayı hangisidir? => $2\dfrac{3}{7}$
+- $\dfrac{31}{7}$ bileşik kesrinin tam sayılı kesir olarak yazılışı hangisidir? => $4\dfrac{3}{7}$
+- Şekildeki gibi $9$ eş parçalı çikolatalardan $49$ parça ikram edilecektir. Bir çikolata bitmeden yenisi açılmıyor. Kaç çikolata açılır ve son açılanda => $6$ çikolata açılır, $5$ parça artar.
+- Mert, $5\dfrac{2}{7}$ sayısını bileşik kesre çevirirken $5$ ile $2$'yi çarpıp $7$ eklemiş ve $\dfrac{17}{7}$ yazmıştır. Doğru bileşik kesrin payı, Mer => $20$
+- $4\dfrac{\square}{9}=\dfrac{44}{9}$ eşitliğinde kutuya hangi sayı yazılmalıdır? => $8$
+- $\dfrac{\square}{6}$ kesri bir doğal sayıya eşittir. Kutuya $10$'dan büyük, $40$'tan küçük kaç farklı doğal sayı yazılabilir? => $5$
+- $4\dfrac{\square}{7}$ bir tam sayılı kesirdir ve $\dfrac{\triangle}{7}$ bileşik kesrine eşittir. Kutuya yazılabilecek en büyük sayı yazılırsa $\triang => $34$
+- Tabloda bir filmin başlama ve bitiş saati verilmiştir. Filmin süresi kaç saattir? => $1\dfrac{3}{4}$
+- Şekildeki eş parçalı şerit $1$ metredir ve boyalı parça bir robotun adım uzunluğudur. Robot bir noktadan $19$ adım ileri, sonra $6$ adım geri gidiyor. => $1\dfrac{5}{8}$
+- Bir maket $1\dfrac{5}{6}$ saatte tamamlanmıştır. Bu süre kaç dakikadır? => $110$
+- Bir telin $\dfrac{3}{5}$'i $18$ cm'dir. Bu telin $2\dfrac{1}{5}$'i kadar uzunluk kaç cm olur? => $66$
+- Şekildeki eş parçalı şeridin boyalı kısmı, bir kurdelenin $\dfrac{4}{3}$'ü kadardır. Bu kurdelenin uzunluğu, şeridin kaç parçası kadardır? => $9$
+- Kareli zemindeki boyalı bölge, bir bütünün $\dfrac{3}{4}$'üdür. Aynı bütünün $\dfrac{5}{3}$'ü kaç birim karedir? => $40$
+- Aşağıdaki sorulardan hangisinin cevabı $3\dfrac{3}{4}$'tür? => $15$ metre kurdele $4$ eş parçaya kesilirse bir parça kaç me
+- $23$ metre ip ve $23$ boncuk $4$ arkadaşa paylaştırılacaktır. İpin tamamı eşit uzunlukta verilecek, boncuklar bölünmeden eşit sayıda dağıtılacaktır. K => $5\dfrac{3}{4}$ metre ip düşer, $3$ boncuk artar.
+- Şekildeki dairelerin her biri bir bütündür ve $10$ eş dilime ayrılmıştır. Boyalı kısımların tamamının ondalık gösterimi hangisidir? => $2{,}3$
+- Şekildeki şerit $25$ eş parçaya ayrılmıştır. Boyalı kısmın ondalık gösterimi hangisidir? => $0{,}28$
+- Bir paketin kütlesi $5\dfrac{7}{20}$ kilogramdır. Dijital tartı bu kütleyi ondalık gösterimle hangi sayı olarak gösterir? => $5{,}35$
+- Bir kumbarada $305$ kuruş vardır. Bu para lira cinsinden nasıl yazılır? => $3{,}05$
+- Bir sıranın uzunluğu $1$ metre $4$ santimetredir. Bu uzunluğun metre cinsinden gösterimi hangisidir? => $1{,}04$
+- Tabloda Zeynep'in cüzdanındaki madenî paralar verilmiştir. Zeynep'in parasının lira cinsinden gösterimi hangisidir? => $4{,}45$
+- Bir marangoz $3$ metrelik tahtadan her biri $45$ santimetre olan $5$ parça kesiyor. Kalan tahtanın metre cinsinden uzunluğu hangisidir? => $0{,}75$
+- Sayı doğrusunda ardışık iki doğal sayının arası eş parçalara ayrılmıştır. K noktasını gösteren ondalık sayı hangisidir? => $3{,}6$
+- Şekildeki sayı doğrusunda $1$ ile $2$ arası eş parçalara ayrılmıştır. K noktasının ondalık gösterimi hangisidir? => $1{,}75$
+- Sayı doğrusunda $5{,}6$ ile $5{,}7$ arası eş parçalara ayrılmıştır. K noktasının gösterdiği sayıya eşit olan tam sayılı kesir hangisidir? => $5\dfrac{33}{50}$
+- Şekildeki şerit $20$ eş parçaya ayrılmıştır. Şeridin $0{,}35$'ini göstermek için kaç parça boyanmalıdır? => $7$
+- $1{,}2=\dfrac{30}{\square}$ eşitliğinde kutuya hangi sayı yazılmalıdır? => $25$
+- Ece'den bir yüzlük kartın $0{,}8$'ini boyaması istenmiş, Ece ise şekildeki gibi boyamıştır. İstenen boyamayı tamamlamak için kaç küçük kare daha boyam => $72$
+- Şekildeki eş uzunlukta iki şeridin her biri bir bütündür; biri $25$, diğeri $20$ eş parçalıdır. İkisinde de $0{,}8$ boyanırsa boyanan parça sayıları a => $4$
+- Şekildeki şerit bir bütündür ve eş parçalara ayrılmıştır. Her parça $3$ eş parçaya bölünürse aynı boyalı kısım kaç küçük parçadan oluşur? => $15$
+- Şekildeki daire bir bütündür ve $12$ eş dilime ayrılmıştır. Yan yana olan dilimler üçer üçer birleştirilirse boyalı kısım yeni eş dilimlerden kaçını k => $3$
+- Şekildeki A ve B şeritleri eş uzunlukta birer bütündür, ikisi de eş parçalıdır. A'nın her parçası kaça bölünürse A'daki parça sayısı B'ninkine eşit ol => $4$'e bölünür, $12$ parça
+- Şekildeki şerit bir bütündür ve eş parçalara ayrılmıştır. Boyalı kısmı gösteren kesir, paydası $45$ olacak biçimde genişletilirse hangisi elde edilir? => $\dfrac{20}{45}$
+- $\dfrac{18}{42}$ kesri sadeleştirilerek en sade biçimde yazılırsa hangisi elde edilir? => $\dfrac{3}{7}$
+- Aşağıdaki kesirlerden hangisi $2\dfrac{2}{3}$ sayısına denk DEĞİLDİR? => $\dfrac{14}{6}$
+- Şekildeki dairelerin her biri bir bütündür ve eş dilimlere ayrılmıştır. Boyalı miktar, paydası $8$ olan bir kesirle yazılırsa pay ile paydanın toplamı => $32$
+- $\dfrac{12}{30}=\dfrac{2}{\square}=\dfrac{\triangle}{45}$ eşitliğinde $\square$ ve $\triangle$ yerine yazılacak sayıların toplamı kaçtır? => $23$
+- $\dfrac{5}{9}$ ve $\dfrac{3}{4}$ kesirlerinin her biri, paydası $36$ olan denk kesir olarak yazılıyor. Elde edilen iki kesrin payları arasındaki fark  => $7$
+- $\dfrac{3}{7}$ kesrine denk olan kesirlerden, payı iki basamaklı en küçük sayı olanın paydası kaçtır? => $28$
+- $\dfrac{4}{6}$ kesrine denk olan ve paydası iki basamaklı olup $40$'tan küçük olan kaç farklı kesir vardır? => $10$
+- Bir tarif için $\dfrac{2}{3}$ su bardağı süt gerekiyor. Aşağıdaki ölçeklerden hangisi birkaç kez tam doldurularak bu süt tam olarak ölçülebilir? => $\dfrac{1}{6}$ su bardağı
+- Tabloda iki koro verilmiştir. Kızlar iki koroda da koronun aynı kesrini oluşturmaktadır. Buna göre B korosunda kaç kız vardır? => $24$
+- Bir kutudaki $30$ bilyenin $18$'i kırmızıdır. Kutuya $15$ bilye daha atılıyor. Kırmızıların bütün bilyelere göre kesri değişmediğine göre atılan bilye => $9$
+- Umut, “Bir kesrin payına ve paydasına aynı sayı eklenirse kesrin değeri hiç değişmez.” diyor. Aşağıdakilerden hangisi bu sözün yanlış olduğunu gösteri => $\dfrac{1}{2}$'de pay ve paydaya $2$ eklenirse $\dfrac{3}{4}
+- Kareli zeminin tamamı bir bütündür. Soldaki ve sağdaki boyalı bölgeler için aşağıdakilerden hangisi doğrudur? => İkisi de bütünün $\dfrac{1}{4}$'ini gösterir.
+- Elif şu adımları yazıyor: I. $\dfrac{42}{56}=\dfrac{21}{28}$, II. $\dfrac{21}{28}=\dfrac{3}{7}$, III. $\dfrac{3}{7}=\dfrac{9}{21}$. Hatalı adım ve $\d => II. adım; $\dfrac{3}{4}$
+- Şekildeki daire bir bütündür ve eş dilimlere ayrılmıştır. Dairenin yüzde kaçı boyalıdır? => $\%40$
+- Kareli zemin $50$ eş kareden oluşan bir bütündür. Zeminin yüzde kaçı boyalıdır? => $\%26$
+- Sayı doğrusunda $0$ ile $1$ arası $20$ eş parçaya ayrılmıştır. K noktasının gösterdiği sayı yüzde kaça eşittir? => $\%35$
+- Sayı doğrusunda $0$ ile $1$ arası eş parçalara ayrılmıştır. K noktasının gösterdiği sayının ondalık ve yüzde gösterimi hangisinde doğru verilmiştir? => $0{,}8$ ve $\%80$
+- Ceren $50$ sayfalık bir kitabın ilk gün $14$ sayfasını, ikinci gün ilk günden $4$ sayfa fazlasını okuyor. Kitabın yüzde kaçı okunmamıştır? => $\%36$
+- Kareli zeminde $20$ eş kare vardır. Zemine sağdan $5$ karelik boyasız bir sütun eklenirse yeni zeminin yüzde kaçı boyalı olur? => $\%32$
+- Şekildeki her kare bir otobüs koltuğudur; $50$ koltuk vardır ve boyalı olanlar doludur. Koltukların $\%30$'unun boş olması için kaç yolcu inmelidir? => $6$
+- Ada $20$ soruluk bir testte $13$ doğru yapmış, sonra $5$ soruluk ek bölümü çözmüştür. $25$ sorunun $\%68$'ini doğru yaptığına göre ek bölümde kaç doğr => $4$
+
+## Onaylanan ölçü (düzeyi, dili, hata yazımını örnek al)
+{"s": "$5$ eş gözleme, $4$ arkadaşa hiç artmayacak biçimde eşit olarak paylaştırılıyor. Her birine ne kadar gözleme düşer?", "o": ["$\\dfrac{1}{4}$", "$\\dfrac{4}{5}$", "$\\dfrac{5}{9}$", "$1\\dfrac{1}{4}$"], "dogru": "$1\\dfrac{1}{4}$", "hata": ["Yalnız artan gözlemeden düşen payı yazar.", "Kişi sayısını gözleme sayısına böler.", "Paydaya gözleme ile kişi sayılarının toplamını yazar.", "DOĞRU"], "a": "Herkese önce $1$ gözleme verilir. Kalan $1$ gözleme $4$ eş parçaya ayrılır. Her birine $1\\dfrac{1}{4}$ gözleme düşer."}
+{"s": "Şekildeki yüzlük kartın yüzde kaçı boyalı DEĞİLDİR?", "o": ["$\\%70$", "$\\%3$", "$\\%7$", "$\\%30$"], "dogru": "$\\%70$", "hata": ["DOĞRU", "Boyalı sütun sayısını yüzde sanır.", "Boyasız sütun sayısını yüzde sanır.", "Boyalı kısmın yüzdesini yazar."], "a": "$100$ karenin $30$'u boyalı, $100-30=70$'i boyasızdır. Bu da $\\%70$ demektir."}
+{"s": "Tabloda dört öğrencinin aynı kitabın ne kadarını okuduğu verilmiştir. Kitabın yarısından fazlasını okuyanlar kimlerdir?", "o": ["Ada ve Duru", "Ada, Berk, Cem ve Duru", "Berk ve Cem", "Cem ve Duru"], "dogru": "Berk ve Cem", "hata": ["Yarımdan küçük olan kesirleri seçer.", "Payı $1$'den büyük olan her kesri yarımdan büyük sanır.", "DOĞRU", "Payı en büyük iki kesri yarımdan büyük sanır."], "a": "Pay, paydanın yarısından büyük olmalıdır. $9>8$ ve $11>10$ olur; $7<7{,}5$ ve $12<12{,}5$ olduğundan diğerleri yarımdan küçüktür."}
+{"s": "$\\dfrac{1}{2}<\\dfrac{5}{\\square}<1$ ifadesinde $\\square$ yerine kaç farklı doğal sayı yazılabilir?", "o": ["6", "9", "5", "4"], "dogru": "4", "hata": ["$5$ ve $10$ sayılarını da sayar.", "Yalnız $\\dfrac{1}{2}$'den büyük olma koşulunu uygular.", "$\\dfrac{1}{2}$'ye eşit olan $\\dfrac{5}{10}$'u da sayar.", "DOĞRU"], "a": "$1$'den küçük olması için $\\square>5$, $\\dfrac{1}{2}=\\dfrac{5}{10}$'dan büyük olması için $\\square<10$ olmalıdır: $6$, $7$, $8$, $9$."}
