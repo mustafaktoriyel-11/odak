@@ -1,0 +1,320 @@
+# Tip listesi A: 5. sınıf, 30 soru. "z" sütunundaki her sayı bir soru demektir. En az 17'sinde şekil olsun.
+Her soru başka bir düşünme yolu istesin; ikiz soru yazma. "Kim yanlış yapmıştır" kalıbı en çok 2. Bağlamlar ve adlar çeşitli olsun. Şekildeki bilgi GEREKLİ olsun (süs şekil yok); şekil cevabı yazılı göstermesin. Bu konularda bankada çok soru var (en altta ZATEN VAR): her soruyu yazmadan önce o listeye bak, aynı düşünceyi soran soru yazma.
+## R tipleri: 1. dönem genel tekrarı (24 soru). `konu` her satırda yazıyor.
+SINIR (R): kesir, ondalık, yüzde, negatif sayı, üslü sayı, harfli denklem, işlem önceliği kuralı, örüntü kuralı, dağılma özelliği adı, olasılık YOK. Dört işlem doğal sayılarla; karışık işlemi tek satırda parantezsiz yazma, adımları ayrı yaz. Üçgenin iç açıları toplamı, paralel-kesen açıları, "tümler/bütünler" adları, çemberin çevresi YOK.
+- R1 | z 1,2,3 | "5.1.1" Büyük sayıları okuma-yazma, bölük ve basamak değeri, rakam kartlarıyla koşullu sayı.
+- R2 | z 1,2,2,3 | "5.1.2" Dört işlemli problem: kalanın yorumu, iki teklifi karşılaştırma, tablo ya da grafiksiz fiş okuma, geriye doğru çözme.
+- R3 | z 2 | "5.3.1" Doğru parçası/ışın, aynı doğru üzerinde uzunluk.
+- R4 | z 1 | "5.3.2" Paralel ve dik doğrular (kareli zemin).
+- R5 | z 1,2 | "5.3.3" Açı ölçme (iletki ya da saat; ikisi farklı).
+- R6 | z 2,3 | "5.3.4" Kesişen doğruların açıları.
+- R7 | z 2 | "5.3.5" Çokgenler (kenar, köşe, köşegen, düzgün çokgen).
+- R8 | z 2 | "5.3.6" Aşağıdaki listede bu kimliğin sorularının işlediği içerikte kal.
+- R9 | z 2 | "5.3.7" Aşağıdaki listede bu kimliğin sorularının işlediği içerikte kal.
+- R10 | z 1,2 | "5.4.1" Dikdörtgenin/karenin çevresi.
+- R11 | z 1,2 | "5.4.2" Dikdörtgenin/karenin alanı.
+- R12 | z 2,3 | "5.4.3" Aşağıdaki listede bu kimliğin sorularının işlediği içerikte kal.
+- R13 | z 2,3 | "5.4.4" Çevre-alan problemi; dört işlemle birleşen gerçek durum.
+## L tipleri: konu "5.6.2", olayları az ya da çok olasılıklı diye yapılandırma (6 soru)
+SINIR (L): ÖZNEL olasılık; istenen/tüm formülü ve olasılık HESABI YOK, "eşit olasılıklı" terimi YOK. Kesir, yüzde, ondalık serbest. Yarımdan küçük olasılık "az olasılıklı", yarımdan büyük "çok olasılıklı" yorumlanır; imkânsız ve kesin bunlardan ayrıdır. Cevap tartışmasız olsun: torba, çark, zar, verilen yüzde ya da verilen geçmiş bilgiyle (kişisel kanıya bağlı olay yok).
+Hatalar: az olasılıklıyı imkânsız, çok olasılıklıyı kesin sanma; paya değil sayının çokluğuna bakma; verilen bilginin nedenini yanlış yöne yorumlama; %40'ı "çok" sanma.
+- L1 | z 1,1 | Olay ile "az/çok olasılıklı" eşleştirme (biri çark ya da torba, biri verilen yüzdeler).
+- L2 | z 2,2 | Neden-sonuç: verilen bilgi (tablo, geçmiş gözlem, değişen koşul) olasılığı artırır mı azaltır mı; hangi bilgi yorumu destekler.
+- L3 | z 2,3 | Az olasılıklıdan çok olasılıklıya geçiren değişiklik; koşulların hepsini sağlayan torba/çark; oyunun adil olması için değişiklik.
+
+## ZATEN VAR (kimliğe göre; bunlara benzer yazma)
+### 5.1.1
+- $4\,502\,030$ sayısının okunuşu aşağıdakilerden hangisidir? => Dört milyon beş yüz iki bin otuz
+- Yedi milyon üç yüz bin kırk beş sayısının rakamlarla yazılışı aşağıdakilerden hangisidir? => $7\,300\,045$
+- $5\,364\,218$ sayısında $3$ rakamının basamak değeri kaçtır? => $300\,000$
+- Bir milyardan bir eksik olan doğal sayı kaç basamaklıdır? => $9$
+- $3\,450\,200,\ 3\,405\,999,\ 3\,450\,020,\ 3\,445\,999$ sayılarından en büyüğü hangisidir? => $3\,450\,200$
+- $3\,000\,000+40\,000+700+6$ işleminin sonucu aşağıdakilerden hangisidir? => $3\,040\,706$
+- $23\,408\,516$ sayısının milyonlar bölüğünde hangi sayı yazılıdır? => $23$
+- Rakamları birbirinden farklı olan yedi basamaklı en büyük doğal sayı kaçtır? => $9\,876\,543$
+- On milyon, kaç tane bin eder? => $10\,000$
+- $3,\ 0,\ 5,\ 7,\ 9$ rakamlarının her biri bir kez kullanılarak yazılabilen en küçük beş basamaklı doğal sayı kaçtır => $30\,579$
+- Altı basamaklı bir sayıda yüz binler basamağında $4$, on binler basamağında $0$, binler basamağında $7$, yüzler bas => $407\,308$
+- Ali, "yedi yüz bin otuz" sayısını $7\,030$ biçiminde yazmıştır. Bu sayının doğru yazılışı aşağıdakilerden hangisidi => $700\,030$
+- $7\,246\,305$ sayısında $7$ rakamının basamak değeri ile $4$ rakamının basamak değeri arasındaki fark kaçtır? => $6\,960\,000$
+- $3\,070\,000\,000$ sayısının okunuşu aşağıdakilerden hangisidir? => Üç milyar yetmiş milyon
+- Tabloda dört kentin nüfusu verilmiştir. Nüfusu "iki milyon üç yüz beş bin altı yüz" diye okunan kent hangisidir? => Bozova
+- Aşağıdaki sayılardan hangisinin okunuşunda "milyar" sözcüğü geçer? => $2\,030\,405\,060$
+- Tabloda bir sayının bölükleri verilmiştir. Bu sayı aşağıdakilerden hangisidir? => $12\,405\,060$
+- Aşağıdaki sayılardan hangisinde yüz binler basamağındaki rakam $0$'dır? => $4\,062\,351$
+- $215\,304\,640$ sayısında milyonlar bölüğü ile birler bölüğü yer değiştirirse sayı kaç artar? => $424\,999\,575$
+- $7\,260\,845$ sayısında $6$ ile $8$ rakamlarının yerleri değiştirilirse sayı kaç artar? => $19\,800$
+- Tabloda bir sayının kaç tane yüz bin, bin ve on içerdiği verilmiştir. Sayıda başka birim yoktur. Bu sayı kaçtır? => $318\,070$
+- Bir sayı $9$ milyon $40$ binden oluşmaktadır. Bu sayıda kaç tane on bin vardır? => $904$
+- $7\,305\,420$ sayısında binler bölüğündeki rakamların basamak değerleri toplamı kaçtır? => $305\,000$
+- Ali, $2\,368\,415$ sayısındaki $3$ rakamını yanlışlıkla $9$ olarak yazmıştır. Doğru sayı ile Ali'nin yazdığı sayı a => $600\,000$
+- $0,\ 3,\ 5,\ 6,\ 8$ ve $9$ rakamlarının her biri bir kez kullanılarak yazılabilen en küçük çift altı basamaklı doğa => $305\,698$
+- Altı basamaklı bir sayıda yüz binler basamağında $3$, binler basamağında $5$, birler basamağında $8$ vardır. Diğer  => $89\,910$
+- Rakamları birbirinden farklı ve rakamları toplamı $20$ olan en büyük dört basamaklı doğal sayı kaçtır? => $9\,830$
+- Rakamlarının çarpımı $24$ olan en küçük üç basamaklı doğal sayı kaçtır? => $138$
+### 5.1.2
+- Bir kitapçı günde $148$ kitap satmaktadır. Aynı hızla $6$ günde kaç kitap satar? => $888$
+- Mert $2\,450$ TL biriktirmiştir. $1\,280$ TL harcarsa kaç TL'si kalır? => $1\,170$ TL
+- Bir otobüste $46$ yolcu vardır. Durakta $18$ yolcu inip $25$ yolcu biniyor. Otobüste kaç yolcu olur? => $53$
+- Her birinde $24$ kalem bulunan $15$ kutu vardır. Bu kalemlerden $40$ tanesi satılırsa kaç kalem kalır? => $320$
+- $275$ öğrenci geziye gidecektir. Her otobüste en çok $40$ öğrenci yer alabildiğine göre en az kaç otobüs gerekir? => $7$
+- Bir manav, her biri $18$ kg olan $3$ kasa elma ile her biri $25$ kg olan $2$ kasa armut almıştır. Toplam kaç kg mey => $104$ kg
+- Bir defter $8$ TL, bir kalem $3$ TL'dir. $5$ defter ve $4$ kalem için toplam kaç TL ödenir? => $52$ TL
+- Ayşe $250$ sayfalık bir kitabı okuyor. İlk gün $48$ sayfa, ikinci gün ilk günden $12$ sayfa fazla, üçüncü gün $36$  => $106$
+- Bir fabrikada günde $2\,400$ ürün üretilmektedir. $5$ günde üretilen ürünler $30$'arlı kolilere yerleştirilirse kaç => $400$
+- Zeynep ve $5$ arkadaşı, aldıkları $1\,200$ TL'lik hediyenin parasını eşit olarak paylaşıyor. Kişi başına kaç TL düş => $200$ TL
+- Bir terzi her önlük için $3$ metre kumaş kullanıyor. Elinde $27$ metre kumaş varsa en çok kaç önlük dikebilir? => $9$
+- Defne'nin parası kitabın fiyatından $18$ TL eksiktir. Defne'nin $45$ TL'si olduğuna göre kitap kaç TL'dir? => $63$
+- Grafikte bir fırında üç günde satılan simit sayıları gösterilmiştir. Fırın bu üç günde kaç simit satmıştır? => $355$
+- Bir öğrenci tabloda adedi ve tanesinin fiyatı verilen ürünleri alıp kasaya $500$ TL veriyor. Kasiyer kaç TL para üs => $328$
+- Bir pastanede $200$ kurabiye vardır. Kurabiyeler $12$'şerli paketlere konuyor ve tam dolan her paket $15$ TL'ye sat => $240$
+- Bir tren $09.40$'ta yola çıkıyor. Yolculuğun ilk bölümü $2$ saat $35$ dakika, ikinci bölümü $1$ saat $50$ dakika sü => $14.30$
+- Bir ailenin aylık geliri $15\,000$ TL'dir. Aylık giderleri tabloda verilmiştir. Her ay kalan paranın tamamı birikti => $17\,400$
+- Bir müzeye $100$ ziyaretçi gelecektir. Rehber her turda en çok $12$ kişiyi gezdiriyor ve her tur $25$ dakika sürüyo => $225$
+- $44\times25$ çarpımını zihinden bulmak için aşağıdaki yollardan hangisi doğrudur? => $44$'ü $4$'e bölüp sonucu $100$ ile çarp
+- Bir depoda her birinde $52$ ürün bulunan $19$ koli vardır. Depodaki ürün sayısını tahmin etmek için aşağıdaki işlem => $20\times50$
+- Bir gezide $5$ otobüs vardır ve her otobüste $42$ öğrenci ile $2$ öğretmen bulunmaktadır. Gezideki toplam kişi sayı => Önce $42+2$ bulunur, sonra sonuç $5$ ile
+- Bir kitaplıkta roman ve hikâye kitapları vardır. Toplam $96$ kitap vardır ve romanlar hikâye kitaplarından $14$ faz => $55$
+- Ece, Cem ve Duru'nun toplam $400$ TL parası vardır. Ece'nin parası Cem'in parasının $3$ katıdır. Duru'nun parası Ce => $100$
+- Selin bir sayı tutuyor. Bu sayıyı $6$ ile çarpıp çıkana $18$ ekliyor, sonra sonucu $4$'e bölüp $30$ buluyor. Selin' => $17$
+- Bir bahçede elma, armut ve kiraz ağaçları vardır. Armut ağacı sayısı elma ağacı sayısının $2$ katı, kiraz ağacı say => $36$
+- Grafikte Ayşe ile Ali'nin topladığı çıkartma sayıları verilmiştir. Can'ın çıkartma sayısı, Ali ile Ayşe'nin çıkartm => $124$
+### 5.3.1
+- Aşağıdaki araç - ölçülen büyüklük eşleştirmelerinden hangisi doğrudur? => Cetvel - uzunluk
+- Aşağıdaki araçlardan hangisi ile çember çizilir? => Pergel
+- Aşağıdakilerden hangisi bir ışının özelliğidir? => Bir başlangıç noktası vardır ve bir yönd
+- Düzlemde verilen iki farklı noktadan geçen kaç farklı doğru çizilebilir? => $1$
+- Düzlemde verilen tek bir $A$ noktasından geçen kaç farklı doğru çizilebilir? => Sonsuz tane
+- Şekilde $A$, $B$, $C$ ve $D$ noktaları aynı doğru üzerindedir. Uç noktaları bu noktalardan ikisi olan kaç farklı do => $6$
+- $d$ doğrusu üzerinde bir $A$ noktası işaretlenmiştir. Başlangıç noktası $A$ olan ve $d$ doğrusu üzerinde kalan kaç  => $2$
+- Ece, cetvelle uzunluğu $5$ cm olan bir $[AB]$ doğru parçası çizecektir. $A$ noktasını cetvelin $1$ cm işaretine koy => $6$
+- Aşağıdaki işlerden hangisinde iletki kullanılır? => Bir açının ölçüsünü bulmak
+- $A$ noktası, $d$ doğrusunun dışında bulunmaktadır. $A$ noktasından $d$ doğrusuna kaç farklı dikme çizilebilir? => $1$
+- Yarıçapı $3$ cm olan bir çember çizmek için pergelin iğneli ucu ile kalemli ucu arası kaç cm açılmalıdır? => $3$
+- Aşağıdakilerden hangisi bir açıyı oluşturur? => Başlangıç noktası ortak olan iki ışın
+- Şekilde $A$, $B$, $C$ ve $D$ noktaları aynı doğru üzerinde ve bu sırayla dizilmiştir. $|AC|=9$ cm, $|BD|=8$ cm ve $ => $13$
+- Hiçbir üçü aynı doğru üzerinde olmayan $4$ noktadan ikişer ikişer geçen kaç farklı doğru çizilebilir? => $6$
+- Bir çizimde $A$ noktasından başlayan, $B$ noktasından geçen ve $B$'den sonra sınırsız uzayan bir çizgi vardır. Bu ç => $[AB$ ışını
+- Aşağıdakilerden hangisinin cetvelle ölçülebilen bir uzunluğu vardır? => $[AB]$ doğru parçası
+- Şekilde $A$, $B$ ve $C$ noktaları aynı doğru üzerindedir. Aşağıdakilerden hangisi YANLIŞTIR? => $[BA$ ve $[CA$ ışınları aynı ışındır.
+- Şekilde $A$, $B$, $C$ ve $D$ noktaları bu sırayla aynı doğru üzerindedir. $B$ noktası $[AC]$ doğru parçasının orta  => $16$
+- $K$, $L$ ve $M$ noktaları aynı doğru üzerindedir. $|KL|=9$ cm ve $|LM|=4$ cm olduğuna göre $|KM|$ için aşağıdakiler => $5$ cm ya da $13$ cm olabilir.
+- $A$, $B$, $C$ ve $D$ noktaları aynı doğru üzerindedir. $|AB|=10$ cm, $|AC|=4$ cm ve $|BD|=3$ cm'dir. $|CD|$ en çok  => $17$
+### 5.3.2
+- Birbirine dik iki doğrunun kesiştiği noktada oluşan açı kaç derecedir? => $90^\circ$
+- Aşağıdakilerden hangisi paralel iki doğru için doğrudur? => Hiçbir noktada kesişmezler; aralarındaki
+- Aşağıdakilerden hangisi birbirine paralel doğru örneği olarak verilebilir? => Tren yolunun iki rayı
+- Şekilde $m$ ve $n$ doğrularının her biri $d$ doğrusuna diktir. $m$ ve $n$ doğruları için aşağıdakilerden hangisi sö => Birbirine paraleldir.
+- Şekilde $a$ ve $b$ doğruları paraleldir. $c$ doğrusu $a$ doğrusuna diktir. $c$ ile $b$ doğrusunun oluşturduğu açı k => $90^\circ$
+- Düzlemde bir $d$ doğrusu ve $d$ üzerinde olmayan bir $A$ noktası verilmiştir. $A$ noktasından $d$ doğrusuna paralel => $1$
+- Kareli bir defterdeki iki yatay çizgi ve bir dikey çizgi için aşağıdakilerden hangisi doğrudur? => Yatay çizgiler paraleldir, dikey çizgi h
+- Şekildeki $ABCD$ dikdörtgeninde komşu kenarlar birbirine diktir. Birbirine dik olan komşu kenar çiftlerinin sayısı  => $4$
+- Kemal, "Hiçbir noktada kesişmeyen iki doğru birbirine diktir." diyor. Kemal'in hatası aşağıdakilerden hangisidir? => Dik doğrular kesişir; kesişmeyen doğrula
+- Şekilde yatay üç doğru birbirine paralel, dikey iki doğru da birbirine paraleldir. Yatay doğrular dikey doğrulara d => $6$
+- Şekilde yatay üç doğru birbirine paralel, dikey iki doğru da birbirine paraleldir. Şekilde birbirine paralel olan k => $4$
+- Bir şehirde $A$ Caddesi ile $B$ Caddesi birbirine paraleldir. $C$ Caddesi, $A$ Caddesi'ne diktir. Caddeleri doğru k => Birbirine diktir.
+- Bir doğru üzerindeki $A$ noktasının iki yanında $|AB|=|AC|$ olacak biçimde $B$ ve $C$ noktaları işaretlenmiştir. $B => $90^\circ$
+- Düzlemde $a\parallel b$ olan $a$ ve $b$ doğruları verilmiştir. $c$ doğrusu $a$'ya, farklı bir $d$ doğrusu ise $b$'y => Birbirine paraleldir.
+- Bir futbol sahasının iki uzun kenar çizgisi ile bir kale çizgisi doğru kabul edilirse aşağıdakilerden hangisi doğru => İki uzun kenar çizgisi birbirine paralel
+- Kareli zeminde $d$, $e$ ve $f$ doğruları çizilmiştir. Aşağıdakilerden hangisi YANLIŞTIR? => $d$ ve $e$ birbirine diktir.
+- Aynı düzlemde $a$, $b$ ve $c$ doğruları verilmiştir. $a$ ile $b$ birbirine paraleldir. $b$ ile $c$ de birbirine par => Birbirine paraleldir.
+- Şekilde $[AH]$, $LK$ doğrusuna diktir. $A$ noktasının $LK$ doğrusuna uzaklığı kaç cm'dir? => $6$
+- Aynı düzlemde $d\perp e$, $e\perp f$ ve $f\perp g$ olduğuna göre $d$ ve $g$ doğruları için aşağıdakilerden hangisi  => Birbirine diktir.
+- Kareli zeminde $d$, $e$, $f$ ve $g$ doğruları çizilmiştir. $d$ doğrusuna dik olan doğrular hangileridir? => $f$ ve $g$
+- Aynı düzlemdeki beş caddeden $a$ ile $b$ paraleldir. $c$ caddesi $a$'ya diktir. $d$ caddesi $c$'ye paraleldir. $e$  => $a$ ve $e$
+- Şekilde $d$ ile $e$ paralel, $m$ ile $n$ paraleldir; $m$ ve $n$, $d$'ye diktir. $\ell$ doğrusu bu dört doğrunun hep => $8$
+### 5.3.3
+- Ölçüsü $90^\circ$ olan açıya ne ad verilir? => Dik açı
+- Ölçüsü $65^\circ$ olan açı hangi açı türündendir? => Dar açı
+- Ölçüsü $135^\circ$ olan açı hangi açı türündendir? => Geniş açı
+- Doğru açının ölçüsü kaç derecedir? => $180^\circ$
+- Şekilde iletkinin merkezi $O$ köşesine, $[OA$ ışını iletkinin sağdaki $0$ çizgisine yerleştirilmiştir. $\angle AOB$ => $40^\circ$
+- Şekilde iletkinin merkezi $O$ köşesine, $[OA$ ışını iletkinin sol taraftaki $0$ çizgisine yerleştirilmiştir. $\angl => $70^\circ$
+- Aşağıdaki açı ölçülerinden hangisi bir dar açıya aittir? => $89^\circ$
+- Aşağıdakilerden hangisi doğrudur? => Geniş açının ölçüsü $90^\circ$'den büyük
+- İletki ile bir açıyı ölçerken iletkinin merkezi açının neresine getirilmelidir? => Açının köşesine
+- Burak, dar açı olduğu gözle açıkça görülen bir açıyı iletkiyle ölçüp $120^\circ$ bulmuştur. Burak'ın hatası ne olab => İletkinin $0$ ile başlamayan sırasından 
+- Şekilde $\angle AOB=110^\circ$ ve $\angle AOC=35^\circ$'dir. $\angle COB$ kaç derecedir? => $75^\circ$
+- Saat tam 6.00'yı gösterirken akrep ile yelkovanın oluşturduğu açı hangi açı türüdür? => Doğru açı
+- Bir pencere kanadı kapalı konumdan başlayarak $75^\circ$ açılmıştır. Kanat ile kapalı konumdaki yeri arasındaki açı => $15^\circ$
+- Şekilde iletkinin merkezi $O$ noktasındadır ve $[OA$ ışını $0$ çizgisi üzerindedir. $[OB$, $[OC$ ve $[OD$ ışınları  => $110^\circ$
+- Şekilde iletkinin merkezi $O$ köşesine, $[OA$ ışını iletkinin sağdaki $0$ çizgisine yerleştirilmiştir. $\angle AOB$ => Geniş açı
+- Şekilde iletkinin merkezi $O$ köşesine, $[OA$ ışını iletkinin sağdaki $0$ çizgisine yerleştirilmiştir. $\angle AOC$ => $25^\circ$
+- $45^\circ$, $90^\circ$, $91^\circ$, $120^\circ$, $179^\circ$ ve $180^\circ$ ölçülerinden kaç tanesi geniş açıya ait => $3$
+- Şekilde iletkinin merkezi $O$ noktasındadır. $[OA$ ve $[OB$ ışınları iletkinin dış sırasında bir değer göstermekted => $75$
+- Şekilde iletkinin merkezi $O$ köşesine, $[OA$ ışını $0$ çizgisine yerleştirilmiştir. $\angle AOB$'nin kolları, uzun => $50$
+- Şekilde saat tam $5.00$'i göstermektedir. Akrep ile yelkovanın arasındaki, saatin içinden görünen (küçük) açı kaç d => $150$
+- Şekilde iletkinin merkezi $O$ noktasındadır ve $[OA$ ışını $0$ çizgisi üzerindedir. $[OA$, $[OB$, $[OC$, $[OD$ ve $ => $3$
+- Şekilde iletkinin merkezi $O$ noktasındadır ve $[OA$ ışını $0$ çizgisi üzerindedir. $[OC$ ışını $\angle BOD$'nin iç => $90$
+### 5.3.4
+- İki doğru bir noktada kesişince kaç tane açı oluşur? => $4$
+- Şekilde kesişen iki doğrunun oluşturduğu açılardan biri $50^\circ$'dir. Soru işaretiyle gösterilen açı kaç derecedi => $50^\circ$
+- Şekilde kesişen iki doğrunun oluşturduğu açılardan biri $65^\circ$'dir. Bu açıya komşu olan ve soru işaretiyle göst => $115^\circ$
+- Bir doğru üzerinde yan yana duran iki açıdan biri $72^\circ$'dir. Diğer açı kaç derecedir? => $108^\circ$
+- Şekilde kesişen iki doğrunun oluşturduğu açılardan biri $110^\circ$'dir. Oluşan dört açının en küçüğü kaç derecedir => $70^\circ$
+- Kesişen iki doğrunun oluşturduğu açılardan biri $90^\circ$ ise diğer üç açı için ne söylenebilir? => Üçü de $90^\circ$'dir.
+- Şekilde üç doğru aynı noktada kesişmektedir. Bu noktada, içinde başka ışın bulunmayan (yan yana duran iki ışının ol => $6$
+- Şekilde üç doğru aynı noktada kesişmektedir. Yatay doğrunun üst tarafında kalan açılardan ikisi $35^\circ$ ve $80^\ => $65^\circ$
+- Şekilde üç doğru aynı noktada kesişmektedir. İki açının ölçüsü $40^\circ$ ve $80^\circ$ olarak verilmiştir. Soru iş => $60^\circ$
+- Selin, kesişen iki doğrunun oluşturduğu karşılıklı iki açıdan birine $70^\circ$, diğerine $110^\circ$ demiştir. Sel => Karşılıklı açılar eşit olmalıdır.
+- Kesişen iki doğrunun oluşturduğu karşılıklı iki açının ölçüleri toplamı $120^\circ$'dir. Bu açılardan birine komşu  => $120^\circ$
+- Bir doğru üzerinde yan yana duran üç açıdan ikisi $48^\circ$ ve $77^\circ$'dir. Üçüncü açı kaç derecedir? => $55^\circ$
+- Bir makasın iki bıçağı kesişim noktasında dört açı oluşturur. Bu açılardan biri $40^\circ$ ise karşısındaki açı kaç => $40^\circ$
+- Kesişen iki doğrunun oluşturduğu dört açının ölçüleri toplamı kaç derecedir? => $360^\circ$
+- Şekilde $AC$ ve $BD$ doğruları $O$ noktasında kesişmiştir. $\angle AOB=160^\circ$ olduğuna göre komşu açısı olan $\ => $20$
+- Şekilde $AC$ ve $BD$ doğruları $O$ noktasında kesişmiştir. $\angle COD$ kaç derecedir? => $130$
+- Şekilde $AC$ ve $BD$ doğruları $O$ noktasında kesişmiştir ve $\angle AOB=72^\circ$'dir. $\angle BOC$ ile $\angle CO => $180$
+- Şekilde $[OY$ ışını $LR$ doğrusuna diktir. $\angle ROX=34^\circ$ olduğuna göre $\angle XOY$ kaç derecedir? => $56$
+- Şekilde $LR$ bir doğrudur ve $[OX$ ile $[OY$ ışınları birbirine diktir. $\angle ROX=40^\circ$ olduğuna göre $\angle => $50$
+- Şekilde $AD$, $BE$ ve $CF$ doğruları $O$ noktasında kesişmektedir. $\angle AOB=35^\circ$ ve $\angle COD=65^\circ$ o => $115$
+- Şekilde $d$ ve $e$ doğruları birbirine diktir ve üçüncü bir doğru da aynı $O$ noktasından geçmektedir. Gösterilen a => $28$
+- Şekilde $LR$ bir doğrudur. $\angle ROX$, $\angle XOL$'den $24^\circ$ fazladır. $\angle ROX$ kaç derecedir? => $102$
+- Şekilde $LR$ bir doğrudur ve $O$ noktasında yan yana üç açı vardır. İkinci açı birincinin $2$ katı, üçüncü açı ikin => $84$
+- Şekilde $AC$ ve $BD$ doğruları $O$ noktasında kesişmiştir. Komşu açıların farkı $40^\circ$'dir. Oluşan iki büyük aç => $220$
+### 5.3.5
+- Bir üçgenin kaç kenarı, kaç köşesi ve kaç açısı vardır? => $3$ kenar, $3$ köşe, $3$ açı
+- Bir altıgenin kaç köşesi vardır? => $6$
+- Aşağıdakilerden hangisi her çokgen için doğrudur? => Kenar sayısı köşe sayısına eşittir.
+- Aşağıdaki şekillerden hangisi çokgen DEĞİLDİR? => Çember
+- Yandaki şekil dört doğru parçasından oluşmaktadır. Bu şekil neden çokgen sayılmaz? => Başlangıç ve bitiş noktaları birleşmediğ
+- Düzlemde doğrular, son doğru ilk doğruyla kesişecek biçimde ardışık olarak kesişerek kapalı bir şekil oluşturacaktı => $3$
+- Köşe sayısı $7$ olan çokgenin adı aşağıdakilerden hangisidir? => Yedigen
+- Şekildeki çokgenin kaç kenarı vardır? => $7$
+- Üçgen, dörtgen ve beşgenin kenar sayıları toplamı kaçtır? => $12$
+- Hiçbir kibrit çöpü ortak kullanılmadan ayrı ayrı $4$ üçgen oluşturulacaktır. Toplam kaç kibrit çöpü gerekir? => $12$
+- Dört doğru, son doğru ilk doğruyla kesişecek biçimde ardışık kesişerek kapalı bir şekil oluşturuyor. Oluşan şeklin  => Dörtgen
+- Şekilde bir kare ile bir üçgen, bir kenarları üst üste gelecek biçimde birleştirilmiştir. Kesikli çizgi silinirse o => $5$
+- Bir bahçenin köşelerine $8$ direk dikilmiştir. Komşu her iki direk bir telle birleştirilerek bahçe çevrilmiştir. Ku => $8$
+- Şekilde bir karenin iki köşegeni çizilmiştir. Şekilde toplam kaç tane üçgen vardır? => $8$
+- Bir çokgenin her köşesinde kaç kenar birleşir? => $2$
+- Şekildeki çokgenin kaç açısı vardır? => $5$
+- Ardışık doğrular, son doğru ilk doğruyu kesecek biçimde kesişerek kapalı bir şekil oluşturuyor. Şeklin kenar, köşe  => $7$
+- Kenar sayısı $8$ olan çokgen şeklindeki bir kâğıt, komşu olmayan iki köşesinden geçen düz bir çizgi boyunca kesiler => $4$
+- Aynı uzunlukta $17$ çubuk vardır. Çubuklar kırılmadan, ortak çubuk kullanılmadan ayrı ayrı üçgenler ve dörtgenler y => $5$
+- Bir üçgen şeklindeki kâğıdın üç köşesinin her biri düz bir çizgiyle kesilip atılıyor. Kesikler birbirine değmiyor.  => $6$
+- Bir kutuda yalnızca üçgen ve dörtgen biçiminde $9$ karton vardır. Kartonların toplam kenar sayısı $31$'dir. Kutuda  => $5$
+- Şekilde bir üçgenin tepe noktasından, karşı kenarın üzerindeki üç noktaya doğru parçaları çizilmiştir. Şekilde kaç  => $10$
+### 5.3.6
+- Üç kenarı da eşit uzunlukta olan üçgene ne ad verilir? => Eşkenar üçgen
+- Bir açısı $90^\circ$ olan üçgene ne ad verilir? => Dik üçgen
+- Dört kenarı eşit olan ve dört açısı da dik olan dörtgenin özel adı nedir? => Kare
+- Dört açısı da dik olan ve komşu kenarları farklı uzunlukta olan dörtgen aşağıdakilerden hangisidir? => Dikdörtgen
+- Şekildeki üçgenin kenar uzunlukları cm cinsinden verilmiştir. Bu üçgen kenar uzunluklarına göre hangi türdendir? => İkizkenar üçgen
+- Aşağıdaki şekilde kenar uzunlukları cm cinsinden verilen üçgenin kenarlarına göre adı nedir? => Çeşitkenar üçgen
+- Bir açısı $110^\circ$ olan üçgen, açılarına göre hangi türdendir? => Geniş açılı üçgen
+- Aşağıdakilerden hangisi karenin özelliği DEĞİLDİR? => Karşılıklı kenarları paralel değildir.
+- Aşağıdaki ifadelerden hangisi doğrudur? => Her kare, aynı zamanda bir dikdörtgendir
+- Şekildeki üçgenin bir açısı dik açıdır ve dik açıyı oluşturan kenarlar $4$ cm uzunluğundadır. Bu üçgen hem açıların => Dik ve ikizkenar üçgen
+- Bir kenarı $6$ cm olan eşkenar üçgenin çevresi kaç cm'dir? => $18$
+- Çevresi $20$ cm olan bir ikizkenar üçgenin eşit kenarlarından her biri $7$ cm'dir. Üçüncü kenar kaç cm'dir? => $6$
+- Çevresi $28$ cm olan bir karenin bir kenarı kaç cm'dir? => $7$
+- Deniz, "Kenar uzunlukları $5$ cm, $5$ cm ve $8$ cm olan üçgen eşkenar üçgendir." diyor. Deniz'in hatası nedir? => Eşkenar üçgenin üç kenarı da eşit olmalı
+- Kareli zeminde çizilmiş şekildeki üçgen, açılarına göre hangi türdendir? => Dik açılı üçgen
+- Kareli zeminde çizilmiş şekil için aşağıdakilerden hangisi doğrudur? => Dört kenarı eşit uzunlukta, dört açısı d
+- Kareli zeminde çizilmiş şekildeki üçgen, kenarlarına göre hangi türdendir? => İkizkenar üçgen
+- Şekildeki üçgenin kenar uzunlukları cm cinsinden verilmiştir. Bu üçgen hem açılarına hem kenarlarına göre nasıl adl => Geniş açılı ikizkenar üçgen
+- Dört açısı da dik olan bir dörtgenin bir kenarı $6$ cm, çevresi $24$ cm'dir. Bu dörtgen için aşağıdakilerden hangis => Dört kenarı da $6$ cm olan bir karedir.
+- Şekildeki altıgenin çevresi $34$ cm'dir. Üzerinde uzunluğu yazılmayan $[EF]$ kenarı kaç cm'dir? => $6$
+- Bir kenarı $6$ cm olan karenin çevresi, kısa kenarı $4$ cm olan bir dikdörtgenin çevresine eşittir. Dikdörtgenin uz => $8$
+- Aşağıdaki ifadelerden hangisi YANLIŞTIR? => Her dikdörtgen bir karedir.
+- Kareli zeminde $A$, $B$ ve $C$ köşeleri verilen $ABCD$ dikdörtgeninin dördüncü köşesi olan $D$, şekilde işaretli no => $M$ noktası
+- Bir üçgenin kenar uzunlukları cm cinsinden ardışık üç tek doğal sayıdır. Üçgenin çevresi $45$ cm'dir. Bu üçgen kena => Çeşitkenar üçgen
+### 5.3.7
+- Çemberin merkezini, çember üzerindeki bir noktaya birleştiren doğru parçasına ne denir? => Yarıçap
+- Yarıçapı $6$ cm olan bir çemberin çapı kaç cm'dir? => $12$
+- Çapı $30$ cm olan yuvarlak bir pizzanın yarıçapı kaç cm'dir? => $15$
+- Şekilde $O$ merkezli çemberin üzerinde $A$ ve $B$ noktaları vardır. $|OA|=6$ cm ise $|OB|$ kaç cm'dir? => $6$
+- Şekilde yarıçapları $5$ cm olan iki çemberin merkezleri $A$ ve $B$'dir. $|AB|=5$ cm'dir ve çemberler $C$ noktasında => Eşkenar üçgen
+- Şekilde yarıçapları $5$ cm olan iki çemberin merkezleri $A$ ve $B$'dir. $|AB|=8$ cm'dir ve çemberler $C$ noktasında => İkizkenar üçgen
+- Şekilde merkezleri $A$ ve $B$ olan çemberlerin yarıçapları $4$ cm ve $6$ cm'dir. $|AB|=7$ cm'dir ve çemberler $C$ n => Çeşitkenar üçgen
+- Merkezleri $A$ ve $B$ olan iki çember $C$ noktasında kesişiyor. $|AC|=|BC|$ olduğuna göre bu çemberler için ne söyl => Yarıçapları eşittir.
+- Kenarları $7$ cm olan bir eşkenar üçgen çizilecektir. $[AB]$ doğru parçası $7$ cm çizildikten sonra $A$ ve $B$ merk => $7$
+- $O$ merkezli, yarıçapı $6$ cm olan çemberin üzerinde $A$ ve $B$ noktaları $|AB|=6$ cm olacak biçimde alınmıştır. $O => Eşkenar üçgen
+- Bir çemberin merkezinden çember üzerindeki noktalara kaç farklı yarıçap çizilebilir? => Sonsuz tane
+- Şekilde yarıçapları $5$ cm olan iki çemberin merkezleri $A$ ve $B$'dir. Çemberler $C$ ve $D$ noktalarında kesişmekt => $20$
+- Merkezleri $A$ ve $B$ olan çemberlerin yarıçapları $4$ cm ve $9$ cm'dir. $|AB|=9$ cm'dir ve çemberler $C$ noktasınd => İkizkenar üçgen
+- Yarıçapı $4$ cm olan çemberin çapı, yarıçapı $3$ cm olan çemberin çapından kaç cm fazladır? => $2$
+- Bir çemberin üç yarıçapının uzunlukları toplamı $27$ cm'dir. Bu çemberin çapı kaç cm'dir? => $18$
+- Şekilde $O$ merkezli çemberin üzerinde $A$, $B$ ve $C$ noktaları vardır. $|OB|+|OC|$ kaç cm'dir? => $14$
+- $O$ merkezli bir çemberin çapı $12$ cm'dir. $K$, $L$, $M$ ve $N$ noktalarının $O$'ya uzaklıkları sırasıyla $12$ cm, => $L$ noktası
+- Yarıçapları eşit olan iki çemberin merkezleri $A$ ve $B$'dir. Çemberler $C$ noktasında kesişmektedir. Şekildeki uzu => $21$
+- $A$ merkezli çemberin yarıçapı $5$ cm, $B$ merkezli çemberin yarıçapı $6$ cm'dir. Çemberler $C$ noktasında kesişmek => $7$
+- Yarıçapları $7$ cm olan iki çemberin merkezleri $A$ ve $B$'dir. Çemberler $C$ ve $D$ noktalarında kesişmektedir ve  => $42$
+- $A$ ve $B$ merkezli çemberler $C$ ve $D$ noktalarında kesişmektedir. Şekildeki uzunluklara göre $ACBD$ dörtgeninin  => $30$
+- Merkezleri $A$ ve $B$ olan iki çember $C$ noktasında kesişmektedir. $|AC|=|BC|$ ve şekildeki $|AB|$ uzunluğuna göre => $9$
+- Merkezleri $A$ ve $B$ olan iki çember, $C$ ve $D$ noktalarında kesişmektedir. Aşağıdakilerden hangisi her zaman doğ => $|AC|=|AD|$
+- İki çemberden her biri, diğerinin merkezinden geçmektedir. Çemberlerin merkezleri $A$ ve $B$, kesişim noktaları $C$ => $9$
+### 5.4.1
+- Şekildeki dikdörtgenin kenar uzunlukları verilmiştir. Bu dikdörtgenin çevresi kaç cm'dir? => $22$
+- Çevresi $30$ cm olan bir dikdörtgenin bir kenarı $9$ cm'dir. Bu kenara komşu olan kenar kaç cm'dir? => $6$
+- Çevresi $20$ cm olan ve kenar uzunlukları doğal sayı olan kaç farklı dikdörtgen çizilebilir? (Kare de bir dikdörtge => $5$
+- Aşağıdakilerden hangisi çevresi $24$ cm olan bir dikdörtgenin kenar uzunluklarıdır? => $8$ cm ve $4$ cm
+- Kenar uzunlukları $15$ m ve $9$ m olan dikdörtgen biçimindeki bir bahçenin çevresine $3$ sıra tel çekilecektir. Top => $144$ m
+- Çevresi $36$ cm olan bir dikdörtgenin uzun kenarı, kısa kenarının $2$ katıdır. Kısa kenar kaç cm'dir? => $6$
+- Bir dikdörtgenin kısa kenarı $7$ cm'dir. Uzun kenarı, kısa kenarından $4$ cm fazladır. Bu dikdörtgenin çevresi kaç  => $36$
+- Aşağıdaki kenar uzunluklarından hangisi, çevresi $40$ cm olan bir dikdörtgene ait OLAMAZ? => $25$ cm ve $15$ cm
+- Kenarı $12$ cm olan kare biçimindeki bir tel açılıp kısa kenarı $10$ cm olan bir dikdörtgen biçiminde yeniden bükül => $14$
+- Kenar uzunlukları $8$ cm ve $5$ cm olan bir dikdörtgenin her iki kenarı da $3$ cm uzatılıyor. Dikdörtgenin çevresi  => $12$
+- Çevresi $30$ cm olan ve kenar uzunlukları doğal sayı olan dikdörtgenlerden kaç tanesinin uzun kenarı $10$ cm'den uz => $4$
+- Şekil, iki dikdörtgenin birleştirilmesiyle oluşmuştur. Karelerin kenarı $1$ cm olduğuna göre şeklin çevresi kaç cm' => $26$
+- Kenarı $3$ cm olan $4$ eş kare, kenarları tam çakışacak biçimde yan yana getirilerek tek parçalı bir şekil oluşturu => $24$
+### 5.4.2
+- Şekilde dikdörtgen, eş birim karelerle kaplanmıştır. Dikdörtgen kaç birim karedir? => $24$ birim kare
+- Kenar uzunlukları $7$ birim ve $5$ birim olan dikdörtgenin alanı kaç birim karedir? => $35$ birim kare
+- Şekildeki dikdörtgen eş birim karelerle kaplıdır. Alanı kaç birim karedir? => $21$ birim kare
+- Kenar uzunlukları $9$ cm ve $4$ cm olan bir dikdörtgenin alanı kaç cm$^{2}$'dir? => $36$ cm$^{2}$
+- Bir dikdörtgen, kenarı $1$ cm olan birim karelerle kaplanıyor. Alanı $18$ cm$^{2}$ olan bu dikdörtgenin bir sırasın => $3$
+- Alanı $24$ birim kare olan ve kenar uzunlukları doğal sayı olan kaç farklı dikdörtgen çizilebilir? (Kenarların yeri => $4$
+- Dikdörtgen biçimli bir zemin, her sırasında $9$ karo olan $4$ sıra karoyla tamamen kaplanmıştır. Aynı zemin her sır => $3$
+- Dikdörtgen biçimli bir zemin her sırasında $7$ karo olan $8$ sıra karoyla kaplanacaktır. $3$ sırası döşendikten son => $35$
+- Şekildeki kareli zeminde iki dikdörtgen çizilmiştir. Karelerin kenarı $1$ birimdir. Alanı büyük olan dikdörtgen, di => $7$
+- Şekil, kareli zeminde çizilmiştir ve karelerin kenarı $1$ birimdir. Şeklin alanı kaç birim karedir? => $54$
+- Şekilde kareli zemine çizilmiş dikdörtgen, kenarı $2$ birim olan eş karelerle boşluk kalmadan ve üst üste gelmeden  => $6$
+- Kareli zeminde çizilen artı biçimli şeklin alanı kaç birim karedir? (Karelerin kenarı $1$ birimdir.) => $20$
+- Şekil, bir dikdörtgenin iki köşesinden birer birim kare çıkarılmasıyla oluşmuştur. Karelerin kenarı $1$ birim olduğ => $28$
+- Kareli zeminde merdiven biçiminde bir şekil çizilmiştir. Karelerin kenarı $1$ birim olduğuna göre bu merdivenin kap => $36$
+### 5.4.3
+- Alanı $24$ cm$^{2}$ olan bir dikdörtgenin bir kenarı $6$ cm'dir. Bu dikdörtgenin çevresi kaç cm'dir? => $20$
+- Çevresi $18$ cm olan bir dikdörtgenin bir kenarı $5$ cm'dir. Bu dikdörtgenin alanı kaç cm$^{2}$'dir? => $20$ cm$^{2}$
+- Alanı $36$ cm$^{2}$ olan bir karenin çevresi kaç cm'dir? => $24$
+- Çevresi $24$ cm olan ve kenar uzunlukları doğal sayı olan dikdörtgenlerin alanı en çok kaç cm$^{2}$ olabilir? => $36$ cm$^{2}$
+- Alanı $30$ cm$^{2}$ olan ve kenar uzunlukları doğal sayı olan bir dikdörtgenin çevresi aşağıdakilerden hangisi OLAM => $24$ cm
+- Şekilde birim karelerle kaplı bir dikdörtgen gösterilmiştir. Bu dikdörtgenin çevresi ve alanı için hangisi doğrudur => Çevre $18$ birim, alan $20$ birim kare
+- Şekildeki dikdörtgenin alanı $45$ cm$^2$'dir. Bu dikdörtgenin çevresi, bir kenarı $8$ cm olan karenin çevresinden k => $4$
+- Tabloda, Ayşe ve Mert'in dikdörtgen biçimli bahçelerinin kenar uzunlukları verilmiştir. Bu bahçeler için aşağıdakil => Çevreleri eşittir, Ayşe'nin bahçesinin a
+- Çevresi $28$ cm olan kare biçimindeki bir kartonun alanı kaç cm$^2$'dir? => $49$
+- Alanı $40$ cm$^2$ olan ve kenar uzunlukları doğal sayı olan dikdörtgenler arasında çevresi en küçük olanın çevresi  => $26$
+- Tabloda, alanı $48$ m$^2$ olan dikdörtgen biçimli bir bahçe için dört plan verilmiştir. Bahçenin çevresine çit çeki => M planı
+- Alanı $45$ cm$^2$, çevresi $28$ cm olan bir dikdörtgenin kenar uzunlukları doğal sayıdır. Kısa kenar kaç cm'dir? => $5$
+- Bir dikdörtgenin çevresi $34$ cm'dir. Uzun kenarı kısa kenarından $5$ cm fazladır. Bu dikdörtgenin alanı kaç cm$^2$ => $66$
+### 5.4.4
+- Kenar uzunlukları $12$ m ve $8$ m olan dikdörtgen biçimindeki bir bahçenin çevresine tel çekilecektir. Telin metres => $600$ TL
+- Zemini $9$ m ve $6$ m kenarlı dikdörtgen biçiminde olan bir salona, $1$ m$^{2}$'si $20$ TL olan halı döşenecektir.  => $1\,080$ TL
+- Kenar uzunlukları $12$ m ve $8$ m olan dikdörtgen biçimli bir bahçenin çevresine, köşelerde de direk bulunacak biçi => $20$
+- Alanı $48$ m$^{2}$ olan dikdörtgen biçimli bir arsanın kısa kenarı $6$ m'dir. Bu arsanın çevresi kaç m'dir? => $28$ m
+- Uzun kenarı $14$ cm, çevresi $40$ cm olan dikdörtgen biçimli bir kartonun alanı kaç cm$^{2}$'dir? => $84$ cm$^{2}$
+- Kenar uzunlukları $20$ cm ve $10$ cm olan dikdörtgen biçimli bir kartondan, kenarı $5$ cm olan kare parçalar kesili => $8$
+- Dikdörtgen biçimli bir bahçeyle ilgili aşağıdaki işlerden hangisinde bahçenin alanı hesaplanmalıdır? => Bahçenin zeminine çim kaplamak
+- Zemini $8$ m ve $5$ m kenarlı dikdörtgen biçimli bir odanın zeminine $1$ m$^2$'si $45$ TL olan parke döşenecek, duv => $2112$
+- Kenarı $8$ m olan kare biçimli bir bahçenin tamamına $1$ m$^2$'si $5$ TL olan çim ekilecek, bahçenin çevresine de $ => Çim, çitten $32$ TL daha pahalıdır.
+- Şekildeki dikdörtgen biçimli bahçenin çevresine kapı boşluğu bırakılarak tel çekilecektir. Telin $1$ m'si $8$ TL is => $240$
+- Şekilde iç dikdörtgen bir resmi, dış dikdörtgen ise resmin çevresine yapılan çerçevenin dış kenarını göstermektedir => $56$
+- Dikdörtgen biçimli birinci bahçenin kenarları $14$ m ve $6$ m'dir. Kare biçimli ikinci bahçenin çevresi birinci bah => $16$
+- Şekil, kareli zeminde bir dikdörtgen biçimli kartonun dört köşesinden eş kareler kesilerek elde edilmiştir. Kareler => $40$
+- Ayşe'nin $28$ m çiti vardır. Bu çitin tamamıyla dikdörtgen biçimli bir bahçenin çevresi çevrilecektir. Kenar uzunlu => $3$
+### 5.6.1
+- Şekildeki eş dilimli çark bir kez çevriliyor. Aşağıdaki olaylardan hangisi imkânsızdır? => $5$ gelmesi
+- Şekildeki torbadan bakmadan bir top çekiliyor. Aşağıdaki olaylardan hangisi kesindir? => Topun turuncu ya da yeşil olması
+- Aşağıdaki sayılardan hangisi bir olayın olasılığı olarak yazılAMAZ? => $1{,}2$
+- Şekildeki eş dilimli çark bir kez çevriliyor. Hangi olayın olasılığı $\%100$'dür? => $3$'ün katı gelmesi
+- “Salı gününden sonraki günün çarşamba olması” olayı spektrumda hangi noktayla gösterilir? => N
+- Bir olayın olasılığını Ali $\%45$, Bora $0{,}8$, Can $\dfrac{3}{5}$ olarak tahmin ediyor. Tahminlerin küçükten büyü => Ali, Can, Bora
+- Spektrumda üç olay gösterilmiştir. Kesine en yakın olayı gösteren nokta ve bu olayın olasılığı hangisidir? => M, $\%90$
+- Şekildeki torbadan bakmadan bir top çekilecek. Hangi değişiklik yapılırsa turuncu top çekilmesi kesin olur? => Beyaz topların hepsini çıkarmak
+- Şekildeki torbadan bakmadan bir top çekiliyor. Hangi değişiklikten sonra yeşil top çekme olasılığı, yeşil top çekme => $3$ yeşil top eklemek
+- İki torbanın her birinden bakmadan birer top çekilecektir. Aşağıdaki yorumlardan hangisi YANLIŞTIR? => B'de turuncu top daha çok olduğundan B'd
+
+## Onaylanan ölçü
+{"s": "Şekilde $d$ ile $e$ paralel, $m$ ile $n$ paraleldir; $m$ ve $n$, $d$'ye diktir. $\\ell$ doğrusu bu dört doğrunun hepsini keser ve hiçbir üç doğru aynı noktada kesişmez. Şekilde kaç kesişme noktası vardır?", "o": ["$8$", "$4$", "$6$", "$10$"], "dogru": "$8$", "hata": ["DOĞRU", "$\\ell$ doğrusunun kesişimlerini saymaz.", "$\\ell$'nin yalnız $d$ ve $e$ ile kesiştiğini sayar.", "Paralel doğru çiftlerini de kesişiyor sayar."], "a": "$d$, $e$ ile $m$, $n$ dört dik kesişme verir: $2\\cdot2=4$. $\\ell$ dört doğruyu da keser: $4$ nokta daha. Toplam $4+4=8$."}
+{"s": "Bir depoda her birinde $52$ ürün bulunan $19$ koli vardır. Depodaki ürün sayısını tahmin etmek için aşağıdaki işlemlerden hangisi gerçek sayıya en yakın sonucu verir?", "o": ["$10\\times50$", "$20\\times60$", "$30\\times50$", "$20\\times50$"], "dogru": "$20\\times50$", "hata": ["$19$'u $10$'a yuvarlar; sonuç $500$ olur.", "$52$'yi $60$'a yuvarlar; sonuç $1\\,200$ olur.", "$19$'u $30$'a yuvarlar; sonuç $1\\,500$ olur.", "DOĞRU"], "a": "Gerçek sayı $19\\times52=988$'dir. $19$ yaklaşık $20$, $52$ yaklaşık $50$'dir. $20\\times50=1\\,000$ olur ve $988$'e en yakın sonuçtur. Diğerleri $500$, $1\\,200$ ve $1\\,500$'dür."}
+{"s": "İki torbanın her birinden bakmadan birer top çekilecektir. Aşağıdaki yorumlardan hangisi YANLIŞTIR?", "o": ["İki torbada da beyaz top çekmek imkânsız değildir.", "B'de turuncu top daha çok olduğundan B'de turuncu gelme olasılığı daha büyüktür.", "A'da turuncu top çekme olasılığı $\\%50$'den büyüktür.", "B'de turuncu top çekme olasılığı $\\dfrac{1}{2}$'den küçüktür."], "dogru": "B'de turuncu top daha çok olduğundan B'de turuncu gelme olasılığı daha büyüktür.", "hata": ["Sayısı az olan rengin çekilemeyeceğini sanır.", "DOĞRU", "A'daki turuncuların torbanın yarısından çok olduğunu görmez.", "B'de turuncuların yarıdan az olduğunu görmez."], "a": "A'da topların çoğu turuncu, B'de ise azı turuncudur. Top sayısına değil, torbadaki paya bakılmalıdır."}

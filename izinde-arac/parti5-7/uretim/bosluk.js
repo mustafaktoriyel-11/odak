@@ -1,0 +1,5 @@
+// yıl boyu gün gün: node bosluk.js [SORULAR.json]  (4 yeniden az gün, erken soru, 16 Şubat öncesi değişen gün, hiç çıkmayan)
+var fs=require('fs');global.window={};require('/home/claude/odak/js/izinde-secim.js');var S=window.IZINDE_SECIM,R='/home/claude/odak/veri/izinde/',m=JSON.parse(fs.readFileSync(R+'mufredat.json')),a=JSON.parse(fs.readFileSync(R+'sorular-5.json')).sorular;
+var b=a.concat(process.argv[2]?JSON.parse(fs.readFileSync(process.argv[2])).map(x=>Object.assign({},x.soru,{ilk:x.ilk})):[]),iso=n=>new Date(n*864e5).toISOString().slice(0,10),no=s=>Date.parse(s)/864e5,d=0,e=0,g={},az=[],son=[];
+for(var t=no('2026-11-23');t<=no('2027-06-25');t++){var y=S.gununSeti(b,m,'5',iso(t),5),n=0;if(t<no('2027-02-16')&&S.gununSeti(a,m,'5',iso(t),5).map(x=>x.id).join()!=y.map(x=>x.id).join())d++;y.forEach(x=>{if(x.ilk>iso(t))e++;if(!g[x.id])n++;g[x.id]=1});if(t>=no('2027-02-08')&&n<4)az.push(iso(t)+':'+n);if(t>=no('2027-06-21'))son.push(y.map(x=>x.konu).join())}
+console.log('değişen',d,'erken',e,'az',az.join(' '),'\nson 5 gün',son,'\nçıkmayan',b.filter(x=>!g[x.id]).map(x=>x.id+' '+x.konu).join(', '))
