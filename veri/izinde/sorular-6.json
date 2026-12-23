@@ -13647,6 +13647,87 @@
    "a": "Uzayan kenar $20+6=26$ cm, kısalan kenar $20-3=17$ cm olur. Çevre $2\\cdot(26+17)=86$ cm'dir.",
    "kaynak": "ozgun",
    "ilk": "2027-06-06"
+  },
+  {
+   "id": "6-0844",
+   "konu": "6.6.1",
+   "zorluk": 2,
+   "s": "Şekilde $d \\parallel l$ olup $k$ doğrusu bu doğruları kesmektedir. $l$ üzerinde oluşan dar açı ile geniş açının derece cinsinden ölçülerinin en büyük ortak böleni kaçtır?",
+   "o": [
+    "$6$",
+    "$48$",
+    "$4$",
+    "$12$"
+   ],
+   "c": 3,
+   "a": "Paralellikten $l$ üzerindeki dar açı $48^\\circ$, geniş açı $180-48=132$ derecedir. $48=12\\cdot4$ ve $132=12\\cdot11$ olduğundan en büyük ortak bölen $12$'dir.",
+   "sekil": "<svg viewBox=\"-24.8 0 260 186\"><path d=\"M 148 61.2 A 19 19 0 0 0 141.7 47.1\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><text x=\"158.3\" y=\"52.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">48°</text><line x1=\"24\" y1=\"131.2\" x2=\"171\" y2=\"131.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"178,131.2 171,134.7 171,127.7\" fill=\"#141B3F\"/><polygon points=\"17,131.2 24,134.7 24,127.7\" fill=\"#141B3F\"/><line x1=\"24\" y1=\"61.2\" x2=\"171\" y2=\"61.2\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"178,61.2 171,64.7 171,57.7\" fill=\"#141B3F\"/><polygon points=\"17,61.2 24,64.7 24,57.7\" fill=\"#141B3F\"/><line x1=\"38.3\" y1=\"162\" x2=\"156.8\" y2=\"30.4\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polygon points=\"161.4,25.2 159.4,32.7 154.2,28.1\" fill=\"#141B3F\"/><polygon points=\"33.6,167.2 40.9,164.3 35.7,159.7\" fill=\"#141B3F\"/><text x=\"186.4\" y=\"64.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"186.4\" y=\"134.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">l</text><text x=\"172.6\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">k</text></svg>",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-27"
+  },
+  {
+   "id": "6-0845",
+   "konu": "6.1.1",
+   "zorluk": 1,
+   "s": "$80$ sayısının bütün pozitif çarpanları yazılıyor. Bu çarpanların yüzde kaçı tek sayıdır?",
+   "o": [
+    "$\\%2$",
+    "$\\%25$",
+    "$\\%20$",
+    "$\\%10$"
+   ],
+   "c": 2,
+   "a": "Çarpanlar $1$, $2$, $4$, $5$, $8$, $10$, $16$, $20$, $40$ ve $80$'dir. $10$ çarpandan $2$'si ($1$ ve $5$) tektir: $\\dfrac{2}{10}=\\%20$.",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-27"
+  },
+  {
+   "id": "6-0846",
+   "konu": "6.4.4",
+   "zorluk": 2,
+   "s": "$3{,}4$ m uzunluğundaki bir kurdelenin ucundan, uzunluğu santimetre cinsinden doğal sayı olan bir parça kesilip atılıyor. Kalan kurdele $9$ cm'lik eş parçalara artmadan ayrılabildiğine göre atılan parça en az kaç santimetredir?",
+   "o": [
+    "$2$",
+    "$7$",
+    "$1$",
+    "$4$"
+   ],
+   "c": 1,
+   "a": "$3{,}4$ m $=340$ cm'dir. $340$'tan küçük en büyük $9$'un katı $333$'tür ($3+3+3=9$). Atılan parça en az $340-333=7$ cm olur.",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-27"
+  },
+  {
+   "id": "6-0847",
+   "konu": "6.4.1",
+   "zorluk": 3,
+   "s": "Mevcudu $20$ ile $40$ arasında olan bir sınıftaki öğrencilerin $\\dfrac{4}{9}$'u kızdır. Erkek öğrenci sayısı ile kız öğrenci sayısı arasındaki fark bir asal sayıdır. Bu sınıfta kaç erkek öğrenci vardır?",
+   "o": [
+    "$15$",
+    "$27$",
+    "$12$",
+    "$20$"
+   ],
+   "c": 0,
+   "a": "Mevcut $9$'un katıdır: $27$ ya da $36$. $27$ için $12$ kız, $15$ erkek vardır ve fark $3$ asaldır. $36$ için $16$ kız, $20$ erkek vardır; fark $4$ asal değildir. Erkek sayısı $15$'tir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-27"
+  },
+  {
+   "id": "6-0848",
+   "konu": "6.4.2",
+   "zorluk": 2,
+   "s": "$5+A\\cdot\\dfrac{1}{10}+3\\cdot\\dfrac{1}{100}$ biçiminde çözümlenen ondalık gösterimde $A$ bir rakamdır. Virgül kaldırılınca oluşan üç basamaklı sayı $9$ ile kalansız bölünebildiğine göre bu ondalık gösterim aşağıdakilerden hangisidir?",
+   "o": [
+    "$5{,}13$",
+    "$5{,}31$",
+    "$5{,}93$",
+    "$5{,}43$"
+   ],
+   "c": 0,
+   "a": "Sayı $5{,}A3$ biçimindedir. $5+A+3$ toplamı $9$'un katı olmalıdır; $A=1$ olur. Gösterim $5{,}13$'tür ve $513=9\\cdot57$'dir.",
+   "kaynak": "ozgun",
+   "ilk": "2027-02-27"
   }
  ],
  "min_surum": 2
