@@ -1,0 +1,293 @@
+# Tip listesi A: 7. sınıf, 8 harman sorusu (dönem tekrarı). En az 5'inde şekil ya da tablo olsun.
+SINIR: oran-orantı bölümü (7.6.*: orantı sabiti, doğru/ters orantı), cebirsel ifade ve denklem (7.7.*), olasılık (7.9.*), daire ve dairenin alanı, eşkenar dörtgen ve yamuk alanı HENÜZ İŞLENMEDİ: kullanma, çözümde de denklem kurma. Pisagor, karekök, benzerlik, açıortay teoremi, ağırlık merkezinin 2:1 oranı YOK. Bilinmeyen sayı gerekiyorsa tersten işlemle bulunsun.
+Ek kurallar (önceki partilerde çıkan hatalar):
+- Şekil cevabı göstermesin; ölçüler şekille orantılı olsun. Şekle bakıp sayarak ya da ölçerek bulunan cevap olmasın. Kökte adı geçen her nokta şekilde olsun.
+- Her yanlış şıkkı hata cümlesinden yeniden hesapla; hata cümlesi o sayıyı gerçekten versin.
+- Aynı tipteki sorular farklı durum ve farklı düşünme istesin; yalnız sayı değiştirme. Alakasız hikâye, süs şekli olmasın.
+- Kök tek başına okunduğunda belirsiz kalmasın; istenen bölgeyi ("boyalı bölge") ve birimi açıkça yaz.
+- ZATEN VAR listesindeki soruların durumunu ve düşünme yolunu tekrarlama.
+- "zorluk" alanına 1-3 sayısı, "konular" alanına kimlik listesi yazılır; ikisini karıştırma.
+- $\pi$ sayısal kullanılacaksa kökün sonunda değeri yaz: "($\pi=3$ alınız.)", bazılarında $3{,}14$ ya da $\dfrac{22}{7}$. Cevap $\pi$ cinsindense "kaç $\pi$" deme, şıkları $16\pi$ biçiminde ver. Sayısal ile $\pi$'li şıkkı aynı soruda karıştırma. "Çemberin uzunluğu / dairenin çevresi" ile "dairenin alanı" sözlerini doğru kullan.
+- Yalnız formülde yerine koyma sorusu en çok 4 tane olsun; gerisi ilişki, parçalama, karşılaştırma, tersten düşünme.
+
+## Harman: 8 soru | z 1,1,2,2,2,2,3,3 | tip "H1"-"H8"
+Her soru aşağıdaki çifti birleştirir; ikinci bilgi birincisi olmadan kullanılamasın. `konu` = çiftin İLK kimliği, `konular` = iki kimliğin listesi. Tek, kısa ve doğal bir soru.
+- H1 | zorluk 1 | 7.4.1 yansıma dönüşümü + 7.1.4 rasyonel sayılarla işlem (yansımada uzaklığın korunması)
+- H2 | zorluk 1 | 7.5.1 kenarortay, açıortay, yükseklik + 7.1.3 (adını konu listesinden gör)
+- H3 | zorluk 2 | 7.4.2 orta dikme ve açıortay inşası + 7.1.4 rasyonel sayılar
+- H4 | zorluk 2 | 7.5.1 + 7.4.1
+- H5 | zorluk 2 | 7.3.1 veri, ortalama, daire grafiği + 7.1.4 rasyonel sayılar
+- H6 | zorluk 2 | 7.2.4 + 7.1.3
+- H7 | zorluk 3 | 7.5.2 orta dikmeyi kenarortay inşasına uyarlama + 7.5.1 (alanların eşitliği)
+- H8 | zorluk 3 | 7.4.2 + 7.5.1 (orta dikme üzerindeki noktanın uçlara eşit uzaklığı ve üçgenin çevresi ya da açılar)
+Konu adları:
+- 7.1.3: Rasyonel sayıların karşılaştırılması ve sıralanması
+- 7.1.4: Rasyonel sayılarla dört işlem problemleri
+- 7.2.4: Dikdörtgenler prizmasının hacim bağıntısı
+- 7.3.1: Veriyle çalışma ve veriye dayalı karar verme
+- 7.4.1: Yansıma dönüşümü altındaki görüntüler
+- 7.4.2: Orta dikme ve açıortay inşası
+- 7.5.1: Üçgende yardımcı elemanlar (kenarortay, açıortay, yükseklik)
+- 7.5.2: Orta dikme inşasını kenarortay inşasına uyarlama
+
+## ZATEN VAR (bunlara benzer yazma)
+- Kareli zeminde her karenin bir kenarı $1$ birimdir. A noktasının d doğrusuna göre yansıması A' ise $|AA'|$ kaç birimdir?
+- Kareli zeminde her karenin bir kenarı $1$ birimdir. B noktasının d doğrusuna göre yansıması B' ise B' noktası zeminin alt kenarına kaç birim uzaktadır?
+- ABC üçgeninin bir d doğrusuna göre yansıması A'B'C' üçgenidir. Aşağıdakilerden hangisi YANLIŞTIR?
+- ABC üçgeninin d doğrusuna göre yansıması A'B'C' üçgenidir. $|AB|=9$ cm, $|A'C'|=12$ cm ve ABC üçgeninin çevresi $34$ cm olduğuna göre $|B'C'|$ kaç cm'dir?
+- Kareli zeminde her karenin bir kenarı $1$ birimdir. Şekildeki dik üçgenin d doğrusuna göre yansıması çizilirse görüntünün alanı kaç birimkare olur?
+- Aşağıdaki şekillerden hangisinin simetri doğrusu sayısı en fazladır?
+- Şekilde A ve B noktaları d doğrusuna göre birbirinin yansımasıdır; AB doğru parçası d'yi M'de keser. C noktası d üzerindedir. $|AM|=6{,}5$ cm ve $|AC|=9$ cm olduğuna göre
+- Şekilde d$_1$ ve d$_2$ paralel doğrulardır ve aralarındaki uzaklık $7$ cm'dir. A noktası d$_1$'e $3$ cm uzaklıktadır. A önce d$_1$'e göre, elde edilen A' noktası sonra d$
+- Şekilde AB doğru parçasının orta dikmesi çiziliyor: A ve B merkezli yaylar çizilip kesişim noktaları C ve D birleştiriliyor. Pergel açıklığıyla ilgili hangisi doğrudur?
+- Şekilde A köşeli açının açıortayı çiziliyor: A merkezli yay kolları D ve E'de kesiyor, ardından D ve E merkezli yaylar kesiştirilip F bulunuyor. Hangi durumda F noktası b
+- Şekilde P ve R noktaları AB doğru parçasının orta dikmesi üzerindedir. $|PA|=17$ cm ve $|RB|=10$ cm olduğuna göre PARB dörtgeninin çevresi kaç cm'dir?
+- Şekilde BD, ABC açısının açıortayıdır; BE de DBC açısının açıortayıdır. $m(\widehat{ABE})=42^\circ$ olduğuna göre $m(\widehat{ABC})$ kaç derecedir?
+- Kareli zeminde verilen ABC üçgeninin $d$ doğrusuna göre yansıması çizilirse C köşesinin görüntüsü hangi nokta olur?
+- Kareli zemindeki ABCDE beşgeninin $d$ doğrusuna göre yansıması alınıyor. Hangi köşelerin görüntüsü yine kendisidir?
+- Kareli zeminde $d$ doğrusu karelerin köşegenlerinden geçmektedir. A noktasının $d$ doğrusuna göre yansıması hangi noktadır?
+- Şekilde ABC üçgeninin [AB] kenarı $d$ doğrusu üzerindedir ve $|AB|=8$ cm'dir. Üçgen $d$'ye göre yansıtılıyor. Üçgen ile görüntüsünün birlikte oluşturduğu şeklin dış çevre
+- Bir kenarı [AB] olan ABC üçgeninde [AB], $d$ doğrusu üzerindedir ve üçgenin çevresi $30$ cm'dir. Üçgen ile $d$'ye göre yansımasının birlikte oluşturduğu şeklin dış çevres
+- Kareli zeminde her karenin bir kenarı $1$ birimdir. [AB] doğru parçasının $d$ doğrusuna göre yansıması [A'B']'dür. A, B, B' ve A' noktaları sırayla birleştirilirse oluşan
+- Şekilde [AB] kenarı $d$ doğrusu üzerinde olan ABC üçgeninin $d$'ye göre yansıması alınıyor ve C noktasının görüntüsü C' oluyor. $m(\widehat{CAB})=30^\circ$ ve $|AC|=10$ c
+- Kareli zemindeki eş P ve R üçgenleri $d$ doğrusuna göre birbirinin yansıması mıdır?
+- Kareli zeminde A ile A' ve B ile B' noktaları aynı doğruya göre birbirinin yansımasıdır. Bu yansıma doğrusu aşağıdakilerden hangisidir?
+- Kareli zeminde $d$ doğrusu karelerin köşegenlerinden geçmektedir. I. A ile B, II. C ile E, III. F ile G nokta çiftlerinden hangilerindeki noktalar $d$'ye göre birbirinin 
+- Kareli zeminde bazı kareler boyanmıştır. Şeklin $d$ doğrusuna göre simetrik olması için en az kaç kare daha boyanmalıdır?
+- Kareli zeminde $d$ doğrusu karelerin köşegenlerinden geçmektedir. Boyalı şeklin $d$'ye göre simetrik olması için en az kaç kare daha boyanmalıdır?
+- İkiye katlanmış bir kâğıttan, şekildeki gibi bir dik kenarı katlama çizgisinde olan ABC dik üçgeni iki kat birlikte kesilip çıkarılıyor ($|BC|=5$ cm). Kâğıt açıldığında o
+- Kare bir kâğıt önce sağ yarısı sol yarının üstüne, sonra üst yarısı alt yarının üstüne gelecek biçimde katlanıyor. Katlı kâğıtta kenarlara ve katlama yerlerine değmeyen b
+- Şekilde [AB] doğru parçasının orta dikmesi inşa ediliyor. A ve B merkezli eş yarıçaplı yaylar C noktasında kesiştirilmiştir. Sıradaki adım aşağıdakilerden hangisidir?
+- Köşesi A olan açının açıortayı için adımlar karışık verilmiştir. K: D ve E merkezli eş yarıçaplı yaylar çizilip F'de kesiştirilir. L: A merkezli bir yayla açının kolları 
+- Şekilde $|AB|=8$ cm'dir. A ve B merkezli, $5$ cm yarıçaplı yaylar C ve D noktalarında kesişiyor. CD doğrusunun [AB]'nin orta dikmesi olmasının gerekçesi hangisidir?
+- $d$ doğrusu [AB]'nin orta dikmesidir. P noktası $d$'nin dışında ve $d$'nin A ile aynı tarafındadır. $|PA|$ ve $|PB|$ uzunlukları için hangisi her zaman doğrudur?
+- Şekildeki düz yolun kenarına, A ve B köylerine eşit uzaklıkta bir durak yapılacaktır. Durağın yeri nasıl bulunur?
+- ABC üçgeninde [AB]'nin orta dikmesi [BC] kenarını P noktasında kesiyor. $|BC|=15$ cm, $|PC|=4$ cm ve $|AC|=9$ cm olduğuna göre APC üçgeninin çevresi kaç cm'dir?
+- Kareli zeminde [AB] doğru parçası verilmiştir. K, L, M, N noktalarından hangisi A ve B noktalarına eşit uzaklıktadır?
+- Şekilde A, O ve C noktaları doğrusaldır. [OD, AOB açısının açıortayıdır ve $m(\widehat{BOC})=64^\circ$'dir. Buna göre $m(\widehat{DOC})$ kaç derecedir?
+- Şekilde AOB ve BOC komşu açılardır. [OD ve [OE sırasıyla bu açıların açıortaylarıdır. $m(\widehat{AOB})=34^\circ$ ve $m(\widehat{DOE})=52^\circ$ olduğuna göre $m(\widehat
+- Şekildeki AOB açısının ölçüsü $160^\circ$'dir. Önce AOB'nin açıortayı [OC, sonra AOC'nin açıortayı [OD, en son DOB açısının açıortayı [OE inşa ediliyor. $m(\widehat{COE})
+- [AB] doğru parçasının orta dikmesi inşa ediliyor ve [AB]'yi M'de kesiyor. Sonra orta dikme ile [MA] arasındaki açının açıortayı çiziliyor. Bu açıortayın [MA] ile yaptığı 
+- Pergel $|AB|$ kadar açılıp A ve B merkezli yaylar C'de kesiştiriliyor ve ABC üçgeni çiziliyor. Sonra [AB]'nin orta dikmesi $d$ ile CAB açısının açıortayı inşa ediliyor; b
+- Kareli zemindeki ABC üçgeninde çizilen [AD] doğru parçası üçgenin hangi elemanıdır?
+- Kareli zemindeki ABC üçgeninde [BH] doğru parçası çizilmiş, H noktası CA doğrusu üzerinde işaretlenmiştir. [BH] üçgenin hangi elemanıdır?
+- Şekildeki ABC üçgeninde D noktası [BC] üzerindedir. Verilen ölçülere göre [AD] için hangisi doğrudur?
+- Hangi tür üçgende yüksekliklerden ikisi, üçgenin kendi kenarlarıyla çakışır?
+- İki açısı $25^\circ$ ve $40^\circ$ olan bir üçgenin yüksekliklerinden kaç tanesi, uç noktaları dışında tamamen üçgenin dışında kalır?
+- Kareli zemindeki ABC üçgeninde C köşesinden [AB] kenarına ait yükseklik çiziliyor. Bu yüksekliğin AB doğrusunu kestiği nokta hangisidir?
+- ABC üçgeninde [AH] yükseklik, [AN] açıortaydır. $m(\widehat{B})=70^\circ$ ve $m(\widehat{C})=40^\circ$ olduğuna göre $m(\widehat{HAN})$ kaç derecedir?
+- ABC üçgeninde B ve C açılarının açıortayları I noktasında kesişiyor. $m(\widehat{A})=64^\circ$ olduğuna göre $m(\widehat{BIC})$ kaç derecedir?
+- Şekilde ABC geniş açılı üçgeninde [AH], CB kenarının uzantısına ait yüksekliktir. $m(\widehat{ABC})=125^\circ$ ve $m(\widehat{BAC})=20^\circ$ olduğuna göre $m(\widehat{HA
+- Dar açılı ABC üçgeninde [BE] ve [CF] yükseklikleri H noktasında kesişiyor. $m(\widehat{A})=52^\circ$ olduğuna göre $m(\widehat{BHC})$ kaç derecedir?
+- ABC üçgeninde [AD] kenarortaydır. $|AB|=13$ cm ve $|AC|=9$ cm olduğuna göre ABD üçgeninin çevresi, ACD üçgeninin çevresinden kaç cm fazladır?
+- Şekildeki ABC üçgeninde [AD] kenarortay, [AH] yüksekliktir. $|BC|=16$ cm ve $|AH|=7$ cm olduğuna göre ABD üçgeninin alanı kaç cm$^2$'dir?
+- ABC üçgeninde [AD] kenarortaydır. ABD üçgeninin çevresi $30$ cm, ACD üçgeninin çevresi $25$ cm ve $|AB|=12$ cm olduğuna göre $|AC|$ kaç cm'dir?
+- ABC üçgeninde [AD] kenarortaydır. E noktası [AD]'nin, F noktası [EC]'nin orta noktasıdır. DFC üçgeninin alanı $7$ cm$^2$ olduğuna göre ABC üçgeninin alanı kaç cm$^2$'dir?
+- ABC üçgeninde $|BC|=20$ cm, $|AB|=10$ cm ve [BC] kenarına ait yükseklik $6$ cm'dir. [AB] kenarına ait yükseklik kaç cm'dir?
+- Bir ABC üçgeninde $|AB|=14$ cm, $|BC|=9$ cm ve $|CA|=11$ cm'dir. Bu üçgenin en uzun yüksekliği hangi kenara aittir?
+- ABC üçgeninde $|BC|=21$ cm, [BC]'ye ait yükseklik $8$ cm ve [AC]'ye ait yükseklik $16{,}8$ cm'dir. Üçgenin çevresi $48$ cm olduğuna göre $|AB|$ kaç cm'dir?
+- $|AB|=|AC|$ olan ABC üçgeninde [AH] yüksekliktir. $m(\widehat{BAC})=48^\circ$ olduğuna göre $m(\widehat{BAH})$ kaç derecedir?
+- ABC üçgeninde A köşesinden çizilen kenarortay aynı zamanda yüksekliktir. $|AB|=11$ cm ve $|BC|=8$ cm olduğuna göre üçgenin çevresi kaç cm'dir?
+- $|AB|=|AC|$ ve $|BC|\neq|AB|$ olan ABC üçgeni için: I. A'dan çizilen açıortay, [BC]'yi iki eş parçaya ayırır. II. B'den çizilen yükseklik, [AC]'yi iki eş parçaya ayırır. 
+- Şekildeki ABC üçgeninde [AB]'nin orta dikmesi inşa edilmiş ve [AB]'yi M'de kestiği görülmüştür. [AB] kenarına ait kenarortayı tamamlamak için ne yapılmalıdır?
+- Şekilde [BC]'nin orta dikmesi inşa edilmiştir; bu doğru [BC]'yi M'de, [AB]'yi K'de kesiyor. Aşağıdaki doğru parçalarından hangisi çizilirse ABC üçgeninin bir kenarortayı 
+- Bir ABC üçgeninde yalnız pergel ve cetvel kullanılarak B köşesine ait kenarortay çizilecektir. İlk inşada eş yarıçaplı yayların merkezleri hangi noktalar olmalıdır?
+- ABC üçgeninde $|BC|=14$ cm'dir. [BC]'nin orta dikmesini çizmek için B ve C merkezli eş yarıçaplı yayların iki noktada kesişmesi gerekir. Yarıçap cm cinsinden bir tam sayı
+- $|BC|=10$ cm olan ABC üçgeninde A'ya ait kenarortay için: 1) B merkezli, $6$ cm yarıçaplı yaylar çizildi. 2) C merkezli, $6$ cm yarıçaplı yaylarla iki kesişim bulundu. 3)
+- Kenarları $9$ cm, $13$ cm ve $16$ cm olan bir üçgenin üç kenarortayı da inşa edilecektir. Pergel açıklığı hiç değiştirilmeden üç kenarın orta dikmesi çizilecekse açıklık 
+- $|AB|=|AC|=10$ cm ve $|BC|=7$ cm olan üçgende hangi kenarın orta dikmesi, aynı zamanda o kenara ait kenarortayı da üzerinde taşır?
+- ABC üçgeninde $m(\widehat{A})=50^\circ$ ve $m(\widehat{B})=80^\circ$'dir. Hangi kenarın orta dikmesi inşa edildiğinde bu doğru karşı köşeden de geçer ve kenarortayı verir
+- ABC üçgeninde [BC]'nin orta dikmesiyle M noktası bulunup [AM] çizilmiştir. Orta dikme üzerindeki P için $|PB|=10$ cm ve PBC üçgeninin çevresi $32$ cm'dir. $|AB|=11$ cm, $
+- [BC]'nin orta dikmesiyle M bulunup ABC üçgeninin [AM] kenarortayı çizilmiştir. [BC]'ye ait yükseklik $9$ cm, ABM üçgeninin alanı $36$ cm$^2$'dir. Orta dikme üzerindeki P 
+- Kareli zeminde A noktasının bir d doğrusuna göre yansıması A' noktasıdır. d doğrusu çizilmemiştir. B noktasının aynı doğruya göre yansıması hangi noktadır?
+- Kareli zeminde ABC üçgeni, çizilmemiş bir d doğrusuna göre yansıtılınca A köşesinin görüntüsü A' noktası oluyor. B ve C köşelerinin görüntüleri sırasıyla hangileridir?
+- Kareli zeminde K şekli, d doğrusuna göre yansıtılarak L şekli elde edilmiştir. K'den L'ye geçerken aşağıdakilerden hangisi değişmiştir?
+- A ve B noktaları d doğrusunun aynı tarafındadır; AB doğrusu d'ye diktir. A noktası d'ye $3$ cm, B noktası d'ye $7$ cm uzaklıktadır. B'nin d'ye göre yansıması B' ise $|AB'
+- Tabloda AOB açısının iç bölgesindeki dört noktanın [OA ve [OB kollarına olan uzaklıkları verilmiştir. Bu noktalardan hangisi AOB açısının açıortayı üzerindedir?
+- $|AB|=10$ cm'dir. A ve B merkezli, $13$ cm yarıçaplı yaylar [AB]'nin üstünde C'de; A ve B merkezli, $8$ cm yarıçaplı yaylar [AB]'nin altında D'de kesişiyor. CD doğrusu [A
+- Kareli zeminde d doğrusu üzerindeki hangi nokta A ve B noktalarına eşit uzaklıktadır?
+- ABC üçgeninde ABC açısının açıortayı ile [BC]'nin orta dikmesi, [AC] üzerindeki P noktasında kesişiyor. $m(\widehat{BAC})=75^\circ$ olduğuna göre $m(\widehat{ACB})$ kaç d
+- ABC üçgeninde K, L, M noktaları [BC] üzerindedir; $|BC|=14$ cm ve $m(\widehat{BAC})=64^\circ$'dir. Tablodaki bilgilere göre açıortay ve kenarortay hangileridir?
+- Şekildeki ABC üçgeninde B açısı geniş açıdır. Bu üçgende hangi köşeye ait yükseklik üçgenin iç bölgesinden geçer?
+- A açısı dik olan ABC üçgeninde $|AB|=9$ cm, $|AC|=12$ cm ve $|BC|=15$ cm'dir. Bu üçgenin üç yüksekliğinin uzunlukları toplamı kaç cm'dir?
+- Şekildeki ABC üçgeninde [AN] açıortaydır. Verilenlere göre $m(\widehat{BAC})$ kaç derecedir?
+- Şekildeki ABC üçgeninde [AH] yükseklik, [BD] açıortaydır; bu iki doğru parçası P noktasında kesişiyor. $m(\widehat{ABC})=56^\circ$ olduğuna göre $m(\widehat{APB})$ kaç de
+- Şekildeki ABC üçgeninde [AH] yükseklik, [AN] açıortaydır. $m(\widehat{HAN})=12^\circ$ olduğuna göre $m(\widehat{ABC})$ kaç derecedir?
+- Şekildeki ABC üçgeninde [AD] kenarortaydır. E noktası [AD] üzerindedir ve $|AE|=3\cdot|ED|$'dir. ABC üçgeninin alanı $48$ cm$^2$ olduğuna göre BEC üçgeninin alanı kaç cm$
+- ABC üçgeninde [AD] kenarortaydır. ABD üçgeninin çevresi $32$ cm, ADC üçgeninin çevresi $28$ cm, ABC üçgeninin çevresi $44$ cm'dir. $|AD|$ kaç cm'dir?
+- ABC üçgeninde $|AB|=12$ cm, $|AC|=9$ cm ve [AB] kenarına ait yükseklik $6$ cm'dir. [AD] kenarortay ise D noktasının AC doğrusuna uzaklığı kaç cm'dir?
+- $|AB|\neq|AC|$ olan ABC üçgeninde pergel ve cetvelle [BC]'nin orta dikmesi inşa ediliyor. Bu inşadan aşağıdakilerden hangisi elde edilir?
+- $|BC|=18$ cm olan ABC üçgeninde Ali [BC]'nin orta dikmesiyle bulduğu noktayı A ile birleştiriyor. Ece ise BAC açısının açıortayını inşa ediyor ve açıortay [BC]'yi N'de ke
+- Alanı $60$ cm$^2$ olan ABC üçgeninde [BC]'nin orta dikmesiyle M noktası bulunup [AM] çiziliyor. B noktasının AM doğrusuna uzaklığı $5$ cm olduğuna göre $|AM|$ kaç cm'dir?
+- Şekilde $m(\widehat{AOB})=150^\circ$'dir. [OC ışını AOB açısını, $m(\widehat{AOC})$ ölçüsünün $m(\widehat{COB})$ ölçüsüne oranı $\dfrac23$ olacak biçimde ayırıyor. [OD, A
+- ABC üçgeninde [AH] yükseklik, [AD] kenarortaydır; H ve D noktaları [BC] üzerindedir. $|BC|=15$ cm, $|BH|$ uzunluğunun $|HC|$ uzunluğuna oranı $\dfrac23$ ve ABC'nin alanı 
+- Kareli zeminde d doğrusunun sağındaki P, R, S, T, U noktalarından biri rastgele seçiliyor. Seçilen noktanın, soldaki K, L, M noktalarından birinin d'ye göre yansıması olm
+- Şekilde d doğrusu $[AB]$'nin orta dikmesidir ve C noktası d üzerindedir. $|AB|=12$ cm ve $|CA|$ uzunluğunun $|AB|$ uzunluğuna oranı $\dfrac56$'dır. ABC üçgeninin çevresi 
+- Şekilde D, O, A noktaları doğrusaldır. $m(\widehat{AOB})$ ölçüsünün $m(\widehat{BOD})$ ölçüsüne oranı $\dfrac45$'tir. $[OC$ ışını AOB açısının açıortayı olduğuna göre $m(
+- Şekildeki ABC üçgeninde A, B ve C açılarının ölçüleri sırasıyla $4$, $2$ ve $3$ sayılarıyla orantılıdır. $[AH]$ yükseklik olduğuna göre $m(\widehat{BAH})$ kaç derecedir?
+- ABC üçgeninde $|BC|=8{,}6$ cm'dir. $[BC]$'ye ait kenarortayı çizmek için B ve C merkezli, eş yarıçaplı yaylar iki noktada kesiştirilip $[BC]$'nin orta noktası bulunacaktı
+- Şekilde ABC üçgeninin d doğrusuna göre yansıması A'B'C' üçgenidir. $|AB|=(x+2)$ cm, $|BC|=5$ cm ve $|AC|=(x+4)$ cm olduğuna göre A'B'C' üçgeninin çevresi kaç santimetredi
+- A noktası d doğrusuna $(2x-1)$ cm, B noktası ise $4$ cm uzaklıktadır. A' ve B', bu noktaların d doğrusuna göre yansımalarıdır. $|AA'|+|BB'|$ toplamı kaç santimetredir? ($
+- Şekilde d doğrusu [AB] doğru parçasının orta dikmesidir ve P noktası d üzerindedir. $|PA|=(3x-2)$ cm, $|AB|=8$ cm olduğuna göre PAB üçgeninin çevresi kaç santimetredir? (
+- Şekilde A, O ve D noktaları aynı doğru üzerindedir. [OC, AOB açısının açıortayıdır ve AOC açısının ölçüsü $(2x+10)^\circ$'dir. Buna göre BOD açısının ölçüsü kaç derecedir
+- ABC üçgeninde [AD] kenarortaydır. $|AB|=7$ cm, $|AC|=5$ cm ve $|BD|=(x+3)$ cm olduğuna göre ABC üçgeninin çevresi kaç santimetredir?
+- ABC üçgeninde [AH] yükseklik, [AD] kenarortaydır. $|AH|=8$ cm, $|BH|=(x+5)$ cm ve $|HC|=(x-1)$ cm'dir. H noktası [BC] üzerinde olduğuna göre ABD üçgeninin alanı kaç santi
+- Pergel ve cetvelle ABC üçgeninde [AC]'nin orta dikmesi çizilerek orta noktası M bulunuyor ve B ile M birleştiriliyor. $|AB|=(2x+3)$ cm, $|BC|=(x+1)$ cm'dir. ABM üçgeninin
+- Şekildeki DEF üçgeni, ABC üçgeninin d doğrusuna göre yansımasıdır; A, B, C noktalarının görüntüleri sırasıyla D, E, F'dir. $|AB|=(2x+3)$ cm ve $|DE|=17$ cm olduğuna göre 
+- Şekilde d doğrusu $[AB]$'nin orta dikmesidir ve P noktası d üzerindedir. $|PA|=(5x-7)$ cm, $|PB|=(2x+14)$ cm olduğuna göre $|PB|$ kaç santimetredir?
+- Şekilde $[OC$, AOB açısının açıortayıdır. $m(\widehat{AOC})=(3x+4)^\circ$ ve $m(\widehat{COB})=(5x-20)^\circ$ olduğuna göre $m(\widehat{AOB})$ kaç derecedir?
+- Şekildeki ABC üçgeninde $[AD]$ kenarortaydır. $|BD|=(2x+1)$ cm ve $|DC|=(x+5)$ cm olduğuna göre $|BC|$ kaç santimetredir?
+- Şekildeki ABC üçgeninde $[AD]$ açıortaydır. $m(\widehat{BAD})=(2x-3)^\circ$, $m(\widehat{DAC})=(x+14)^\circ$ ve $m(\widehat{ABC})=50^\circ$ olduğuna göre $m(\widehat{ACB}
+- ABC üçgeninde $[BC]$'nin orta dikmesi pergel ve cetvelle çizilip $[BC]$'yi kestiği D noktası A ile birleştiriliyor. $|BD|=(3x-1)$, $|DC|=(x+9)$, $|AB|=(2x+6)$ ve $|AC|=24
+- Şekilde ABCD dikdörtgeninin d doğrusuna göre yansıması A'B'C'D' dikdörtgenidir. $|AB|=5$ cm ve B noktasının d'ye uzaklığı $x$ cm'dir. A ile A' noktaları arasındaki uzaklı
+- Tablodaki harfler özdeş kartlara yazılıp bir kart rastgele çekiliyor. Çekilen harfin düşey bir simetri eksenine sahip olma olasılığı kaçtır?
+- Şekilde [OC, AOB açısının açıortayıdır. [OD ışını COB açısının içindedir ve COD açısının DOB açısına oranı $\dfrac23$'tür. $m(\widehat{AOB})=100^\circ$ olduğuna göre $m(\
+- Şekildeki ABC üçgeninde [AD], [BC] kenarına ait kenarortaydır. $|BC|=18$ cm ve $|BD|$ uzunluğunun $|AB|$ uzunluğuna oranı $\dfrac34$ olduğuna göre $|AB|$ kaç santimetredi
+- ABC üçgeninde A köşesinden çıkan kenarortay çizilecektir. $|BC|=7{,}5$ cm'dir. B ve C merkezli, eş yarıçaplı yayların iki noktada kesişmesi için pergel açıklığı aşağıdaki
+- (harman) Şekildeki kare prizmanın taban ayrıtı $6$ cm'dir. Prizmanın bütün ayrıtlarının uzunlukları toplamı $100$ cm olduğuna göre yüksekliği kaç santimetredir?
+- (harman) Şekildeki DEF üçgeni, ABC üçgeninin d doğrusuna göre yansımasıdır; A, B, C noktalarının görüntüleri sırasıyla D, E, F'dir. $|AB|=(2x+3)$ cm ve $|DE|=17$ cm olduğuna göre 
+- (harman) Taban ayrıtları $8$ cm ve $5$ cm olan dikdörtgenler prizması biçiminde bir kutu yapılacaktır. Yüksekliği santimetre olarak tam sayı olan kutunun hacmi $300$ cm$^3$'ten fa
+- (harman) Tabanı $20$ cm $\times$ $15$ cm olan dikdörtgenler prizması biçimindeki kapta bir miktar su vardır. Kaba $1{,}5$ L daha su eklenince kaptaki su miktarı $3{,}6$ L oluyor. 
+- (harman) Şekildeki kapalı dikdörtgenler prizmasının taban ayrıtları $6$ cm ve $4$ cm, yüzey alanı $148$ cm$^2$'dir. Bu prizmanın hacmi kaç cm$^3$'tür?
+- (harman) Şekilde d doğrusu $[AB]$'nin orta dikmesidir ve P noktası d üzerindedir. $|PA|=(5x-7)$ cm, $|PB|=(2x+14)$ cm olduğuna göre $|PB|$ kaç santimetredir?
+- (harman) Şekilde $[OC$, AOB açısının açıortayıdır. $m(\widehat{AOC})=(3x+4)^\circ$ ve $m(\widehat{COB})=(5x-20)^\circ$ olduğuna göre $m(\widehat{AOB})$ kaç derecedir?
+- (harman) Şekildeki ABC üçgeninde $[AD]$ kenarortaydır. $|BD|=(2x+1)$ cm ve $|DC|=(x+5)$ cm olduğuna göre $|BC|$ kaç santimetredir?
+- (harman) Şekildeki ABC üçgeninde $[AD]$ açıortaydır. $m(\widehat{BAD})=(2x-3)^\circ$, $m(\widehat{DAC})=(x+14)^\circ$ ve $m(\widehat{ABC})=50^\circ$ olduğuna göre $m(\widehat{ACB}
+- (harman) Dikdörtgenler prizması biçimindeki iki kabın taban alanları ve su yükseklikleri (cm) tablodadır. A kabından B kabına kaç litre su aktarılırsa iki kaptaki su yükseklikleri
+- (harman) Taban ayrıtı $5$ cm olan kapalı bir kare prizma yapılacaktır. Yüksekliği santimetre olarak tam sayıdır ve yüzey alanı en çok $400$ cm$^2$'dir. Bu prizmanın hacmi en çok k
+- (harman) ABC üçgeninde $[BC]$'nin orta dikmesi pergel ve cetvelle çizilip $[BC]$'yi kestiği D noktası A ile birleştiriliyor. $|BD|=(3x-1)$, $|DC|=(x+9)$, $|AB|=(2x+6)$ ve $|AC|=24
+- (harman) Beş sütunlu bir yapının üstten görünümünde sayılar, o karedeki küp sayısıdır; alt kenar öndür. Sütunlardaki küp sayılarının aritmetik ortalaması $2$ olduğuna göre yapının
+- (harman) Üstten görünümü verilen yapıdaki sayılar küp sayılarıdır. Her eş küpün kütlesi $(x+2)$ gramdır. Yapıyı, her ayrıtında $3$ küp bulunan büyük bir küpe tamamlamak için eklen
+- (harman) Açınımı verilen dikdörtgenler prizmasında iki taban alanının toplamının, dört yan yüzün alanları toplamına oranı kaçtır?
+- (harman) Şekildeki kapalı dikdörtgenler prizması, tabanına paralel tek bir kesikle iki küçük prizmaya ayrılıyor (ayrıt uzunlukları cm). İki parçanın yüzey alanları toplamı kaç cm$
+- (harman) Şekildeki K yapısı eş küplerden oluşuyor; her küpün altı doludur ve gizli sütun yoktur. Aynı küplerden yapılan L yapısının hacminin K'nin hacmine oranı $\dfrac32$'dir. L 
+- (harman) Şekildeki prizmanın içi, hacmi $1$ cm$^3$ olan küplerle boşluksuz doldurulmuştur; ayrıtlar boyunca küp sayıları verilmiştir. Prizmadan $2x$ küp alınırsa kalan küplerin to
+- (harman) Taban ayrıtları $1{,}6$ dm ve $2{,}5$ dm olan dikdörtgenler prizması biçimindeki kutunun yüksekliği, dm cinsinden sayı doğrusundaki K noktasına karşılık gelen sayıdır. Ku
+- (harman) Şekildeki dikdörtgenler prizması biçimindeki kap tamamen su doludur. Suyun $\dfrac23$'ü kaç litredir?
+- (harman) Tabanı $30$ cm $\times$ $20$ cm olan dikdörtgenler prizması biçimindeki boş kaba, hep aynı hızla su akıtılıyor. Grafik kaptaki su miktarını (L) zamana (dk) göre gösteriyo
+- (harman) Hacmi $360$ cm$^3$ olan şekildeki kutunun yalnız dört yan yüzü etiketle tamamen kaplanacaktır. Etiket kâğıdının $1$ dm$^2$'si $0{,}8$ TL'dir. Bir kutunun etiketi kaç TL t
+- (harman) Bir dikdörtgenler prizmasının taban ayrıtlarının oranı $\dfrac32$, taban alanı $54$ cm$^2$ ve hacmi $270$ cm$^3$'tür. Prizmanın dört yan yüzünün alanları toplamı kaç cm$^
+- (harman) Şekilde ABCD dikdörtgeninin d doğrusuna göre yansıması A'B'C'D' dikdörtgenidir. $|AB|=5$ cm ve B noktasının d'ye uzaklığı $x$ cm'dir. A ile A' noktaları arasındaki uzaklı
+- (harman) Tablodaki harfler özdeş kartlara yazılıp bir kart rastgele çekiliyor. Çekilen harfin düşey bir simetri eksenine sahip olma olasılığı kaçtır?
+- (harman) Şekilde [OC, AOB açısının açıortayıdır. [OD ışını COB açısının içindedir ve COD açısının DOB açısına oranı $\dfrac23$'tür. $m(\widehat{AOB})=100^\circ$ olduğuna göre $m(\
+- (harman) Şekildeki ABC üçgeninde [AD], [BC] kenarına ait kenarortaydır. $|BC|=18$ cm ve $|BD|$ uzunluğunun $|AB|$ uzunluğuna oranı $\dfrac34$ olduğuna göre $|AB|$ kaç santimetredi
+- (harman) ABC üçgeninde A köşesinden çıkan kenarortay çizilecektir. $|BC|=7{,}5$ cm'dir. B ve C merkezli, eş yarıçaplı yayların iki noktada kesişmesi için pergel açıklığı aşağıdaki
+- (harman) Bir makine hep aynı hızla çalışarak $2$ saatte $90$ parça üretiyor. Grafik makinenin dört gündeki çalışma sürelerini (saat) gösteriyor. Makine bu dört günde günlük ortala
+- (harman) Şekildeki çark $8$ eş dilimlidir. Çark bir kez çevrildiğinde okun, mutlak değeri $0{,}8$'den küçük bir sayının yazılı olduğu dilimde durma olasılığı kaçtır?
+- (harman) Daire biçimindeki çark K, L, M, N bölgelerine ayrılmıştır. K'nin merkez açısının L'ninkine oranı $2$'dir. Çark bir kez çevrildiğinde okun L bölgesinde durma olasılığı kaç
+- (harman) Tablodaki işlemler özdeş kartlara yazılıp bir kart rastgele çekiliyor. Çekilen karttaki işlemin sonucunun negatif olma olasılığı kaçtır?
+- (harman) Ayrıtı $2$ cm olan küpün hacminin, ayrıtı $6$ cm olan küpün hacmine oranı kaçtır?
+- (harman) Bir sürahide $2$ dm$^3$, bir şişede $800$ mL su vardır. Sürahideki su miktarının şişedeki su miktarına oranı kaçtır?
+- (harman) Daire grafiği, bir okuldaki öğrencilerin seçtiği kulüpleri göstermektedir. Resim kulübünü seçenlerin sayısının spor kulübünü seçenlerin sayısına oranı kaçtır?
+- (harman) Sayı doğrusundaki A noktasına karşılık gelen sayının mutlak değerinin, B noktasına karşılık gelen sayının mutlak değerine oranı kaçtır?
+- (harman) Şekilde $m(\widehat{AOB})=150^\circ$'dir. [OC ışını AOB açısını, $m(\widehat{AOC})$ ölçüsünün $m(\widehat{COB})$ ölçüsüne oranı $\dfrac23$ olacak biçimde ayırıyor. [OD, A
+- (harman) Deniz'in iki sınavdan aldığı puanların aritmetik ortalaması $70$'tir. Birinci puanının ikinci puanına oranı $\dfrac34$ olduğuna göre ikinci sınavdan kaç puan almıştır?
+- (harman) Bir kumaşın ücreti uzunluğuyla orantılıdır. Bu kumaşın $2\dfrac12$ metresi $180$ TL olduğuna göre $0{,}75$ metresi kaç TL'dir?
+- (harman) Taban ayrıtları $30$ cm ve $20$ cm olan dikdörtgenler prizması biçimindeki boş kaba, hep aynı hızla akan bir musluktan su dolduruluyor. Grafik su yüksekliğini gösteriyor.
+- (harman) Şekildeki kare prizmanın taban ayrıtı $4$ cm, yüksekliği $8$ cm'dir. Ayrıtı $4$ cm olan bir küpün yüzey alanının bu prizmanın yüzey alanına oranı kaçtır?
+- (harman) Tabloda altı ölçümün sonuçları verilmiştir. Bu verilerin ortancası kaçtır?
+- (harman) Tabanı $12$ cm $\times$ $10$ cm olan bir kapta su yüksekliği $8$ cm'dir. Bu suyun bir kısmı, tabanı $8$ cm $\times$ $8$ cm olan boş kaba aktarılıyor. Aktarmadan sonra bir
+- (harman) ABC üçgeninde [AH] yükseklik, [AD] kenarortaydır; H ve D noktaları [BC] üzerindedir. $|BC|=15$ cm, $|BH|$ uzunluğunun $|HC|$ uzunluğuna oranı $\dfrac23$ ve ABC'nin alanı 
+- (harman) Şekildeki yapıda her küpün altı doludur ve görünmeyen başka sütun yoktur. Yapıdaki küplerden biri rastgele seçiliyor. Seçilen küpün zemine değmeyen bir küp olma olasılığı
+- (harman) Eş küplerden yapılan bir yapının üstten görünümünde karelerdeki sayılar sütunlardaki küp sayısıdır; alt kenar öndür. Önden görünümdeki kare sayısının toplam küp sayısına 
+- (harman) Şekildeki kapalı kutunun bütün yüzeyini boyamak için $47$ g boya gidiyor. Aynı kalınlıkta boyayla ayrıtı $6$ cm olan bir küpün bütün yüzeyi boyanırsa kaç gram boya gider?
+- (harman) Şekildeki prizmanın bütün yüzeyi boyanıp prizma ayrıtı $1$ cm olan küplere ayrılıyor. Rastgele seçilen bir küçük küpün tam iki yüzünün boyalı olma olasılığı kaçtır?
+- (harman) Şekildeki yapı ayrıtı $2$ cm olan eş küplerden, içi dolu aynı malzemeden yapılmıştır; malzemenin her $1$ cm$^3$'ü $3$ gramdır. Yapının kütlesi kaç gramdır? (Görünmeyen sü
+- (harman) Şekildeki koli, ayrıtları $8$ cm, $6$ cm ve $5$ cm olan sabun kutularıyla boşluksuz dolduruluyor. Bu kutuların her $16$ tanesi $1{,}2$ kg'dır. Kolideki sabun kutularının 
+- (harman) Şekildeki boş akvaryuma hep aynı hızla dakikada $750$ mL su akıtılıyor. Akvaryumun $\dfrac45$'i kaç dakikada dolar? ($1$ mL $=1$ cm$^3$)
+- (harman) Şekildeki kutu ağzına kadar meyve suyu doludur. Bir şişede ise $1{,}2$ L meyve suyu vardır. Kutudaki meyve suyu miktarının şişedekine oranı kaçtır?
+- (harman) Taban ayrıtı $1{,}5$ dm olan kare prizma biçimindeki bir kutunun dört yan yüzünün alanları toplamı $12$ dm$^2$'dir. Bu kutunun hacmi kaç dm$^3$'tür?
+- (harman) Kareli zeminde d doğrusunun sağındaki P, R, S, T, U noktalarından biri rastgele seçiliyor. Seçilen noktanın, soldaki K, L, M noktalarından birinin d'ye göre yansıması olm
+- (harman) Şekilde d doğrusu $[AB]$'nin orta dikmesidir ve C noktası d üzerindedir. $|AB|=12$ cm ve $|CA|$ uzunluğunun $|AB|$ uzunluğuna oranı $\dfrac56$'dır. ABC üçgeninin çevresi 
+- (harman) Şekilde D, O, A noktaları doğrusaldır. $m(\widehat{AOB})$ ölçüsünün $m(\widehat{BOD})$ ölçüsüne oranı $\dfrac45$'tir. $[OC$ ışını AOB açısının açıortayı olduğuna göre $m(
+- (harman) Şekildeki ABC üçgeninde A, B ve C açılarının ölçüleri sırasıyla $4$, $2$ ve $3$ sayılarıyla orantılıdır. $[AH]$ yükseklik olduğuna göre $m(\widehat{BAH})$ kaç derecedir?
+- (harman) ABC üçgeninde $|BC|=8{,}6$ cm'dir. $[BC]$'ye ait kenarortayı çizmek için B ve C merkezli, eş yarıçaplı yaylar iki noktada kesiştirilip $[BC]$'nin orta noktası bulunacaktı
+- (harman) Bir koroda kız öğrenci sayısının erkek öğrenci sayısına oranı $\dfrac35$'tir. Korodan rastgele seçilen bir öğrencinin kız olma olasılığı kaçtır?
+- (harman) Tablodaki torbalarda toplar renkleri dışında özdeştir. II. torbadan rastgele mavi top çekme olasılığı I. torbadakine eşittir. II. torbada kaç mavi top vardır?
+- (harman) Nokta grafiği $8$ öğrencinin çözdüğü bulmaca sayılarını gösteriyor. Rastgele seçilen bir öğrencinin, grubun aritmetik ortalamasından FAZLA bulmaca çözmüş olma olasılığı k
+- (harman) Sütun grafiği bir fidanlıkta beş günde dikilen fidan sayılarını gösteriyor. Bu verilerin aritmetik ortalamasının ortancasına oranı kaçtır?
+- (harman) Tablodaki sayılar özdeş kartlara yazılıp bir kart rastgele çekiliyor. Çekilen sayının $-0{,}7$'den büyük ve $0{,}\overline{6}$'dan küçük olma olasılığı kaçtır?
+- (harman) Tabloda bir yaylada dört sabah ölçülen sıcaklıkların üçü verilmiştir. Dört sıcaklığın aritmetik ortalaması $0{,}5^\circ$C olduğuna göre dördüncü sabah sıcaklık kaç derece
+- (harman) Şekildeki dikdörtgenler prizmasının bütün ayrıtlarının uzunlukları toplamı kaç santimetredir? (Ayrıt uzunlukları santimetredir.)
+- (harman) Açınımı verilen dikdörtgenler prizması biçiminde, üstü açık bir kutu yapılacaktır. Ölçüleri $5$ cm ve $2$ cm olan yüzlerden biri kutunun üstü olduğu için kesilip atılıyor
+- (harman) Şekildeki dikdörtgenler prizmasının hacmi kaç santimetreküptür? (Ayrıt uzunlukları santimetredir.)
+- (harman) Tabloda ayrıt uzunlukları santimetre olarak verilen A ve B kutuları dikdörtgenler prizmasıdır. A kutusunun hacmi B kutusununkinden kaç santimetreküp fazladır? ($x>1$)
+- (harman) Tabanının kenarları $20$ cm ve $10$ cm olan dikdörtgenler prizması biçimindeki kapta $(x+5)$ cm yüksekliğinde su vardır. Kaptan $600$ mL su boşaltılırsa kapta kaç litre s
+- (harman) Şekilde ABC üçgeninin d doğrusuna göre yansıması A'B'C' üçgenidir. $|AB|=(x+2)$ cm, $|BC|=5$ cm ve $|AC|=(x+4)$ cm olduğuna göre A'B'C' üçgeninin çevresi kaç santimetredi
+- (harman) A noktası d doğrusuna $(2x-1)$ cm, B noktası ise $4$ cm uzaklıktadır. A' ve B', bu noktaların d doğrusuna göre yansımalarıdır. $|AA'|+|BB'|$ toplamı kaç santimetredir? ($
+- (harman) Şekilde d doğrusu [AB] doğru parçasının orta dikmesidir ve P noktası d üzerindedir. $|PA|=(3x-2)$ cm, $|AB|=8$ cm olduğuna göre PAB üçgeninin çevresi kaç santimetredir? (
+- (harman) Şekilde A, O ve D noktaları aynı doğru üzerindedir. [OC, AOB açısının açıortayıdır ve AOC açısının ölçüsü $(2x+10)^\circ$'dir. Buna göre BOD açısının ölçüsü kaç derecedir
+- (harman) ABC üçgeninde [AD] kenarortaydır. $|AB|=7$ cm, $|AC|=5$ cm ve $|BD|=(x+3)$ cm olduğuna göre ABC üçgeninin çevresi kaç santimetredir?
+- (harman) ABC üçgeninde [AH] yükseklik, [AD] kenarortaydır. $|AH|=8$ cm, $|BH|=(x+5)$ cm ve $|HC|=(x-1)$ cm'dir. H noktası [BC] üzerinde olduğuna göre ABD üçgeninin alanı kaç santi
+- (harman) Pergel ve cetvelle ABC üçgeninde [AC]'nin orta dikmesi çizilerek orta noktası M bulunuyor ve B ile M birleştiriliyor. $|AB|=(2x+3)$ cm, $|BC|=(x+1)$ cm'dir. ABM üçgeninin
+- (harman) $(12x+24)$ metrelik bir halatın önce $\dfrac13$'ü, sonra kalan kısmının $\dfrac14$'ü kesiliyor. Geriye kaç metre halat kalır?
+- (harman) Tabloda bir kantinde dört günde satılan sandviç sayıları verilmiştir. Günlük ortalama satış sayısı aşağıdakilerden hangisidir? ($x>1$)
+- (harman) Bir kavanozdaki yeşil bilyelerin sayısının sarı bilyelerin sayısına oranı $\dfrac35$'tir ve $k$ pozitif tam sayı olmak üzere $3k$ yeşil bilye vardır. Kavanoza $6$ sarı bi
+- (harman) İki taksi durağının tarifesi tablodadır. A durağıyla her biri $4$ km olan iki ayrı yolculuk yapmak, B durağıyla $8$ km'lik tek yolculuk yapmaktan kaç TL daha pahalıdır?
+- (harman) Yarıçapı $5$ m olan daire biçimindeki bir çiçek tarhının her metrekaresine $4$ L su veriliyor. Tarhın tamamı için kaç litre su gerekir? ($\pi=3$ alınız.)
+- (harman) Kenar uzunlukları $10$ cm ve $(x+9)$ cm olan dikdörtgen kartondan, yarıçapı $4$ cm olan bir daire şekildeki gibi kesilip çıkarılıyor. Kalan boyalı bölgenin alanını santim
+- (harman) Bir fırında bütün pideler daire biçiminde ve aynı kalınlıkta yapılıyor; pidenin hamur miktarı alanıyla doğru orantılıdır. Yarıçapı $10$ cm olan pide için $160$ g hamur ge
+- (harman) Yarıçapı $10$ m olan daire biçimindeki bir alana çim seriliyor. Taşıma için $500$ TL, çimin her metrekaresi için $x$ TL ödeniyor. Toplam $6500$ TL ödendiğine göre $x$ kaç
+- (harman) Yarıçapı $6$ cm olan daire biçimindeki çarkta K diliminin alanı $12\pi$ cm$^2$'dir. Okun bir dilimde durma olasılığı dilimin alanıyla orantılı olduğuna göre okun K dilimi
+- (harman) $240$ öğrencinin seçimlerini gösteren daire grafiğinin yarıçapı $10$ cm'dir. Grafikte “kitap” diliminin alanı $75$ cm$^2$ olduğuna göre kitabı seçen kaç öğrenci vardır? (
+- (harman) İki dairenin yarıçaplarının toplamı $14$ cm, küçük yarıçapın büyük yarıçapa oranı $\dfrac34$'tür. Büyük dairenin alanı küçük dairenin alanından kaç cm$^2$ fazladır?
+- (harman) Şekildeki dairenin alanı $48$ cm$^2$, merkezi O'nun d doğrusuna uzaklığı $7$ cm'dir. Dairenin d'ye göre yansıması çizilirse iki daire arasındaki en kısa uzaklık kaç santi
+- (harman) Şekildeki yarım dairenin alanı kaç cm$^2$'dir? ($\pi=\dfrac{22}{7}$ alınız.)
+- (harman) Tabloda üç dairenin yarıçapları verilmiştir. Bu dairelerin alanlarının aritmetik ortalaması, yarıçapı üç yarıçapın ortalaması olan dairenin alanından kaç cm$^2$ fazladır?
+- (harman) Yarıçapı $5$ m olan daire biçimindeki havuzun çevresine, genişliği her yerde $1$ m olan halka biçiminde bir yol yapılmıştır. Bir kutu boya $4$ m$^2$ boyadığına göre yolun
+- (harman) Yarıçapı $6$ cm olan bir dairenin bir dilimi boyanıyor. Boyalı dilimin alanı, boyasız kısmın alanından $54$ cm$^2$ azdır. Boyalı dilimin yayının uzunluğu kaç santimetredi
+- (harman) Şekildeki eşkenar dörtgenin köşegen uzunlukları $8$ cm ve $(x+3)$ cm'dir. Alanını santimetrekare cinsinden veren ifade hangisidir?
+- (harman) Şekilde d doğrusu $[AB]$'nin orta dikmesidir ve M noktasında onu keser. d üzerinde, $[AB]$'nin farklı taraflarında $|MC|=|MD|=6$ cm olan C ve D noktaları alınıyor. $|AB|=
+- (harman) Tablodaki dört şekil özdeş kartlara çizilip bir kart rastgele seçiliyor. Eşkenar dörtgende köşegenler; yamukta iki taban ve yükseklik ($h$) santimetre olarak verilmiştir.
+- (harman) Şekildeki ABCD yamuğunda $[AB] \parallel [DC]$, $|AB|=14$ cm, $|DC|=5$ cm'dir. $[DE]$, ABD üçgeninin kenarortayıdır. AED üçgeninin alanı $28$ cm$^2$ olduğuna göre EBCD ya
+- (harman) Sayı doğrusunda $A$, $B$, $C$ ve $D$ noktaları gösterilmiştir. Bu noktalardan hangisinin mutlak değeri en büyüktür?
+- (harman) $a<0<b$, $|a|=\dfrac34$ ve $|b|=\dfrac52$ olduğuna göre $b-a$ kaçtır?
+- (harman) Aşağıdaki sayılardan hangisi $0{,}\overline{6}$'dan büyük, $0{,}7$'den küçüktür?
+- (harman) $a=-0{,}\overline{6}$ ve $b=1{,}\overline{3}$ olduğuna göre $|a|+|b|$ kaçtır?
+- (harman) $a=-\dfrac34$, $b=-0{,}8$, $c=\left|-0{,}7\right|$ ve $d=-\dfrac58$ sayılarının küçükten büyüğe doğru sıralaması aşağıdakilerden hangisidir?
+- (harman) $A=-\dfrac79$, $B=-0{,}7\overline{8}$ ve $C=-0{,}\overline{78}$ sayılarının büyükten küçüğe doğru sıralaması aşağıdakilerden hangisidir?
+- (harman) Aynı uzunlukta üç ipten Ali birinin $\dfrac38$'ünü, Ece $0{,}35$'ini, Can $\dfrac25$'ini kullanıyor. En çok kullanan ile en az kullanan arasındaki fark, bir ipin uzunluğu
+- (harman) Bir kentte sabah hava sıcaklığı $-3{,}5^\circ$C'tir. Öğlene kadar sıcaklık $\dfrac92$ derece artmış, akşama kadar da $6{,}25$ derece düşmüştür. Akşamki sıcaklık kaç derec
+- (harman) Bir öğrenci dört gün boyunca sırasıyla $\dfrac34$, $1{,}5$, $2\dfrac34$ ve $3$ saat kitap okumuştur. Günlük ortalama okuma süresi kaç saattir?
+- (harman) Grafikte bir ailenin aylık $7\,200$ TL'lik bütçesinin dağılımı merkez açılarıyla gösterilmiştir. Kira ve yiyecek dışında kalan paranın $\dfrac38$'i ulaşıma ayrılırsa ulaş
+- (harman) Elif'in $144$ TL parası vardır. Önce parasının $0{,}\overline{3}$'ü ile bir kitap, sonra kalan parasının $\dfrac38$'i ile bir defter alıyor. Elif'in geriye kaç TL parası 
+- (harman) Taban ayrıtları $2{,}5$ cm ve $4$ cm, yüksekliği $6$ cm olan bir dikdörtgenler prizması ile taban ayrıtları $5$ cm ve $1{,}5$ cm olan bir başka dikdörtgenler prizmasının 
+- (harman) Şekildeki dikdörtgenler prizması biçimindeki akvaryumun yarısı su doludur. Boş kısım, $1{,}5$ litrelik bir sürahi her defasında tam doldurularak suyla doldurulacaktır. Sü
+- (harman) Açınımı verilen kapalı dikdörtgenler prizması biçimindeki kutunun bütün yüzeyine her $1$ cm$^2$ için $0{,}3$ gram boya sürülecektir. Bu kutu için toplam kaç gram boya ger
+- (harman) Şekildeki yapı, ayrıtı $3$ cm olan eş küplerden oluşmuştur. Bu yapının hacmi kaç cm$^3$'tür? (Her küpün altı doludur; arkada görünmeyen başka sütun yoktur.)
+- (harman) Üstten görünümü verilen yapı, ayrıtı $2$ cm olan $10$ eş küpten oluşmuştur. Kareler üzerindeki sayılar, o sütundaki küp sayısını göstermektedir. Zemine değen yüzler dahil
+- (harman) Ayrıtı $24$ cm olan küp biçimindeki bir kap, yüksekliğinin $\dfrac34$'üne kadar su ile doludur. Bu su, tabanı $36$ cm $\times$ $32$ cm olan dikdörtgenler prizması biçimin
+- (harman) Ayrıtı $6$ cm olan bir küp, bir yüzüne paralel iki kesikle $3$ eş dikdörtgenler prizmasına ayrılıyor. Parçaların yüzey alanları toplamı, küpün yüzey alanından kaç cm$^2$ 
+- (harman) Grafikte $10$ öğrencinin bir ayda okuduğu kitap sayıları gösterilmiştir. Bu verilerin aritmetik ortalaması ile ortancası arasındaki fark kaçtır?
+- (harman) Grafikte bir öğrencinin beş gün boyunca ders çalıştığı süreler saat olarak gösterilmiştir. Bu verilerin ortalama mutlak sapması kaç saattir?
+- (harman) Sayı doğrusundaki $K$ noktasının $0{,}5$ noktasına göre simetriği $L$'dir. $L$'ye karşılık gelen sayının mutlak değeri kaçtır?
+- (harman) $|a|=1{,}5$, $|b|=\dfrac{12}{5}$ ve $a<b$ olduğuna göre $a+b$ toplamının alabileceği değerlerin toplamı kaçtır?
+- (harman) $[AB]$ doğru parçasının orta dikmesi sayı doğrusunu şekildeki $M$ noktasında kesiyor. $C$ noktası $B$'ye $\dfrac12$ birim uzaklıktadır ve $C$'nin mutlak değeri $B$'ninkin
+- (harman) $a=-2{,}1\overline{6}$ sayısının mutlak değeri aşağıdakilerden hangisine eşittir?
+- (harman) $0{,}\overline{5}+\dfrac16$ toplamının ondalık gösterimi aşağıdakilerden hangisidir?
+- (harman) Tabloda bir yayladaki dört sabahın sıcaklıkları verilmiştir. En soğuk sabah hangi gündür?
+- (harman) Payı bir tam sayı, paydası $4$ olan kesirlerden kaç tanesi $-1{,}\overline{3}$ ile $0{,}6$ arasındadır? (Sadeleşebilen kesirler de sayılacaktır.)
+- (harman) $a=-\dfrac56$ sayısının sayı doğrusunda $-1$ noktasına göre simetriği $b$, $b$'nin $0$ noktasına göre simetriği $c$'dir. $d=1{,}1$ olduğuna göre doğru sıralama hangisidir
+- (harman) Tabloda bir göletteki su seviyesinin dört aydaki değişimi verilmiştir. Artış $+$, azalış $-$ ile gösterilmiştir. Nisan sonunda seviye $8{,}3$ dm olduğuna göre ocak başınd
+- (harman) $5\dfrac13$ litre sütün $\dfrac14$'ü muhallebiye ayrılıyor. Kalan süt, her biri $0{,}\overline{6}$ litre alan bardaklara dolduruluyor. Kaç bardak tam dolar?
+- (harman) Bir böcek sayı doğrusunda $0$'dan başlayıp $2\dfrac34$ birim sağa, sonra $5{,}5$ birim sola, sonra da bir miktar sağa ya da sola gidiyor. Toplam $12{,}5$ birim yol alıp n
+- (harman) Taban ayrıtları $2\dfrac12$ dm ve $1{,}6$ dm olan dikdörtgenler prizması biçimindeki kutunun hacmi $6$ dm$^3$'tür. Kutunun yüksekliği, uzun taban ayrıtından kaç dm kısadı
+- (harman) Üstten görünümü verilen yapı, ayrıtı $2$ cm olan eş küplerden oluşuyor. Yapıyı döndürmeden içine alabilen en küçük dikdörtgenler prizması biçimindeki kutunun iç hacmi kaç
+- (harman) Ayrıtı $1$ cm olan $12$ küpün tamamı kullanılarak içi dolu farklı dikdörtgenler prizmaları yapılıyor. Bu prizmaların yüzey alanlarından en büyüğü ile en küçüğü arasındaki
+- (harman) Şekildeki dikdörtgenler prizması biçimindeki kapalı kutunun dış yüzeyinin $\dfrac14$'ü etiketle kaplıdır. Etiketsiz kısmın alanı kaç dm$^2$'dir?
+- (harman) Şekildeki odanın dört duvarı ve tavanı boyanacaktır. Kapı ile pencereler toplam $4{,}2$ m$^2$'dir ve boyanmayacaktır. $1$ litre boya $7$ m$^2$ yer boyadığına göre kaç lit
+- (harman) Ayrıtları $6$ cm, $4$ cm ve $2\dfrac12$ cm olan dikdörtgenler prizması biçimindeki kutu, ayrıtı $\dfrac12$ cm olan küp şekerlerle boşluk kalmadan dolduruluyor. Kutuya kaç
+- (harman) Şekildeki kapta su yüksekliği $5$ cm'dir. Kabın tabanına ayrıtı $6$ cm olan içi dolu bir metal küp bırakılıyor. Su taşmadığına göre suyun yeni yüksekliği kaç cm olur?
+- (harman) Şekildeki boş kaba, dakikada $1\dfrac14$ litre su akıtan bir musluk $18$ dakika açık bırakılıyor. Kapta su yüksekliği kaç cm olur?
+- (harman) İç ayrıtları $20$ cm, $16$ cm ve $10$ cm olan dikdörtgenler prizması biçimindeki kap ağzına kadar su doludur. Bu suyun tamamı, iç ayrıtı $15$ cm olan küp biçimindeki boş 
+- (harman) Yüzey alanı $216$ cm$^2$ olan bir küple aynı hacimde, taban ayrıtları $4$ cm ve $9$ cm olan kapalı bir dikdörtgenler prizması yapılıyor. İki cismin yüzey alanları arasınd
+- (harman) Şekildeki dikdörtgen kartonun köşelerinden eş kareler kesiliyor ve kenarlar kesik çizgilerden katlanarak üstü açık bir kutu yapılıyor. Kutunun hacmi kaç cm$^3$'tür?
+- (harman) Tabloda dört öğrencinin bir soruyu çözme süreleri verilmiştir. Bu sürelerin ortancası kaç dakikadır?
+- (harman) Tabanlarının her biri $20$ cm$^2$ olan dört dikdörtgenler prizması biçimindeki kutunun yükseklikleri grafikte verilmiştir. Kutuların hacimlerinin aritmetik ortalaması kaç
+- (harman) Grafik bir sporcunun ilk dört gün yüzdüğü mesafeleri gösteriyor. Beş günlük ortalamanın $2{,}5$ km olması için beşinci gün kaç km yüzmelidir?
+- (harman) Tablodaki dört ölçüme bir beşinci ölçüm eklenince aritmetik ortalama $-0{,}5$ oluyor. Beş ölçümün ortalama mutlak sapması kaçtır?
+
+## Onaylanan ölçü (düzeyi, dili, hata yazımını örnek al; konusu farklı olabilir)
+{"s": "Bir koroda kız sayısının erkek sayısına oranı $\\dfrac53$'tür ve koroda $48$ kişi vardır. Kızların sayısı değişmeden bu oranın $\\dfrac54$ olması için koroya kaç erkek katılmalıdır?", "o": ["$6$", "$1$", "$12$", "$24$"], "dogru": "$6$", "hata": ["DOĞRU", "Oranlardaki $3$ ile $4$'ün farkını kişi sayısı sanır.", "Kız ve erkek sayısını eşitleyecek kadar erkek ekler.", "Yeni erkek sayısını katılan erkek sayısı sanır."], "a": "$48\\div8=6$; $30$ kız, $18$ erkek vardır. Oran $\\dfrac54$ iken $30$ kız için $24$ erkek gerekir. $24-18=6$ erkek katılmalıdır."}
+{"s": "Tabloda açılış ücreti olan ve her kilometre için aynı ücreti alan bir tarife verilmiştir. Yeni tarifede ücret yolla orantılı olacak ve $10$ km'lik yolculuğun ücreti değişmeyecektir. Yeni tarifede $1$ km kaç TL olmalıdır?", "o": ["$19$", "$17$", "$15$", "$12{,}5$"], "dogru": "$17$", "hata": ["$10$ km'nin eski ücretine açılış ücretini bir kez daha ekler.", "DOĞRU", "Açılış ücretini kaldırıp eski kilometre ücretini aynen kullanır.", "$7$ km'nin ücretini $10$ km'nin ücreti sanır."], "a": "$4$ km fark $60$ TL olduğundan $1$ km $15$ TL, açılış $65-45=20$ TL'dir. $10$ km $170$ TL tutar; orantılı tarifede $1$ km $170\\div10=17$ TL olur."}
+{"s": "$A$ makinesi her $12$ dakikada, $B$ makinesi her $18$ dakikada bir sinyal verir. Belirli bir anda $A$'nın son sinyalinin üzerinden $4$ dakika, $B$'nin son sinyalinin üzerinden $10$ dakika geçmiştir. Bu andan itibaren $100$ dakika içinde ($100.$ dakika dahil) iki makine kaç kez aynı anda sinyal verir?", "o": ["4", "3", "2", "5"], "dogru": "3", "hata": ["$100\\div36$ sonucunu yukarı yuvarlayıp ($3$) başlangıç anını da ekleyerek $4$ bulur.", "DOĞRU", "İlk ortak sinyali ($8.$ dakika) atlar, yalnız $36$'nın katlarını ($36$ ve $72$) sayar.", "Yalnız $B$ makinesine bakar ($100\\div18$ işleminin tam kısmı $5$)."], "a": "$A$ $12-4=8$, $B$ $18-10=8$ dakika sonra sinyal verir; ilk ortak sinyal $8.$ dakikadadır. Sonra ortak sinyaller $12$ ve $18$'in en küçük ortak katı olan $36$ dakikada bir gelir: $8,\\ 44,\\ 80$ ($116>100$). Toplam $3$ kez."}

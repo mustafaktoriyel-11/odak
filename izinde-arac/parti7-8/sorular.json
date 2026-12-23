@@ -1,0 +1,418 @@
+[
+ {
+  "soru": {
+   "id": "7-0818",
+   "konu": "7.4.1",
+   "zorluk": 1,
+   "s": "Şekilde A ile A' ve B ile B' noktaları d doğrusuna göre birbirinin yansımasıdır; A, B, B', A' noktaları aynı doğru üzerindedir. $|AA'|=7{,}5$ cm ve $|AB|=1\\dfrac25$ cm olduğuna göre $|BB'|$ kaç cm'dir?",
+   "o": [
+    "$6{,}1$",
+    "$10{,}3$",
+    "$2{,}35$",
+    "$4{,}7$"
+   ],
+   "c": 3,
+   "a": "A'nın d'ye uzaklığı $7{,}5\\div2=3{,}75$ cm'dir. B'ninki $3{,}75-1{,}4=2{,}35$ cm olur. Yansımada uzaklık korunduğundan $|BB'|=2\\cdot2{,}35=4{,}7$ cm'dir.",
+   "sekil": "<svg viewBox=\"-1 0 260 130\"><line x1=\"24\" y1=\"64\" x2=\"234\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"129\" y1=\"106\" x2=\"129\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"63.2\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"53.2\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"194.8\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"204.8\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B'</text><circle cx=\"234\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"244\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A'</text><text x=\"136\" y=\"26.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "konular": [
+   "7.4.1",
+   "7.1.4"
+  ],
+  "harman": true,
+  "tip": "H1",
+  "hafta": "2027-01-18",
+  "ilk": "2027-03-07",
+  "hata": [
+   "Yansımada iki yanda da kısalma olduğunu unutup $|AB|$'yi $|AA'|$'den yalnız bir kez çıkarır.",
+   "B'yi d'den A'dan daha uzakta sanıp $|AB|$'nin iki katını ekler.",
+   "B'nin d'ye uzaklığını bulur, iki katını almaz.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "7-0819",
+   "konu": "7.5.1",
+   "zorluk": 1,
+   "s": "ABC üçgeninde [AH], [BC] kenarına ait yüksekliktir. D, E ve F; [BC] üzerinde H'den farklı noktalardır. A'yı bu noktalara birleştiren parçaların uzunlukları (cm) tablodadır. $|AH|$ santimetre olarak aşağıdakilerden hangisi olabilir?",
+   "o": [
+    "$7\\dfrac{3}{14}$",
+    "$7\\dfrac{2}{7}$",
+    "$7{,}\\overline{2}$",
+    "$7{,}1\\overline{8}$"
+   ],
+   "c": 3,
+   "a": "A'dan BC doğrusuna inen en kısa parça yüksekliktir; $|AH|$ üç uzunluktan da küçüktür. En küçüğü $\\dfrac{36}{5}=7{,}2$'dir. Seçeneklerden yalnız $7{,}1\\overline{8}$, $7{,}2$'den küçüktür.",
+   "sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"75\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Parça</text><text x=\"215\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Uzunluk (cm)</text><text x=\"75\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">AD</text><text x=\"215\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">36/5</text><text x=\"75\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">AE</text><text x=\"215\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">7,25</text><text x=\"75\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">AF</text><text x=\"215\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">22/3</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "konular": [
+   "7.5.1",
+   "7.1.3"
+  ],
+  "harman": true,
+  "tip": "H2",
+  "hafta": "2027-02-08",
+  "ilk": "2027-03-07",
+  "hata": [
+   "Paydası büyük olduğu için $\\dfrac{3}{14}$'ü $\\dfrac15$'ten küçük sanır.",
+   "Yalnız $|AF|$ ile karşılaştırır; en kısa parçayı bulmaz.",
+   "$7{,}\\overline{2}$'yi $7{,}2$'den küçük sanır.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "7-0820",
+   "konu": "7.4.2",
+   "zorluk": 2,
+   "s": "Pergel ve cetvelle [AB]'nin orta dikmesi $d$ çizilip [AB]'yi kestiği nokta M bulunuyor. Sonra [MB]'nin orta dikmesi $e$ çiziliyor ve [MB]'yi N'de kesiyor. $|AN|=8\\dfrac25$ cm olduğuna göre $|AB|$ kaç cm'dir?",
+   "o": [
+    "$12{,}6$",
+    "$11{,}2$",
+    "$6{,}3$",
+    "$16{,}8$"
+   ],
+   "c": 1,
+   "a": "M, [AB]'yi; N de [MB]'yi iki eş parçaya ayırır. $|AN|$, $|AB|$'nin $\\dfrac34$'üdür. $\\dfrac14$'ü $8{,}4\\div3=2{,}8$ cm, tamamı $4\\cdot2{,}8=11{,}2$ cm'dir.",
+   "sekil": "<svg viewBox=\"0 0 272 130\"><line x1=\"24\" y1=\"64\" x2=\"248\" y2=\"64\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"136\" y1=\"106\" x2=\"136\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"106\" x2=\"192\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"24\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"136\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"126\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"192\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">N</text><circle cx=\"248\" cy=\"64\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"136\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"136\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"192\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><circle cx=\"192\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"143\" y=\"26.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text><text x=\"199\" y=\"26.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">e</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "konular": [
+   "7.4.2",
+   "7.1.4"
+  ],
+  "harman": true,
+  "tip": "H3",
+  "hafta": "2027-01-18",
+  "ilk": "2027-03-07",
+  "hata": [
+   "$|AN|$'yi $|AB|$'nin $\\dfrac23$'si sanır.",
+   "DOĞRU",
+   "$|AN|$'yi $|AB|$ sanıp $\\dfrac34$'ünü hesaplar.",
+   "N'yi [AB]'nin orta noktası sanıp $|AN|$'nin iki katını alır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "7-0821",
+   "konu": "7.5.1",
+   "zorluk": 2,
+   "s": "Şekildeki ABC üçgeninde [AH] yükseklik, [AM] kenarortaydır. B noktasının AH doğrusuna göre yansıması, [BC] üzerindeki B' noktasıdır. $|BC|=22$ cm ve $|B'C|=8$ cm olduğuna göre $|HM|$ kaç cm'dir?",
+   "o": [
+    "$3$",
+    "$15$",
+    "$7$",
+    "$4$"
+   ],
+   "c": 3,
+   "a": "$|BB'|=22-8=14$ cm'dir. Yansımada uzaklık korunduğundan $|BH|=|HB'|=7$ cm olur. M orta nokta olduğundan $|BM|=11$ cm ve $|HM|=11-7=4$ cm'dir.",
+   "sekil": "<svg viewBox=\"0 0 279 172\"><line x1=\"97.5\" y1=\"22\" x2=\"24\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"148\" x2=\"255\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"148\" x2=\"97.5\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"97.5\" y1=\"22\" x2=\"97.5\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"97.5\" y1=\"22\" x2=\"139.5\" y2=\"148\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><polyline points=\"97.5,140 105.5,140 105.5,148\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"97.5\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"87.5\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"97.5\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"87.5\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">H</text><circle cx=\"139.5\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"149.5\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">M</text><circle cx=\"171\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"181\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B'</text><circle cx=\"255\" cy=\"148\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"265\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "konular": [
+   "7.5.1",
+   "7.4.1"
+  ],
+  "harman": true,
+  "tip": "H4",
+  "hafta": "2027-02-08",
+  "ilk": "2027-03-07",
+  "hata": [
+   "$|MB'|$'yi bulur.",
+   "$|HC|$'yi bulur.",
+   "$|BH|$'yi bulup $|HM|$ sanır.",
+   "DOĞRU"
+  ]
+ },
+ {
+  "soru": {
+   "id": "7-0822",
+   "konu": "7.3.1",
+   "zorluk": 2,
+   "s": "Daire grafiği, Ece'nin dört günde kitap okuduğu toplam sürenin günlere dağılımını gösteriyor. Ece salı günü $2\\dfrac12$ saat okumuştur. En az okuduğu gündeki süre, dört günlük ortalamadan kaç saat azdır?",
+   "o": [
+    "$\\dfrac{25}{4}$",
+    "$\\dfrac58$",
+    "$\\dfrac{15}{8}$",
+    "$\\dfrac54$"
+   ],
+   "c": 1,
+   "a": "$120^\\circ$'lik salı dilimi $2{,}5$ saattir; $30^\\circ$'ye $\\dfrac58$ saat düşer. Toplam $7{,}5$ saat, ortalama $\\dfrac{15}{8}$ saattir. En az süre $\\dfrac54$ saattir. Fark $\\dfrac{15}{8}-\\dfrac54=\\dfrac58$ saattir.",
+   "sekil": "<svg viewBox=\"0 0 290 150\"><path d=\"M 75 75 L 75 13 A 62 62 0 0 1 137 75 Z\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"34\" width=\"10\" height=\"10\" fill=\"#1E3BD6\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"43\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Pazartesi 90°</text><path d=\"M 75 75 L 137 75 A 62 62 0 0 1 44 128.7 Z\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"56\" width=\"10\" height=\"10\" fill=\"#FF8A1F\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"65\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Salı 120°</text><path d=\"M 75 75 L 44 128.7 A 62 62 0 0 1 13 75 Z\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"78\" width=\"10\" height=\"10\" fill=\"#1FA463\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"87\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Çarşamba 60°</text><path d=\"M 75 75 L 13 75 A 62 62 0 0 1 75 13 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><rect x=\"155\" y=\"100\" width=\"10\" height=\"10\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"0.8\"/><text x=\"170\" y=\"109\" font-size=\"11\" text-anchor=\"start\" fill=\"#141B3F\">Perşembe 90°</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "konular": [
+   "7.3.1",
+   "7.1.4"
+  ],
+  "harman": true,
+  "tip": "H5",
+  "hafta": "2026-12-21",
+  "ilk": "2027-03-07",
+  "hata": [
+   "Toplam süreyi 4'e bölmeden en az süreyi çıkarır.",
+   "DOĞRU",
+   "Yalnız günlük ortalamayı bulur.",
+   "Ortalama yerine en çok okunan günden en az okunan günü çıkarır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "7-0823",
+   "konu": "7.2.4",
+   "zorluk": 2,
+   "s": "Dikdörtgenler prizması biçimindeki K, L ve M kutularının ayrıt uzunlukları (dm) tablodadır. Kutuların hacimlerinin büyükten küçüğe sıralanışı aşağıdakilerden hangisidir?",
+   "o": [
+    "M, K, L",
+    "K, M, L",
+    "M, L, K",
+    "K, L, M"
+   ],
+   "c": 0,
+   "a": "K: $2{,}5\\cdot4\\cdot\\dfrac65=12$, L: $1{,}5\\cdot3\\cdot2{,}6=11{,}7$, M: $2\\cdot2\\cdot\\dfrac{25}{8}=12{,}5$ dm$^3$. Büyükten küçüğe M, K, L olur.",
+   "sekil": "<svg viewBox=\"0 0 290 90\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"75\" y1=\"5\" x2=\"75\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"145\" y1=\"5\" x2=\"145\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"85\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"40\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Kutu</text><text x=\"110\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">En</text><text x=\"180\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Boy</text><text x=\"250\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yükseklik</text><text x=\"40\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"110\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2,5</text><text x=\"180\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">4</text><text x=\"250\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6/5</text><text x=\"40\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"110\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1,5</text><text x=\"180\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">3</text><text x=\"250\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2,6</text><text x=\"40\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">M</text><text x=\"110\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"180\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2</text><text x=\"250\" y=\"79\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">25/8</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "konular": [
+   "7.2.4",
+   "7.1.3"
+  ],
+  "harman": true,
+  "tip": "H6",
+  "hafta": "2026-11-23",
+  "ilk": "2027-03-07",
+  "hata": [
+   "DOĞRU",
+   "Hacim yerine üç ayrıtın toplamlarını karşılaştırır.",
+   "Yalnız yükseklikleri karşılaştırır.",
+   "Yalnız taban alanlarını karşılaştırır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "7-0824",
+   "konu": "7.5.2",
+   "zorluk": 3,
+   "s": "ABC üçgeninde pergel ve cetvelle [AC]'nin orta dikmesi $d$ çiziliyor; $d$, [AC]'yi K'de, [BC]'yi P'de kesiyor. Sonra [BK] çiziliyor. ABC üçgeninin alanı $64$ cm$^2$, ABP üçgeninin alanı $20$ cm$^2$'dir. ABPK dörtgeninin alanı kaç cm$^2$'dir?",
+   "o": [
+    "$42$",
+    "$22$",
+    "$54$",
+    "$32$"
+   ],
+   "c": 0,
+   "a": "APC'nin alanı $64-20=44$ cm$^2$'dir. K, [AC]'nin orta noktası olduğundan [PK] kenarortaydır; APK ve PKC'nin alanları $22$'şer cm$^2$ olur. ABPK'nin alanı $20+22=42$ cm$^2$'dir.",
+   "sekil": "<svg viewBox=\"0 0 272 197.6\"><line x1=\"67.3\" y1=\"22\" x2=\"24\" y2=\"173.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"173.6\" x2=\"248\" y2=\"173.6\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"173.6\" x2=\"67.3\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"173.6\" x2=\"157.6\" y2=\"97.7\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"173.6\" x2=\"176.7\" y2=\"75.1\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"151.4,92.6 146.3,98.7 152.4,103.9\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"67.3\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"57.3\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"173.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"187.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"173.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"187.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"94\" cy=\"173.6\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"84\" y=\"187.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">P</text><circle cx=\"157.6\" cy=\"97.7\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"167.6\" y=\"92.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">K</text><text x=\"183.7\" y=\"72.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">d</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "konular": [
+   "7.5.2",
+   "7.5.1"
+  ],
+  "harman": true,
+  "tip": "H7",
+  "hafta": "2027-02-15",
+  "ilk": "2027-03-07",
+  "hata": [
+   "DOĞRU",
+   "Yalnız APK üçgeninin alanını bulur.",
+   "PKC'nin alanını ABP'nin yarısı sanıp ABC'den çıkarır.",
+   "[BK] kenarortay olduğu için dörtgeni üçgenin yarısı sanır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "7-0825",
+   "konu": "7.4.2",
+   "zorluk": 3,
+   "s": "Şekildeki ABC üçgeninde [AB]'nin orta dikmesi [BC]'yi D'de, [AC]'nin orta dikmesi ise [BC]'yi E'de kesiyor. $m(\\widehat{BAC})=112^\\circ$ olduğuna göre $m(\\widehat{DAE})$ kaç derecedir?",
+   "o": [
+    "$44^\\circ$",
+    "$56^\\circ$",
+    "$34^\\circ$",
+    "$68^\\circ$"
+   ],
+   "c": 0,
+   "a": "D orta dikme üzerinde olduğundan $|DA|=|DB|$, yani $m(\\widehat{DAB})=m(\\widehat{B})$'dir. Benzer biçimde $m(\\widehat{EAC})=m(\\widehat{C})$'dir. Toplamları $180^\\circ-112^\\circ=68^\\circ$ olur. $m(\\widehat{DAE})=112^\\circ-68^\\circ=44^\\circ$.",
+   "sekil": "<svg viewBox=\"0 0 272 120.3\"><line x1=\"119.2\" y1=\"22\" x2=\"24\" y2=\"96.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"96.3\" x2=\"248\" y2=\"96.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"96.3\" x2=\"119.2\" y2=\"22\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"119.2\" y1=\"22\" x2=\"100.6\" y2=\"96.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"119.2\" y1=\"22\" x2=\"162.2\" y2=\"96.3\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"71.6\" y1=\"59.1\" x2=\"100.6\" y2=\"96.3\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"183.6\" y1=\"59.1\" x2=\"162.2\" y2=\"96.3\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"65.3,64 70.2,70.3 76.5,65.4\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><polyline points=\"190.5,63.1 186.5,70 179.6,66\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><line x1=\"50.9\" y1=\"81.7\" x2=\"44.7\" y2=\"73.8\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"98.5\" y1=\"44.5\" x2=\"92.3\" y2=\"36.6\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"147.2\" y1=\"43.9\" x2=\"152.2\" y2=\"35.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"150.6\" y1=\"45.9\" x2=\"155.6\" y2=\"37.2\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"211.6\" y1=\"81\" x2=\"216.6\" y2=\"72.4\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><line x1=\"215\" y1=\"83\" x2=\"220\" y2=\"74.4\" stroke=\"#141B3F\" stroke-width=\"1.4\"/><circle cx=\"119.2\" cy=\"22\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"109.2\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"24\" cy=\"96.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"110.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"248\" cy=\"96.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"258\" y=\"110.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"100.6\" cy=\"96.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"90.6\" y=\"110.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><circle cx=\"162.2\" cy=\"96.3\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"172.2\" y=\"110.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">E</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "konular": [
+   "7.4.2",
+   "7.5.1"
+  ],
+  "harman": true,
+  "tip": "H8",
+  "hafta": "2027-02-08",
+  "ilk": "2027-03-07",
+  "hata": [
+   "DOĞRU",
+   "[AD] ve [AE] ile ortada kalan açıyı A açısının yarısı sanır.",
+   "B ve C açılarının toplamının yarısını alır.",
+   "B ve C açılarının toplamını istenen açı sanır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "7-0826",
+   "konu": "7.8.4",
+   "zorluk": 1,
+   "s": "Şekildeki yamuk biçimli bahçeye hazır çim serilecektir. Bir rulo çim $5$ m$^2$ yer kaplıyor ve rulolar bölünerek satılmıyor. Rulolar kesilip parçaları da kullanılabildiğine göre en az kaç rulo alınmalıdır?",
+   "o": [
+    "$29$",
+    "$15$",
+    "$12$",
+    "$17$"
+   ],
+   "c": 1,
+   "a": "Alan $\\dfrac{(14+10)\\cdot 6}{2}=72$ m$^2$'dir. $72\\div5=14{,}4$ olur. $14$ rulo yetmediği için $15$ rulo alınmalıdır.",
+   "sekil": "<svg viewBox=\"-8 0 260 158\"><line x1=\"24\" y1=\"120\" x2=\"220\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"120\" x2=\"192\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"36\" x2=\"52\" y2=\"36\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"36\" x2=\"24\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"36\" x2=\"52\" y2=\"120\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><polyline points=\"52,112 60,112 60,120\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><circle cx=\"24\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"14\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">A</text><circle cx=\"220\" cy=\"120\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"230\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">B</text><circle cx=\"192\" cy=\"36\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"202\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">C</text><circle cx=\"52\" cy=\"36\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"42\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">D</text><text x=\"122\" y=\"134\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">14 m</text><text x=\"122\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">10 m</text><text x=\"71.6\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">6 m</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "P1",
+  "hafta": "2027-06-14",
+  "ilk": "2027-06-21",
+  "hata": [
+   "Yamuğun alanında $2$'ye bölmeyi unutup $144$ m$^2$ bulur.",
+   "DOĞRU",
+   "Alanı kısa taban ile yüksekliği çarparak $60$ m$^2$ bulur.",
+   "Alanı uzun taban ile yüksekliği çarparak $84$ m$^2$ bulur."
+  ]
+ },
+ {
+  "soru": {
+   "id": "7-0827",
+   "konu": "7.8.4",
+   "zorluk": 1,
+   "s": "Köşegenleri $30$ cm ve $16$ cm olan eşkenar dörtgen biçimindeki eş çinilerle duvarın $1{,}2$ m$^2$'lik bir bölümü kaplanacaktır. Kesilen parçalar da kullanılıyor ve hiç fire olmuyor. Çiniler $8$'li kutularda satıldığına göre en az kaç kutu alınmalıdır?",
+   "o": [
+    "$7$",
+    "$13$",
+    "$6$",
+    "$4$"
+   ],
+   "c": 0,
+   "a": "Bir çini $\\dfrac{30\\cdot16}{2}=240$ cm$^2$'dir. $1{,}2$ m$^2=12000$ cm$^2$ olduğundan $12000\\div240=50$ çini gerekir. $6$ kutuda $48$ çini olduğu için $7$ kutu alınır.",
+   "kaynak": "ozgun"
+  },
+  "tip": "P2",
+  "hafta": "2027-06-14",
+  "ilk": "2027-06-21",
+  "hata": [
+   "DOĞRU",
+   "Köşegen çarpımını $4$'e bölerek bir çininin alanını $120$ cm$^2$ bulur.",
+   "Gereken $50$ çini için $6$ kutunun yeteceğini düşünüp kalanı atar.",
+   "Bir çininin alanında köşegen çarpımını $2$'ye bölmez ($480$ cm$^2$)."
+  ]
+ },
+ {
+  "soru": {
+   "id": "7-0828",
+   "konu": "7.8.4",
+   "zorluk": 2,
+   "s": "Tabloda daire biçimindeki iki halının yarıçapları ve fiyatları verilmiştir. Bir metrekaresi daha ucuza gelen halı hangisidir ve metrekare fiyatları arasındaki fark kaç TL'dir? ($\\pi=3$ alınız.)",
+   "o": [
+    "K halısı, $40$ TL",
+    "L halısı, $60$ TL",
+    "L halısı, $20$ TL",
+    "K halısı, $80$ TL"
+   ],
+   "c": 2,
+   "a": "K'nin alanı $3\\cdot1^2=3$ m$^2$, L'nin alanı $3\\cdot2^2=12$ m$^2$'dir. Metrekare fiyatı K'de $360\\div3=120$ TL, L'de $1200\\div12=100$ TL olur. L halısı $20$ TL daha ucuza gelir.",
+   "sekil": "<svg viewBox=\"0 0 290 70\"><rect x=\"5\" y=\"5\" width=\"280\" height=\"20\" fill=\"#9AA3C7\" stroke=\"none\"/><line x1=\"5\" y1=\"5\" x2=\"285\" y2=\"5\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"25\" x2=\"285\" y2=\"25\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"45\" x2=\"285\" y2=\"45\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"65\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"5\" y1=\"5\" x2=\"5\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"98.3\" y1=\"5\" x2=\"98.3\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"5\" x2=\"191.7\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><line x1=\"285\" y1=\"5\" x2=\"285\" y2=\"65\" stroke=\"#141B3F\" stroke-width=\"1\"/><text x=\"51.7\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Halı</text><text x=\"145\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Yarıçap</text><text x=\"238.3\" y=\"19\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">Fiyat</text><text x=\"51.7\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">K</text><text x=\"145\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1 m</text><text x=\"238.3\" y=\"39\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">360 TL</text><text x=\"51.7\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">L</text><text x=\"145\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">2 m</text><text x=\"238.3\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">1200 TL</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "P3",
+  "hafta": "2027-06-14",
+  "ilk": "2027-06-21",
+  "hata": [
+   "Alan yerine çemberin uzunluğunu ($2\\pi r$) kullanır.",
+   "Alanı hesaplarken $\\pi$ ile çarpmayı unutur.",
+   "DOĞRU",
+   "Yarıçapın karesini almadan $\\pi r$ ile hesaplar."
+  ]
+ },
+ {
+  "soru": {
+   "id": "7-0829",
+   "konu": "7.8.4",
+   "zorluk": 2,
+   "s": "Yarıçapı $8$ m olan daire biçimindeki çimliğin merkezi O'daki fıskiye, $6$ m uzağa su atıyor ve yalnız $240^\\circ$'lik bir açıyı tarıyor. Şekilde sulanan bölge boyalıdır. Çimliğin SULANMAYAN kısmının alanı kaç m$^2$'dir? ($\\pi=3$ alınız.)",
+   "o": [
+    "$72$",
+    "$84$",
+    "$120$",
+    "$156$"
+   ],
+   "c": 2,
+   "a": "Çimliğin alanı $3\\cdot8^2=192$ m$^2$'dir. Sulanan dilim $\\dfrac{240}{360}\\cdot3\\cdot6^2=72$ m$^2$'dir. Sulanmayan kısım $192-72=120$ m$^2$ olur.",
+   "sekil": "<svg viewBox=\"-22 0 260 214\"><path d=\"M 108 106 L 162.6 137.5 A 63 63 0 1 0 53.4 137.5 Z\" fill=\"#9AA3C7\" stroke=\"#141B3F\" stroke-width=\"1.2\"/><line x1=\"108\" y1=\"106\" x2=\"162.6\" y2=\"137.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"106\" x2=\"53.4\" y2=\"137.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><circle cx=\"108\" cy=\"106\" r=\"84\" fill=\"none\" stroke=\"#1E3BD6\" stroke-width=\"1.5\"/><circle cx=\"108\" cy=\"106\" r=\"2.2\" fill=\"#141B3F\"/><text x=\"118\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#141B3F\" font-weight=\"bold\">O</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "P4",
+  "hafta": "2027-06-14",
+  "ilk": "2027-06-21",
+  "hata": [
+   "Sulanmayan yerine sulanan bölgenin alanını bulur.",
+   "Fıskiyenin tam tur döndüğünü düşünür.",
+   "DOĞRU",
+   "Sulanan dilimin merkez açısını $360^\\circ-240^\\circ=120^\\circ$ alır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "7-0830",
+   "konu": "7.8.4",
+   "zorluk": 2,
+   "s": "Şekildeki pano, bir yamuk ile bir yarım daireden oluşuyor. Ece alanı şöyle hesaplıyor: “Yamuk: $\\dfrac{(12+8)\\cdot5}{2}=50$. Yarım daire: $\\dfrac{3\\cdot8^2}{2}=96$. Toplam: $146$ dm$^2$.” Ece'nin hatası ve doğru toplam alan hangisidir? ($\\pi=3$ alınız.)",
+   "o": [
+    "Yarım dairede $2$'ye bölmemeliydi; toplam $242$ dm$^2$",
+    "Yamukta yalnız alt tabanı kullanmalıydı; toplam $156$ dm$^2$",
+    "Yarıçap yerine çapı kullanmış; toplam $74$ dm$^2$",
+    "Yamukta $2$'ye bölmemeliydi; toplam $196$ dm$^2$"
+   ],
+   "c": 2,
+   "a": "Yarım dairenin çapı yamuğun üst tabanı olan $8$ dm, yarıçapı $4$ dm'dir. Alanı $\\dfrac{3\\cdot4^2}{2}=24$ dm$^2$ olur. Toplam $50+24=74$ dm$^2$'dir.",
+   "sekil": "<svg viewBox=\"-1 0 260 217.5\"><line x1=\"24\" y1=\"179.5\" x2=\"234\" y2=\"179.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"179.5\" x2=\"199\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"92\" x2=\"24\" y2=\"179.5\" stroke=\"#141B3F\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"92\" x2=\"199\" y2=\"92\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><line x1=\"59\" y1=\"92\" x2=\"59\" y2=\"179.5\" stroke=\"#141B3F\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><path d=\"M 199 92 A 70 70 0 0 0 59 92\" fill=\"none\" stroke=\"#FF8A1F\" stroke-width=\"1.6\"/><polyline points=\"59,171.5 67,171.5 67,179.5\" fill=\"none\" stroke=\"#141B3F\" stroke-width=\"1.1\"/><text x=\"129\" y=\"193.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">12 dm</text><text x=\"129\" y=\"104.6\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">8 dm</text><text x=\"81.4\" y=\"135.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#141B3F\">5 dm</text></svg>",
+   "kaynak": "ozgun"
+  },
+  "tip": "P5",
+  "hafta": "2027-06-14",
+  "ilk": "2027-06-21",
+  "hata": [
+   "Yarım daireyi tam daire gibi hesaplaması gerektiğini sanır.",
+   "Yamuğun alanını alt taban ile yüksekliğin çarpımı sanır.",
+   "DOĞRU",
+   "Yamuğun alan bağıntısında $2$'ye bölme olmadığını sanır."
+  ]
+ },
+ {
+  "soru": {
+   "id": "7-0831",
+   "konu": "7.8.4",
+   "zorluk": 3,
+   "s": "Bir kutu boya, yarıçapı $6$ dm olan daire biçimindeki bir levhanın yalnız BİR yüzünü boyamaya tam yetiyor. Aynı boyanın $3$ kutusu, eşkenar dörtgen biçimindeki bir levhanın İKİ yüzünü boyamaya tam yetiyor. Eşkenar dörtgenin bir köşegeni $12$ dm olduğuna göre öbür köşegeni kaç dm'dir? ($\\pi=3$ alınız.)",
+   "o": [
+    "$9$",
+    "$27$",
+    "$54$",
+    "$13{,}5$"
+   ],
+   "c": 1,
+   "a": "Bir kutu $3\\cdot6^2=108$ dm$^2$, üç kutu $324$ dm$^2$ boyar. İki yüz eş olduğundan bir yüzün alanı $324\\div2=162$ dm$^2$'dir. Köşegenlerin çarpımı $2\\cdot162=324$, öbür köşegen $324\\div12=27$ dm olur.",
+   "kaynak": "ozgun"
+  },
+  "tip": "P6",
+  "hafta": "2027-06-14",
+  "ilk": "2027-06-21",
+  "hata": [
+   "Bir kutunun boyadığı alan yerine çemberin uzunluğunu ($2\\pi r=36$) kullanır.",
+   "DOĞRU",
+   "Üç kutunun boyadığı alanın tamamını levhanın tek yüzünün alanı sanır.",
+   "Eşkenar dörtgenin alanını köşegenlerin çarpımı sanır, $2$'ye bölmez."
+  ]
+ }
+]

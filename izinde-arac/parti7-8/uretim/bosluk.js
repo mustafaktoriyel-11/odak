@@ -1,0 +1,5 @@
+// parti7-8 seçici denemesi: node bosluk.js SORULAR.json (veri/ içindeki hâlin üstüne ekler; 7.8.4 haftası 7 Haziran sayılır)
+var fs=require('fs');global.window={};var K='/home/claude/odak/';require(K+'js/izinde-secim.js');var S=window.IZINDE_SECIM,R=f=>JSON.parse(fs.readFileSync(f)),m0=R(K+'veri/izinde/mufredat.json'),m=JSON.parse(JSON.stringify(m0),(k,v)=>{if(v&&v.id==='7.8.4')v.hafta='2027-06-07';return v});
+var ek=R(process.argv[2]).map(x=>Object.assign({},x.soru,{ilk:x.ilk})),a=R(K+'veri/izinde/sorular-7.json').sorular.filter(q=>!ek.some(e=>e.id==q.id)),b=a.concat(ek),d=0,er=0,az=[],g={};
+for(var t=Date.parse('2026-11-23');t<=Date.parse('2027-06-25');t+=864e5){var D=new Date(t).toISOString().slice(0,10),x=S.gununSeti(a,m0,'7',D,5).map(q=>q.id),Y=S.gununSeti(b,m,'7',D,5),y=Y.map(q=>q.id);if(D<'2027-03-07'&&x.join()!=y.join())d++;Y.forEach(q=>{if((q.ilk||'')>D)er++});var n=y.filter(i=>!g[i]).length;y.forEach(i=>g[i]=1);if(D>='2027-02-08'&&n<4)az.push(D+':'+n)}
+console.log('7 Mart öncesi değişen gün',d,'erken',er,'8 Şubat sonrası 4ten az gün',az.join(' ')||0,'| hiç çıkmayan',b.filter(q=>!g[q.id]).map(q=>q.id+'('+q.konu+')').join(' '));
