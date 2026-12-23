@@ -1,0 +1,262 @@
+# Tip listesi A: 11. sınıf, 46 soru (11.5.2 ikinci tur 24 + bununla harman 9 + 11.5.1 7 + 11.4.4 6). "z" sütunundaki her sayı bir soru demektir. En az 20 soruda şekil ("koor", "tablo") olsun.
+Bu sorular 3 - 25 Haziran'da, yılın SON üç haftasında sorulacak; bütün konular işlenmiş. Banka dolu (690 soru): yeni sayı yetmez, yeni YAPI bul (ters yönden sorma, eksik veriyi tamamlama, iki gösterimi eşleme, koşulu sağlayanı seçme, karşılaştırma). Düz formül sorusu YAZMA; ZATEN VAR'daki aynı numaraya, aynı sayılara ya da aynı kurguya dayanan soru yazma (12. sınıf ve Mezun sorularını da tara). Üç adımı geçen uzun işlem YOK.
+Eğriyi Python ifadesiyle ver; çizilen eğri kökteki kuralla AYNI olsun, asimptotu `kesik` ile çiz. Şekil cevabı yazmasın. Kökte verilen değeri şekilde yineleme. Şekil süs olmasın: soru şekil olmadan çözülüyorsa şekil koyma. Grafikten okunacak her değer ızgara noktasında olsun. İki grafik aynı düzlemdeyse hangisinin $f$, hangisinin $g$ olduğu ŞEKİLDEN belli olsun (üzerindeki adlı noktalarla: kökte "A noktasından geçen $f$" gibi). "Asimptot" yerine "grafiğin yaklaştığı ama kesmediği doğru" yaz. $\ln x$ geçen kökte "$e$ tabanında logaritma" diye kısaca açıkla; $\log x$ onluk logaritmadır.
+Gerçek yaşam sorularında model kökte verilsin, sayılar gerçekçi ve sonuç tam/kolay olsun. "Kaçıncı adımda hata" sorusunda tek ve kesin bir hatalı adım olsun (dosyada en çok 2 tane).
+"En geniş tanım kümesi" de. Bütün partide YOK: mutlak değer, parçalı KURALLI fonksiyon (doğru parçalarından oluşan grafik serbest), dizi, limit, türev, integral, $n$ kez bileşke, birim/etkisiz fonksiyon adı, toplam-fark/yarım açı formülü, çarpanlara ayrılan ya da $\sin^2x$'li trigonometrik denklem, sekant, kosekant, arcsin.
+Harman sorularında `konu` ilk yazılan asıl konu, `konular` iki kimlikli liste. Geçerli kimlikler: 11.1.1, 11.1.2, 11.2.1, 11.2.2, 11.2.3, 11.2.4, 11.2.5, 11.3.1, 11.3.2, 11.4.1, 11.4.2, 11.4.3, 11.4.4, 11.5.1, 11.5.2. İki konu da çözüm için GEREKLİ olsun.
+## 11.5.2 Fonksiyonlarda dört işlem, İKİNCİ tur (24 soru, `konu` "11.5.2")
+Resmî kapsam: dört işlemin YAPILABİLME koşulları (tanım kümelerinin kesişimi, bölmede paydanın sıfır olmaması), toplama ve çıkarmanın hem cebirsel hem GRAFİKLE, çarpma ve bölmenin cebirsel (tablo ya da tek noktadaki grafik değeriyle de) gösterimi, oluşan fonksiyonun $f$ ve $g$'ye göre değişiminin sözle açıklanması.
+Bileşenler doğrusal, karesel, karekök, rasyonel, sin/cos, üstel, logaritmik ya da tablo, sıralı ikili kümesi, grafikle verilen fonksiyonlardır. YOK: "değişme, birleşme, dağılma, etkisiz eleman, ters eleman" adları; polinom bölmesi; bileşkenin dört işlem üzerine dağılma kuralı.
+Hatalar: tanım kümelerinin birleşimini alma; paydayı sıfır yapan $x$'i çıkarmama; sadeleşen kuralda gizli koşulu unutma; $f-g$'de parantez işareti; tabloda $x$'leri de toplama; $\cdot$ ile $\circ$'yi karıştırma; en büyük değerlerin toplamını toplamın en büyük değeri sanma; $f-g$'yi $g-f$ alma; $2f(x)$ ile $f(2x)$; eğimleri toplarken işareti yitirme.
+- P1 | z 1,1,1,2 | Tek noktada değer, YENİ yapı: $f$, $g$, $f+g$, $f\cdot g$ satırlarından bazı hücreleri boş tabloyu tamamlama; $\dfrac fg$ ve $f+g$'nin değerinden $f(a)$; $f$ ve $f\cdot g$'nin grafiklerinin geçtiği noktalardan $g$'nin geçtiği nokta.
+- P2 | z 1,2,2,3 | Tanım kümesi: $\dfrac fg$ ile $\dfrac gf$'nin tanım kümelerini karşılaştırma; $f+g$'nin tanım kümesi verilen aralık olsun diye parametre; sıralı ikili kümesinde $\dfrac fg$'nin eleman sayısı; grafikte uçları açık/kapalı iki parçanın ortak tanım aralığı.
+- P3 | z 1,2,2,3 | Grafikle toplama-çıkarma, YENİ yapı: aynı $x$'teki iki nokta arasındaki düşey uzaklığın $f-g$ oluşu; iki doğrunun toplamının eğimi ve kesim noktası; $f+g$ ile $f$ verilince $g$'nin bir aralıktaki eğimi; $f+g$'nin artan olduğu aralık.
+- P4 | z 1,2,2 | Kural ve parametre: $f+g$'nin sabit, doğrusal ya da çift olması için parametre; $f-g$'nin grafiğinin $x$ eksenine değmesi; $f\cdot g$'nin verilen noktadan geçmesi.
+- P5 | z 1,2,3 | İşaret/sıfır: $\dfrac fg>1$ ile $f$, $g$ sıralaması arasındaki ilişki; $f\cdot g$'nin sıfırlarından $f$ ve $g$'nin sıfırları; tabloda $f-g$'nin işaret değiştirdiği ardışık tam sayılar.
+- P6 | z 2,2,3 | Muhakeme: artan $f$, azalan $g$ için hangisi KESİN ($f-g$ artan); tek/çift fonksiyonların çarpımı ve bölümü; $f+g$ bire bir olmayabilir (karşı örnek); öğrenci çözümünde ilk hatalı adım.
+- P7 | z 1,2,2 | Gerçek yaşam, ÜÇ AYRI bağlam (mum atölyesi, su deposu, kentin suyu, ortalama hız, güneş-rüzgâr gücü, birim maliyet DIŞINDA; ör. seyirci sayısı x bilet fiyatı, hektar x hektar başına verim, karbon salımı - ağaçların tuttuğu). Biri grafik, biri tablo ile.
+## 11.5.2 ile harman (9 soru, `konu` "11.5.2")
+- R1 | z 1,2,2,3 | `konular` ["11.5.2","11.5.1"] Dört işlem ile bileşke bir arada (grafik, tablo, kural); hangi bağlamda çarpım, hangisinde bileşke gerektiği.
+- R2 | z 2,2,3 | `konular` ["11.5.2","11.4.1"], ["11.5.2","11.4.3"], ["11.5.2","11.4.4"] (birer soru).
+- R3 | z 1,2 | `konular` ["11.5.2","11.3.1"] sin/cos bileşenli toplam, çarpım ya da bölüm: tanım kümesi, işaret, tek/çift.
+## 11.5.1 Bileşke fonksiyonlar, ÜÇÜNCÜ tur (7 soru, `konu` "11.5.1"; son 3'ünde `konular`)
+YOK: üçten çok fonksiyon, keyfî $f$ ve $g$ için $(f\circ g)^{-1}$ kuralı. Bankada 72 bileşke sorusu var; yapısı onlardan farklı olsun.
+- H1 | z 1,2,2,3 | Ör. ok diyagramı yerine iki sıralı ikili kümesinden bileşkenin tanımlı olduğu elemanlar; $f\circ g=g\circ f$ olması için parametre; bileşkenin sabit olması; birim dönüştürme zinciri; iki tablodan bileşkenin görüntü kümesi.
+- H2 | z 1,2,3 | `konular` ["11.5.1","11.4.1"], ["11.5.1","11.4.3"], ["11.5.1","11.3.1"] (birer soru).
+## 11.4.4 Üstel/logaritmik denklem ve eşitsizlik, ÜÇÜNCÜ tur (6 soru, `konu` "11.4.4")
+YOK: bilinmeyenin tabanda olduğu logaritma, $x^{\log x}$, trigonometrik üs.
+- J1 | z 1,1,2 | Denklem: yeni kurgu (kökün verilip katsayının sorulması; aynı köke sahip iki denklem; tabloda verilen değerlerle).
+- J2 | z 2,2,3 | Eşitsizlik (tanım koşuluyla kesişim; tam sayı çözüm sayısından sınır bulma) ve bir gerçek yaşam bağlamı (ZATEN VAR'dakiler DIŞINDA).
+
+## ZATEN VAR (bunlara benzer yazma)
+- $\left(\sqrt5\right)^{x-3}=\dfrac{1}{25}$ denklemini sağlayan $x$ değeri kaçtır?
+- $2\cdot5^{x+1}=30$ denklemini sağlayan $x$ değeri aşağıdakilerden hangisidir?
+- $4^{x+1}+2^{2x+1}=48$ denklemini sağlayan $x$ değeri kaçtır?
+- $7-3^x=k$ denkleminin gerçek kökünün olmadığı $k$ değeri aşağıdakilerden hangisidir?
+- $\log_{\dfrac13}(2x+5)=-2$ denklemini sağlayan $x$ değeri kaçtır?
+- $\log_5(3x-4)=\log_5(x+12)$ denklemini sağlayan $x$ değeri kaçtır?
+- $2\log_3 x-\log_3(x+6)=1$ denkleminin çözüm kümesi aşağıdakilerden hangisidir?
+- $\log_3(x^2-10)=\log_3(3x)$ denkleminin çözüm kümesi aşağıdakilerden hangisidir?
+- $\log_2(x-3)=\log_4(x+3)$ denklemini sağlayan $x$ değeri kaçtır?
+- $3^x-27\cdot3^{-x}=6$ denkleminin çözüm kümesi aşağıdakilerden hangisidir?
+- $(\log_2 x)^2-\log_2 x^3=4$ denkleminin köklerinin çarpımı kaçtır?
+- $4^x-9\cdot2^x+k=0$ denkleminin iki gerçek kökünün toplamı $3$ olduğuna göre $k$ kaçtır?
+- Şekilde $y=2^x$ ve $y=4-x^2$ grafikleri verilmiştir. Buna göre $2^x+x^2-4=0$ denkleminin kaç farklı gerçek kökü vardır?
+- Şekilde $y=\log_2 x$ fonksiyonunun grafiği verilmiştir. $x+\log_2 x=5$ denkleminin kökü hangi iki ardışık tam sayı arasındadır?
+- Şekilde $y=2^x$ grafiği ile $y=m-x$ doğrusu $K$ noktasında kesişiyor. Buna göre $m$ kaçtır?
+- Bir maya kültüründeki hücre sayısı eşit sürelerde aynı katla artıyor. İlk iki ölçüm tablodadır. Hücre sayısı başlangıçtan kaç saat sonra $10\,800$ olur?
+- Yıllık $\%25$ getirili bir birikim hesabındaki para $t$ yıl sonra $B(t)=5000\cdot(1{,}25)^t$ TL'dir. Tablodaki yaklaşık değerlere göre para kaç yılda $20\,000$ TL olur?
+- Fırından çıkan bir seramik parçanın sıcaklığı $t$ dakika sonra $T(t)=22+64\cdot e^{-0{,}05t}$ derecedir. Parça kaç dakika sonra $38$ dereceye iner? ($\ln$, $e$ tabanında logaritmadır; $\ln 2
+- Suya atılan $60$ g tuzun $t$ dakikada çözünen kısmı $m(t)=60\left(1-2^{-\dfrac t3}\right)$ gramdır. $52{,}5$ g tuz kaçıncı dakikada çözünmüş olur?
+- Radyoaktif bir örneğin miktarı tabloda verilmiştir. Madde sabit yarılanma süresiyle bozunduğuna göre yarılanma süresi kaç gündür?
+- Eski bir uygulamanın kullanıcı sayısı $t$ ay sonra $E(t)=48\,000\cdot2^{-\dfrac t6}$, yeni uygulamanınki $Y(t)=750\cdot2^{\dfrac t3}$ ile modelleniyor. Kaç ay sonra iki uygulamanın kullanıcı
+- Bir öğrenci $\log_5(x-1)^2=2$ denklemini tablodaki adımlarla çözüyor ve bir kökü yitiriyor. İlk hata hangi adımdadır?
+- $\log_2\left[(x-3)(x-6)\right]=2$ denklemi tablodaki iki yolla çözülüyor. I. yolda çözüm kümesi $\{7\}$, II. yolda $\{2,7\}$ bulunuyor. Aşağıdaki değerlendirmelerden hangisi doğrudur?
+- $(\log_3 x)^2+p\cdot\log_3 x+q=0$ denkleminin kökleri $\dfrac13$ ve $27$ olduğuna göre $p+q$ kaçtır?
+- $\dfrac19<3^{x+1}\le 27$ eşitsizliğini sağlayan kaç tam sayı vardır?
+- $\left(\dfrac25\right)^{3x-4}\ge\left(\dfrac{25}{4}\right)^{x-3}$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?
+- $\dfrac{8}{2^{x}-1}\ge 2^{x}+1$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?
+- $10<3^{x-1}\le 500$ eşitsizliğini sağlayan $x$ tam sayılarının toplamı kaçtır?
+- $0<\log_4(x-3)\le\dfrac12$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?
+- $2\log_3(x-2)\le\log_3(x+10)$ eşitsizliğini sağlayan kaç tam sayı vardır?
+- $(\log_2 x)^2-\log_2 x^{3}-4<0$ eşitsizliğini sağlayan kaç tam sayı vardır?
+- $\log_{\dfrac13}(x^2-6x+m)\le -1$ eşitsizliği her $x$ gerçek sayısı için sağlanıyorsa $m$'nin alabileceği en küçük tam sayı değeri kaçtır?
+- Şekilde logaritmik bir $f$ fonksiyonu ile doğrusal bir $g$ fonksiyonunun grafikleri, kesişim noktaları $A$ ve $B$ ile verilmiştir. Buna göre $f(x)\ge g(x)$ eşitsizliğinin çözüm kümesi aşağıd
+- Şekilde üstel bir $f$ fonksiyonu ile doğrusal bir $g$ fonksiyonunun grafikleri verilmiştir; $K$ kesişim noktasıdır. Buna göre $0<f(x)\le g(x)$ koşulunu sağlayan $x$ değerlerinin kümesi hangi
+- Gerçek sayılarda tanımlı $f$ fonksiyonu artan, $g$ fonksiyonu azalandır; bazı değerleri tabloda verilmiştir. Buna göre $\log_{0{,}5}f(x)\ge\log_{0{,}5}g(x)$ eşitsizliğinin çözüm kümesi aşağı
+- Bir arıtma sisteminde her filtre, kendisine gelen sudaki kirletici maddenin $\%60$'ını tutuyor. Kirletici miktarını başlangıçtakinin en çok $\%2$'sine indirmek için su, art arda en az kaç fi
+- Deniz seviyesinden $h$ km yükseklikte hava basıncı yaklaşık $P(h)=100\cdot 2^{-h/5}$ kPa'dır. Bir ölçüm cihazı basınç en az $20$ kPa iken çalışıyor. Cihaz en çok kaç tam km yükseklikte çalış
+- Bir uygulamanın $16\,000$ olan kullanıcı sayısı her yıl bir önceki yıla göre $\%50$ artıyor. Kullanıcı sayısı ilk kez kaçıncı yılın sonunda $200\,000$'i aşar? Gerekli yaklaşık logaritma değe
+- Bir havuzda $5$ mg/L olan klor derişimi her saat $\%20$ azalıyor. Derişim $2$ mg/L'nin altına düşmeden klor eklenmesi gerekiyor. Klor en geç kaçıncı tam saatin sonunda eklenmelidir? Gerekli 
+- Bir hoparlörden $d$ metre uzakta ses düzeyi $L(d)=110-20\log d$ desibeldir. Seyirciler, ses düzeyinin en az $70$, en çok $84$ desibel olduğu yerlere alınacaktır. Hoparlörden uzaklaşan düz bi
+- $f$ ve $g$ fonksiyonlarının değerleri tabloda verilmiştir. $(f\circ g)(a)=1$ olduğuna göre $a$ kaçtır?
+- Şekilde doğru parçalarından oluşan $f$ ve $g$ fonksiyonlarının grafikleri verilmiştir. Buna göre $(f\circ g)(2)$ kaçtır?
+- $f(x)=x^2-4x+1$ olarak veriliyor; doğru parçalarından oluşan $g$ fonksiyonunun grafiği şekildedir. Buna göre $(f\circ g)(2)$ kaçtır?
+- $f(x)=x^2+1$, $g(x)=\log_2 x$ ve $h(x)=3^x-1$ olduğuna göre $(f\circ g\circ h)(2)$ kaçtır?
+- $f(x)=\dfrac{x+1}{x-1}$ ve $g(x)=\dfrac{2}{x}$ olduğuna göre, tanımlı olduğu değerler için $(f\circ g)(x)$ aşağıdakilerden hangisidir?
+- $f(x)=3^x$ ve $g(x)=\log_3 x+2$ olduğuna göre her $x>0$ için $(f\circ g)(x)$ aşağıdakilerden hangisidir?
+- Şekilde doğru parçalarından oluşan $f$ fonksiyonunun grafiği verilmiştir. $g(x)=2x-1$ ve $h=f\circ g$ olduğuna göre $h(x)=0$ denkleminin köklerinin toplamı kaçtır?
+- $f(x)=x^2+2x$ olarak veriliyor; tepe noktası $T$ olan parabol, $g$ fonksiyonunun grafiğidir. Buna göre $(f\circ g)(x)$ aşağıdakilerden hangisidir?
+- $f$ fonksiyonunun tanım kümesi $\{2,3,5,7,8\}$'dir. $g$ fonksiyonu tablodaki gibi tanımlanmıştır. $(f\circ g)(x)$'in tanımlı olduğu $x$ değerlerinin toplamı kaçtır?
+- $f(x)=\sqrt{4-x}$ ve $g(x)=\log_3(x-1)$ olduğuna göre $f\circ g$ fonksiyonunun en geniş tanım kümesi aşağıdakilerden hangisidir?
+- $f(x)=\dfrac{x}{x-2}$ ve $g(x)=\dfrac{6}{x-1}$ olduğuna göre $f\circ g$ fonksiyonunun en geniş tanım kümesinde bulunmayan gerçek sayıların toplamı kaçtır?
+- $f(x)=\dfrac{1}{\log_2(x-2)}$ olarak veriliyor; doğru parçalarından oluşan $g$ fonksiyonunun grafiği şekildedir. $(f\circ g)(x)$ kaç $x$ tam sayısı için tanımlıdır?
+- $f$ ve $g$ fonksiyonları $\{1,2,3,4,5\}$ kümesinde tablodaki gibi tanımlanmıştır. $(f\circ g)(x)=(g\circ f)(x)$ eşitliğini sağlayan $x$ değerlerinin toplamı kaçtır?
+- $f(x)=3x+a$ ve $g(x)=2x-4$ fonksiyonları için her $x$ gerçek sayısında $(f\circ g)(x)=(g\circ f)(x)$ olduğuna göre $a$ kaçtır?
+- Doğrusal bir $f$ fonksiyonu ile $g(x)=2x-1$ fonksiyonu için her $x$'te $(f\circ g)(x)=(g\circ f)(x)$ olmaktadır. $f(3)=7$ olduğuna göre $f(5)$ kaçtır?
+- $h(x)=\sqrt{3^{x}+4}$ fonksiyonu $h=f\circ g$ biçiminde yazılmak isteniyor. $f$ ve $g$ aşağıdakilerden hangisi olabilir?
+- $h(x)=(2^x+1)^2$ fonksiyonu $f\circ g$ biçiminde yazılacaktır. Aşağıdaki $f$, $g$ çiftlerinden hangisi buna UYGUN DEĞİLDİR?
+- $f(x)=x^2$, $g(x)=\cos x$ ve $k(x)=3x$ fonksiyonları veriliyor. $h(x)=\cos(9x^2)$ fonksiyonu aşağıdakilerden hangisine eşittir?
+- $g(x)=2x-1$ olmak üzere şekilde, doğru parçalarından oluşan $h=f\circ g$ fonksiyonunun grafiği verilmiştir. Buna göre $f(3)$ kaçtır?
+- $f(x)=2^x$ ve her $x$ için $(f\circ g)(x)=8\cdot 4^{x}$ olduğuna göre $g(x)$ aşağıdakilerden hangisidir?
+- $g(x)=x^2-2x$ ve her $x$ için $(f\circ g)(x)=x^4-4x^3+x^2+6x+1$ olduğuna göre $f(5)$ kaçtır?
+- Grafik, bir dağ yolunda ilerleyen aracın yüksekliğinin ($h$ metre) zamana ($t$ dakika) göre değişimini gösteriyor. $h$ yüksekliğindeki hava sıcaklığı $T(h)=24-0{,}006h$ derecedir. Araç kaçın
+- $f(x)=\ln(x-4)$ ve $g(x)=e^x$ fonksiyonları veriliyor ($\ln x$, $e$ tabanında logaritmadır). $(g\circ f)(x)=x-4$ eşitliğini sağlayan bütün $x$ gerçek sayılarının kümesi aşağıdakilerden hangi
+- $f(x)=\sqrt{x+3}$ ve $g(x)=x^2-3$ fonksiyonları veriliyor. Hem $(f\circ g)(x)=x$ hem de $(g\circ f)(x)=x$ eşitliklerini sağlayan bütün $x$ gerçek sayılarının kümesi hangisidir?
+- Doğru parçalarından oluşan bire bir $f$ fonksiyonunun grafiği şekildedir ve $g(x)=x^2-4$'tür. Buna göre $(f^{-1}\circ g)(3)$ kaçtır?
+- Gerçek sayılarda tanımlı $f$ fonksiyonu artan, $g$ fonksiyonu azalandır. Aşağıdakilerden hangisi kesinlikle azalandır?
+- $f(x)=\left(\dfrac13\right)^x$ olarak veriliyor; tepe noktası $T$ olan parabol $g$ fonksiyonunun grafiğidir. $f\circ g$ fonksiyonunun artan olduğu en geniş aralık hangisidir?
+- $f(x)=5-2x$ olarak veriliyor; doğru parçalarından oluşan $g$ fonksiyonunun grafiği şekildedir. $h=f\circ g$ fonksiyonu aşağıdaki aralıkların hangisinde artandır?
+- $f(x)=x^2-4x$ ve $g(x)=\log_{\dfrac12}x$ olduğuna göre $f\circ g$ fonksiyonunun artan olduğu en geniş aralık aşağıdakilerden hangisidir?
+- $f$ ve $g$ gerçek sayılarda tanımlı fonksiyonlardır ve $g$ çift fonksiyondur. $f$ hakkında başka bilgi verilmediğine göre aşağıdakilerden hangisi kesinlikle çift fonksiyondur?
+- Gerçek sayılarda tanımlı $f$ fonksiyonu tektir ve bazı değerleri tabloda verilmiştir. $g(x)=x^2-3$ olduğuna göre $(g\circ f)(-2)+(f\circ g)(-1)$ toplamı kaçtır?
+- Şekilde tepe noktası $T$ olan parabol $f$ fonksiyonunun grafiğidir. $g(x)=\sin x$ olduğuna göre $f\circ g$ fonksiyonunun en büyük değeri ile en küçük değerinin toplamı kaçtır?
+- Şekilde doğru parçalarından oluşan $f$ fonksiyonunun grafiği verilmiştir. $g(x)=2\sin x$ olduğuna göre $f\circ g$ fonksiyonunun en büyük değeri ile en küçük değeri arasındaki fark kaçtır?
+- Şekilde tepe noktası $T$ olan parabol $f$ fonksiyonunun grafiğidir. $g(x)=4-3^x$ olduğuna göre $f\circ g$ fonksiyonunun görüntü kümesi aşağıdakilerden hangisidir?
+- $A=\{1,2,3\}$ ve $B=\{1,2,3,4\}$ olmak üzere $g:A\to B$ ve $f:B\to A$ fonksiyonları için $f\circ g$ bire bir ve örtendir. Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?
+- $A=\{1,2,3\}$, $B=\{1,2,3,4\}$ olsun. $g:A\to B$ fonksiyonu tabloda verilmiştir. $f\circ g$ bire bir ve örten olacak biçimde kaç farklı $f:B\to A$ fonksiyonu yazılabilir?
+- Fiyatı $x$ TL $(x\ge 500)$ olan bir üründe kupon $k(x)=x-100$, vergi eklenmesi ise $v(x)=1{,}2x$ ile hesaplanıyor. İki işlem art arda uygulanacaktır. Müşteri hangi sırayla daha az öder ve ar
+- Bir araç saatte $80$ km sabit hızla gidiyor. Grafik, depodaki yakıtın ($y$ litre) gidilen yola ($s$ km) göre değişimini gösteriyor. Depoda $9$ L yakıt kaldığında uyarı ışığı yanacaktır. Işık
+- Bir çiftlikte $t$ yıl sonraki hayvan sayısı $N(t)=1200+80t$, $n$ hayvanın günlük yem ihtiyacı $Y(n)=3n$ kg, $y$ kg yemin bedeli $B(y)=12y$ TL'dir. Günlük yem bedeli ilk kez kaçıncı yılın son
+- Gün batımından $t$ saat sonra hava sıcaklığı $c(t)=32-2t$ derece (Celsius) oluyor. Fahrenheit karşılığı $F(c)=1{,}8c+32$; bir böceğin dakikadaki ötüş sayısı $n(F)=4F-160$ ile modelleniyor. K
+- $g$ ve $h=f\circ g$ fonksiyonlarının bazı değerleri tabloda verilmiştir. Buna göre $f(4)+f(1)$ toplamı kaçtır?
+- $y=f(x)$ grafiği $(5,-3)$ noktasından geçmektedir. $g(x)=2x-1$ olduğuna göre aşağıdaki noktalardan hangisi $y=(f\circ g)(x)$ grafiği üzerinde kesinlikle bulunur?
+- Şekilde doğru parçalarından oluşan $g$ fonksiyonunun grafiği verilmiştir. $f(x)=2x+2$ olmak üzere $(f\circ g)(a)=10$ olduğuna göre $a$ kaçtır?
+- Şekilde doğru parçalarından oluşan $g$ fonksiyonunun grafiği verilmiştir. $f(x)=x^2-2x$ olduğuna göre $(f\circ g)(a)=3$ eşitliğini sağlayan kaç farklı $a$ değeri vardır?
+- Şekilde doğru parçalarından oluşan $f$ fonksiyonunun grafiği verilmiştir. $h(x)=f(x+3)$ fonksiyonu aşağıdaki aralıkların hangisinde sabittir?
+- Şekilde tepe noktası $T$ olan parabol $f$ fonksiyonunun grafiğidir. $h(x)=3-f(x)$ olduğuna göre $h$ fonksiyonunun grafiğinin tepe noktası hangisidir?
+- Şekilde doğru parçalarından oluşan $f$ fonksiyonunun grafiği verilmiştir. Buna göre $f(2x)>0$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?
+- Şekilde A noktasından geçen grafik $f$, B noktasından geçen grafik $h$ fonksiyonuna aittir. $h$ fonksiyonu aşağıdakilerden hangisine eşittir?
+- Şekilde tanım kümesi $[-4,6]$ olan $g$ fonksiyonunun grafiği verilmiştir. $f(x)=\sqrt{x-2}$ olduğuna göre $f\circ g$ fonksiyonu kaç $x$ tam sayısı için tanımlıdır?
+- Şekilde tepe noktası $T$ olan parabol $g$ fonksiyonunun grafiğidir. $f(x)=\dfrac{1}{x-k}$ olmak üzere $f\circ g$ fonksiyonu bütün gerçek sayılarda tanımlıysa $k$ tam sayısı en az kaç olabili
+- Şekilde tanım kümesi $[-3,5]$ olan $g$ fonksiyonunun grafiği verilmiştir. $h(x)=\log_2(g(x)-k)$ fonksiyonunun tanım kümesinde tam olarak dört tam sayı bulunduğuna göre $k$ tam sayılarının to
+- Her $x$ gerçek sayısı için $f(2x+1)=4x^2+4x-3$ olduğuna göre $f(x)$ aşağıdakilerden hangisidir?
+- Şekilde A noktasından geçen doğru $g$, B noktasından geçen doğru $h=f\circ g$ fonksiyonunun grafiğidir. Buna göre $f(x)$ aşağıdakilerden hangisidir?
+- $f(x)=x^2-6x$ ve $(f\circ g)(x)=4x^2-9$ olarak veriliyor. $g$ azalan bir doğrusal fonksiyon olduğuna göre $g(5)$ kaçtır?
+- Gerçek sayılarda tanımlı $f$ fonksiyonunun işareti tabloda verilmiştir; $f(1)=f(6)=0$'dır. Buna göre $f(4-x)<0$ eşitsizliğinin çözüm kümesi hangisidir?
+- Şekilde doğru parçalarından oluşan $f$ fonksiyonunun grafiği verilmiştir. $g(x)=x^2-2x$ fonksiyonunun tanım kümesi $[0,3]$'tür. Buna göre $f\circ g$'nin en büyük ve en küçük değerlerinin top
+- Şekilde A noktasından geçen grafik $f$, B noktasından geçen grafik $g$ fonksiyonuna aittir. $f\circ g$ fonksiyonu aşağıdaki aralıkların hangisinde azalandır?
+- Şekilde tanım kümesi $[-4,5]$ olan ve doğru parçalarından oluşan $f$ fonksiyonunun grafiği verilmiştir. Buna göre $(f\circ f)(x)=0$ denkleminin kaç farklı kökü vardır?
+- Bir öğrenci, “$(f\circ g)(a)=(f\circ g)(b)$ ise $g(a)=g(b)$ olur.” diyor. Aşağıdaki seçimlerden hangisi bu iddiayı çürütür?
+- $f(x)=x^2-2x$ ve $g(x)=\sqrt{x-1}$ için bir öğrenci $y=(f\circ g)(x)$ fonksiyonunun en küçük değerini tablodaki adımlarla arıyor. İlk hata hangi adımdadır?
+- Kâğıda damlatılan mürekkebin oluşturduğu dairesel lekenin yarıçapı $t$ saniye sonra $r(t)=2t+1$ mm'dir. $A(r)=\pi r^2$ olduğuna göre $(A\circ r)(3)=49\pi$ eşitliği neyi anlatır?
+- Fiyatı $x$ avro olan bir ürün önce $d(x)=50x$ ile TL'ye çevriliyor, sonra TL tutarı $y$ için $v(y)=1{,}2y+300$ ile vergili tutar bulunuyor. $18\,300$ TL ödeyen kişinin ürünü kaç avrodur?
+- Bir dalgıcın taşıdığı balonun derinliği $t$ saniye sonra $d(t)=2t$ metredir. $d$ metrede basınç $P(d)=1+\dfrac{d}{10}$ atm, $P$ basıncında balonun hacmi $V(P)=\dfrac{6}{P}$ litredir. Hacim k
+- Grafik, bir test sürüşünde hızın ($v$, km/sa) zamana ($t$, dakika) göre değişimini gösteriyor. $v$ hızında $100$ km'lik yakıt tüketimi $c(v)=4+\dfrac{(v-80)^2}{400}$ litredir. $(c\circ v)(t)
+- $\left(2\sqrt2\right)^{x}=16\cdot 2^{x}$ denklemini sağlayan $x$ değeri kaçtır?
+- $\log_2 x+\log_2 y=5$ ve $x-y=4$ olduğuna göre $x+y$ kaçtır?
+- $x>y$ olmak üzere $2^x+2^y=20$ ve $x+y=6$ olduğuna göre $x-y$ kaçtır?
+- $\left(2^x-\dfrac14\right)\left(3^x-27\right)\le0$ eşitsizliğini sağlayan kaç tam sayı vardır?
+- $f(x)=\sqrt{\log_{\dfrac12}(x-2)+3}$ fonksiyonunun en geniş tanım kümesinde kaç tam sayı vardır?
+- $5\cdot3^x\le m$ eşitsizliğini sağlayan en büyük $x$ tam sayısı $2$ olduğuna göre $m$ kaç farklı tam sayı değeri alabilir?
+- Şekilde $f(x)=a\cdot b^x$ biçimindeki üstel fonksiyonun grafiği verilmiştir. Buna göre $f(x)>96$ eşitsizliğini sağlayan en küçük $x$ tam sayısı kaçtır?
+- Şekilde tanım kümesi $[-4,4]$ olan $g$ fonksiyonunun grafiği verilmiştir. $2^{g(x)}=k$ denkleminin üç farklı kökü olmasını sağlayan kaç $k$ tam sayısı vardır?
+- Bir gölde $d$ metre derinlikteki ışık şiddeti $I(d)=800\cdot 2^{-\dfrac d4}$ lükstür. Işık şiddeti kaç metre derinlikte $100$ lüks olur?
+- İkinci el bir aracın değeri her yıl bir öncekinin aynı oranıyla azalıyor ve $t$ yıl sonra $V(t)=a\cdot b^t$ ile bulunuyor. Tabloya göre aracın yeni iken değeri kaç bin TL'dir?
+- Bir göletteki nilüferlerin kapladığı alan $t$ gün sonra $A(t)=5\cdot2^{\dfrac t4}$ m$^2$ oluyor. Alan $40$ m$^2$'den $320$ m$^2$'ye kaç günde çıkar?
+- Dolu bir pilin doluluk yüzdesi kullanımda $t$ saat sonra $100\cdot2^{-\dfrac t5}$ olur. Doluluk $\%25$'e inince şarja takılıyor; şarjda $s$ saat sonra $100-75\cdot2^{-s}$ olur. Doluluğun $\%
+- $f(x)=\sqrt{x}$ ve $g(x)=5+4\sin x$ olduğuna göre $f\circ g$ fonksiyonunun görüntü kümesi aşağıdakilerden hangisidir?
+- Şekilde doğru parçalarından oluşan $f$ fonksiyonunun grafiği verilmiştir. $g(x)=2\cos x$ olduğuna göre $[0,2\pi]$ aralığında $(f\circ g)(x)=0$ denkleminin kaç farklı kökü vardır?
+- $f(x)=2x^2-x$ ve $g(x)=\sin x$ olsun. $[0,2\pi]$ aralığında $(f\circ g)(x)<0$ olan $x$ değerlerinin oluşturduğu aralıkların uzunlukları toplamı kaçtır?
+- Şekilde tanım kümesi $[-1,1]$ olan $f$ fonksiyonunun grafiği verilmiştir. $g(x)=\cos x$ olmak üzere $(f\circ g)(x)=k$ denklemi $[0,2\pi)$ aralığında dört farklı köke sahipse $k$ tam sayıları
+- $[0,3\pi]$ aralığında $\log_4(\cos x)=-\dfrac12$ denkleminin köklerinin toplamı kaçtır?
+- $f(x)=3^x$ ve $g(x)=2x$ olduğuna göre $(f\circ g)(x)=(g\circ f)(x)$ denkleminin çözüm kümesi aşağıdakilerden hangisidir?
+- $[0,2\pi]$ aralığında $2^{\cos x}+2^{-\cos x}=\dfrac52$ denkleminin kaç farklı kökü vardır?
+- $f(x)=\log_2 x$ ve $g(x)=2^x-8$ olduğuna göre $f\circ g$ fonksiyonunun en geniş tanım kümesi aşağıdakilerden hangisidir?
+- $f(x)=\left(\dfrac12\right)^x$ ve $g(x)=\log_3 x$ olduğuna göre tanımlı oldukları kümelerde $f\circ g$ ile $g\circ f$ için hangisi doğrudur?
+- $f(x)=\log_2(x-1)$ ve $g(x)=2x+3$ olsun. $(f\circ g)(a)=3$ ve $(g\circ f)(b)=7$ olduğuna göre $a+b$ kaçtır?
+- $f(x)=\log_2 x$ ve $g(x)=4^x-2^{x+1}+9$ olduğuna göre $f\circ g$ fonksiyonunun en küçük değeri kaçtır?
+- Tabloda $f$ ve $g$ fonksiyonlarının bazı değerleri verilmiştir. Buna göre $(2f-3g)(2)$ kaçtır?
+- $f=\{(1,7),(2,9),(4,6),(7,-1)\}$ ve $g=\{(2,5),(4,2),(6,3),(7,4)\}$ fonksiyonları sıralı ikililerle verilmiştir. Buna göre $(f\cdot g)(4)$ kaçtır?
+- Şekilde $A$ noktasından geçen $f$ ve $B$ noktasından geçen $g$ fonksiyonlarının grafikleri verilmiştir. Buna göre $\left(\dfrac{f}{g}\right)(2)$ kaçtır?
+- $f(x)=x^2-1$ fonksiyonu veriliyor. $g$ fonksiyonunun grafiği ise şekildeki gibidir. Buna göre $(f\cdot g)(3)$ kaçtır?
+- Tabloda $f+g$ ve $f-g$ fonksiyonlarının $x=2$ için aldığı değerler verilmiştir. Buna göre $(f\cdot g)(2)$ kaçtır?
+- $f$'nin tanım kümesi $\{-5,-2,0,1,4,7\}$, $g$'nin tanım kümesi $\{-2,1,3,4,8\}$'dir. Buna göre $f+g$ fonksiyonunun tanım kümesi aşağıdakilerden hangisidir?
+- $f(x)=\sqrt{x-2}$ ve $g(x)=\sqrt{9-x}$ olduğuna göre $f+g$ fonksiyonunun en geniş tanım kümesi aşağıdakilerden hangisidir?
+- $f(x)=\sqrt{10-x}$ ve $g(x)=x^2-7x+10$ olmak üzere $\dfrac{f}{g}$ fonksiyonunun en geniş tanım kümesinde kaç pozitif tam sayı vardır?
+- $f(x)=\log_2(x+4)$ ve $g(x)=\dfrac{x}{x-1}$ olduğuna göre $f\cdot g$ fonksiyonunun en geniş tanım kümesi aşağıdakilerden hangisidir?
+- $f(x)=x^2-x-6$ ve $g(x)=x-3$ olmak üzere $h=\dfrac{f}{g}$ fonksiyonu en geniş tanım kümesinde veriliyor. $h$'nin görüntü kümesi aşağıdakilerden hangisidir?
+- $f(x)=\sqrt{x+3}$ fonksiyonu veriliyor. $g$'nin grafiği şekildeki gibidir; tanım kümesi grafiğin gösterdiği kadardır. Buna göre $\dfrac{f}{g}$ fonksiyonunun tanım kümesinde kaç tam sayı vard
+- Şekilde $A$ noktasından geçen $f$ ve $B$ noktasından geçen $g$ fonksiyonlarının grafikleri verilmiştir. Aşağıdaki noktalardan hangisi $f+g$ fonksiyonunun grafiği üzerindedir?
+- Şekilde $A$ noktasından geçen $f$ ve $B$ noktasından geçen $g$ fonksiyonlarının grafikleri verilmiştir. $(f-g)(x)=0$ eşitliğini sağlayan $x$ değerlerinin toplamı kaçtır?
+- Şekilde $A$ noktasından geçen $f$ ve $B$ noktasından geçen $g$ fonksiyonlarının grafikleri verilmiştir. $f+g$ fonksiyonu aşağıdaki aralıkların hangisinde sabittir?
+- Şekilde $A$ noktasından geçen $f$ fonksiyonunun ve $B$ noktasından geçen $f+g$ fonksiyonunun grafikleri verilmiştir. Buna göre $g(0)+g(4)$ kaçtır?
+- Şekilde $A$ noktasından geçen $f$ ve $B$ noktasından geçen $g$ fonksiyonlarının grafikleri $[0,6]$ aralığında verilmiştir. $f-g$ fonksiyonunun en büyük değeri kaçtır?
+- Şekilde $A$ noktasından geçen $f$ ve $B$ noktasından geçen $g$ fonksiyonlarının grafikleri verilmiştir. Buna göre $(f+g)(x)=3{,}5$ eşitliğini sağlayan kaç farklı $x$ değeri vardır?
+- $(f+g)(x)=5x+1$ ve $(f-g)(x)=x-7$ olduğuna göre $(f\cdot g)(x)$ aşağıdakilerden hangisidir?
+- $f(x)=x+3$ ve $(f\cdot g)(x)=2x^2+x-15$ olduğuna göre $x\ne -3$ için $(f-g)(x)$ aşağıdakilerden hangisidir?
+- $f(x)=ax+2$ ve $g(x)=x-b$ fonksiyonları veriliyor. Her $x$ gerçek sayısı için $(f\cdot g)(x)=3x^2+cx-8$ olduğuna göre $c$ kaçtır?
+- Şekilde doğrusal $g$ fonksiyonunun grafiği verilmiştir. Her $x$ gerçek sayısı için $(f+g)(x)=7$ olduğuna göre $f(6)$ kaçtır?
+- Gerçek sayılarda tanımlı $f$ yalnız $x=-1$'de, $g$ yalnız $x=2$'de sıfır olmaktadır. İşaretleri tablodaki gibidir. $(f\cdot g)(x)>0$ eşitsizliğinin çözüm kümesi hangisidir?
+- Şekilde $[-4,6]$ aralığında tanımlı, $A$ noktasından geçen $f$ ve $B$ noktasından geçen $g$ fonksiyonlarının grafikleri verilmiştir. $(f\cdot g)(x)<0$ koşulunu sağlayan kaç tam sayı vardır?
+- $f(x)=x^3-16x$ ve $g(x)=x^2-2x-8$ olmak üzere $\left(\dfrac{f}{g}\right)(x)=0$ eşitliğinin çözüm kümesi aşağıdakilerden hangisidir?
+- Şekilde $[-2,4]$ aralığında tanımlı, $A$ noktasından geçen parabol $f$'nin, $B$ noktasından geçen doğru parçası $g$'nin grafiğidir. $\left(\dfrac{f}{g}\right)(x)\le 0$ koşulunu sağlayan tam 
+- “Gerçek sayılarda artan iki fonksiyonun çarpımı da artandır.” iddiasını aşağıdaki $f$ ve $g$ seçimlerinden hangisi çürütür?
+- Gerçek sayılarda tanımlı $f$ tek, $g$ ise çift fonksiyondur. $f(2)=5$ ve $g(2)=-3$ olduğuna göre $(f+g)(-2)$ kaçtır?
+- $f(x)=4x-x^2$, $g(x)=8x-x^2$ için Efe, $f+g$'nin en büyük değerini arıyor: (1) $f$'nin en büyük değeri $4$'tür. (2) $g$'ninki $16$'dır. (3) O hâlde $f+g$'ninki $4+16=20$'dir. (4) Demek ki $(
+- Şekilde bir mum atölyesinin $x$ mum için gelir fonksiyonu $G$ ve gider fonksiyonu $M$ verilmiştir. Kâr $K=G-M$ olduğuna göre $60$ mum için kâr kaç TL'dir?
+- Bir depoda başlangıçta $200$ L su vardır. Tabloda ilk $t$ dakikada depoya giren toplam su $a(t)$ ve çıkan toplam su $b(t)$ verilmiştir. $20.$ dakikanın sonunda depoda kaç litre su olur?
+- Bir kentin nüfusu $t$ yıl sonra $N(t)=40+2t$ (bin kişi), kişi başı günlük su tüketimi $k(t)=150-3t$ litredir. Kentin günlük toplam tüketimi $10$ yılda nasıl değişir?
+- Şekildeki $Y$, bir aracın $t$ saatte aldığı toplam yolu gösteriyor. $s(t)=t$ olmak üzere ortalama hız $v=\dfrac{Y}{s}$ fonksiyonuyla bulunuyor. Buna göre $v(3)-v(2)$ kaç km/sa'tir?
+- Bir tesiste saat $06.00$'dan $t$ saat sonra güneş panelleri $P(t)=36-(t-6)^2$, rüzgâr türbini $R(t)=2t+4$ kilovat güç üretiyor ($0\le t\le 12$). $P-R$ farkının en büyük değeri kaç kilovattır
+- Bir atölyede $n$ ürünün toplam maliyeti $C(n)=3600+14n$ TL'dir. Birim maliyet $\dfrac{C(n)}{n}$ ile hesaplanıyor. Birim maliyetin $100$ üründeki değerinden $20$ TL düşük olması için kaç ürün
+- Şekilde $f$ fonksiyonunun grafiği verilmiştir. $g(x)=x^2$ olduğuna göre $(f\cdot g)(2)-(f\circ g)(2)$ kaçtır?
+- Tabloda $f$ ve $g$ fonksiyonlarının değerleri verilmiştir. $h=f\cdot g$ olduğuna göre $(h\circ f)(2)$ kaçtır?
+- $f(x)=2x-1$ ve $(g\circ f)(x)=4x^2-4x+5$ olduğuna göre $(f\cdot g)(3)$ kaçtır?
+- $f(x)=\log_6 x$ ve $g(x)=\log_6(x+5)$ olduğuna göre $(f+g)(4)$ kaçtır?
+- $f(x)=9^x$ ve $g(x)=3^{x+1}$ olduğuna göre $\left(\dfrac{f}{g}\right)(x)=27$ eşitliğini sağlayan $x$ değeri kaçtır?
+- Birim çember üzerindeki $P$ noktası şekildeki gibidir. $f(x)=\sin x$ ve $g(x)=\cos x$ olduğuna göre $(f-g)(\alpha)$ kaçtır?
+- $5^{x-1}=125$ denklemini sağlayan $x$ değeri kaçtır?
+- $\log_{3}(2x-1)=2$ denkleminin çözümü kaçtır?
+- $\left(\dfrac{1}{2}\right)^{x}>8$ eşitsizliğini sağlayan en büyük tam sayı değeri kaçtır?
+- $\log_{2}x+\log_{2}(x-2)=3$ denkleminin çözüm kümesi aşağıdakilerden hangisidir?
+- $\log_{\frac{1}{3}}(x-1)\geq -2$ eşitsizliğini sağlayan kaç tam sayı vardır?
+- $4^{x}-6\cdot 2^{x}+8=0$ denkleminin çözüm kümesindeki elemanların çarpımı kaçtır?
+- $3^{x}+3^{2-x}=10$ denkleminin çözüm kümesindeki elemanların toplamı kaçtır?
+- $\log_{2}(x^{2}-3x)\leq 2$ eşitsizliğini sağlayan kaç tam sayı vardır?
+- $10\,000$ TL anapara yıllık $\%20$ bileşik faizle bankaya yatırılıyor. $3$ yıl sonunda hesaptaki para kaç TL olur?
+- Bir radyoaktif maddenin miktarı her $5$ yılda yarıya inmektedir. Başlangıçta $640$ gram olan madde $20$ yıl sonra kaç gram olur?
+- $3^{2x-1}=27$ denklemini sağlayan $x$ değeri kaçtır?
+- $\log_{2}(x+3)=4$ denkleminin çözümü kaçtır?
+- $2^{x}<16$ eşitsizliğini sağlayan en büyük tam sayı değeri kaçtır?
+- $9^{x}-3^{x+1}-54=0$ denkleminin çözüm kümesi aşağıdakilerden hangisidir?
+- $\log(x+1)+\log(x-2)=1$ denkleminin çözümü kaçtır?
+- $2^{x+3}-2^{x}=56$ denklemini sağlayan $x$ değeri kaçtır?
+- $\log_{2}(x-1)<3$ eşitsizliğini sağlayan kaç tam sayı değeri vardır?
+- $\left(\dfrac{1}{3}\right)^{x^{2}-4}>\dfrac{1}{81}$ eşitsizliğini sağlayan kaç tam sayı vardır?
+- $\log_{2}x+\log_{x}2=\dfrac{5}{2}$ denkleminin çözüm kümesindeki elemanların çarpımı kaçtır?
+- $\log_{2}(x^{2}-2x)=3$ denkleminin çözüm kümesindeki elemanların toplamı kaçtır?
+- $3^{x}+3^{x+1}+3^{x+2}=351$ denklemini sağlayan $x$ değeri kaçtır?
+- $4^{x}-3\cdot2^{x}-4\leq0$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?
+- $\log_{x}(x+6)=2$ denklemini sağlayan $x$ değeri kaçtır?
+- Bir kültürdeki bakteri sayısı $t$ saat sonra $N(t)=500\cdot2^{t/3}$ ile modelleniyor. Bakteri sayısı kaç saat sonra $16\,000$ olur?
+- Aşağıdaki denklemlerden hangisinin çözüm kümesi boş kümedir?
+- Şekilde $f(x)=2^{x}$ ve $g(x)=-x+3$ fonksiyonlarının grafikleri ile kesişim noktaları verilmiştir. Buna göre $f(x)<g(x)$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?
+- Bir ilacın kandaki miktarı, ilaç alındıktan $t$ saat sonra $M(t)=64\cdot\left(\dfrac{1}{2}\right)^{t/4}$ mg ile modelleniyor. Buna göre aşağıdakilerden hangisi doğrudur?
+- $\log_{3}\left(x^{2}+1\right)>0$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?
+- Bir depremin büyüklüğü, sismografın kaydettiği en büyük genlik $A$ ile $M=\log A+c$ ($c$ sabit) bağıntısına göre hesaplanıyor. $7{,}5$ büyüklüğündeki bir depremin genliği, $6$ büyüklüğündeki
+- Ses şiddeti $I$ olan bir sesin düzeyi $L=10\log\dfrac{I}{I_{0}}$ desibel ile verilir. Bir sesin şiddeti $8$ katına çıkarılırsa ses düzeyi kaç desibel artar? ($\log2=0{,}3$ alınız.)
+- pH değeri $\text{pH}=-\log[H^{+}]$ ile hesaplanır. pH değeri $3{,}4$ olan bir çözeltiye su eklenerek $[H^{+}]$ derişimi $\dfrac15$ katına düşürülüyor. Yeni pH değeri kaç olur? ($\log2=0{,}3$
+- Sıcaklığı $20^\circ$C olan bir odaya $100^\circ$C'deki bir çay bırakılıyor. $t$ dakika sonra çayın sıcaklığı $T(t)=20+80\cdot\left(\dfrac{1}{2}\right)^{t/10}$ derece olarak modelleniyor. Çay
+- $\left(\dfrac{2}{3}\right)^{x+1}=\left(\dfrac{9}{4}\right)^{x}$ denkleminin çözümü kaçtır?
+- $2^{x+1}\cdot5^{x-1}=400$ denkleminin çözümü kaçtır?
+- $x^{\log x}=1000x^{2}$ denkleminin çözüm kümesindeki elemanların çarpımı kaçtır?
+- $\log_{\dfrac{1}{3}}(x-2)\ge\log_{\dfrac{1}{3}}(14-3x)$ eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?
+- $4^{x}-2^{x+2}+m=0$ denkleminin iki farklı gerçek kökü olması için $m$'nin alabileceği tam sayı değerlerinin toplamı kaçtır?
+- Bir deneyde $X$ türü bakterilerin sayısı $t$ saat sonra $500\cdot2^{t/3}$, $Y$ türü bakterilerin sayısı $2000\cdot2^{t/6}$ olarak modelleniyor. İki türün sayıları kaç saat sonra eşit olur?
+- $3^{x}\cdot9^{y}=243$ ve $\log_{2}(x+y)=2$ olduğuna göre $x\cdot y$ kaçtır?
+- $a_{1}=3$ ve ortak çarpanı $2$ olan geometrik dizinin ilk $n$ teriminin toplamı $3\,069$ olduğuna göre $n$ kaçtır?
+- Şekilde $f$ fonksiyonunun grafiği verilmiştir. $g(x)=3x-a$ olduğuna göre $f\cdot g$ çarpım fonksiyonunun $x=2$ noktasında sürekli olmasını sağlayan $a$ değeri kaçtır?
+- Şekilde $f$ fonksiyonunun grafiği verilmiştir. $x<1$ için $g(x)=2x+m$, $x\ge1$ için $g(x)=x+6$ dır. $f+g$ fonksiyonu $x=1$ noktasında sürekli olduğuna göre $m$ kaçtır?
+- $0<x<\dfrac{\pi}{2}$ olmak üzere $2^{\sin x}=\sqrt2$ denkleminin çözümü aşağıdakilerden hangisidir?
+- İlk terimi $5$, ortak çarpanı $3$ olan geometrik dizinin $1000$'den büyük ilk terimi kaçıncı terimdir?
+- $\dfrac{9^{\cos^2x}}{3}=\sqrt3$ denkleminin $(0,\pi)$ aralığında iki kökü vardır. Büyük kök ile küçük kökün farkı kaçtır?
+- Türevlenebilir $f$ ve $g$ fonksiyonlarının $x=3$'teki değerleri tabloda verilmiştir. $h=f\cdot g-f$ olduğuna göre $h'(3)$ kaçtır?
+- Şekilde doğru parçalarından oluşan $f$ ve $g$ fonksiyonlarının grafikleri verilmiştir. Buna göre $(f\cdot g)'(2)$ kaçtır?
+- Şekilde doğrusal $f$ fonksiyonunun grafiği $[CD]$, doğru parçalarından oluşan $g$ fonksiyonunun grafiği ise $ABE$ çizgisidir. Buna göre $\left(\dfrac{f}{g}\right)'(4)$ kaçtır?
+- $k$ bir gerçek sayı olmak üzere $x<k$ için $f(x)=9^x$, $x\ge k$ için $f(x)=4\cdot3^x-3$ olarak tanımlanan $f$ fonksiyonu gerçek sayılarda süreklidir. $k$'nin alabileceği değerlerin toplamı k
+- Tabloda türevlenebilir $f$ ve $g$ fonksiyonlarının ve türevlerinin bazı değerleri verilmiştir. Buna göre $(f\circ g)'(2)$ kaçtır?
+- Şekilde doğru parçalarından oluşan $f$ ve $g$ fonksiyonlarının grafikleri verilmiştir. Buna göre $(f\circ g)'(1)$ kaçtır?
+- Gerçek sayılarda türevlenebilir $f$ ve $g$ için her $x$'te $f'(x)>0$ ve $g'(x)<0$'dır. Aşağıdakilerden hangileri daima doğrudur? I. $f-g$ artandır. II. $f\cdot g$ azalandır. III. $f\circ g$ 
+- $f$ ve $g$ türevlenebilir fonksiyonlardır, $h=f\cdot g$'dir. Tabloda verilenlere göre $g'(1)$ kaçtır?
+- $f(x)=x^3-6x^2+9x$ olduğuna göre $f'(\log_2x)=0$ denkleminin köklerinin çarpımı kaçtır?
+- $y=4^x$ grafiği $12$ birim yukarı ötelenerek $g$, $y=2^x$ grafiği $3$ birim sola ötelenerek $h$ grafiği elde ediliyor. Buna göre $g(x)\le h(x)$ eşitsizliğinin çözüm kümesi hangisidir?
+- $f(x)=x^3-3x$ olduğuna göre $\log_2\left(f'(x)\right)<7$ eşitsizliğini sağlayan kaç tane $x$ tam sayısı vardır?
+- $f$ ve $g$ sürekli fonksiyonlar, $a<b$ olsun. Aşağıdakilerden hangileri her zaman doğrudur? I. $\int_{a}^{b}(f+g)\,dx=\int_{a}^{b}f\,dx+\int_{a}^{b}g\,dx$  II. $\int_{a}^{b}f\cdot g\,dx=\int
+- $f(x)=2x+1$ ve $g(x)=x^{2}-3$ olduğuna göre $(f\circ g)(2)$ kaçtır?
+- $f(x)=2x+3$ ve $(f\circ g)(x)=6x+5$ olduğuna göre $g(2)$ kaçtır?
+
+## Onaylanan ölçü (düzeyi, dili, hata yazımını örnek al; konusu farklı olabilir)
+{"s": "Bir limanda gece $00.00$'dan $t$ saat sonra su derinliği $d(t)=3\\sin\\dfrac{\\pi t}{6}+8$ metredir. $0\\le t\\le24$ iken su en yüksek düzeye ikinci kez saat kaçta ulaşır ve derinlik kaç metre olur?", "o": ["Saat $09.00$; $11$ m", "Saat $12.00$; $11$ m", "Saat $15.00$; $3$ m", "Saat $15.00$; $8$ m", "Saat $15.00$; $11$ m"], "dogru": "Saat $15.00$; $11$ m", "hata": ["En yüksek an yerine en alçak anın saatini alır.", "İkinci tepeyi bir periyot sonunda sanır.", "Genliği derinlik sanır.", "Orta düzeyi en yüksek derinlik sanır.", "DOĞRU"], "a": "Periyot $12$ saattir. Sinüs ilk kez $\\dfrac{\\pi t}{6}=\\dfrac{\\pi}{2}$, yani $t=3$'te $1$ olur; ikinci kez $t=15$'te. Derinlik $3+8=11$ m."}
+{"s": "$A=\\{1,2,3\\}$ ve $B=\\{1,2,3,4\\}$ olmak üzere $g:A\\to B$ ve $f:B\\to A$ fonksiyonları için $f\\circ g$ bire bir ve örtendir. Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?", "o": ["$g\\circ f$ bire birdir.", "$g$ bire bir, $f$ örtendir.", "$f$ ve $g$ bire birdir.", "$g$ örten, $f$ bire bir değildir.", "$f$ bire bir, $g$ örtendir."], "dogru": "$g$ bire bir, $f$ örtendir.", "hata": ["$f\\circ g$'nin özelliğinin $g\\circ f$'ye de geçtiğini sanır.", "DOĞRU", "Bileşke bire birse iki fonksiyonun da bire bir olacağını sanır.", "Üç elemanlı kümeden dört elemanlı kümeye örten fonksiyon olabileceğini sanır.", "Bire birlik ile örtenliğin hangi fonksiyondan geldiğini karıştırır."], "a": "$g(a)=g(b)$ olsa $f(g(a))=f(g(b))$ olurdu; o hâlde $g$ bire birdir. $f\\circ g$ örten olduğu için $A$'nın her elemanı $f$'nin de değeridir; $f$ örtendir."}
+{"s": "Bir atölyede $n$ ürünün toplam maliyeti $C(n)=3600+14n$ TL'dir. Birim maliyet $\\dfrac{C(n)}{n}$ ile hesaplanıyor. Birim maliyetin $100$ üründeki değerinden $20$ TL düşük olması için kaç ürün üretilmelidir?", "o": ["$125$", "$225$", "$600$", "$120$", "$180$"], "dogru": "$225$", "hata": ["Toplam ürün sayısı yerine fazladan üretilmesi gereken sayıyı verir.", "DOĞRU", "$20$ TL'yi düşüş miktarı değil hedef birim maliyet sanır.", "Hedef birim maliyeti bulup sabit gideri buna bölerken $14n$'yi unutur.", "Sabit maliyeti birim maliyetteki düşüş olan $20$'ye böler."], "a": "$100$ üründe birim maliyet $50$ TL'dir; hedef $30$ TL olur. $\\dfrac{3600}{n}+14=30$ eşitliğinden $n=225$ bulunur."}
