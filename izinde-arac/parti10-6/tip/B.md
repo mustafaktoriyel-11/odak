@@ -1,0 +1,300 @@
+# Tip listesi B: 10. sınıf, 44 soru. "z" sütunundaki her sayı bir soru demektir. En az 24 soruda şekil ya da tablo olsun ("tablo", "agac", "cark", "kod", "akis", "koor").
+SINIR (hepsi): 10. sınıf. Yalnız bu dosyada adı geçen bilgi ile 5-9. sınıf bilgisi kullanılır. YOK: diskriminant, kök formülü, kökler toplamı/çarpımı, $-\dfrac{b}{2a}$ formülü, $ax^2+bx+c$'yi çarpanlara ayırma (iki kare farkı ve tam kare serbest), polinom, bileşke fonksiyon, limit, türev, logaritma, vektör, "mod" yazımı, "asimptot" sözcüğü.
+Fonksiyonlar yalnız $a\cdot f(x\pm r)\pm k$ biçiminde: $\sqrt{r-x}$, $\sqrt{ax+b}$ ($a\ne1$), $\dfrac1{x^2}$, $\dfrac{ax+b}{cx+d}$ YOK.
+Ek kurallar (önceki partilerde çıkan hatalar):
+- Şekil cevabı göstermesin; ölçüler ve grafikler kökle birebir uyuşsun. Uzunluk ölçüsünü şekle değil KÖKE yaz ($|AB|=10$ cm).
+- Her yanlış şıkkın değerini hata cümlesinden yeniden hesapla; hata cümlesi tam o değeri versin. Hiçbir yanlış şık başka yoldan doğru olmasın.
+- Aynı tipteki sorular farklı düşünme istesin; iki soru aynı sayılara, aynı bağlama ya da aynı numaraya dayanmasın. "ZATEN VAR" listesindeki kalıpları sayı değiştirerek YAZMA.
+- Verilen ölçüler mümkün olsun (üçgen eşitsizliği, alan sınırı); modelde saçma değer çıkmasın.
+- Kök tek başına belirsiz kalmasın: tanım kümesi, uçların dahil olup olmadığı, hangi nokta hangisine yakın yazılsın.
+- Kökler birbirinin aynı cümlesiyle başlamasın; süs olsun diye şekil ya da tablo koyma, şekil soruda KULLANILSIN.
+- `zorluk` sayı (1-3), `konular` kimlik listesi: ikisini karıştırma.
+- Çalışma dosyaların yalnız sana verilen klasörde dursun; başka yazarın klasörüne dokunma.
+
+## 10.7.1 Koşullu olasılık (24 soru, İLK TUR)
+Var: bir olayın gerçekleştiği BİLİNDİĞİNDE örnek uzayın daralması; çıktıları listeleme, iki yönlü tablo, ağaç şeması, alan modeli; iadesiz ve iadeli çekilişte ikinci olasılığın değişip değişmemesi; ağaçta dallar boyunca çarpma, ayrı yolları toplama; bağımlı ve bağımsız olaylar (birinin gerçekleşmesi ötekinin olasılığını DEĞİŞTİRMİYORSA bağımsız) ve bunu sayılarla denetleme; tümleyen. Bağlam: torba/kart/zar/para/çark, okul anketi, servis, ürün denetimi, spor, hava.
+Dil: "... olduğu bilindiğine göre ... olma olasılığı kaçtır?" $P(A)$, $P(B)$ serbest; $P(A\mid B)$, $P(A\cap B)$, $\cap$, $\cup$, küme ve Venn YOK, sözle yaz. "İadesiz" yerine "çekilen top torbaya geri atılmadan". Toplar, kartlar "renkleri dışında özdeş". Zar "hilesiz", para "hilesiz"; seçim "rastgele".
+YOK: Bayes teoremi ve ters yönde sorma (ağaçta SONUÇ biliniyorken NEDENİN olasılığını sormak: "geciktiği biliniyor, servisle gelmiş olma olasılığı", "ürün bozuk, A makinesinden olma olasılığı"); hastalık testi; binom olasılık formülü; bağımsızlık için formül ezberi sorma; koşullu göreli SIKLIK sorusu (10.2.1'de var; burada rastgele seçilen kişi ve olasılık sorulur). İki yönlü tabloda satıra ya da sütuna göre koşul serbest.
+Hatalar: örnek uzayı daraltmama (bütün kişilere bölme); koşul ile isteneni yer değiştirme; iki olayın birlikte olma olasılığını koşullu olasılık sanma; ikinci çekilişte toplamı ya da rengi azaltmama; sırayı unutup yolu bir kez sayma; dallar boyunca çarpmak yerine toplama; bağımsız ile ayrık olayı karıştırma; "en az bir"de tümleyeni unutma; iki zarda $(2,4)$ ile $(4,2)$'yi bir sayma.
+- K1 | z 1,1,1,1,1 | Örnek uzayı daraltma, tek adım, beş ayrı kurgu: bir zar; numaralı kart; iki yönlü tablodan satır koşulu; çark; iki paranın listesi.
+- K2 | z 1,1,1 | İadesiz/iadeli ikinci çekiliş: birincinin rengi bilinirken ikincinin olasılığı; ağaçta eksik dal; bağımlı-bağımsız ayrımını durumdan tanıma.
+- K3 | z 2,2,2 | İki zar ya da iki seçim listesinde koşul: toplam biliniyorken; en az biri biliniyorken; sayıların farkı ya da çarpımı koşulu.
+- K4 | z 2,2,2 | İki yönlü tablo: eksik hücreyi verilen koşullu olasılıktan bulma; aynı tabloda iki koşullu olasılığı karşılaştırma; bağımsız olması için hücrenin kaç olması gerektiği.
+- K5 | z 2,2,2 | Ağaç şeması: iki yoldan aynı sonuca ulaşma; torbaya top EKLENEREK ikinci çekiliş; hava/ulaşım gibi iki aşamalı durum (ileri yönde soru).
+- K6 | z 2,2,2 | Bağımsızlık: zarda iki olayın bağımsızlığını sayarak denetleme; bağımsız iki atışta tam birinin isabeti; hatalı bir öğrenci yorumundaki yanlış.
+- K7 | z 3,3,3,3 | Çok adımlı: top sayısı bilinmeyen torba (kolay denklem); sonucu görülünce kural değişen oyun; üç aşamalı çekiliş; iki koşulu birlikte sağlayan tablo.
+## HARMAN 1: 6 soru | z 1,2,2,2,3,3 | `konu` "10.7.1", tip "HK1" ... "HK6"
+Ayrıca `konular`: kullanılan bütün konu kimlikleri (ilki "10.7.1", en az 2). Her biri bir kez: 10.3.1 (bölen/asal kartlar), 10.3.3 (bölünebilme koşulu), 10.5.1 (seçimleri sayarak koşullu olasılık), 10.5.1 (sıralama), 10.4.2 ya da 10.4.6 (koşulu sağlayan tam sayılar arasından seçim), 10.6.1 (koordinat düzleminde işaretli noktalardan seçim). 10.2.1 kullanma. 10.6.2 (eğim, doğru denklemi) kullanma.
+## 10.5.2 Algoritmik yapı (4 soru, İKİNCİ TUR: ZATEN VAR'dakilerden yeni kurgu; `konu` "10.5.2", `konular` yazma)
+Dil: "x sayısını al", "T ← 0", "n > 0 olduğu sürece tekrarla:", "Eğer ... ise", "değilse". Adımları köke yazma, şekle koy ("kod" ya da "akis"); $\leftarrow$ kullanılan kökte açıkla ("$\leftarrow$ : sağdaki değer soldakine yazılır"). Programlama dili sözcüğü, Öklid, kalbur, ikilik sistem, özyineleme YOK. Her algoritmayı Python'da gerçekten çalıştır; en çok 5-6 tur.
+- C1 | z 1,2,2,3 | Dört ayrı kurgu: fonksiyon değerini adım adım bulma; koşullu tarama ile sayma; iki algoritmanın hangi girişlerde aynı çıktıyı verdiği; yanlış çalışan algoritmada hangi adımın nasıl değişmesi gerektiği.
+## HARMAN 2: 10 soru | z 1,1,1,2,2,2,2,2,3,3 | tip "H1" ... "H10"
+Algoritma, olasılık ve 10.6.2 KULLANILMAZ. Her soru EN AZ İKİ konuyu tek, kısa ve doğal bir soruda birleştirir; ikinci bilgi birincisi olmadan kullanılamasın. `konu` asıl konunun kimliği; `konular`: kullanılan BÜTÜN konu kimlikleri (en az 2). Asıl konular, her biri bir kez: 10.1.1, 10.1.2, 10.1.3, 10.1.4, 10.3.1, 10.3.2, 10.4.2, 10.4.4, 10.4.5, 10.5.1.
+Konu bilgisi: 10.1.1 dik üçgende sin, cos, tan, cot ve özdeşlikler; 10.1.2 açıortay, kenarortay, ağırlık merkezi, orta dikme, yükseklik; 10.1.3 alan, $\frac12ab\sin C$, alan oranı; 10.1.4 sinüs/kosinüs teoremi; 10.2.1 iki yönlü tablo, koşullu göreli sıklık ("olasılık" deme); 10.2.2 başkasının tablo yorumundaki hata; 10.3.1 asal çarpan, bölen sayısı; 10.3.2 EBOB-EKOK; 10.3.3 2,3,4,5,6,8,9,10 ile bölünebilme/kalan; 10.4.1 fonksiyon olma, nitel özellikler; 10.4.2 karesel; 10.4.3 karekök; 10.4.4 rasyonel; 10.4.5 ters fonksiyon; 10.4.6 bu fonksiyonlarla denklem-eşitsizlik problemi; 10.5.1 sayma; 10.5.2 algoritma; 10.6.1 iki nokta arası uzaklık, orta nokta, içten/dıştan bölen nokta, ağırlık merkezi.
+YOK: Heron, $\frac{abc}{4R}$, $u\cdot r$, $2R$, kenarortay/açıortay uzunluğu formülü, Öklid, bölenlerin toplamı formülü, 7 ve 11 ile bölünebilme, büyük kuvvetin kalanı, sekant, iki kat açı.
+Saymada YOK: $P(n,r)$, $C(n,r)$, $\binom{n}{r}$ gösterimi (sözle "kaç farklı seçim/sıralama"; çözümde $\dfrac{7\cdot6\cdot5}{3\cdot2\cdot1}$ gibi yaz); "permütasyon/kombinasyon" sözcüğü; yuvarlak masa; binom açılımı; özdeş nesneleri kişilere dağıtma formülü; küme/Venn; olasılık. Kökte nesnelerin farklı mı özdeş mi, sıranın önemli mi, tekrarın serbest mi olduğu AÇIK olsun. Her cevabı itertools ile de say.
+
+## ZATEN VAR (bunlara benzer yazma)
+- Her gerçek $x$ sayısı için çalışan şekildeki algoritmanın yazdığı $y$, hangi fonksiyonun değeridir? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- Girişi $x\geq 4$ olan şekildeki algoritmaya $29$ yazılırsa çıktı ne olur? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- Şekildeki algoritma $2$'den farklı gerçek sayılarla çalışıyor. $x=-1$ girilince hangi değeri yazar? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- Pozitif bir $x$ sayısı girilen şekildeki algoritma $91$ yazmıştır. Girilen sayı kaçtır? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- $f(x)=ax+b$ $(a\neq 0)$ için $f(x)=c$ denklemini çözen algoritmada boş adıma ne yazılmalıdır? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- Bir $f$ fonksiyonunun $y=f(x)$ değerini veren adımlar şekildedir. $y$'den $x$'i, yani $f^{-1}(y)$'yi bulmak için sırasıyla ne yapılmalıdır? ($\leftarrow$ : sağdaki değer 
+- $ax+b=c$ denklemini $x$ için çözen şekildeki algoritmaya $a=2m-10$, $b=m+1$ ve $c=9$ girildiğinde “Çözüm yok” yazıyor. $m$ kaçtır?
+- $f(x)=4(x-3)+20$ fonksiyonunun sıfırı için yazılan şekildeki algoritmada iki adımın sırası karışmıştır. Gerçek sıfır, yazılan değerden kaç fazladır? ($\leftarrow$ : sağda
+- Şekildeki algoritma önce $-1$, sonra $4$ girişiyle çalıştırılıyor. Yazılan iki $y$ değerinin toplamı kaçtır? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- Bir algoritmanın her gerçek $x$ girdisine karşılık yazdığı $y$ değerleri şekildeki grafiği oluşturuyor. Algoritmadaki karar adımı hangisidir?
+- Şekildeki akış şemasında aşağıdaki girişlerden hangi ikisi aynı çıktıyı verir? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- $-9$'dan $9$'a kadar (uçlar dahil) tam sayılar şekildeki algoritmaya tek tek giriliyor. “veya” yerine “ve” yazılırsa çıktısı değişen girişlerin toplamı kaç olur?
+- $f(x)=x^2-7$ fonksiyonunun sıfırını arayan şekildeki algoritmanın ilk turunda yeni aralık ne olur? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- Aralığı ikiye bölen şekildeki algoritma $\sqrt{11}$'i hangi aralıkta bırakarak biter? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- $f(x)=x^2-20$ için yazılan şekildeki aralık yarılama algoritmasında döngü kaç kez çalışır? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- Pozitif bir $a$ sayısının karekökünü yaklaşık bulan şekildeki algoritma $x=6$ ile başlatılınca ilk turda $x=7$ oluyor. İkinci turun sonunda $x$ kaç olur? ($\leftarrow$ : 
+- $5!$ değerini bulmak isteyen Arda, şekildeki algoritmayı yazıyor. Algoritma hangi sayıyı yazar? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- Şekildeki algoritmanın yazdığı sayı aşağıdaki sorulardan hangisinin cevabıdır? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- Çarpma ve bölme içeren şekildeki algoritma yürütülünce ekrana hangi sayı gelir? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- Şekildeki algoritmaya $n=8$ ve bir $r$ sayısı girilince $1680$ yazılıyor. $8$ öğrenciden, görev ayrımı olmadan $r$ kişilik kaç farklı ekip kurulabilir? ($\leftarrow$ : sa
+- $f(x)=x^2$ grafiğine şekildeki adımlar sırayla uygulanınca hangi fonksiyonun grafiği elde edilir?
+- $f(x)=\sqrt{x}$ grafiğine iki dönüşüm uygulanacaktır. Aşağıdaki çiftlerden hangisinde uygulama sırası değişse de elde edilen kural DEĞİŞMEZ?
+- Şekildeki parabol, $f(x)=x^2$ grafiğinden hangi adımlar sırayla uygulanarak elde edilir?
+- Tabloda $f$ fonksiyonunun bazı değerleri, aşağıda ise $g$ için adımlar verilmiştir: $t=x-2$ alınır, $f(t)$ bulunur, sonuç $3$ ile çarpılır, sonra $4$ çıkarılır. $g(5)$ ka
+- $f(x)=(x-2)^2-5$ için şekildeki algoritma çalışırken döngü içinde $m$'nin değeri kaç kez değiştirilir? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- Pozitif tam sayının basamak sayısını bulmak için yazılan şekildeki algoritma, hangi girişte YANLIŞ sonuç verir? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- Bir $c$ doğal sayısı girilen şekildeki algoritmada $5$ yazılıyor. $c$ kaç farklı değer alabilir? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- $f(x)=(x-r)^2-4$ için şekildeki algoritma $t=3$ yazıyor. Koşuldaki $<$ yerine $\leq$ konunca $t=4$ yazıyor. Algoritmanın yazdığı $m$ kaçtır? ($\leftarrow$ : sağdaki değer
+- Şekildeki adımlara $b=5$, $c=3$ girilince yazılan $a$, $|AC|=5$ ve $|AB|=3$ olan $ABC$ üçgeninde $|BC|$ kenarıdır. $m(\widehat{A})$ kaç derecedir? ($\leftarrow$ : sağdaki
+- Bölenleri eşleştirerek sayan şekildeki algoritmaya $n=40$ girilirse hangi sayı yazılır? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- Şekildeki şemada karar kutusu, $n$'nin hem $3$'ün hem $4$'ün katı olup olmadığını sorar. Dört basamaklı $47a6$ sayısı girildiğinde “Uygun” yazdıran $a$ rakamlarının topla
+- Ortak kat arayan şekildeki algoritmaya $a=14$ ve $b=10$ girilirse döngünün içindeki adım kaç kez yapılır? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- Kenarları $6$ cm ve $b$ cm, aralarındaki açı $30^\circ$ olan üçgenin $b$ kenarı şekildeki algoritmayla büyütülüyor. Yazılan $b$ kaçtır? ($\leftarrow$ : sağdaki değer sold
+- $3\sqrt{x}-2>22$ eşitsizliğini sağlayan en küçük tam sayı aranırken şekildeki algoritma yazılmıştır. Yazılan $x$, aranan sayıdan kaç fazladır? ($\leftarrow$ : sağdaki değ
+- (harman) Şekildeki $ABC$ üçgeninde $[AH]$ yükseklik, $|AB|=10$ cm ve $|HC|=15$ cm'dir. $\sin B=\dfrac{4}{5}$ olduğuna göre $\tan C$ kaçtır?
+- (harman) $\alpha$ dar açıdır. $f(x)=x\cdot\sin\alpha-2\cos\alpha$ fonksiyonunun sıfırı $\dfrac{8}{3}$ olduğuna göre $\cos\alpha-\sin\alpha$ kaçtır?
+- (harman) $x$ dar açı olmak üzere $4\cos^2x+4\sin x+1$ ifadesinin alabileceği en büyük değer kaçtır?
+- (harman) Şekildeki $ABC$ üçgeninin alanı $54$ cm$^2$, $|BC|=12$ cm'dir ve $G$ ağırlık merkezidir. $G$ noktasının $[BC]$ kenarına uzaklığı kaç cm'dir?
+- (harman) Şekildeki $ABC$ üçgeninde $m(\widehat{C})=90^\circ$, $\sin(\widehat{BAC})=\dfrac{4}{5}$, $|BC|=32$ cm ve $[AD]$ iç açıortaydır. $|BD|$ kaç cm'dir?
+- (harman) Şekildeki $ABC$ üçgeninde $m(\widehat{A})=90^\circ$, $G$ ağırlık merkezi, $|AG|=10$ cm ve $\tan B=\dfrac{3}{4}$'tür. $A$, $G$, $D$ doğrusal ve $D\in[BC]$ olduğuna göre $|
+- (harman) Bir üçgenin iki kenarının uzunlukları toplamı $12$ cm, bu kenarlar arasındaki açı $30^\circ$'dir. Üçgenin alanı en çok kaç cm$^2$ olabilir?
+- (harman) Şekildeki $ABC$ üçgeninde $|AB|=9$ cm, $|AC|=15$ cm, $[AD]$ iç açıortay, $E$ noktası $[AC]$'nin orta noktası ve $A(ABC)=64$ cm$^2$'dir. $A(ADE)$ kaç cm$^2$'dir?
+- (harman) Şekildeki $ABC$ üçgeninde $D\in[AB]$, $E\in[AC]$, $|AB|=8$ cm, $|AC|=10$ cm ve $|BD|=|AE|=x$ cm'dir. $A(ADE)$ en büyük olduğunda $DBCE$ dörtgeninin alanı kaç cm$^2$ olur?
+- (harman) Şekildeki $ABC$ üçgeninde $|AB|=|AC|=6$ cm, $m(\widehat{BAC})=120^\circ$ ve $[AD]$ kenarortaydır. $|BD|$ kaç cm'dir?
+- (harman) $ABC$ üçgeninde $|AB|=5$ cm, $|AC|=8$ cm, $m(\widehat{A})=60^\circ$ ve $H\in[BC]$ olmak üzere $[AH]\perp[BC]$'dir. $|AH|$ kaç cm'dir?
+- (harman) $ABC$ üçgeninde $m(\widehat{A})=120^\circ$ ve $|AB|+|AC|=8$ cm'dir. $|BC|$ en az kaç cm olabilir?
+- (harman) Tabloda öğrencilerin kulüp üyeliği verilmiştir. Cinsiyet ile üyelik arasında ilişki olmadığına göre $x$ sayısının kaç pozitif böleni vardır?
+- (harman) Tablodaki yüzme bilen öğrenciler, her grupta yalnız kız ya da yalnız erkek olacak ve bütün gruplarda eşit sayıda öğrenci bulunacak biçimde gruplanacaktır. En az kaç grup 
+- (harman) $f:\{1,2,3,\dots,70\}\to\mathbb{N}$, $f(n)$ sayısı $n$'nin farklı asal bölenlerinin sayısıdır. $f$ en büyük değerini kaç farklı $n$ için alır?
+- (harman) $a$ ve $b$ doğal sayıları için $a+b=10$'dur. $2^a\cdot3^b$ sayısının pozitif bölen sayısı en çok kaç olabilir?
+- (harman) İki kenarının uzunlukları cm cinsinden aralarında asal tam sayılar, bu kenarlar arasındaki açı $150^\circ$ ve alanı $63$ cm$^2$ olan birbirine eş olmayan kaç üçgen vardır
+- (harman) Şekildeki dik üçgende $\tan\alpha=\dfrac{5}{12}$'dir. Dik kenar uzunlukları cm cinsinden tam sayılar ve EKOK'ları $360$ ise hipotenüs kaç cm'dir?
+- (harman) Uzunlukları $72$ cm ve $120$ cm olan iki çubuk, artık kalmadan eşit ve olabildiğince uzun parçalara kesiliyor. Bu parçalardan ikisi, aralarında $150^\circ$ açı bulunan ik
+- (harman) $a$ ve $b$ pozitif tam sayıları için $a+b=60$ ve EBOB$(a,b)=6$'dır. $a\cdot b$ çarpımı en çok kaç olabilir?
+- (harman) $A=\{14,23,32,41\}$ kümesinde $f(n)$, $n$'nin $k$ ile bölümünden kalan olarak tanımlanıyor. $k$ aşağıdakilerden hangisi olursa $f$ bire bir olur?
+- (harman) $g(x)=50-(x-6)^2$ fonksiyonunda $x$, $0$ ile $16$ arasındaki (uçlar dahil) tam sayılardır. Kaç $x$ değeri için $g(x)$ pozitif ve $5$ ile tam bölünür?
+- (harman) Hipotenüsü $34$ cm olan bir dik üçgenin dar açılarından biri $\alpha$ ve $\sin\alpha=\dfrac{8}{17}$'dir. Bu üçgenin alanı kaç cm$^2$'dir?
+- (harman) Şekilde $m(\widehat{B})=90^\circ$'dir, $[BD]$ hipotenüse ait kenarortaydır, $|BD|=25$ cm ve $\sin A=\dfrac{7}{25}$'tir. $|BC|$ kaç cm'dir?
+- (harman) $ABC$ üçgeninde $|AB|=24$ cm, $|AC|=40$ cm ve $m(\widehat{A})=120^\circ$'dir. $[AD]$, $\widehat{A}$ açısının iç açıortayı ve $D\in[BC]$ ise $|BD|$ kaç cm'dir?
+- (harman) Şekilde $[AD]$, $\widehat{A}$ açısının iç açıortayıdır ve $D\in[BC]$'dir. $|AB|=12$ cm, $|AC|=18$ cm ve $A(ABC)=90$ cm$^2$ ise $A(ABD)$ kaç cm$^2$'dir?
+- (harman) Şekilde $m(\widehat{B})=90^\circ$, $\tan C=\dfrac{3}{4}$ ve $|BC|=16$ cm'dir. $G$, $ABC$ üçgeninin ağırlık merkezi ise $A(GBC)$ kaç cm$^2$'dir?
+- (harman) $f:\{1,2,3,\dots,60\}\to\mathbb{N}$ fonksiyonu, $f(n)=$ “$n$ sayısının $8$ ile bölümünden kalan” biçiminde tanımlanıyor. $f$ fonksiyonunun kaç tane sıfırı vardır?
+- (harman) $f:\{1,2,3,\dots,12\}\to\mathbb{N}$ fonksiyonu, $f(n)=$ EBOB$(n,12)$ ile tanımlanıyor. $f$ fonksiyonunun görüntü kümesi kaç elemanlıdır?
+- (harman) $f:\{1,2,3,\dots,20\}\to\mathbb{N}$ fonksiyonu, $f(n)=$ “$n$ sayısının pozitif bölen sayısı” ile tanımlanıyor. $f(n)=4$ eşitliğini sağlayan kaç farklı $n$ vardır?
+- (harman) Üç basamaklı $\overline{2a4}$ sayısı $9$ ile tam bölünebildiğine göre bu sayının kaç tane pozitif böleni vardır?
+- (harman) $f(n)=$ EBOB$(n,36)$ olsun, $g(n)$ de $n$ sayısının $5$ ile bölümünden kalanı göstersin. $f(n)=6$ ve $g(n)=3$ koşullarını sağlayan en küçük üç basamaklı $n$ sayısı kaçtır
+- (harman) $\alpha$ dar açı, $f(x)=4x+4$ ve $\tan\alpha=f^{-1}(7)$ olduğuna göre $\cos\alpha$ kaçtır?
+- (harman) $x$ dar açı olmak üzere $\cos^2x+\sin x=\dfrac54$ olduğuna göre $\tan x$ kaçtır?
+- (harman) Şekildeki $ABC$ üçgeninde $[AD]$ iç açıortaydır, $|BD|=10$ cm ve $|DC|=15$ cm'dir. $|AB|$ ile $|AC|$ tam sayı ve EBOB'ları $7$ olduğuna göre $|AB|+|AC|$ kaç cm'dir?
+- (harman) Şekilde $[BC]$'nin orta dikmesi $[BC]$'yi $M$'de kesiyor ve $P$ bu doğru üzerindedir. $|BC|=16$ cm, $|PB|=x^2-15$ cm ve $|PC|=2x$ cm olduğuna göre $|PM|$ kaç cm'dir?
+- (harman) Şekildeki $ABC$ üçgeninde $|AB|=10$ cm, $|AC|=12$ cm, $D\in[AB]$, $E\in[AC]$, $|AD|=x$ cm ve $|AE|=x+2$ cm'dir. $ADE$ üçgeninin alanı $ABC$'nin alanının $\dfrac25$'i oldu
+- (harman) Şekildeki $ABC$ üçgeninde $|BC|=12$ cm, $[AH]$ yükseklik, $|AH|=8$ cm'dir. $D\in[BC]$, $|BD|=x$ ve $3\le x\le 9$ olmak üzere $f(x)=A(ABD)$ fonksiyonunun görüntü kümesi ne
+- (harman) $ABC$ üçgeninde $\widehat{A}$ dar açı, $|AB|=8$ cm, $|AC|=9$ cm ve üçgenin alanı $18\sqrt3$ cm$^2$'dir. Buna göre $\tan A$ kaçtır?
+- (harman) Şekildeki $ABC$ üçgeninde $|AB|=x$ cm, $|AC|=x+2$ cm, $m(\widehat{A})=60^\circ$ ve $|BC|=2\sqrt7$ cm'dir. Üçgenin çevresi kaç cm'dir?
+- (harman) Şekildeki $ABC$ üçgeninde $|AB|=5$ cm, $|BC|=8$ cm ve $|AC|=7$ cm'dir. $[AD]$ kenarortay olduğuna göre $|AD|$ kaç cm'dir?
+- (harman) Tabloda bir okul anketinin sonucu verilmiştir. Kızlar içinde kitap kulübüne üye olanların göreli sıklığı, erkekler içindeki aynı göreli sıklığın $1{,}5$ katıdır. Buna gör
+- (harman) Tabloyu inceleyen Ece, “Spor yapan sayısı $10.$ sınıflarda daha fazla olduğundan spor yapma eğilimi $10.$ sınıflarda daha yüksektir.” diyor. Bu yorumdaki hata aşağıdakile
+- (harman) $f(x)=5x-3$ olduğuna göre $f^{-1}(357)$ sayısının kaç pozitif tam sayı böleni vardır?
+- (harman) $a$ pozitif tam sayı ve $f(a)$, $6^a$ sayısının pozitif bölen sayısıdır. $20<f(a)<100$ koşulunu sağlayan kaç farklı $a$ vardır?
+- (harman) $720$ sayısının pozitif tam sayı bölenlerinden kaç tanesi $6$ ile tam bölünmez?
+- (harman) İki pozitif tam sayının farkı, bu sayıların EBOB'una eşittir. EBOB'ları $6$, EKOK'ları $180$ olduğuna göre küçük sayı kaçtır?
+- (harman) $f(x)=4x-10$ fonksiyonu veriliyor. $54$ ile $90$ sayılarının EBOB'u $m$ olduğuna göre $f^{-1}(m)$ kaçtır?
+- (harman) $f(x)=3x+2$ ve $n=\overline{4a1}$ üç basamaklı bir sayıdır. $f^{-1}(n)$ bir tam sayı olduğuna göre $a$ rakamının alabileceği değerlerin toplamı kaçtır?
+- (harman) $(x-20)^2<169$ eşitsizliğini sağlayan ve $4$ ile bölümünden $1$ kalanını veren $x$ tam sayılarının toplamı kaçtır?
+- (harman) $A=\{6,\,10,\,15\}$ kümesinin her $n$ elemanı aşağıdaki kurallarla doğal sayılara eşleniyor. Aşağıdaki kurallardan hangisi $A$'dan $\mathbb{N}$'ye bir fonksiyon DEĞİLDİR?
+- (harman) Şekilde $f(x)=(x-r)^2+k$ fonksiyonunun $[0,\,9]$ aralığındaki grafiği ve tepe noktası verilmiştir. $f$'nin bu aralıktaki en büyük değerinin kaç pozitif tam sayı böleni va
+- (harman) Şekilde $f(x)=a\sqrt{x+4}$ grafiğinin bir bölümü verilmiştir; grafik sağa doğru sürmektedir. $A$ grafiğin $x$ eksenindeki noktası, $P$ grafikte bir nokta ve $H$, $P$'den 
+- (harman) $x>2$ için tanımlı $f(x)=\dfrac{k}{x-2}+3$ fonksiyonunda $f^{-1}(7)=5$'tir. $f(x)>4$ eşitsizliğini sağlayan kaç $x$ tam sayısı vardır?
+- (harman) $n$ kişilik ve $n+1$ kişilik iki ayrı grupta, her grubun içinde herkes birbiriyle birer kez tokalaşıyor. İki grupta toplam $144$ tokalaşma olduğuna göre $n$ kaçtır?
+- (harman) $1$'den $6$'ya kadar ($1$ ve $6$ dahil) rakamlarla, rakamları birbirinden farklı üç basamaklı sayılar yazılıyor. Bunların kaç tanesi $4$ ile tam bölünür?
+- (harman) $1$'den $5$'e kadar ($1$ ve $5$ dahil) rakamlar kullanılarak rakamları birbirinden farklı kaç tane üç basamaklı ve $3$ ile tam bölünebilen sayı yazılabilir?
+- (harman) $a$ ve $b$ aralarında asal pozitif tam sayılardır. $a\cdot b=2^3\cdot3^2\cdot5$ eşitliğini sağlayan kaç farklı $(a,b)$ sıralı ikilisi vardır?
+- (harman) $3$ elemanlı bir $A$ kümesinden $5$ elemanlı bir $B$ kümesine tanımlanan fonksiyonlardan kaç tanesi bire bir DEĞİLDİR?
+- (harman) Tabloda her öğrencinin yalnız bir kulüpte olduğu bir sınıfın dağılımı verilmiştir. Farklı kulüplerden, aynı cinsiyetten iki öğrenci kaç farklı biçimde seçilebilir?
+- (harman) $A=\{1,2,3,4\}$ ve $B$ kümesi $1$'den $9$'a kadar olan doğal sayılardır. $f:A\to B$ artan fonksiyonlarından kaç tanesinin görüntü kümesinde en az bir çift sayı bulunur?
+- (harman) $200$'den küçük, hem $6$ hem $8$ ile tam bölünen pozitif tam sayılardan iki farklı sayı seçilecektir. Toplamları $48$'in katı olan kaç farklı seçim yapılabilir?
+- (harman) Köşeleri koordinat düzleminde verilen $ABC$ dik üçgeninde, $A$ köşesindeki dar açının sinüsü kaçtır?
+- (harman) Pozitif ordinatlı bir $P$ noktası, şekildeki $[AB]$'nin orta dikmesi üzerindedir ve $|PA|=13$ birimdir. Buna göre $P$ noktasının koordinatları nedir?
+- (harman) $ABC$ üçgeninde $A(1,\,11)$ ve $B(-9,\,-4)$'tür. $[AB]$ üzerindeki $D(-3,\,5)$ noktasından $[BC]$'ye paralel çizilen doğru $[AC]$'yi $E$'de kesiyor. $ADE$ üçgeninin alanı
+- (harman) Köşeleri $A(2,\,1)$, $B(10,\,1)$ ve $C\left(-1,\,1+3\sqrt3\right)$ olan $ABC$ üçgeninde $A$ açısının ölçüsü kaç derecedir?
+- (harman) Şekilde tepe noktası $T$ olan $f$ parabolünün bir bölümü verilmiştir. Parabol üzerindeki $A(-1,\,f(-1))$ ve $B(4,\,f(4))$ noktaları arasındaki uzaklık kaç birimdir?
+- (harman) $g(x)=\sqrt{x-2}+1$ fonksiyonunun grafiği üzerindeki $A$ ve $B$ noktalarının ordinatları sırasıyla $2$ ve $4$'tür. Buna göre $|AB|$ kaç birimdir?
+- (harman) $f(x)=2x+3$ fonksiyonunun grafiği üzerindeki $A$ noktasının apsisi pozitiftir. $A$'nın $y=x$ doğrusuna göre simetriği olan ve $f^{-1}$'in grafiği üzerinde bulunan nokta $
+- (harman) Koordinatları tam sayı olan ve $M(2,\,-1)$ noktasına uzaklığı $5$ birim olan noktalardan biri $x$ ekseninin üstünde, biri altında olacak biçimde iki nokta kaç farklı biçi
+- (harman) Şekildeki adımlara $b=5$, $c=3$ girilince yazılan $a$, $|AC|=5$ ve $|AB|=3$ olan $ABC$ üçgeninde $|BC|$ kenarıdır. $m(\widehat{A})$ kaç derecedir? ($\leftarrow$ : sağdaki
+- (harman) Bölenleri eşleştirerek sayan şekildeki algoritmaya $n=40$ girilirse hangi sayı yazılır? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- (harman) Şekildeki şemada karar kutusu, $n$'nin hem $3$'ün hem $4$'ün katı olup olmadığını sorar. Dört basamaklı $47a6$ sayısı girildiğinde “Uygun” yazdıran $a$ rakamlarının topla
+- (harman) Ortak kat arayan şekildeki algoritmaya $a=14$ ve $b=10$ girilirse döngünün içindeki adım kaç kez yapılır? ($\leftarrow$ : sağdaki değer soldakine yazılır.)
+- (harman) Kenarları $6$ cm ve $b$ cm, aralarındaki açı $30^\circ$ olan üçgenin $b$ kenarı şekildeki algoritmayla büyütülüyor. Yazılan $b$ kaçtır? ($\leftarrow$ : sağdaki değer sold
+- (harman) $3\sqrt{x}-2>22$ eşitsizliğini sağlayan en küçük tam sayı aranırken şekildeki algoritma yazılmıştır. Yazılan $x$, aranan sayıdan kaç fazladır? ($\leftarrow$ : sağdaki değ
+- (harman) $\alpha$ dar açı ve $f(x)=1-x^2$'dir. $f(\cos\alpha)=\dfrac{9}{25}$ olduğuna göre $\tan\alpha$ kaçtır?
+- (harman) Tabloya bakan Deniz, “Gözlüklülerin $\%60$'ı 10. sınıfta, demek ki 10. sınıfların $\%60$'ı gözlüklü.” diyor. Deniz'in yorumu için hangisi doğrudur?
+- (harman) $A=\{30,45,52,63,80\}$ kümesinde $f(n)$; $2$, $3$ ve $5$ sayılarından kaçının $n$'yi tam böldüğünü gösteriyor. $f$'nin görüntü kümesi nedir?
+- (harman) $f(n)$, $n$'nin pozitif bölen sayısıdır. Tanım kümesi aşağıdakilerden hangisi olursa $f$ fonksiyonu bire bir olur?
+- (harman) $ABC$ üçgeninde $|AB|=8$ cm, $m(\widehat{A})=150^\circ$ ve $|AC|=x$ cm'dir. $f(x)$ bu üçgenin cm$^2$ cinsinden alanı olduğuna göre $f^{-1}(x)$ hangisidir?
+- (harman) $f(x)=\sqrt{x}$ fonksiyonunda $f(x)\leq 5$ koşulunu sağlayan $x$ doğal sayılarından kaç tanesinin tam iki pozitif böleni vardır?
+- (harman) Şekildeki eğri $f(x)=\sqrt{x}$ grafiğidir. $P$ noktasının apsisi $16$, $A$ noktası $P$'nin $x$ eksenine dik izdüşümüdür. $OAP$ üçgeninin alanı kaç birimkaredir?
+- (harman) Kenar uzunlukları cm cinsinden tam sayı olan bir dik üçgende $\alpha$ dar açısı için $\tan\alpha=\dfrac34$'tür. Çevresi $60$ cm'den küçük ise alanı en çok kaç cm$^2$ olur
+- (harman) Şekildeki $ABC$ üçgeninde $m(\widehat{A})=90^\circ$, $[AH]$ yüksekliktir. $\tan B=\dfrac34$ ve $|BH|=16$ cm ise $|HC|$ kaç cm'dir?
+- (harman) Şekildeki $ABC$ üçgeninde $D\in[BC]$, $|BC|=12$ cm ve $A(ABC)=30$ cm$^2$'dir. $A(ABD)$, $A(ADC)$'den $10$ cm$^2$ fazla ise $|BD|$ kaç cm'dir?
+- (harman) $ABC$ üçgeninde $|AB|=5$ cm, $|AC|=6$ cm'dir. $\widehat{A}$ geniş açı ve $\sin A=\dfrac45$ olduğuna göre $|BC|$ kaç cm'dir?
+- (harman) Tabloda öğrencilerin okula geliş biçimi verilmiştir. Kızlar içinde bisikletlilerin göreli sıklığı erkekler içindekinden büyükse $x$ en az kaçtır?
+- (harman) Bir üçgenin iki kenarının cm cinsinden uzunlukları tam sayıdır; EBOB'ları $12$, EKOK'ları $72$'dir. Bu kenarlar arasındaki açı $30^\circ$ ise alan kaç cm$^2$'dir?
+- (harman) Şekildeki parabol $f(x)=-(x-4)^2+9$ fonksiyonunun grafiğidir. $T$ tepe noktası, $A$ ve $B$ $x$ eksenini kestiği noktalardır. $A(ABT)$ kaç birimkaredir?
+- (harman) $f(x)=2\sqrt{x+5}-1$ fonksiyonu en geniş tanım kümesinde veriliyor. $f(x)\leq 9$ koşulunu sağlayan $x$ tam sayılarından kaçı $3$ ile tam bölünür?
+- (harman) $x$ kişilik gezide kişi başı ücret $f(x)=\dfrac{600}{x}+40$ TL'dir. Ücret $90$ TL'yi geçmiyor ve grup hem $6$'şar hem $8$'er tam ayrılıyor. Kişi başı en çok kaç TL ödenir
+- (harman) $ABC$ üçgeninde $m(\widehat{A})=30^\circ$ ve $A(ABC)=15$ cm$^2$'dir. $\widehat{A}$ ve alan değişmeden $|AB|$ kenarı $2$ cm uzatılınca $|AC|$ kenarı $5$ cm kısalıyor. $|AB
+- (harman) $(x-4)^2<10$ eşitsizliğini sağlayan tam sayılardan, toplamları çift olan iki farklı sayı kaç değişik biçimde seçilebilir? (Seçimde sıra önemsizdir.)
+- (harman) $r>3$ olmak üzere şekildeki $f(x)=(x-r)^2-9$ parabolü $x$ eksenini $A$ ve $B$'de ($A$ solda), $y$ eksenini $C$'de kesiyor; $O$ orijindir. $\tan(\widehat{OCA})=\dfrac1{10}
+- (harman) Şekilde $|AB|=5$, $|AC|=8$, $|BD|=3$ cm, $m(\widehat{BAC})=60^\circ$ ve $m(\widehat{BDC})=120^\circ$'dir. $ABDC$ dörtgeninin alanı kaç cm$^2$'dir?
+- (harman) Şekildeki $ABC$ üçgeninde $|AB|=6$ cm, $|AC|=4$ cm, $m(\widehat{A})=60^\circ$'dir. $[BC]$'nin orta dikmesi $[AB]$'yi $D$'de kesiyor. $|BD|$ kaç cm'dir?
+- (harman) $f(x)=(x-6)^2-4$ ve $g(x)=\dfrac{12}{x}$ olmak üzere, $f(x)<g(x)$ eşitsizliğini sağlayan kaç $x$ pozitif tam sayısı vardır?
+- (harman) $f(x)=2\sqrt{x}$ grafiği üzerinde apsisi $16$ olan nokta $P$'dir. $O$ orijin olmak üzere $[OP]$ doğru parçasının $x$ ekseninin pozitif yönüyle yaptığı açının tanjantı kaç
+- (harman) $f(x)=-\dfrac{15}{64}(x-8)^2+15$ parabolü $x$ eksenini $O$ orijininde ve $A$ noktasında kesiyor; tepe noktası $T$'dir. Buna göre $\sin(\widehat{TOA})$ kaçtır?
+- (harman) Şekildeki $ABC$ üçgeninde $m(\widehat{C})=90^\circ$, $|AC|=6$ cm ve $|BC|=8$ cm'dir. $[AB]$'nin orta dikmesi $[BC]$'yi $D$ noktasında kesiyor. Buna göre $\cos(\widehat{AD
+- (harman) $m(\widehat{A})=90^\circ$ olan $ABC$ üçgeninde $|AB|+2|AC|=30$ cm'dir. $G$ ağırlık merkezi olduğuna göre $|AG|$ en az kaç cm olabilir?
+- (harman) Şekildeki $ABC$ üçgeninde $\widehat{A}$ dar açı, $\cos A=\dfrac45$, $|AB|=10$ cm ve $|AC|=7$ cm'dir. Üçgenin alanı kaç cm$^2$'dir?
+- (harman) Şekildeki $ABC$ üçgeninde $[DE]\parallel[BC]$, $|BC|=18$ cm ve $A(ABC)=72$ cm$^2$'dir. $[DE]$ doğru parçası $A(ADE)$ $8$ cm$^2$'den $32$ cm$^2$'ye çıkacak biçimde kaydırı
+- (harman) Şekildeki $ABC$ üçgeninde $\widehat{A}$ dar açı, $\cos A=\dfrac35$, $\sin B=\dfrac23$ ve $|BC|=12$ cm'dir. $|AC|$ kaç cm'dir?
+- (harman) Şekildeki $ABC$ üçgeninde $D\in[BC]$, $|AB|=8$ cm, $|BD|=5$ cm, $|AD|=7$ cm ve $A(ADC)=20\sqrt3$ cm$^2$'dir. $|AC|$ kaç cm'dir?
+- (harman) $f(x)=\sqrt{x}$ ve $n=2^6\cdot 3^4$ olduğuna göre $f(n)$ sayısının kaç pozitif tam sayı böleni vardır?
+- (harman) $a$ pozitif tam sayı olmak üzere $f(x)=\dfrac{a}{x}$ grafiği üzerinde iki koordinatı da tam sayı olan tam $18$ nokta vardır. $a$ en az kaçtır?
+- (harman) Şekildeki $ABC$ dik üçgeni biçimindeki parkta $|AB|=35$ m ve $\tan C=\dfrac{5}{12}$'dir. Köşelere de gelmek üzere çevreye eşit ve tam sayı metre aralıklarla en az kaç fid
+- (harman) Dik kenarları $6$ cm ve $8$ cm olan eş dik üçgen biçimli karolardan ikisi şekildeki gibi bir dikdörtgen oluşturuyor. Bu dikdörtgenler döndürülmeden, boşluksuz dizilerek y
+- (harman) $A=\{123,\ 456,\ 789,\ 1011\}$ kümesinde $f(n)$, $n$ sayısının $9$ ile bölümünden kalandır. $f$ fonksiyonunun görüntü kümesindeki elemanların toplamı kaçtır?
+- (harman) $f(x)=(x+2)^2+3$ olsun. $n$ doğal sayısı $6$ ile bölündüğünde $5$ kalanını verdiğine göre $f(n)$ sayısının $6$ ile bölümünden kalan kaçtır?
+- (harman) $f(x)=\sqrt{x}$ olsun. $100\le x<200$ koşulunu sağlayan, $4$ ile tam bölünen ve $f(x)$ değeri doğal sayı olan kaç $x$ tam sayısı vardır?
+- (harman) Şekildeki $f(x)=\sqrt{x}$ grafiği üzerinde hareket eden $P$ noktası ile $x$ eksenindeki $A\left(\dfrac{13}{2},\,0\right)$ noktası arasındaki uzaklık en az kaç birimdir?
+- (harman) Alanı $24$ cm$^2$ olan bir üçgende uzunlukları $x$ cm ve $y$ cm olan iki kenar arasındaki açı $30^\circ$'dir. Alan ve açı değişmeden $x$, $8$'den $32$'ye çıkarılırsa $y$ 
+- (başka konu/sınıf) İki zar birlikte atılıyor. Üste gelen sayıların toplamının $7$'den büyük olma olasılığı kaçtır?
+- (başka konu/sınıf) Bir torbada $4$ kırmızı ve $6$ mavi top vardır. Torbadan aynı anda $2$ top çekildiğinde ikisinin de aynı renkte olma ola
+- (başka konu/sınıf) Bir torbada $5$ beyaz ve $3$ siyah top vardır. Torbadan art arda ve geri koymadan iki top çekiliyor. İkisinin de beyaz o
+- (başka konu/sınıf) Birinci torbada $3$ kırmızı, $2$ mavi; ikinci torbada $1$ kırmızı, $2$ mavi top vardır. Torbalardan biri rastgele seçili
+- (başka konu/sınıf) $5$ kız ve $4$ erkek öğrenciden oluşan bir gruptan rastgele $3$ kişilik bir ekip seçiliyor. Ekipte en az bir kız öğrenci
+- (başka konu/sınıf) Bir sınıftaki $40$ öğrenciden kızların $9$'u gözlüklü, $11$'i gözlüksüzdür; erkeklerin $6$'sı gözlüklü, $14$'ü gözlüksüz
+- (başka konu/sınıf) Spor yapan $60$ öğrencinin $45$'i, spor yapmayan $40$ öğrencinin $20$'si başarılıdır. Başarılı olma oranları arasındaki 
+- (başka konu/sınıf) Bir ankete katılan $120$ kişiden $70$'i kadındır. Kadınlardan $28$'i, erkeklerden $20$'si çay tercih etmiştir. Rastgele 
+- (başka konu/sınıf) Bir okulda $200$ öğrencinin $120$'si kızdır. Bilgisayar kulübüne kızlardan $45$, erkeklerden $55$ öğrenci üyedir. Kulübe
+- (başka konu/sınıf) A grubundaki $50$ kişinin $20$'si, B grubundaki $80$ kişinin $x$'i bir ürünü tercih ediyor. Gruplar ile ürünü tercih etm
+- (başka konu/sınıf) $300$ kişilik bir grupta $180$ kişi kadındır. Kadınların %40'ı, erkeklerin %50'si düzenli spor yapmaktadır. Düzenli spor
+- (başka konu/sınıf) Bir tabloda kadınlardan $a$ kişi evet, $30$ kişi hayır; erkeklerden $20$ kişi evet, $40$ kişi hayır cevabını vermiştir. 
+- (başka konu/sınıf) $200$ öğrencinin $120$'si kızdır. İngilizce kursuna kızların %25'i, erkeklerin %50'si gitmektedir. Kursa giden öğrencile
+- (başka konu/sınıf) Telefon kullanan $50$ kişiden $35$'i, telefon kullanmayan $80$ kişiden $16$'sı uykusuzluk sorunu yaşıyor. Telefon kullan
+- (başka konu/sınıf) X tablosunda A grubundan $50$ kişinin $30$'u, B grubundan $50$ kişinin $20$'si; Y tablosunda A grubundan $80$ kişinin $4
+- (başka konu/sınıf) $200$ kişilik bir ankette katılımcıların %60'ı erkektir ve toplamda %50'si \"evet\" demiştir. Erkeklerin %70'i \"evet\" 
+- (başka konu/sınıf) Bir okulda $100$ kız ve $100$ erkek öğrenci vardır. Kızların %45'i, erkeklerin %30'u bir kulübe üyedir. Kulüp üyeleri ar
+- (başka konu/sınıf) Aşağıdaki değişken çiftlerinden hangisi iki kategorik değişkendir?
+- (başka konu/sınıf) $30$ kişilik bir sınıfta $18$ kız vardır. Kızlardan $12$'si, erkeklerden $3$'ü basketbol oynuyor. Basketbol oynayanlar a
+- (başka konu/sınıf) Bir sınıfta gözlüklü kız $12$, gözlüksüz kız $18$, gözlüklü erkek $8$, gözlüksüz erkek $22$ kişidir. Kızlar arasında göz
+- (başka konu/sınıf) E-posta kampanyası alan $200$ müşteriden $50$'si, kampanya almayan $300$ müşteriden $45$'i alışveriş yapmıştır. Bu veril
+- (başka konu/sınıf) Üç ayrı mahallede spor yapanlar: A mahallesinde $40$ kişiden $10$'u, B mahallesinde $50$ kişiden $20$'si, C mahallesinde
+- (başka konu/sınıf) Bir ankete katılan kadınların $36$'sı çay içiyor, $24$'ü içmiyor; erkeklerin $24$'ü çay içiyor, $16$'sı içmiyor. Bu veri
+- (başka konu/sınıf) Tabloda $9$-A ve $9$-B sınıflarındaki öğrencilerin okula geliş biçimi verilmiştir. Servisle gelen öğrencilerin yüzde kaç
+- (başka konu/sınıf) Tabloda bir okuldaki kız ve erkek öğrencilerin spor yapıp yapmadığı verilmiştir. Kız öğrencilerin yüzde kaçı spor yapmak
+- (başka konu/sınıf) Grafikte üç sınıfın okula geliş biçimi verilmiştir. $9$-C sınıfındaki öğrencilerin yüzde kaçı servisle gelmektedir?
+- (başka konu/sınıf) Bir okul yemekhanesinde öğrencilerin tercihi tabloda verilmiştir; bazı hücreler boştur. $10$. sınıf öğrencilerinin yüzde
+- (başka konu/sınıf) Grafikte kız ve erkek öğrencilerin kulübe üye olma yüzdeleri verilmiştir. Kız öğrenci sayısı $50$, erkek öğrenci sayısı 
+- (başka konu/sınıf) Tabloda üç sınıfın kitap okuma durumu verilmiştir. Sınıf ile kitap okuma arasında ilişki olmaması için $9$-C'de kitap ok
+- (başka konu/sınıf) Grafikte kız ve erkek öğrencilerin tercih ettiği spor dalları verilmiştir. Basketbolu tercih etme oranı hangi grupta dah
+- (başka konu/sınıf) Bir okulda cinsiyet ile kütüphane üyeliği arasında ilişki olup olmadığı araştırılacaktır. Aşağıdaki araştırma sorularınd
+- (başka konu/sınıf) Tabloda iki sınıfın mevcudu ve yüzme bilenlerin yüzdesi verilmiştir. Yüzme bilen öğrencilerin yüzde kaçı $9$-A sınıfında
+- (başka konu/sınıf) Tabloda her sütundaki yüzdeler o sütundaki öğrenci sayısına göre verilmiştir. Servisle gelen $80$, yürüyerek gelen $100$
+- (başka konu/sınıf) Tabloda üç grubun bir etkinliğe katılım durumu verilmiştir. Aşağıdakilerden hangisi doğrudur?
+- (başka konu/sınıf) Tabloda öğrencilerin kulüp üyeliği verilmiştir. Cinsiyet ile üyelik arasında ilişki olmadığına göre $x$ sayısının kaç po
+- (başka konu/sınıf) Tablodaki yüzme bilen öğrenciler, her grupta yalnız kız ya da yalnız erkek olacak ve bütün gruplarda eşit sayıda öğrenci
+- (başka konu/sınıf) Bir anketin sonucu tabloda verilmiştir. “Evet” diyenlerin $\%60$'ı kızdır. Diğer sayılar değişmeden bu oranın $\%80$ olm
+- (başka konu/sınıf) Tabloda bir okul anketinin sonucu verilmiştir. Kızlar içinde kitap kulübüne üye olanların göreli sıklığı, erkekler içind
+- (başka konu/sınıf) Tabloda öğrencilerin okula geliş biçimi verilmiştir. Kızlar içinde bisikletlilerin göreli sıklığı erkekler içindekinden 
+- (başka konu/sınıf) Şekildeki algoritma yürütülürse yazılan $x$ ve $y$ değerleri hangisidir? ($\leftarrow$ : sağdaki değer soldakine yazılır
+- (başka konu/sınıf) Verilen sözde kodda sayının rakamları sağdan başlayarak tek tek inceleniyor. Kod çalıştırılınca yazılan $s$ değeri kaçtı
+- (başka konu/sınıf) Aşağıdaki algoritmanın sonunda ekrana hangi $T$ değeri yazılır?
+- (başka konu/sınıf) Şekildeki sözde kodda $a$ ve $b$ her turda birbirini kullanarak güncelleniyor. Yazılan $b$ değeri kaçtır?
+- (başka konu/sınıf) Bir öğrenci şekildeki algoritmayı elle yürütüyor. Öğrenci doğru yürüttüyse en sonda hangi sayıyı yazar?
+- (başka konu/sınıf) Şekildeki algoritmaya bir pozitif tam sayı girildiğinde $n=127$ ve $s=4$ yazılıyor. Girilen sayı kaçtır?
+- (başka konu/sınıf) Akış şemasındaki algoritma önce $x=10$, sonra $x=14$ için çalıştırılıyor. Yazılan iki $y$ değerinin toplamı kaçtır?
+- (başka konu/sınıf) Şekildeki akış şemasında çıktı $9$ olmuştur. Bu çıktıyı veren bütün pozitif tam sayı girişlerinin toplamı kaçtır?
+- (başka konu/sınıf) Akış şemasına pozitif bir $n$ tam sayısı giriliyor. Sonunda yazılan $s$ değeri her girişte neyi gösterir?
+- (başka konu/sınıf) $x=7$ girişiyle başlatılan akışta, algoritma bitene kadar karar kutusundan toplam kaç kez geçilir?
+- (başka konu/sınıf) Aşağıdakilerden hangisi şemaya $a$ olarak girildiğinde çıktı "Eşit" olur?
+- (başka konu/sınıf) Akış şemasındaki algoritmada "Az" çıktısını veren en küçük pozitif tam sayı girişi kaçtır?
+- (başka konu/sınıf) Şekildeki algoritma adımlarını tek bir cebirsel ifadeyle göstermek istersek, $x$ girdisi için yazılan $c$ aşağıdakilerde
+- (başka konu/sınıf) Algoritmanın, girilen sayının karesinin $2$ katının $7$ eksiğini yazması isteniyor. Şekilde boş bırakılan adım hangisi o
+- (başka konu/sınıf) Algoritma $f(x)=ax+b$ $(a\neq0)$ fonksiyonunun sıfırını buluyor. $f(x)=10-4(x-2)$ için girilmesi gereken $a$, $b$ ve yaz
+- (başka konu/sınıf) Akış şemasının her gerçek sayı girdisi için yazdığı $y$, aşağıdaki fonksiyonlardan hangisiyle aynıdır?
+- (başka konu/sınıf) Bir sayının tek mi çift mi olduğunu bulmak için şekildeki algoritma yazılmıştır. Hangi giriş için algoritma YANLIŞ sonuç
+- (başka konu/sınıf) Şekildeki algoritmadan $1$'den $n$'ye kadar ($n$ dahil) tam sayıların toplamını yazması bekleniyor. Her pozitif $n$ için
+- (başka konu/sınıf) Aşağıdaki girişlerden hangisi için şekildeki algoritma hiç sona ermez?
+- (başka konu/sınıf) Algoritma, $2$'den $100$'e kadar her tam sayı için ayrı ayrı çalıştırılıyor. Yanlış sonuç aldığı girişlerin toplamı kaçt
+- (başka konu/sınıf) Art arda çıkarma ile bölme yapan şekildeki algoritmaya $a=83$ ve $b=9$ girilirse ne yazılır?
+- (başka konu/sınıf) $a=8q+r$ ve $0\le r<8$ olacak biçimde bölüm ve kalan bulan bir algoritma, girilen doğal sayı için $q=6$ yazıyor. Girilmi
+- (başka konu/sınıf) $1$'den $123$'e numaralı kartlar sırayla beş kişiye dağıtılıyor. Kartın sahibi, numarasının $5$ ile bölümünden kalana gö
+- (başka konu/sınıf) Algoritmaya dört basamaklı $7\square 86$ sayısı girildiğinde çıktı $2$ oluyor. $\square$ yerindeki rakam kaçtır?
+- (başka konu/sınıf) Şekildeki algoritma $1$'den $100$'e kadar olan tam sayıları sırayla deniyor. Yazdığı bütün sayıların toplamı kaçtır?
+- (başka konu/sınıf) $84$ sayısı için asal çarpan bulma algoritması çalıştırılıyor. Ekrana sırasıyla hangi sayılar gelir?
+- (başka konu/sınıf) İki sayının aralarında asal olup olmadığını bulan şekildeki algoritmaya $14$ ve $15$ giriliyor. $k$ sayısının kaç farklı
+- (başka konu/sınıf) Bir sayı, en küçük asaldan başlayarak bölme algoritmasıyla asal çarpanlarına ayrılıyor. Tabloda her adımda bölünen $n$ v
+- (başka konu/sınıf) Şekildeki algoritma bir giriş için $s=3$ ve $k=5$ yazmıştır. Algoritmaya girilmiş olabilecek bütün $n$ sayılarının topla
+- (başka konu/sınıf) $2$'den $100$'e kadar sayılara şekildeki Eratosthenes kalburu uygulanıyor. $91$ sayısı hangi sayının katları silinirken 
+- (başka konu/sınıf) Eratosthenes kalburunda yalnız $2$'nin ve $3$'ün katları (kendileri hariç) silinmiştir. Aşağıdakilerden hangisi listede 
+- (başka konu/sınıf) $2$'den $50$'ye kadar sayılarla kalbur yapılırken önce $2$'nin, sonra $3$'ün katları (kendileri hariç) siliniyor. $3$'ün
+- (başka konu/sınıf) $2$'den $N$'ye kadar kalburda asalların katları küçükten büyüğe siliniyor. $7$'nin katları silinirken en az bir sayının 
+- (başka konu/sınıf) $2$'den $100$'e kadar kalbur uygulanıyor. $5$ adımında ilk kez silinen en büyük sayı ile $7$ adımında ilk kez silinen en
+- (başka konu/sınıf) Onluk sistemdeki $22$ sayısı bu adımlarla ikilik sisteme çevrildiğinde hangi sonuç elde edilir?
+- (başka konu/sınıf) Beş lambalı bir göstergede açık lambaların değerleri toplanarak sayı okunuyor. Tablodaki durum hangi sayıyı gösterir?
+- (başka konu/sınıf) $(1101)_2$ sayısının sağına iki tane $0$ yazılarak yeni bir ikilik sayı elde ediliyor. Sayının değeri kaç artar?
+- (başka konu/sınıf) Akış şemasına bir pozitif tam sayı giriliyor. $n\div 2$ işleminde yalnız bölüm alınıyor, kalan atılıyor. Çıktının $6$ ol
+- (başka konu/sınıf) $16$'dan $31$'e kadar (dahil) bütün sayılar tek tek şekildeki adımlardan geçiriliyor. Kaç sayı için "Aynı" yazılır?
+- (başka konu/sınıf) Her harf, A, B, C, Ç, D, E, F, G sırasında kendisinden $3$ sonraki harfle değiştirilerek şifreleniyor. "BACA" sözcüğünün
+- (başka konu/sınıf) Tablodaki harf numaraları, "numaranın $3$ katından $2$ çıkar" kuralıyla şifreleniyor. "KAR" sözcüğünün şifresi hangisidi
+- (başka konu/sınıf) Bir harfin numarası $x$, şekildeki algoritmayla $y$ şifresine dönüştürülüyor. Şifreden numarayı geri veren adım hangisid
+- (başka konu/sınıf) Bir şifrelemede numara önce sabit bir sayıyla çarpılıyor, sonra sabit bir sayı ekleniyor. Tabloda üç örnek verilmiştir. 
+- (başka konu/sınıf) Harf numarası $4$ basamaklı ikilik yazılıp her basamak $1010$ anahtarıyla karşılaştırılıyor: aynıysa $0$, farklıysa $1$ 
+- (başka konu/sınıf) Çizgede noktalar durakları, kenarlardaki sayılar yol uzunluklarını (km) gösteriyor. $A$'dan $F$'ye en kısa yol kaç km'di
+- (başka konu/sınıf) Bir kurye $A$'dan çıkıp $F$'ye gidecek ve yolda $C$ noktasına mutlaka uğrayacaktır. Çizgedeki sayılar dakikadır. Kuryeni
+- (başka konu/sınıf) Çizgedeki sayılar km cinsinden yol uzunluklarıdır. $D$ ile $E$ arasındaki yol kapanırsa $A$'dan $F$'ye en kısa yol kaç k
+- (başka konu/sınıf) Çizgede $x$ bir pozitif tam sayıdır. $A$'dan $F$'ye tek bir en kısa yol olması ve bu yolun $x$ uzunluklu kenardan geçmes
+- (başka konu/sınıf) Altı oyunculu turnuvada her iki oyuncu tam bir maç yapacaktır. Çizgedeki her kenar, oynanmış bir maçı gösteriyor. Daha k
+- (başka konu/sınıf) Çizgede kenarlar tanışan kişileri birleştiriyor. $A$ ile tanışmayan fakat $A$'nın en az bir tanıdığıyla tanışan kaç kişi
+- (başka konu/sınıf) Çizgede kenarlar, birbirine doğrudan haber verebilen kişileri birleştiriyor. Haberi bilen herkes her gün tüm komşularına
+- (başka konu/sınıf) Bir buluşmaya tablodaki aileler katılıyor. Herkes, kendi ailesinden olmayan her kişiyle tam bir kez tokalaşıyor. Toplam 
+- (başka konu/sınıf) Görünüşü aynı $9$ paradan biri diğerlerinden hafiftir. Eşit kollu teraziyle, ağırlık kullanmadan, hafif parayı her durum
+- (başka konu/sınıf) Zeynep $1$'den $60$'a kadar bir sayı tutuyor. Ali yalnız “evet” ya da “hayır” ile cevaplanan sorular soracak. Tutulan sa
+- (başka konu/sınıf) $6$ kilidin her birini $6$ anahtardan yalnız biri açıyor ve anahtarlar karışmıştır. En kötü durumda, her anahtarın kilid
+- (başka konu/sınıf) Bir oyunda bilgisayar $1$ ile $N$ arasında (ikisi de dâhil) bir tam sayı tutuyor. Her tahmine "Doğru", "Daha büyük" ya d
+- (başka konu/sınıf) Şekildeki algoritmaya $x=-4$ girilirse yazılan $y$ değeri kaç olur? (← : sağdaki değer soldakine yazılır.)
+- (başka konu/sınıf) Şekildeki algoritmanın sonunda yazılan nokta hangisidir?
+- (başka konu/sınıf) Şekildeki akış şemasına, $a\le b\le c$ olacak biçimde üç pozitif uzunluk giriliyor. Şemanın her üçlü için doğru sonucu v
+- (başka konu/sınıf) Şekildeki algoritmaya her gerçek sayı girilebilmektedir. Yazılabilecek bütün $y$ değerlerinin kümesi aşağıdakilerden han
+- (başka konu/sınıf) Şekildeki algoritmanın yazdığı $T$ sayısı kaçtır? (← : sağdaki değer soldakine yazılır.)
+- (başka konu/sınıf) $n$ pozitif bir tam sayıdır. Şekildeki algoritma $48$ yazdığına göre $n$ kaçtır? (← : sağdaki değer soldakine yazılır.)
+- (başka konu/sınıf) Kumbara hesabını yapan şekildeki algoritma çalıştırıldığında hangi sayı yazılır? (← : sağdaki değer soldakine yazılır.)
+- (başka konu/sınıf) Rakamları sağdan sola işleyen algoritmaya $n=86153$ girilirse ne yazılır? (← : sağdaki değer soldakine yazılır.)
+- (başka konu/sınıf) Elif'in birikimi $K$, Lale'ninki $L$ TL'dir. Algoritmanın, Lale'nin birikiminin Elif'inkini ilk kez geçtiği hafta sayısı
+- (başka konu/sınıf) Bir otopark, $s$ saatlik park için ücreti (TL) şemadaki gibi belirliyor. Üç araç $1$, $4$ ve $6$ saat park ederse toplam
+- (başka konu/sınıf) Şemaya ayrı ayrı girildiğinde aynı çıktıyı veren sayı ikilisi aşağıdakilerden hangisidir?
+- (başka konu/sınıf) Kütlesi tam sayı $k$ kg olan kargoda ilk $5$ kg için $60$ TL alınır. $5$ kg'ı aşan kısımda $20$ kg'a kadar her kg $8$ TL
+- (başka konu/sınıf) Bir kasada dört rakamlı kod şöyle şifreleniyor: her rakama $7$ eklenip sonucun birler basamağı yazılıyor, sonra rakamlar
+- (başka konu/sınıf) Çizgedeki sayılar duraklar arası yolculuk süreleridir (dakika). Bir servis $A$'dan $F$'ye gidecek, yolda geçtiği her ara
+
+## Onaylanan ölçü (düzeyi, dili, hata yazımını örnek al; konusu farklı olabilir)
+{"s": "Şekilde bire bir ve örten $f:\\mathbb{R}\\to\\mathbb{R}$ doğrusal fonksiyonunun grafiği verilmiştir. $f^{-1}$ fonksiyonunun grafiği $x$ eksenini hangi noktada keser?", "o": ["$\\left(-\\dfrac43,\\,0\\right)$", "$(-2,\\,0)$", "$(0,\\,2)$", "$\\left(0,\\,-\\dfrac43\\right)$", "$(2,\\,0)$"], "dogru": "$(2,\\,0)$", "hata": ["$f$'nin $x$ eksenini kestiği noktayı yazar.", "Koordinatları yer değiştirirken işareti de değiştirir.", "$f$'nin $y$ eksenini kestiği noktayı yazar, koordinatları yer değiştirmez.", "$f^{-1}$'in $y$ eksenini kestiği noktayı bulur.", "DOĞRU"], "a": "$f^{-1}(x)=0$ olması için $x=f(0)$ olmalıdır. Grafikten $f(0)=2$ okunur; kesim noktası $(2,0)$'dır."}
+{"s": "$ABC$ üçgeninde $A(1,\\,11)$ ve $B(-9,\\,-4)$'tür. $[AB]$ üzerindeki $D(-3,\\,5)$ noktasından $[BC]$'ye paralel çizilen doğru $[AC]$'yi $E$'de kesiyor. $ADE$ üçgeninin alanı $12$ br$^2$ ise $DBCE$ yamuğunun alanı kaç br$^2$'dir?", "o": ["$75$", "$30$", "$63$", "$15$", "$18$"], "dogru": "$63$", "hata": ["Yamuk yerine $ABC$ üçgeninin tamamının alanını verir.", "Alan oranını $\\dfrac25$ alır ve $ADE$'yi çıkarmayı unutur.", "DOĞRU", "Benzerlik oranı olarak $\\dfrac{|AD|}{|DB|}=\\dfrac23$ kullanır.", "Alan oranını uzunluk oranına ($\\dfrac25$) eşit alıp $30-12$ bulur."], "a": "$A$'dan $D$'ye değişim $(-4,-6)$, $B$'ye $(-10,-15)$ olduğundan benzerlik oranı $\\dfrac25$'tir. $ABC$'nin alanı $12\\cdot\\dfrac{25}{4}=75$, yamuğunki $75-12=63$ br$^2$."}
+{"s": "$A$ makinesi her $12$ dakikada, $B$ makinesi her $18$ dakikada bir sinyal verir. Belirli bir anda $A$'nın son sinyalinin üzerinden $4$ dakika, $B$'nin son sinyalinin üzerinden $10$ dakika geçmiştir. Bu andan itibaren $100$ dakika içinde ($100.$ dakika dahil) iki makine kaç kez aynı anda sinyal verir?", "o": ["4", "3", "2", "5"], "dogru": "3", "hata": ["$100\\div36$ sonucunu yukarı yuvarlayıp ($3$) başlangıç anını da ekleyerek $4$ bulur.", "DOĞRU", "İlk ortak sinyali ($8.$ dakika) atlar, yalnız $36$'nın katlarını ($36$ ve $72$) sayar.", "Yalnız $B$ makinesine bakar ($100\\div18$ işleminin tam kısmı $5$)."], "a": "$A$ $12-4=8$, $B$ $18-10=8$ dakika sonra sinyal verir; ilk ortak sinyal $8.$ dakikadadır. Sonra ortak sinyaller $12$ ve $18$'in en küçük ortak katı olan $36$ dakikada bir gelir: $8,\\ 44,\\ 80$ ($116>100$). Toplam $3$ kez."}
